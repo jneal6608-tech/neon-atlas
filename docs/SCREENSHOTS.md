@@ -88,3 +88,8 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **Putting on body armor** (the Items tab, or the blue armor bar). Article: `gta-6-healing-body-armor`
 - [ ] **A street race** (the start line, or the race menu). Article: `gta-6-street-races`
+
+## New guides (2026-11-28)
+
+- [ ] **Petting a dog or cat** (the Pet prompt). Article: `gta-6-pets-dogs`
+- [ ] **Progress → Stats → 100% Completion** once it unlocks. Article: `gta-6-100-percent-completion`
