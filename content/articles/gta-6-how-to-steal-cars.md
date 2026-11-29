@@ -53,11 +53,13 @@ faqs:
   - q: Can you see a car's value in GTA 6?
     a: Yes. The **Waink** app shows a car's value when you scan it.
 updateLog:
+  - date: '2026-11-29'
+    note: Added a section on how to get the key cloner.
   - date: '2026-11-24'
     note: Added our own screenshot of pulling a driver out of a car.
   - date: '2026-11-24'
     note: 'Added our own screenshots: the Slim Jim prompt and the My Vehicles screen.'
-updated: '2026-11-24'
+updated: '2026-11-29'
 lastVerified: '2026-11-24'
 ---
 **Taking cars in GTA 6 isn't one button any more:** you scan them, deal with locks and alarms, and unlock new tools as you play. Here's how it works, with no story spoilers.
@@ -89,6 +91,14 @@ Full details: [Waink app guide](article:gta-6-waink-app-car-scanner).
 On our PS5 copy, walking up to a locked car gives two choices: **Triangle: Slim Jim** (quiet) or **Square: Smash Window** (fast, but loud).
 
 **Tip:** an alarm going off draws attention, so watch your [wanted level](article:gta-6-wanted-level).
+
+## How to get the key cloner
+
+**The key cloner is given to you in Chapter 3 as you progress the story**, which is how we got it on our own PS5 playthrough. Until then, locked cars are a choice between the **Slim Jim** and **smashing the window**.
+
+- It's for **locked and keyed cars**, the ones a Slim Jim won't open.
+- Players report **yachts and luxury speedboats** need it too: see [boats and jet skis](article:gta-6-boats-jet-skis).
+- **Scan with Waink first** so you know whether a car is locked before you walk up to it.
 
 ## Carjacking a car someone's driving
 

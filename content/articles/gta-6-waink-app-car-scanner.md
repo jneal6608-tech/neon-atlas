@@ -17,11 +17,14 @@ sources:
 faqs:
   - { q: "What is the Waink app in GTA 6?", a: "It's a phone app you use to scan parked cars. The scan tells you if a car is **locked**, **alarmed** or has a **tracker** before you try to take it." }
   - { q: "How do you open the Waink app in GTA 6?", a: "The default PS5 controls list **Waink App** on the D-pad. Point your phone at a parked car to scan it." }
+  - { q: "How do you open a locked car you scanned in GTA 6?", a: "Use the **Slim Jim** (it unlocks as you progress the story) or smash the window. Locked and keyed cars need the **key cloner**, which you get in **Chapter 3**. See our car stealing guide." }
   - { q: "What does Tracker mean on a GTA 6 car scan?", a: "It shows whether the car has a tracker fitted. Ours said **None**. Reports say tracked cars can be followed after you take them." }
 updateLog:
+  - date: '2026-11-29'
+    note: "Added what to do when a scan shows a locked car (Slim Jim, key cloner)."
   - date: '2026-11-22'
     note: "Confirmed Waink shows a car's value; linked the new car stealing guide."
-updated: '2026-11-22'
+updated: '2026-11-29'
 lastVerified: '2026-11-22'
 ---
 **GTA 6 lets you scan parked cars with your phone before you take them.** The scan tells you if a car is locked, has an alarm, or has a tracker. Taking cars isn't one button any more, so it pays to check first.
@@ -51,7 +54,7 @@ The default PS5 controls list a **"Waink App"** on the D-pad (see our [controls 
 > [!REPORTED]
 > Other outlets report that tracked cars can be followed by police after you take them. We haven't seen that ourselves yet.
 
-Tools for locked and alarmed cars (Slim Jim, key cloner): see [how to steal cars](article:gta-6-how-to-steal-cars).
+**Car shows Locked?** You'll need the **Slim Jim** or, for keyed cars, the **key cloner** (given to you in Chapter 3). How to get both: [how to steal cars](article:gta-6-how-to-steal-cars).
 
 ## Tips
 
