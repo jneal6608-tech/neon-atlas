@@ -93,3 +93,11 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **Petting a dog or cat** (the Pet prompt). Article: `gta-6-pets-dogs`
 - [ ] **Progress → Stats → 100% Completion** once it unlocks. Article: `gta-6-100-percent-completion`
+
+## New guides (2026-11-29)
+
+- [ ] **Studying an animal through binoculars** (the Study icon lit up). Article: `gta-6-study-animals-binoculars`
+- [ ] **Progress → Animals** (the animal log page). Article: `gta-6-study-animals-binoculars`
+- [ ] **First-person look-around** (hold L2, press R3 while standing still). Article: `gta-6-first-person-mode`
+- [ ] **Settings → Camera → Phone Display** option. Article: `gta-6-first-person-mode`
+- [ ] **Pay 'n' Spray → Services → Register** on a stolen car. Article: `gta-6-can-you-buy-cars`

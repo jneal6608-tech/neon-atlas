@@ -636,11 +636,15 @@
     "Buying vs stealing and registering at Pay 'n' Spray",
     "Where bought cars go (My Vehicles, garages)"
    ],
-   "verifiedSources": [],
+   "verifiedSources": [
+    "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+    "https://gamerant.com/gta-6-store-cars-garage-little-boxes/",
+    "https://gamerant.com/gta-6-advanced-trackers-guide/"
+   ],
    "originalValue": "Search Console 2026-11-29: 'how to buy cars in gta 6' shows our car pages near position 2.5 and no page answers it",
-   "publishable": "requires research and gameplay verification",
-   "status": "research",
-   "slug": null
+   "publishable": "now",
+   "status": "published",
+   "slug": "gta-6-can-you-buy-cars"
   }
  ]
 }

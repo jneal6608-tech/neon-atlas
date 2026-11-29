@@ -1,7 +1,41 @@
 {
  "about": "GTA VI fan theories shown at /theories/ and on the homepage. Updated nightly by the Claude research task (see docs/THEORIES.md), which opens a pull request. These are fan ideas, not facts: every item needs at least one source that shows fans discussing it. 'for' = what fans point to; 'against' = official Rockstar facts or strong counter-points. status: open | likely | long-shot | confirmed | debunked. trend: rising | steady | cooling. Items are shown in this order. image = an official image name from docs/THEORIES.md (credited Image: Rockstar Games); related = article slugs the theory is shown inside. Keep each id stable forever: votes are stored by id.",
- "updated": "2026-11-17",
+ "updated": "2026-11-29",
  "items": [
+  {
+   "id": "pc-version-early-2027",
+   "title": "GTA 6 comes to PC in early 2027",
+   "summary": "With the console version out, fans are debating when GTA VI reaches PC. A press report says early 2027; others expect the usual wait of a year or more.",
+   "image": "is-gta-6-on-pc",
+   "imageAlt": "Official GTA VI artwork from Rockstar Games",
+   "related": [
+    "is-gta-6-on-pc"
+   ],
+   "status": "open",
+   "trend": "rising",
+   "added": "2026-11-29",
+   "updated": "2026-11-29",
+   "for": [
+    "GamesBeat reported, citing four unnamed industry sources, that Rockstar plans a PC release in the first quarter of 2027.",
+    "Some fans argue a quick PC release still gives console players months with the game first."
+   ],
+   "against": [
+    "Rockstar has not announced a PC version or date; GTA VI is officially on PS5 and Xbox Series X|S only.",
+    "Rockstar's last two big games reached PC much later: GTA V about 19 months after launch, Red Dead Redemption 2 about a year later."
+   ],
+   "sources": [
+    {
+     "title": "Grand Theft Auto VI's PC release is slated for Q1 2027",
+     "url": "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/",
+     "publisher": "GamesBeat"
+    },
+    {
+     "title": "GTA 6 PC release theory has fans divided",
+     "url": "https://www.notebookcheck.net/GTA-6-PC-release-theory-has-fans-divided.1169976.0.html",
+     "publisher": "Notebookcheck"
+    }
+   ]
+  },
   {
    "id": "tony-prince-luis-lopez-return",
    "title": "GTA IV's Tony Prince and Luis Lopez return",
