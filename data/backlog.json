@@ -624,6 +624,23 @@
    "publishable": "requires gameplay verification",
    "status": "research",
    "slug": null
+  },
+  {
+   "id": "bl035",
+   "title": "How to Buy Cars in GTA 6",
+   "targetQuery": "how to buy cars in gta 6",
+   "intent": "informational",
+   "outline": [
+    "Can you buy cars at all (answer first)",
+    "Where players report buying them",
+    "Buying vs stealing and registering at Pay 'n' Spray",
+    "Where bought cars go (My Vehicles, garages)"
+   ],
+   "verifiedSources": [],
+   "originalValue": "Search Console 2026-11-29: 'how to buy cars in gta 6' shows our car pages near position 2.5 and no page answers it",
+   "publishable": "requires research and gameplay verification",
+   "status": "research",
+   "slug": null
   }
  ]
 }
