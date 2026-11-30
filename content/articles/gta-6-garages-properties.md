@@ -25,6 +25,10 @@ sources:
     url: 'https://www.gtabase.com/gta-6/properties/'
     publisher: GTABase
   - type: reported
+    title: 'How to Buy Garages & Store Cars in GTA 6 (Little Boxes)'
+    url: 'https://gamerant.com/gta-6-store-cars-garage-little-boxes/'
+    publisher: GameRant
+  - type: reported
     title: 'GTA 6 Businesses and Property: What You Can Buy'
     url: 'https://outputlag.com/guides/gta-6-businesses-property/'
     publisher: OutputLag
@@ -42,14 +46,16 @@ faqs:
       Players report you can buy **garages**. Safehouses unlock as you play
       rather than being bought.
   - q: How much do garages cost in GTA 6?
-    a: 'Reportedly about **$4,000–40,000** each, unlocking from Chapter 2.'
+    a: 'Reportedly about **$4,000–50,000** each (guides differ), unlocking from Chapter 2. Each holds one car.'
 updateLog:
+  - date: '2026-11-29'
+    note: Added GameRant's garage prices (they differ from other guides), one car per garage, and the Little Boxes trophy.
   - date: '2026-11-24'
     note: Answered whether you can buy businesses (not so far; garages only).
   - date: '2026-11-24'
     note: Added our own map screenshot of a garage.
-updated: '2026-11-24'
-lastVerified: '2026-11-24'
+updated: '2026-11-29'
+lastVerified: '2026-11-29'
 ---
 **In GTA 6 you can buy garages for your cars, but most other property isn't for sale.** Here's what players have found so far, without story spoilers.
 
@@ -59,8 +65,10 @@ lastVerified: '2026-11-24'
 ## Garages
 
 - Guides report **12 garages** in the base game: about **8 you buy with cash** and **4 you're given** as you play.
-- Bought garages reportedly cost about **$4,000 to $40,000** each.
-- They reportedly become available **from Chapter 2**.
+- Bought garages reportedly cost about **$4,000 to $40,000** each, though GameRant lists **$5,000 to $50,000** (about **$200,000** for all 8). Check the price on the map before you drive over.
+- They reportedly become available **from Chapter 2**, through the **Vice City Real Estate** app on your phone.
+- Each garage reportedly holds **one car**, so a cheap one stores as much as an expensive one.
+- Buying all 8 unlocks the **Little Boxes** trophy. See our [trophy list](article:gta-6-trophy-list) and [can you buy cars?](article:gta-6-can-you-buy-cars)
 
 ![GTA 6 map showing Port Gellhorn Station Garage, Parking Full, with an '84 Bobcat XL stored](/assets/uploads/gta-6-map-station-garage.jpg)
 
