@@ -1,6 +1,6 @@
 {
  "about": "GTA VI fan theories shown at /theories/ and on the homepage. Updated nightly by the Claude research task (see docs/THEORIES.md), which opens a pull request. These are fan ideas, not facts: every item needs at least one source that shows fans discussing it. 'for' = what fans point to; 'against' = official Rockstar facts or strong counter-points. status: open | likely | long-shot | confirmed | debunked. trend: rising | steady | cooling. Items are shown in this order. image = an official image name from docs/THEORIES.md (credited Image: Rockstar Games); related = article slugs the theory is shown inside. Keep each id stable forever: votes are stored by id.",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
    "id": "pc-version-early-2027",
@@ -14,14 +14,15 @@
    "status": "open",
    "trend": "rising",
    "added": "2026-11-29",
-   "updated": "2026-11-29",
+   "updated": "2026-11-30",
    "for": [
     "GamesBeat reported, citing four unnamed industry sources, that Rockstar plans a PC release in the first quarter of 2027.",
     "Some fans argue a quick PC release still gives console players months with the game first."
    ],
    "against": [
     "Rockstar has not announced a PC version or date; GTA VI is officially on PS5 and Xbox Series X|S only.",
-    "Rockstar's last two big games reached PC much later: GTA V about 19 months after launch, Red Dead Redemption 2 about a year later."
+    "Rockstar's last two big games reached PC much later: GTA V about 19 months after launch, Red Dead Redemption 2 about a year later.",
+    "Some fans expect 2028 instead, since GTA V reached PC about 18 months after its console release."
    ],
    "sources": [
     {
@@ -33,6 +34,50 @@
      "title": "GTA 6 PC release theory has fans divided",
      "url": "https://www.notebookcheck.net/GTA-6-PC-release-theory-has-fans-divided.1169976.0.html",
      "publisher": "Notebookcheck"
+    },
+    {
+     "title": "PS5/Xbox owners get GTA 6 first — will PC finally arrive in 2028?",
+     "url": "https://www.businesstoday.in/amp/latest/trends/story/ps5xbox-owners-get-gta-6-first-will-pc-finally-arrive-in-2028-542785-2026-07-14",
+     "publisher": "Business Today"
+    }
+   ]
+  },
+  {
+   "id": "gta-6-online-2027",
+   "title": "GTA 6's online mode arrives in 2027",
+   "summary": "The game launched without a new online mode, and fans now expect it some time in 2027. Rockstar hasn't given a date or even a name.",
+   "image": "gta-6-online-what-we-know",
+   "imageAlt": "Official GTA VI artwork from Rockstar Games",
+   "related": [
+    "gta-6-launch-week-everything-confirmed"
+   ],
+   "status": "open",
+   "trend": "rising",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "for": [
+    "Twitch's CEO said he expected a 2027 window, and reports since launch keep pointing to 2027.",
+    "Prediction markets reportedly give it about a 48% chance of launching by the end of June 2027."
+   ],
+   "against": [
+    "Rockstar and Take-Two haven't announced a release date, window, price or name for a new online mode.",
+    "Take-Two says it expects to keep supporting the current GTA Online, so there's no rush to replace it."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Online release date update leaves fans facing a longer wait",
+     "url": "https://www.joe.co.uk/news/gta-6-online-release-date-update-leaves-fans-facing-a-longer-wait-556348",
+     "publisher": "JOE"
+    },
+    {
+     "title": "When Will GTA 6 Online Come Out? GTA 6 Online Release Date Polymarket & Kalshi Odds",
+     "url": "https://www.actionnetwork.com/news/when-will-gta-6-online-come-out-gta-6-online-release-date-polymarket-kalshi-odds",
+     "publisher": "Action Network"
+    },
+    {
+     "title": "When Is GTA 6 Online Coming Out? Release Date & Latest News",
+     "url": "https://www.gtabase.com/articles/gta-6/when-is-gta-6-online-coming-out",
+     "publisher": "GTABase"
     }
    ]
   },
@@ -323,34 +368,6 @@
      "title": "All GTA 6 Easter Eggs So Far",
      "url": "https://beebom.com/gta-6-easter-eggs/",
      "publisher": "Beebom"
-    }
-   ]
-  },
-  {
-   "id": "michael-de-santa-boat",
-   "title": "Michael De Santa is coming for his boat",
-   "summary": "A boat near Jason's home looks a lot like Michael's yacht from GTA V, so some fans think GTA V's lead turns up in Leonida.",
-   "image": "gta-6-online-what-we-know",
-   "imageAlt": "Boats and jet skis crowding the water off Leonida",
-   "related": [
-    "gta-6-map-leonida-regions",
-    "gta-6-vehicles-named-so-far"
-   ],
-   "status": "long-shot",
-   "trend": "cooling",
-   "added": "2026-11-16",
-   "updated": "2026-11-16",
-   "for": [
-    "Fans say the boat's design closely resembles the yacht from GTA V."
-   ],
-   "against": [
-    "A similar-looking boat is more likely a reused vehicle model than a story clue, and Rockstar hasn't confirmed any GTA V characters."
-   ],
-   "sources": [
-    {
-     "title": "\"He's coming, for his boat\": GTA 6 fans speculate GTA 5's Michael to return in Vice City",
-     "url": "https://www.sportskeeda.com/gta/he-s-coming-boat-gta-6-fans-speculate-gta-5-s-michael-return-in-vice-city",
-     "publisher": "Sportskeeda"
     }
    ]
   },
