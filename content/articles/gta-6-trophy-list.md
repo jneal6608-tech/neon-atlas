@@ -9,6 +9,9 @@ publishedAt: '2026-11-29T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 trophy list
 publishDate: '2026-11-29'
+updated: '2026-11-30'
+updateLog:
+  - { date: '2026-11-30', note: 'Linked our new drone race, meditation, bank vault and Criminal Profile guides.' }
 related: [gta-6-100-percent-completion, gta-6-stunt-jumps, gta-6-shooting-range]
 sources:
   - { type: reported, title: "GTA 6 Trophy Guide & Achievements List (PS5 & Xbox Series X|S)", url: "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", publisher: "GTABase" }
@@ -56,11 +59,11 @@ faqs:
 | **Cunning Stunts** | Silver | Complete **250 stunts** (stunt jumps, under-bridge and knife flights, base jumps). See [stunt jumps](article:gta-6-stunt-jumps) |
 | **The Shootist** | Silver | Gold medal in **every shooting range challenge** (42 golds). See [shooting ranges](article:gta-6-shooting-range) |
 | **Earn Cash, Not Kudos** | Bronze | Win **20 different races**. Repeat wins don't count. See [street races](article:gta-6-street-races) |
-| **Top Fun** | Bronze | Win a **drone race** at every location |
+| **Top Fun** | Bronze | Win a **drone race** at every location. See [drone races](article:gta-6-drone-races-top-fun) |
 | **Baited My Tackle** | Bronze | Beat Cal in a fishing challenge. See [fishing](article:gta-6-fishing) |
 | **Stick Fiddler** | Bronze | Reach the end of any **arcade game** |
 | **Strangers & Freaks** | Silver | Finish **8** Strangers & Freaks side-mission strands |
-| **Positive Mental Attitude** | Bronze | Meditate at every **meditation spot** until the counter hits 18 (both characters count) |
+| **Positive Mental Attitude** | Bronze | Meditate at every **meditation spot** until the counter hits 18 (both characters count). See [meditation spots](article:gta-6-meditation-spots) |
 | **Fair Game** (hidden) | Bronze | Hunt a special animal from Bret's hunting target decks. See [hunting](article:gta-6-hunting) |
 | **One Last Thing** | Bronze | Complete **50 of the 80 Challenges** |
 | **Personal Best** (hidden) | Bronze | Max out **Strength** for both characters. See [gyms](article:gta-6-gyms-strength-cardio-focus) |
@@ -78,7 +81,7 @@ faqs:
 
 | Trophy | Type | How to get it (reported) |
 | --- | --- | --- |
-| **Maximum Withdrawal** | Silver | Rob **5 bank vaults** and escape. Vaults unlock through an optional side mission |
+| **Maximum Withdrawal** | Silver | Rob **5 bank vaults** and escape. Vaults unlock through an optional side mission. See [bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 | **A Classic Blitz Play** | Bronze | Rob an **armored truck** and escape |
 | **Pest Control** | Bronze | Rob one **Illegal Operation** from each of the **9 gangs**. See [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
 | **Let's Go Bowling** (hidden) | Bronze | Take the valuables from the **Kingpin Bowling** gang operation and lose the police |
@@ -86,7 +89,7 @@ faqs:
 | **Retail Therapy** | Bronze | With your partner, rob **3 shops in a row** while still wanted. See [stick-ups](article:gta-6-rob-stores-stick-ups) |
 | **Hot Together** | Bronze | With your partner, get a **4-star** wanted level and escape. See [wanted level](article:gta-6-wanted-level) |
 | **Dime on the Dollar** | Bronze | Launder **$250,000** of marked bills through fences. See [fences](article:gta-6-fence-stolen-goods) |
-| **Actions Speak Louder** (hidden) | Bronze | Do **500 things** that change your **Criminal Profile** |
+| **Actions Speak Louder** (hidden) | Bronze | Do **500 things** that change your **Criminal Profile**. See [Criminal Profile](article:gta-6-criminal-profile) |
 
 ## Vehicles, money and combat
 
