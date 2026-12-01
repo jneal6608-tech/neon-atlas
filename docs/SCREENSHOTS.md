@@ -101,3 +101,10 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **First-person look-around** (hold L2, press R3 while standing still). Article: `gta-6-first-person-mode`
 - [ ] **Settings → Camera → Phone Display** option. Article: `gta-6-first-person-mode`
 - [ ] **Pay 'n' Spray → Services → Register** on a stolen car. Article: `gta-6-can-you-buy-cars`
+
+## New guides (2026-11-30)
+
+- [ ] **A Top Fun drone race** (the drone mid-course, or the Top Fun van). Article: `gta-6-drone-races-top-fun`
+- [ ] **Meditating** (the L2 + R2 breathing bar on screen). Article: `gta-6-meditation-spots`
+- [ ] **Map → Exploration → Meditate Around Leonida** (the purple meditation icons). Article: `gta-6-meditation-spots`
+- [ ] **Tailing an armored truck, or inside a bank vault.** Article: `gta-6-bank-vaults-armored-trucks`
