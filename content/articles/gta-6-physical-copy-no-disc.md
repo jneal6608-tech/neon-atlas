@@ -13,8 +13,8 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 physical copy disc
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-11-30'
-lastVerified: '2026-11-30'
+updated: '2026-12-01'
+lastVerified: '2026-12-01'
 related:
   - gta-6-pre-load-guide
   - gta-6-editions-standard-vs-ultimate
@@ -24,7 +24,7 @@ sources:
     title: 'Rockstar Store: Grand Theft Auto VI (physical version FAQ)'
     url: 'https://store.rockstargames.com/game/buy-gta-vi'
     publisher: Rockstar Games
-    accessed: '2026-11-30'
+    accessed: '2026-12-01'
   - type: official
     title: >-
       Grand Theft Auto VI: Choose Your Edition (Standard: "Digital or Code in
@@ -33,6 +33,10 @@ sources:
     publisher: Rockstar Games
     accessed: '2026-11-19'
 updateLog:
+  - date: '2026-12-01'
+    note: >-
+      Sold out again: the Rockstar Store shows the physical (code-in-box)
+      version as Sold Out, with no price, one day after it came back.
   - date: '2026-11-30'
     note: >-
       Back in stock: the Rockstar Store lists the physical (code-in-box)
@@ -51,9 +55,10 @@ updateLog:
 faqs:
   - q: Is the GTA 6 physical copy sold out?
     a: >-
-      Not right now. It sold out on the **Rockstar Store** on November 26, 2026,
-      but since November 30 the store lists the code-in-box version as
-      **available** again at **$79.99**, "while supplies last.
+      On the **Rockstar Store**, yes, again. It sold out on November 26, came
+      back for a day on November 30 at **$79.99**, and showed **"Sold Out"**
+      again on December 1. Restocks can be short, so check the store often.
+      Other retailers may still have copies, and digital is still on sale.
   - q: Does GTA 6 come on a disc?
     a: >-
       No. Rockstar says the physical version "will only contain a download code
@@ -97,15 +102,15 @@ Rockstar's regions for PlayStation codes from its store:
 | Any other country the Rockstar Store ships to | Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, India, Ireland, Israel, Italy, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, South Africa, Spain, Sweden, Switzerland, Turkey or Ukraine |
 
 > [!CONFIRMED]
-> **Update, November 30, 2026:** the physical (code-in-box) version is **back in stock** on the Rockstar Store at **$79.99**, "while supplies last." It had shown **Sold Out** since November 26.
+> **Update, December 1, 2026:** the physical (code-in-box) version is **Sold Out** on the Rockstar Store again. It was back in stock for about a day (November 30, at **$79.99**) after first selling out on November 26.
 
 **Xbox codes are not region-locked.** Rockstar's store says: "Xbox: Codes purchased are not region-locked."
 
 ## Shipping and cancellations (Rockstar Store)
 
-- **Back in stock (November 30, 2026):** the store says "Physical (Code-in-Box) Version Available" at **$79.99**, "while supplies last." It had shown **"Sold Out"** from November 26.
-- Estimated shipping: **1–7 days, depending on shipping selection**, the store says.
-- If it sells out again, other retailers may still have stock, or you can buy the **digital** version on the PlayStation Store or Microsoft Store.
+- **Sold out again (December 1, 2026):** the store's physical (code-in-box) version shows **"Sold Out"** with no price or Buy button.
+- **Short restock:** it sold out on November 26, came back on November 30 at **$79.99** ("while supplies last," shipping in 1–7 days), then sold out again a day later. If you want one, check back often.
+- Other retailers may still have stock, or you can buy the **digital** version on the PlayStation Store or Microsoft Store.
 - The Rockstar Store ships to Austria, Belgium, Canada, Czechia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Spain, Sweden, Switzerland, the United Kingdom and the United States.
 - **Pre-order cancellations:** the store removed its pre-order cancellation note at launch. For a problem with an order, contact Rockstar Support.
 

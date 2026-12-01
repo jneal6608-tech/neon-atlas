@@ -9,12 +9,14 @@ publishedAt: '2026-11-29T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 trophy list
 publishDate: '2026-11-29'
-updated: '2026-11-30'
+updated: '2026-12-01'
 updateLog:
+  - { date: '2026-12-01', note: 'Added how to get Bad Luck, I Guess, and linked our new video games and Challenges guides.' }
   - { date: '2026-11-30', note: 'Linked our new drone race, meditation, bank vault and Criminal Profile guides.' }
 related: [gta-6-100-percent-completion, gta-6-stunt-jumps, gta-6-shooting-range]
 sources:
   - { type: reported, title: "GTA 6 Trophy Guide & Achievements List (PS5 & Xbox Series X|S)", url: "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", publisher: "GTABase" }
+  - { type: reported, title: "GTA 6 Bad Luck, I Guess trophy guide: How to rob the Payday Loans store", url: "https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/", publisher: "VGC" }
   - { type: reported, title: "What Do You Need to Do to 100% Complete GTA 6?", url: "https://gamerant.com/gta-6-100-percent-checklist/", publisher: "GameRant" }
   - { type: reported, title: "How to Buy Garages & Store Cars in GTA 6 (Little Boxes)", url: "https://gamerant.com/gta-6-store-cars-garage-little-boxes/", publisher: "GameRant" }
 faqs:
@@ -61,11 +63,11 @@ faqs:
 | **Earn Cash, Not Kudos** | Bronze | Win **20 different races**. Repeat wins don't count. See [street races](article:gta-6-street-races) |
 | **Top Fun** | Bronze | Win a **drone race** at every location. See [drone races](article:gta-6-drone-races-top-fun) |
 | **Baited My Tackle** | Bronze | Beat Cal in a fishing challenge. See [fishing](article:gta-6-fishing) |
-| **Stick Fiddler** | Bronze | Reach the end of any **arcade game** |
+| **Stick Fiddler** | Bronze | Reach the end of any **arcade game**. See [video games](article:gta-6-arcade-video-games) |
 | **Strangers & Freaks** | Silver | Finish **8** Strangers & Freaks side-mission strands |
 | **Positive Mental Attitude** | Bronze | Meditate at every **meditation spot** until the counter hits 18 (both characters count). See [meditation spots](article:gta-6-meditation-spots) |
 | **Fair Game** (hidden) | Bronze | Hunt a special animal from Bret's hunting target decks. See [hunting](article:gta-6-hunting) |
-| **One Last Thing** | Bronze | Complete **50 of the 80 Challenges** |
+| **One Last Thing** | Bronze | Complete **50 of the 80 Challenges**. See [all 80 challenges](article:gta-6-challenges-list) |
 | **Personal Best** (hidden) | Bronze | Max out **Strength** for both characters. See [gyms](article:gta-6-gyms-strength-cardio-focus) |
 | **The Goodtime State** | Bronze | Clear the map fog across **all of Leonida**. See the [map](article:gta-6-map-leonida-regions) |
 
@@ -90,6 +92,7 @@ faqs:
 | **Hot Together** | Bronze | With your partner, get a **4-star** wanted level and escape. See [wanted level](article:gta-6-wanted-level) |
 | **Dime on the Dollar** | Bronze | Launder **$250,000** of marked bills through fences. See [fences](article:gta-6-fence-stolen-goods) |
 | **Actions Speak Louder** (hidden) | Bronze | Do **500 things** that change your **Criminal Profile**. See [Criminal Profile](article:gta-6-criminal-profile) |
+| **Bad Luck, I Guess** (hidden) | Bronze | As **Lucia alone**, rob the **Little Cuba** Payday Loans store and escape **on foot** (no vehicles). See [Payday Loans](article:gta-6-payday-loans-robbery) |
 
 ## Vehicles, money and combat
 
@@ -112,4 +115,4 @@ Players haven't pinned down the exact steps for these yet:
 | **Capital Offense** (hidden) | Bronze | Smash your way out of a vehicle showroom |
 | **Ten Pin** (hidden) | Bronze | Knock people down with a melee attack from a vehicle |
 
-One more hidden bronze, **Bad Luck, I Guess**, hasn't been worked out at all yet. We'll add it when players confirm it.
+**Bad Luck, I Guess** has now been worked out: it's in the robberies table above.
