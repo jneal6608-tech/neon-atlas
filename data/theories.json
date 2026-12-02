@@ -1,47 +1,7 @@
 {
  "about": "GTA VI fan theories shown at /theories/ and on the homepage. Updated nightly by the Claude research task (see docs/THEORIES.md), which opens a pull request. These are fan ideas, not facts: every item needs at least one source that shows fans discussing it. 'for' = what fans point to; 'against' = official Rockstar facts or strong counter-points. status: open | likely | long-shot | confirmed | debunked. trend: rising | steady | cooling. Items are shown in this order. image = an official image name from docs/THEORIES.md (credited Image: Rockstar Games); related = article slugs the theory is shown inside. Keep each id stable forever: votes are stored by id.",
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "items": [
-  {
-   "id": "pc-version-early-2027",
-   "title": "GTA 6 comes to PC in early 2027",
-   "summary": "With the console version out, fans are debating when GTA VI reaches PC. A press report says early 2027; others expect the usual wait of a year or more.",
-   "image": "is-gta-6-on-pc",
-   "imageAlt": "Official GTA VI artwork from Rockstar Games",
-   "related": [
-    "is-gta-6-on-pc"
-   ],
-   "status": "open",
-   "trend": "rising",
-   "added": "2026-11-29",
-   "updated": "2026-11-30",
-   "for": [
-    "GamesBeat reported, citing four unnamed industry sources, that Rockstar plans a PC release in the first quarter of 2027.",
-    "Some fans argue a quick PC release still gives console players months with the game first."
-   ],
-   "against": [
-    "Rockstar has not announced a PC version or date; GTA VI is officially on PS5 and Xbox Series X|S only.",
-    "Rockstar's last two big games reached PC much later: GTA V about 19 months after launch, Red Dead Redemption 2 about a year later.",
-    "Some fans expect 2028 instead, since GTA V reached PC about 18 months after its console release."
-   ],
-   "sources": [
-    {
-     "title": "Grand Theft Auto VI's PC release is slated for Q1 2027",
-     "url": "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/",
-     "publisher": "GamesBeat"
-    },
-    {
-     "title": "GTA 6 PC release theory has fans divided",
-     "url": "https://www.notebookcheck.net/GTA-6-PC-release-theory-has-fans-divided.1169976.0.html",
-     "publisher": "Notebookcheck"
-    },
-    {
-     "title": "PS5/Xbox owners get GTA 6 first — will PC finally arrive in 2028?",
-     "url": "https://www.businesstoday.in/amp/latest/trends/story/ps5xbox-owners-get-gta-6-first-will-pc-finally-arrive-in-2028-542785-2026-07-14",
-     "publisher": "Business Today"
-    }
-   ]
-  },
   {
    "id": "gta-6-online-2027",
    "title": "GTA 6's online mode arrives in 2027",
@@ -188,6 +148,80 @@
    ]
   },
   {
+   "id": "three-birds-mystery",
+   "title": "The \"three birds\" hint at something big",
+   "summary": "Redditors noticed that several pieces of official GTA VI artwork feature exactly three birds. Some think they stand for Michael, Franklin and Trevor; others think they hint at an unrevealed third playable character.",
+   "image": "home-hero",
+   "imageAlt": "GTA VI key art: Jason and Lucia above Vice City with birds in the sky",
+   "related": [
+    "gta-6-trailers",
+    "gta-6-launch-week-everything-confirmed"
+   ],
+   "status": "open",
+   "trend": "rising",
+   "added": "2026-11-16",
+   "updated": "2026-11-16",
+   "for": [
+    "The same three-bird detail shows up across multiple official artworks, which fans argue is deliberate."
+   ],
+   "against": [
+    "Rockstar's official synopsis and website name only two leads: Jason and Lucia."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Already Has a Mystery Players Are Trying to Solve",
+     "url": "https://www.vice.com/en/article/gta-6-three-birds-mystery-fan-theories/",
+     "publisher": "VICE"
+    }
+   ]
+  },
+  {
+   "id": "pc-version-early-2027",
+   "title": "GTA 6 comes to PC in early 2027",
+   "summary": "With the console version out, fans are debating when GTA VI reaches PC. A press report says early 2027; others expect the usual wait of a year or more.",
+   "image": "is-gta-6-on-pc",
+   "imageAlt": "Official GTA VI artwork from Rockstar Games",
+   "related": [
+    "is-gta-6-on-pc"
+   ],
+   "status": "open",
+   "trend": "steady",
+   "added": "2026-11-29",
+   "updated": "2026-12-02",
+   "for": [
+    "GamesBeat reported, citing four unnamed industry sources, that Rockstar plans a PC release in the first quarter of 2027.",
+    "Some fans argue a quick PC release still gives console players months with the game first."
+   ],
+   "against": [
+    "Rockstar has not announced a PC version or date; GTA VI is officially on PS5 and Xbox Series X|S only.",
+    "As of December 2026, PC Gamer reports Rockstar still hasn't announced a PC release date or window.",
+    "Rockstar's last two big games reached PC much later: GTA V about 19 months after launch, Red Dead Redemption 2 about a year later.",
+    "Some fans expect 2028 instead, since GTA V reached PC about 18 months after its console release."
+   ],
+   "sources": [
+    {
+     "title": "Grand Theft Auto VI's PC release is slated for Q1 2027",
+     "url": "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/",
+     "publisher": "GamesBeat"
+    },
+    {
+     "title": "GTA 6 PC release theory has fans divided",
+     "url": "https://www.notebookcheck.net/GTA-6-PC-release-theory-has-fans-divided.1169976.0.html",
+     "publisher": "Notebookcheck"
+    },
+    {
+     "title": "PS5/Xbox owners get GTA 6 first — will PC finally arrive in 2028?",
+     "url": "https://www.businesstoday.in/amp/latest/trends/story/ps5xbox-owners-get-gta-6-first-will-pc-finally-arrive-in-2028-542785-2026-07-14",
+     "publisher": "Business Today"
+    },
+    {
+     "title": "No GTA 6 PC release date announced",
+     "url": "https://www.pcgamer.com/no-gta-6-pc-release-announced",
+     "publisher": "PC Gamer"
+    }
+   ]
+  },
+  {
    "id": "lucia-betrays-jason",
    "title": "Lucia will betray Jason",
    "summary": "The most debated theory: at some point Lucia turns on Jason, perhaps by informing on him or handing him to the police.",
@@ -219,34 +253,6 @@
      "title": "Lucia Can Betray Jason During the Story of GTA 6, New Theory Claims",
      "url": "https://egw.news/gaming/news/37097/new-theory-claims-lucia-might-betray-jason-in-gta--mBLONBuLt",
      "publisher": "EGW"
-    }
-   ]
-  },
-  {
-   "id": "three-birds-mystery",
-   "title": "The \"three birds\" hint at something big",
-   "summary": "Redditors noticed that several pieces of official GTA VI artwork feature exactly three birds. Some think they stand for Michael, Franklin and Trevor; others think they hint at an unrevealed third playable character.",
-   "image": "home-hero",
-   "imageAlt": "GTA VI key art: Jason and Lucia above Vice City with birds in the sky",
-   "related": [
-    "gta-6-trailers",
-    "gta-6-launch-week-everything-confirmed"
-   ],
-   "status": "open",
-   "trend": "rising",
-   "added": "2026-11-16",
-   "updated": "2026-11-16",
-   "for": [
-    "The same three-bird detail shows up across multiple official artworks, which fans argue is deliberate."
-   ],
-   "against": [
-    "Rockstar's official synopsis and website name only two leads: Jason and Lucia."
-   ],
-   "sources": [
-    {
-     "title": "GTA 6 Already Has a Mystery Players Are Trying to Solve",
-     "url": "https://www.vice.com/en/article/gta-6-three-birds-mystery-fan-theories/",
-     "publisher": "VICE"
     }
    ]
   },
