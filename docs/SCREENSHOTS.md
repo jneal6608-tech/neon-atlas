@@ -108,3 +108,10 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Meditating** (the L2 + R2 breathing bar on screen). Article: `gta-6-meditation-spots`
 - [ ] **Map → Exploration → Meditate Around Leonida** (the purple meditation icons). Article: `gta-6-meditation-spots`
 - [ ] **Tailing an armored truck, or inside a bank vault.** Article: `gta-6-bank-vaults-armored-trucks`
+
+## New guides (2026-12-01)
+
+- [ ] **The JoySystem console menu at home** (the list of video games). Article: `gta-6-arcade-video-games`
+- [ ] **A Bang For Your Buck arcade machine.** Article: `gta-6-arcade-video-games`
+- [ ] **Progress → Challenges** (the challenge list with ticks). Article: `gta-6-challenges-list`
+- [ ] **Inside a Payday Loans store** (the counter, alarm panel or back-room safe). Article: `gta-6-payday-loans-robbery`
