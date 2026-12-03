@@ -123,3 +123,10 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Using the metal detector underwater** near a shipwreck. Article: `gta-6-shipwreck-treasure-kenton`
 - [ ] **Kenton's Island Dreams dive shop** in Key Lento (outside). Article: `gta-6-shipwreck-treasure-kenton`
 - [ ] **The tank in the secret bunker hangar** (or driving it out). Article: `gta-6-secret-bunker-tank`
+
+## New guides (2026-12-03)
+
+- [ ] **A free unique weapon on the weapon wheel** (its name showing, e.g. the Conspiracist Type 9). Article: `gta-6-free-unique-weapons`
+- [ ] **The hatch to the underground armory near Griffin Shooting Range.** Article: `gta-6-free-unique-weapons`
+- [ ] **Riding the Jet Ski Dog's jet ski** in Gambit Bay. Article: `gta-6-easter-eggs`
+- [ ] **The purple portal at Reactor 2** (night, as Jason). Article: `gta-6-easter-eggs`
