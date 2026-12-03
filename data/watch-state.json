@@ -9,6 +9,7 @@
    "Cookie Policy",
    "Cookie Settings",
    "Corporate",
+   "December 3, 2026",
    "Digital Add-On",
    "Discord",
    "Do Not Sell or Share My Personal Information",
@@ -42,7 +43,6 @@
    "Members on console get optional benefits for Jason and Lucia.",
    "Merchandise",
    "Newswire posts",
-   "November 10, 2026",
    "November 19, 2026",
    "November 23, 2026",
    "Now Available",
@@ -52,7 +52,6 @@
    "Play",
    "PlayStation 5",
    "Plays Best On",
-   "Pre-Load Grand Theft Auto VI Now",
    "Premium apparel, collectibles, and more",
    "Privacy",
    "Purchase this add-on to get unique benefits that flash back to when the neon burned brightest.",
@@ -60,6 +59,7 @@
    "Scroll for more content.",
    "See All",
    "Shop",
+   "Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store",
    "Shop Now",
    "Skip to Main Content",
    "The Launch Gallery",
@@ -83,7 +83,7 @@
    "label",
    "playstation.com/GTAVIfeatures"
   ],
-  "checked": "2026-12-02T23:47:08.347Z",
+  "checked": "2026-12-03T23:46:04.913Z",
   "url": "https://www.rockstargames.com/VI"
  },
  "editions": {
@@ -128,7 +128,7 @@
    "’67 Vapid Dominator Buggy",
    "’95 Grotti Cheetah"
   ],
-  "checked": "2026-12-02T23:47:08.384Z",
+  "checked": "2026-12-03T23:46:05.084Z",
   "url": "https://www.rockstargames.com/VI/editions"
  },
  "leonida": {
@@ -220,7 +220,7 @@
    "YouTube",
    "playstation.com/GTAVIfeatures"
   ],
-  "checked": "2026-12-02T23:47:08.420Z",
+  "checked": "2026-12-03T23:46:05.123Z",
   "url": "https://www.rockstargames.com/VI/only-in-leonida"
  },
  "store": {
@@ -248,6 +248,7 @@
    "Developer",
    "Digital Standard Edition",
    "Do Not Sell or Share My Personal Information",
+   "Double-Sided Map and Cover Art Poster available for purchase now, OR get one free with eligible physical purchases from the Rockstar Store while supplies last! Gift limit one per order, see",
    "EU and Rest of Europe:",
    "Electric Fang Tattoo Parlor",
    "English",
@@ -296,6 +297,7 @@
    "Launch link",
    "Legal Disclosure",
    "Leonida Keys",
+   "Map product page",
    "Mature Humor",
    "Merchandise",
    "More",
@@ -380,12 +382,13 @@
    "You will see confirmation that your free month of GTA+ has started.",
    "below",
    "cart",
+   "for details. Order by 12/14/2026 to ensure your items arrive by Christmas.",
    "rockstargames.com/VI",
    "© 1997–2026. Rockstar Games, Grand Theft Auto, Grand Theft Auto VI, VI,",
    "’67 Vapid Dominator Buggy",
    "’95 Grotti Cheetah"
   ],
-  "checked": "2026-12-02T23:47:09.066Z",
+  "checked": "2026-12-03T23:46:05.615Z",
   "url": "https://store.rockstargames.com/game/buy-gta-vi"
  }
 }
