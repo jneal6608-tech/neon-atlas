@@ -115,3 +115,11 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **A Bang For Your Buck arcade machine.** Article: `gta-6-arcade-video-games`
 - [ ] **Progress → Challenges** (the challenge list with ticks). Article: `gta-6-challenges-list`
 - [ ] **Inside a Payday Loans store** (the counter, alarm panel or back-room safe). Article: `gta-6-payday-loans-robbery`
+
+## New guides (2026-12-02)
+
+- [ ] **Inside a tattoo studio** (the tattoo menu with a design picked). Article: `gta-6-tattoo-studios`
+- [ ] **Map → Style → Tattoos** (the list of studios you've found). Article: `gta-6-tattoo-studios`
+- [ ] **Using the metal detector underwater** near a shipwreck. Article: `gta-6-shipwreck-treasure-kenton`
+- [ ] **Kenton's Island Dreams dive shop** in Key Lento (outside). Article: `gta-6-shipwreck-treasure-kenton`
+- [ ] **The tank in the secret bunker hangar** (or driving it out). Article: `gta-6-secret-bunker-tank`

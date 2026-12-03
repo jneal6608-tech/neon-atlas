@@ -9,8 +9,9 @@ publishedAt: '2026-11-29T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 trophy list
 publishDate: '2026-11-29'
-updated: '2026-12-01'
+updated: '2026-12-02'
 updateLog:
+  - { date: '2026-12-02', note: 'Linked our new secret bunker tank guide.' }
   - { date: '2026-12-01', note: 'Added how to get Bad Luck, I Guess, and linked our new video games and Challenges guides.' }
   - { date: '2026-11-30', note: 'Linked our new drone race, meditation, bank vault and Criminal Profile guides.' }
 related: [gta-6-100-percent-completion, gta-6-stunt-jumps, gta-6-shooting-range]
@@ -102,7 +103,7 @@ faqs:
 | **On the Spot** | Bronze | Register **10 vehicles** to the Scooter Bros app |
 | **Treat Yo Self** | Bronze | Spend **$100,000** in shops |
 | **Catch Me If You Can** (hidden) | Bronze | Steal a **passenger jet** from an airport gate, take off and fly about 1 km away |
-| **Challenging Tank** (hidden) | Bronze | Steal a **tank** from Mile Zero Air Station and take out enemies with it. See [stealing a fighter jet](article:gta-6-steal-fighter-jet) |
+| **Challenging Tank** (hidden) | Bronze | Steal a **tank** from Mile Zero Air Station and take out enemies with it. See [stealing a fighter jet](article:gta-6-steal-fighter-jet). Another tank is hidden in a [secret bunker](article:gta-6-secret-bunker-tank) |
 | **Gunslinger** | Bronze | Take down **5 enemies** in one use of **Combat Focus** |
 
 ## Hidden trophies still being worked out
