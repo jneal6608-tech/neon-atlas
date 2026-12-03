@@ -6,8 +6,8 @@ answer: >-
   Change clothes at your **home wardrobe**, in a **clothing store** fitting
   room, or from a **registered car's trunk** (players report up to 5 outfits per
   character). New **haircuts** need a **barber or salon**; at home you can only
-  go shorter. Players say the **tattoo parlor** is part of the **Ultimate
-  Edition**. A new outfit can help **lose the police**.
+  go shorter. **Tattoos** are at **11 studios**; only **Electric Fang** is
+  Ultimate Edition only. A new outfit can help **lose the police**.
 category: gameplay
 status: published
 publishedAt: '2026-11-23T23:48:23Z'
@@ -49,13 +49,18 @@ faqs:
       shave, players report.
   - q: Can you get tattoos in GTA 6?
     a: >-
-      Players report the **Electric Fang Tattoo** parlor is part of the
-      **Ultimate Edition**.
+      Yes. Players report **11 tattoo studios**, and only **Electric Fang
+      Tattoo** needs the **Ultimate Edition**. The other 10 are in every
+      edition.
 updateLog:
+  - date: '2026-12-02'
+    note: >-
+      Fixed tattoos: only Electric Fang is Ultimate Edition only; 10 more
+      studios are open to everyone. Linked our new tattoo studios guide.
   - date: '2026-11-24'
     note: Added our own clothing store screenshot.
-updated: '2026-11-24'
-lastVerified: '2026-11-24'
+updated: '2026-12-02'
+lastVerified: '2026-12-02'
 ---
 **You can change your clothes, hair and tattoos in GTA 6,** and a new look can even help you lose the cops. Here's how, with no story spoilers.
 
@@ -83,7 +88,7 @@ In a store, pick an item to **try it on**, then **Buy** (Square) or **Buy & Wear
 
 ## Tattoos
 
-Players report the **Electric Fang Tattoo** parlor (with 50+ designs) is part of the **Ultimate Edition**. See [Standard vs Ultimate](article:gta-6-editions-standard-vs-ultimate).
+Players report **11 tattoo studios** across Leonida, open from **Chapter 1**. Only **Electric Fang Tattoo** (50+ designs) is part of the **Ultimate Edition**; the other 10 are in every edition. Studios also do **piercings** and **removal**. Full list and prices: [all 11 tattoo studios](article:gta-6-tattoo-studios).
 
 ## Lose the police with a new look
 

@@ -54,9 +54,11 @@ faqs:
       Players report it **despawns** shortly after you walk on land. Get back on
       a boat in open water to put it on again.
 updateLog:
+  - date: '2026-12-02'
+    note: Linked our new shipwreck treasure guide.
   - date: '2026-11-24'
     note: Added our own underwater screenshot.
-updated: '2026-11-24'
+updated: '2026-12-02'
 lastVerified: '2026-11-24'
 ---
 **You can't buy scuba gear in GTA 6, but once it unlocks you can grab it from boats.** Here's how, with no story spoilers.
@@ -92,5 +94,5 @@ Watch the **oxygen bar** (top left) while you dive. And yes, there are **sharks*
 ## Good to know
 
 - **It disappears on land:** walk on solid ground for a bit and the gear despawns, players report. Re-equip from a boat out on the water.
-- **Things to find down there:** shipwrecks, players say, and the giant [kraken easter egg](article:gta-6-kraken).
+- **Things to find down there:** shipwrecks, players say, and the giant [kraken easter egg](article:gta-6-kraken). Dive-shop owner **Kenton** pays you to dig up their treasure: see [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
 - Prefer staying dry? Try [fishing](article:gta-6-fishing).
