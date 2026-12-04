@@ -26,7 +26,14 @@ This repository has two parts:
   unlocks, money, systems, controls, tips). Never write story events, plot twists, mission plots, character fates or
   endings, not even in a spoiler box. If a feature unlocks through the story, say "unlocks as you progress the story".
 - **The user is not the only source.** Research what other players and gaming sites report, write it in our own words
-  with real sources, and label it reported (not confirmed) until Rockstar or our own play confirms it.
+  with real sources, and label it reported (not confirmed) until it is confirmed.
+- **Three ways to confirm (user rule, 2026-12-04).** A claim is confirmed when (1) Rockstar or the platform holder
+  states it, (2) our own play shows it, or (3) **confirmed by agreement**: at least three independent trusted sources
+  (established gaming outlets or guide sites that clearly played the game themselves, not one outlet repeating
+  another) say the same specific thing (same button, number, place or price), no trusted source contradicts it, nothing
+  in our own play contradicts it, and Claude has checked it and judges it correct. Use `> [!CONFIRMED]`, link every
+  agreeing source, and write "confirmed by several outlets" (never "confirmed by Rockstar") for (3). If sources
+  disagree, or there are fewer than three, it stays reported. If later evidence contradicts it, downgrade and log it.
 - **Use the user's own game pictures first.** When the user has sent screenshots for a topic, use one as that article's
   cover (`assets/ours/art/<slug>.jpg`, `-card`, `-share`), which the build prefers over official Rockstar art, so covers
   vary and show real gameplay. Every new post gets `publishedAt` (exact time) so Recent news lists it first.

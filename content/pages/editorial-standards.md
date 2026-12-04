@@ -1,14 +1,14 @@
 ---
 title: Editorial Standards
 description: How Neon Atlas sources, labels, checks, corrects and updates its GTA VI guides, and how we use AI.
-updated: 2026-11-15
+updated: 2026-12-04
 ---
 These are the rules every page on {{siteName}} follows.
 
 ## 1. Sources
 
 - **Official sources come first.** For anything about the game itself we rely on Rockstar Games (rockstargames.com, the Rockstar Store, Rockstar Support, the Rockstar Newswire) and, for console details, Sony and Microsoft.
-- **Reporting from other outlets** is used only when it adds something official pages don't cover, and it is always labeled *reported* and linked.
+- **Reporting from other outlets** is used only when it adds something official pages don't cover, and it is always linked. It is labeled *reported* until it is confirmed (see Labels).
 - **Community discoveries** are credited to the person or group who found them, and published only after we've checked them ourselves or found independent confirmation.
 - Every page lists its sources at the bottom with the type of each source.
 
@@ -16,10 +16,12 @@ These are the rules every page on {{siteName}} follows.
 
 | Label | Meaning |
 | --- | --- |
-| **Confirmed** | Stated by Rockstar or the platform holder. We link the source. |
-| **Reported** | Reported by a credible outlet, but we could not check it against an official page. |
+| **Confirmed** | Stated by Rockstar or the platform holder, seen in our own copy of the game, or **confirmed by agreement**: at least three independent, trusted outlets that played the game report the same specific detail, none contradicts it, and we've checked it. We link every source. |
+| **Reported** | Reported by a credible outlet, but not yet confirmed in one of those three ways (for example, only one or two outlets, or outlets that disagree). |
 | **Unconfirmed** | Circulating, but with no reliable source. We include these only to say they are unconfirmed. |
 | **Prediction** | Our own expectation, based on stated reasoning. Never presented as fact. |
+
+"Independent" means each outlet clearly tested it itself (its own screenshots, video or hands-on wording), not one site repeating another. When something is confirmed by agreement rather than by Rockstar, the page says so. If later evidence contradicts a confirmed detail, we change the label and note it in the page's update history.
 
 A page's overall badge reflects its weakest important claim. Individual claims inside the page are labeled where it matters.
 
