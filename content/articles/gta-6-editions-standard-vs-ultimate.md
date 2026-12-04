@@ -1,21 +1,22 @@
 ---
 title: 'GTA 6 Editions Explained: Standard vs Ultimate Edition'
-seoTitle: 'GTA 6 Standard vs Ultimate Edition: Price & Contents'
+seoTitle: 'GTA 6 Standard vs Ultimate: Differences & Price'
 description: >-
-  Every GTA VI edition, what's actually in the Ultimate Edition, confirmed
-  prices, which editions come on a code-in-box, and how to upgrade later.
+  The difference between GTA 6 Standard ($79.99) and Ultimate ($99.99): every
+  Ultimate extra, which is digital only, whether it's worth it, and upgrading.
 answer: >-
-  There are two editions: **Standard** ($79.99 US, digital or code-in-box) and
-  **Ultimate** (digital only, reported at $99.99), which adds vehicles, weapons,
-  shops and outfits spread through the story. You can upgrade from Standard to
-  Ultimate later.
+  The only difference is extras: both editions have the **full game**.
+  **Standard** is **$79.99** (US, digital or code-in-box); **Ultimate** is
+  **$99.99** (digital only) and adds bonus cars, weapons, mod shops, stores and
+  outfits that unlock as you progress the story. You can **upgrade** from
+  Standard to Ultimate later.
 category: guides
 status: published
-confidence: mixed
-targetQuery: gta 6 ultimate edition
+confidence: confirmed
+targetQuery: gta 6 standard vs ultimate edition
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-11-20'
-lastVerified: '2026-11-20'
+updated: '2026-12-04'
+lastVerified: '2026-12-04'
 related:
   - gta-6-pre-order-bonus-vintage-vice-city-pack
   - gta-6-physical-copy-no-disc
@@ -35,12 +36,37 @@ sources:
     title: 'All GTA 6 Editions, Prices, Content Included & Pre-Order Bonuses'
     url: 'https://insider-gaming.com/gta-6-editions-prices-pre-order-bonuses/'
     publisher: Insider Gaming
+  - type: reported
+    title: "Here's How Much You'll Pay For GTA 6, And What's Included In The Ultimate Edition"
+    url: 'https://www.gamespot.com/articles/heres-how-much-youll-pay-for-gta-6-and-whats-included-in-the-ultimate-edition/'
+    publisher: GameSpot
+    accessed: '2026-12-04'
+  - type: reported
+    title: "After Years of Speculation, We Finally Know GTA 6's Price Tag"
+    url: 'https://gamerant.com/gta-6-how-much-cost-price-editions-guide/'
+    publisher: Game Rant
+    accessed: '2026-12-04'
+  - type: reported
+    title: 'All GTA 6 pre-order bonuses & editions'
+    url: 'https://dotesports.com/gta/guides/gta-6-editions-pre-order-bonuses'
+    publisher: Dot Esports
+    accessed: '2026-12-04'
 faqs:
+  - q: What's the difference between GTA 6 Standard and Ultimate Edition?
+    a: >-
+      Both have the full game. Ultimate costs **$20 more** and adds bonus
+      vehicles, revolvers and weapon variants, two mod shops, a salon, a
+      clothing store, a tattoo parlor and more, spread through the story.
+      Ultimate is digital only.
   - q: How much is GTA 6?
     a: >-
-      The Standard Edition is **$79.99** on the US Rockstar Store. The Ultimate
-      Edition is reported at **$99.99**; we haven't confirmed that on an
-      official page yet.
+      **$79.99** for the Standard Edition and **$99.99** for the Ultimate
+      Edition in the US. Your platform store shows your local price.
+  - q: Is the GTA 6 Ultimate Edition worth it?
+    a: >-
+      Only if you want the extra cars, guns, shops and outfits. Nothing we've
+      seen suggests they're needed to finish the story, and you can upgrade
+      later, so Standard is the safe pick.
   - q: Is the GTA 6 Ultimate Edition available physically?
     a: >-
       No. Rockstar lists the Ultimate Edition as **Digital** only. The Standard
@@ -51,12 +77,16 @@ faqs:
       PlayStation Store or Microsoft Store "at any time" after buying the game.
 updatedAt: '2026-11-20T23:21:41.481Z'
 updateLog:
+  - date: '2026-12-04'
+    note: >-
+      Ultimate price ($99.99) is now confirmed by several outlets that agree;
+      added the differences and whether it's worth it.
   - date: '2026-11-20'
     note: >-
       The Vintage Vice City Pack is no longer a free bonus; it's now a paid
       add-on.
 ---
-**There are two editions of GTA VI: Standard and Ultimate.** Both include the full game. Ultimate adds a set of in-game items that Rockstar says are "threaded across all aspects of Jason and Lucia's story." Standard is **$79.99** (US) and comes as a digital download or a code in a box. Ultimate is **digital only**.
+**There are two editions of GTA VI: Standard and Ultimate.** Both include the full game. Ultimate adds a set of in-game items that Rockstar says are "threaded across all aspects of Jason and Lucia's story." Standard is **$79.99** (US) and comes as a digital download or a code in a box. Ultimate is **$99.99** and **digital only**.
 
 ## Side-by-side
 
@@ -64,17 +94,20 @@ updateLog:
 | --- | --- | --- |
 | The full game | Yes | Yes |
 | Format | Digital or Code in Box | Digital only |
-| US price | **$79.99** (confirmed, Rockstar Store) | **$99.99** (reported) |
+| US price | **$79.99** (Rockstar Store) | **$99.99** |
 | Vintage Vice City Pack | Was free before Nov 20; now a paid add-on | Was free before Nov 20; now a paid add-on |
 | Ultimate Edition items (list below) | No | Yes |
 | Can upgrade later | Yes, to Ultimate | n/a |
 
+> [!CONFIRMED]
+> The **$79.99** Standard price is on the US Rockstar Store. The **$99.99** Ultimate price is confirmed by several outlets that agree (GameSpot, Game Rant, Dot Esports and Insider Gaming), though the Rockstar Store page we can read doesn't show it in text. Your platform store shows your local price.
+
 > [!REPORTED]
-> The Ultimate Edition price of **$99.99** comes from reporting such as Insider Gaming. The US Rockstar Store page we checked only showed the $79.99 Standard price in its readable text, so we haven't confirmed the Ultimate price officially. Your platform store will show your local price.
+> The **Standard → Ultimate upgrade** is reported at about **$20** on the PlayStation Store and Microsoft Store, the same as the price gap. Check your store before buying.
 
 ## What's in the Ultimate Edition?
 
-These are the item names exactly as Rockstar lists them. Rockstar hasn't explained most of them in detail, and we won't guess what they do. We'll add specifics once we've unlocked them in the game.
+These are the item names exactly as Rockstar lists them. They **don't all unlock at the start**: they open up as you progress the story. We won't guess what each one does; we'll add specifics as we unlock them in our own game.
 
 **Vehicles**
 - '95 Grotti Cheetah
