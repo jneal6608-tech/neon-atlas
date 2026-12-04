@@ -130,3 +130,10 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **The hatch to the underground armory near Griffin Shooting Range.** Article: `gta-6-free-unique-weapons`
 - [ ] **Riding the Jet Ski Dog's jet ski** in Gambit Bay. Article: `gta-6-easter-eggs`
 - [ ] **The purple portal at Reactor 2** (night, as Jason). Article: `gta-6-easter-eggs`
+
+## New guides (2026-12-04)
+
+- [ ] **Picking up a luxury watch** (the watch name on screen). Article: `gta-6-luxury-watches`
+- [ ] **Progress → Styles** (or wherever the game lists watches and magazine styles). Article: `gta-6-luxury-watches`
+- [ ] **A random event happening** (a roadside crash, a robbery or someone waving you down). Article: `gta-6-random-events`
+- [ ] **Looting a trunk at a random event** (cash or a gun inside). Article: `gta-6-random-events`
