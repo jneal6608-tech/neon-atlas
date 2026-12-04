@@ -43,3 +43,5 @@ Both put it off Leonida's east coast. See our [map guide](article:gta-6-map-leon
 ## Any reward?
 
 Players report **none**: no cash, item or trophy. It's a nod to the old **GTA V kraken myth**, where fans hunted for a sea monster that never existed. This time, there's really one down there.
+
+More secrets to hunt: [GTA 6 easter eggs](article:gta-6-easter-eggs).
