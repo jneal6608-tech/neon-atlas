@@ -25,7 +25,27 @@ sources:
     url: 'https://neonatlasguide.com/gameplay/gta-6-pause-menu-stats-progress/'
     publisher: Neon Atlas
     accessed: 2026-11-19T00:00:00.000Z
+  - type: reported
+    title: How to see what chapter you're on in GTA 6
+    url: 'https://nerdschalk.com/see-what-chapter-on-gta-6/'
+    publisher: Nerds Chalk
+    accessed: '2026-12-04'
+  - type: reported
+    title: GTA 6 mission list
+    url: 'https://www.dexerto.com/wikis/gta-6/mission-list/'
+    publisher: Dexerto
+    accessed: '2026-12-04'
 faqs:
+  - q: How do you know what chapter you're in in GTA 6?
+    a: >-
+      Pause **during a story mission**: players report the chapter number shows
+      at the **top right**, above the mission's name. Out of a mission, open
+      **Progress → Story Recap**, which is split into chapter tabs; the last tab
+      with missions in it is your chapter.
+  - q: How many chapters are in GTA 6?
+    a: >-
+      Dexerto reports **five** chapters. We haven't finished the story
+      ourselves, so we can't confirm it yet.
   - q: Does GTA 6 have eating and sleeping?
     a: >-
       The character stats screen tracks Sleep (ours said "Well Rested"),
@@ -44,14 +64,16 @@ faqs:
       tab.
 updatedAt: '2026-11-19T06:28:36.420Z'
 updateLog:
+  - date: '2026-12-04'
+    note: Added how to see which chapter you're in (reported).
   - date: '2026-11-24'
     note: Added the Progress → Stats page from our own screenshot.
   - date: '2026-11-22'
     note: Added Lucia's stats and the relationship level from our own screenshots.
   - date: '2026-11-19'
     note: Published from our own PS5 pause menu screenshots on launch day.
-updated: '2026-11-24'
-lastVerified: '2026-11-24'
+updated: '2026-12-04'
+lastVerified: '2026-12-04'
 ---
 **GTA VI's pause menu has four tabs: Jason & Lucia, Map, Brief and Progress.** Switch between them with **L1** and **R1**. The surprise is the character screen: it tracks **sleep, food, calories, muscle, body fat and strength**, like a fitness tracker for your criminal.
 
@@ -154,6 +176,16 @@ The Progress tab has **12 categories**:
 12. Story Recap
 
 **Equipment** (shown with binoculars), **Animals** and **Collections** suggest there's plenty to find and log around Leonida. **Story Recap** is the place to catch up if you take a break from the story.
+
+## How to see what chapter you're in
+
+GTA VI's story is split into **chapters**, and some things (like Pay 'n' Spray registration or the Vice City fences) open up in a certain chapter, so it helps to know where you are. Two ways, with no spoilers:
+
+1. **Pause during a story mission.** The current **chapter number** shows at the **top right** of the pause menu, just above the mission's name.
+2. **Out of a mission, open Progress → Story Recap.** It's split into **chapter tabs**. The **last tab with missions in it** is the chapter you're on.
+
+> [!REPORTED]
+> Players report both methods (sources below), and that the chapter heading **only shows while you're in a mission**: pause in free roam and it isn't there. Story Recap is on our own Progress screen (above), but we haven't photographed the chapter tabs yet, so this stays reported until we do.
 
 ## Progress → Stats
 

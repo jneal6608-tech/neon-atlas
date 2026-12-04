@@ -55,11 +55,13 @@ faqs:
       Yes. For example, the legendary **Assassin Nipper .38** silenced pistol is
       free in the Keys early on.
 updateLog:
+  - date: '2026-12-03'
+    note: Linked our new guide to free unique weapons.
   - date: '2026-11-24'
     note: >-
       Added our own gun store screenshots: Iron & Oak, the gun locker and the
       buy menu.
-updated: '2026-11-24'
+updated: '2026-12-03'
 lastVerified: '2026-11-24'
 ---
 **Ammu-Nation is where you buy guns in GTA 6, but not every store sells everything.** Here's what's there and what it costs, with no story spoilers.
@@ -107,3 +109,4 @@ Before you spend, grab the free stuff: the legendary **Assassin Nipper .38** sil
 - Switch weapons on the **weapon wheel** (hold **L1**).
 - Need cash for the big guns? See [how to make money](article:gta-6-how-to-make-money).
 - Prefer your fists? See [fighting](article:gta-6-fighting-weave-tackle).
+- Some of the best guns are free: see [free unique weapons](article:gta-6-free-unique-weapons).
