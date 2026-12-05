@@ -137,3 +137,10 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Progress → Styles** (or wherever the game lists watches and magazine styles). Article: `gta-6-luxury-watches`
 - [ ] **A random event happening** (a roadside crash, a robbery or someone waving you down). Article: `gta-6-random-events`
 - [ ] **Looting a trunk at a random event** (cash or a gun inside). Article: `gta-6-random-events`
+
+## New guides (2026-12-05)
+
+- [ ] **Map → Activities → Target Deck** (Bret's hunting list). Article: `gta-6-bret-target-decks-unique-animals`
+- [ ] **A unique animal** in your scope or binoculars (or its name after you pick it up). Article: `gta-6-bret-target-decks-unique-animals`
+- [ ] **Picking up a collectible card** (the set counter at the top right). Article: `gta-6-collectible-cards`
+- [ ] **Scanning a style magazine with WAiNK.** Article: `gta-6-magazines-styles`

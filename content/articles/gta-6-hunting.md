@@ -9,6 +9,9 @@ publishedAt: '2026-11-22T23:47:22Z'
 confidence: mixed
 targetQuery: gta 6 hunting
 publishDate: '2026-11-22'
+updated: '2026-12-05'
+updateLog:
+  - { date: '2026-12-05', note: 'Linked our new Target Decks and unique animals guide.' }
 related: [gta-6-fishing, gta-6-how-to-make-money, gta-6-pause-menu-stats-progress]
 sources:
   - { type: reported, title: "GTA 6 Hunting Guide: How to Get Pristine Kills", url: "https://metaforge.app/gta-6/gta-6-hunting-guide", publisher: "Metaforge" }
@@ -27,7 +30,7 @@ faqs:
 
 ## Unlocking hunting
 
-Players report hunting **unlocks in Chapter 2** through a short **side mission** (a hunting tutorial), as you progress the story. It also opens a **hunting store** where you can **sell** what you bring in.
+Players report hunting **unlocks in Chapter 2** through a short **side mission** (a hunting tutorial), as you progress the story. It also opens a **hunting store** where you can **sell** what you bring in. After that, the store's owner sends you **Target Decks**, lists of animals to hunt, including 8 big-money **unique animals**: see [all 15 Target Decks and unique animals](article:gta-6-bret-target-decks-unique-animals).
 
 ## How to get the best price
 
