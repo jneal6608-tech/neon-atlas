@@ -9,6 +9,9 @@ publishedAt: '2026-11-28T23:46:39Z'
 confidence: mixed
 targetQuery: gta 6 100% completion
 publishDate: '2026-11-28'
+updated: '2026-12-04'
+updateLog:
+  - { date: '2026-12-04', note: 'Added Styles (70 of 79, including luxury watches) to the checklist.' }
 related: [gta-6-how-long-to-beat, gta-6-collectibles, gta-6-stunt-jumps]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI Progress Stats on our PS5 (our own copy)", url: "https://neonatlasguide.com/guides/gta-6-100-percent-completion/", publisher: "Neon Atlas", accessed: 2026-11-28 }
@@ -44,6 +47,7 @@ Pause menu → **Progress → Stats**. **100% Completion** sits at the top of th
 | **Flamingos** | **100 of 125**. See [collectibles](article:gta-6-collectibles) |
 | **Card sets** | **15 of 18** |
 | **Magazines and books** | **30 of 34** |
+| **Styles** (magazine styles, magazine tattoos, luxury watches) | **70 of 79**. See [luxury watches](article:gta-6-luxury-watches) |
 | **Underwater discoveries** | All **33**. See [scuba diving](article:gta-6-scuba-gear-diving) |
 | **Basketball hoops** | **90 of 100** |
 | **Animals studied** | **100 of 255** |
