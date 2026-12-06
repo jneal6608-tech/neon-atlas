@@ -66,6 +66,7 @@ lastVerified: '2026-11-24'
 
 ## All 3 mini golf courses
 
+<!-- checklist -->
 | Course | Where | Cost |
 | --- | --- | --- |
 | **King Gator Adventure Golf** | Buckskin Swamp, Vice-Dale County | Pay at the gate |

@@ -15,6 +15,51 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); toggle.focus(); } });
   }
 
+  // "Mark as found" checklists on collectible tables. Ticks stay in this browser only (localStorage), per page.
+  const lists = [...document.querySelectorAll(".table-wrap.checklist")];
+  if (lists.length) {
+    const KEY = "na-found:" + location.pathname;
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch { saved = {}; }
+    const save = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { /* private mode: ticks last until reload */ } };
+    lists.forEach((wrap, ti) => {
+      const table = wrap.querySelector("table");
+      const head = table.querySelector("thead tr");
+      if (head) { const th = document.createElement("th"); th.textContent = "Found"; th.className = "ck-col"; head.prepend(th); }
+      const rows = [...table.querySelectorAll("tbody tr")];
+      const bar = document.createElement("p");
+      bar.className = "check-bar";
+      bar.innerHTML = '<span class="check-count" aria-live="polite"></span> <button type="button" class="check-clear">Clear ticks</button>';
+      wrap.before(bar);
+      const count = bar.querySelector(".check-count");
+      const update = () => {
+        const n = rows.filter((r) => r.classList.contains("found")).length;
+        count.textContent = `${n} of ${rows.length} found`;
+        bar.classList.toggle("done", n === rows.length);
+      };
+      rows.forEach((tr) => {
+        const label = [...tr.cells].slice(0, 2).map((c) => c.textContent.trim()).join(" · ");
+        const id = ti + "|" + label;
+        const td = document.createElement("td"); td.className = "ck-col";
+        const box = document.createElement("input");
+        box.type = "checkbox"; box.className = "ck"; box.setAttribute("aria-label", "Found: " + label);
+        box.checked = !!saved[id];
+        tr.classList.toggle("found", box.checked);
+        box.addEventListener("change", () => {
+          tr.classList.toggle("found", box.checked);
+          if (box.checked) saved[id] = 1; else delete saved[id];
+          save(); update();
+          if (box.checked) track("checklist_tick", { page: location.pathname });
+        });
+        td.append(box); tr.prepend(td);
+      });
+      bar.querySelector(".check-clear").addEventListener("click", () => {
+        rows.forEach((tr) => { const b = tr.querySelector(".ck"); if (b.checked) { b.checked = false; b.dispatchEvent(new Event("change")); } });
+      });
+      update();
+    });
+  }
+
   // live countdown to midnight local time on launch day (the reported unlock time)
   const pad = (n) => String(n).padStart(2, "0");
   const cds = [...document.querySelectorAll(".countdown")];

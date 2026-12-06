@@ -41,7 +41,11 @@ const fmtMod = (a) => (a.updatedAt ? fmtDateTime(a.updatedAt) : fmtDate(a.update
 const LIVEFEED = (() => { try { return readJSON("data/live.json").entries.slice().sort((x, y) => String(y.time).localeCompare(String(x.time))); } catch { return []; } })();
 const LIVE_URL = "/news/gta-6-launch-live/";
 const THEORIES_URL = "/theories/";
-const THEORIES = (() => { try { return readJSON("data/theories.json"); } catch { return { updated: "", items: [] }; } })();
+const THEORIES_DATA = (() => { try { return readJSON("data/theories.json"); } catch { return { updated: "", items: [] }; } })();
+// Paused (data/theories.json "paused"): no theories anywhere on the site, so nobody (the owner included) gets story
+// ideas before finishing the game. The data stays in the file; /theories/ shows a short "paused" note so old links work.
+const THEORIES_PAUSED = Boolean(THEORIES_DATA.paused);
+const THEORIES = THEORIES_PAUSED ? { ...THEORIES_DATA, items: [] } : THEORIES_DATA;
 // When the site last changed, shown on the home page ("Last updated ..."). It moves on its own whenever the site is
 // updated: the newest commit that changed content/, data/ or assets/ (not the daily rebuild nudge or the official-page
 // watcher's snapshot, which change nothing a reader sees), or the newest date in the content itself, whichever is later.
@@ -156,7 +160,9 @@ function renderMarkdown(md, fromUrl, ctxName) {
       },
     },
   });
-  let html = marked.parse(md).replace(/<table>/g, '<div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls sideways on small screens)"><table>').replace(/<\/table>/g, "</table></div>");
+  // "<!-- checklist -->" on the line before a table turns it into a "mark as found" checklist (ticks saved in the
+  // reader's browser by site.js). Used for collectible and location lists.
+  let html = marked.parse(md).replace(/(<!-- checklist -->\s*)?<table>/g, (_, ck) => `<div class="table-wrap${ck ? " checklist" : ""}" tabindex="0" role="region" aria-label="${ck ? "Checklist: tick what you've found" : "Table (scrolls sideways on small screens)"}"><table>`).replace(/<\/table>/g, "</table></div>");
   // Spoilers: a click-to-reveal box. The text stays in the page (search engines still read it), it's just hidden until opened.
   html = html.replace(/<blockquote>\s*<p>\[!SPOILER\]\s*([\s\S]*?)<\/blockquote>/g, (_, inner) =>
     `<details class="spoiler"><summary><span class="spoiler-btn"><span class="sp-show">View spoiler</span><span class="sp-hide">Hide spoiler</span></span><span class="spoiler-note">Story spoilers inside. Click to reveal.</span></summary><div class="spoiler-body">${/^<\/p>/.test(inner) ? inner.replace(/^<\/p>\s*/, "") : "<p>" + inner}</div></details>`);
@@ -169,7 +175,7 @@ function renderMarkdown(md, fromUrl, ctxName) {
 }
 // ---------- layout ----------
 const NAV = [
-  ["Live", LIVE_URL], ["Theories", THEORIES_URL], ["Guides", "/guides/"], ["Characters", "/characters/"], ["Locations", "/locations/"], ["Missions", "/missions/"],
+  ["Live", LIVE_URL], ...(THEORIES_PAUSED ? [] : [["Theories", THEORIES_URL]]), ["Guides", "/guides/"], ["Characters", "/characters/"], ["Locations", "/locations/"], ["Missions", "/missions/"],
   ["Vehicles", "/vehicles/"], ["Gameplay", "/gameplay/"], ["News", "/news/"], ["FAQ", "/faq/"],
 ];
 const LOGO = `<svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 8.5 21.5 22h-3l-1.2-3.2h-2.6L13.5 22h-3zm0 5.2-.9 2.7h1.8z" fill="currentColor"/></svg>`;
@@ -571,6 +577,14 @@ ${countdownHtml()}
 }
 
 // ---------- fan theories ----------
+if (THEORIES_PAUSED) {
+  const url = THEORIES_URL;
+  const items = [["Home", "/"], ["Fan theories", url]];
+  const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><h1>Fan theories are paused</h1>
+<p class="dek">Neon Atlas is spoiler-free while the game is new, so fan theories about the story are off for now. They'll be back later.</p></header>
+<p>Looking for something to do in Leonida? Try our <a href="${linker(url)("/guides/")}">guides</a> and <a href="${linker(url)("/gameplay/")}">gameplay</a> pages.</p></div>`;
+  write(url, layout({ url, title: "GTA 6 Fan Theories (Paused)", description: "Neon Atlas has paused fan theories to stay spoiler-free while GTA 6 is new.", body, jsonld: [crumbLD(items)], noindex: true, bodyClass: "page-theories" }));
+}
 if (THEORIES.items.length) {
   const url = THEORIES_URL;
   const href = linker(url);

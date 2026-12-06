@@ -131,6 +131,52 @@ function backlogReady(d) {
     .sort((a, b) => (a.blocked - b.blocked) || (b.priority - a.priority));
 }
 
+// ---------------- self-improvement: what our own pages, corrections and nightly runs say ----------------
+// How detailed a guide is, from the page itself: words, table rows (each row is a concrete place/item/price),
+// sections and independent sources. List-style topics ("locations", "all", "codes"...) are expected to be long.
+const LISTY = /\b(locations?|all|every|list|codes?|map|where|collectibles?|safes?|events?|cards?|watches|magazines|decks?)\b/i;
+function depthOf(a) {
+  const body = a.body || "";
+  const words = body.replace(/\|/g, " ").split(/\s+/).filter(Boolean).length;
+  const rows = body.split("\n").filter((l) => /^\|/.test(l) && !/^\|\s*-{3}/.test(l)).length - (body.match(/^\|.*\n\|\s*-{3}/gm) || []).length;
+  const sections = (body.match(/^## /gm) || []).length;
+  const pubs = new Set(a.sources.map((s) => (s.publisher || s.url || "").toLowerCase())).size;
+  const confirmed = (body.match(/\[!CONFIRMED\]/g) || []).length;
+  const reported = (body.match(/\[!REPORTED\]/g) || []).length;
+  const listy = LISTY.test(`${a.title} ${a.targetQuery}`);
+  const score = Math.round(Math.min(100, words / 15 + rows * (listy ? 1.2 : 2) + sections * 2 + pubs * 5));
+  const want = listy ? 75 : 55;
+  return { words, rows, sections, pubs, confirmed, reported, listy, score, want };
+}
+function thinGuides(d) {
+  return d.live.filter((a) => ["guides", "gameplay", "missions", "locations", "vehicles"].includes(a.category))
+    .map((a) => ({ a, ...depthOf(a) }))
+    .filter((x) => x.score < x.want)
+    .sort((x, y) => (x.score - x.want) - (y.score - y.want));
+}
+// Pages that say "reported" but already cite 3+ different publishers: check them against the confirm-by-agreement rule.
+function confirmCandidates(d) {
+  return d.live.map((a) => ({ a, ...depthOf(a) }))
+    .filter((x) => x.reported && x.a.sources.filter((s) => s.type === "reported").length >= 3)
+    .sort((x, y) => (x.confirmed - y.confirmed) || (y.pubs - x.pubs));
+}
+const loadOpt = (p, def) => (fs.existsSync(path.join(ROOT, p)) ? readJSON(p) : def);
+// Source track record from data/corrections.json: which publishers had facts wrong or right when we checked.
+function sourceRecord() {
+  const c = loadOpt("data/corrections.json", { items: [] }).items;
+  const rec = {};
+  for (const x of c) {
+    for (const p of x.wrongSources || []) (rec[p] ||= { wrong: 0, right: 0 }).wrong++;
+    for (const p of x.rightSources || []) (rec[p] ||= { wrong: 0, right: 0 }).right++;
+  }
+  return { corrections: c, rec: Object.entries(rec).sort((a, b) => (b[1].wrong - a[1].wrong) || (b[1].right - a[1].right)) };
+}
+function nightlyTrend() {
+  const n = loadOpt("data/nightly-log.json", { items: [] }).items.slice(-7);
+  const sum = (k) => n.reduce((t, x) => t + (Number(x[k]) || 0), 0);
+  return { nights: n, totals: { new: sum("new"), deepened: sum("deepened"), confirmed: sum("confirmed"), corrections: sum("corrections") } };
+}
+
 // ---------------- report ----------------
 function report() {
   const d = gather();
@@ -153,6 +199,9 @@ function report() {
     for (const x of g.striking.slice(0, 3)) tasks.push({ score: 48 + Math.min(20, x.impressions / 100), kind: "Improve (positions 8–20)", what: x.query, why: `avg position ${x.position.toFixed(1)}, ${x.impressions} impressions`, ref: x.page?.file || "" });
   }
   for (const b of ready.filter((b) => !b.blocked).slice(0, 4)) tasks.push({ score: 35 + b.priority / 3, kind: "Write", what: b.title, why: `${b.why}; keyword priority ${b.priority}/100; status ${b.status}`, ref: b.id });
+  const thin = thinGuides(d), confirmQ = confirmCandidates(d), srcRec = sourceRecord(), trend = nightlyTrend();
+  for (const x of thin.slice(0, 6)) tasks.push({ score: 47 + Math.min(20, (x.want - x.score) / 2) + (x.a.featured ? 8 : 0), kind: "Deepen", what: x.a.title, why: `depth ${x.score}/${x.want}: ${x.words} words, ${x.rows} table rows, ${x.pubs} sources${x.listy ? "; a list topic, so it needs the full list" : ""}`, ref: x.a.file });
+  for (const x of confirmQ.slice(0, 3)) tasks.push({ score: 42, kind: "Confirm check", what: x.a.title, why: `${x.a.sources.filter((s) => s.type === "reported").length} reported sources: check which claims 3+ independent outlets agree on`, ref: x.a.file });
   if (links.length) tasks.push({ score: 40, kind: "Internal links", what: `${links.length} unlinked mentions between live pages`, why: "cheap ranking and navigation win; see Internal links section", ref: "" });
   tasks.sort((a, b) => b.score - a.score);
 
@@ -183,6 +232,25 @@ function report() {
     L.push("", "### Striking distance (positions 8–20)", "");
     for (const x of g.striking.slice(0, 10)) L.push(`- "${x.query}": pos ${x.position.toFixed(1)}, ${x.impressions} impr`);
   }
+  L.push("", "## Guides to deepen (from our own pages)", "");
+  L.push("_Depth = words, table rows, sections and independent sources. List topics (locations, codes, all X) need more._", "");
+  if (!thin.length) L.push("Every guide meets its depth target.");
+  for (const x of thin.slice(0, 15)) L.push(`- **${x.a.title}** (\`${x.a.file}\`): depth ${x.score}/${x.want} · ${x.words} words · ${x.rows} rows · ${x.pubs} sources${x.confirmed ? ` · ${x.confirmed} confirmed box(es)` : ""}`);
+  L.push("", "## Ready for a confirm-by-agreement check", "");
+  if (!confirmQ.length) L.push("No reported page cites 3+ reported sources yet.");
+  for (const x of confirmQ.slice(0, 10)) L.push(`- **${x.a.title}** (\`${x.a.file}\`): ${x.a.sources.filter((s) => s.type === "reported").length} reported sources, ${x.confirmed} confirmed box(es)`);
+  L.push("", "## Source track record (data/corrections.json)", "");
+  L.push(`${srcRec.corrections.length} correction(s) logged. Publishers that were wrong before need a second source next time.`, "");
+  if (!srcRec.rec.length) L.push("No publisher has a record yet.");
+  for (const [p, r] of srcRec.rec) L.push(`- ${p}: ${r.right} right, ${r.wrong} wrong`);
+  for (const c of srcRec.corrections.slice(-5).reverse()) L.push(`- ${c.date} · ${c.slug}: "${c.claim}" was "${c.was}", now "${c.now}" (${c.how})`);
+  L.push("", "## Last 7 nights (data/nightly-log.json)", "");
+  if (!trend.nights.length) L.push("No nightly runs logged yet.");
+  else {
+    L.push("| Night | PR | New | Deepened | Confirmed | Corrections | Shots |", "| --- | --- | --- | --- | --- | --- | --- |");
+    for (const n of trend.nights) L.push(`| ${n.date} | ${n.pr ? "#" + n.pr : "-"} | ${n.new ?? "-"} | ${n.deepened ?? "-"} | ${n.confirmed ?? "-"} | ${n.corrections ?? "-"} | ${n.shots ?? "-"} |`);
+    L.push("", `7-night total: ${trend.totals.new} new, ${trend.totals.deepened} deepened, ${trend.totals.confirmed} confirmed, ${trend.totals.corrections} corrections.`);
+  }
   L.push("", "## Backlog: next to write", "");
   for (const b of ready.slice(0, 12)) L.push(`- ${b.blocked ? "⏳" : "▶"} **${b.title}** (${b.id}, priority ${b.priority}): ${b.why}`);
   L.push("", "## Internal links to add", "");
@@ -196,7 +264,7 @@ function report() {
   fs.mkdirSync(path.join(ROOT, "reports"), { recursive: true });
   const mdPath = path.join(ROOT, `reports/daily-${iso(today)}.md`);
   fs.writeFileSync(mdPath, L.join("\n") + "\n");
-  writeDashboard(d, { stale, qs, g, links, ready, tasks, pipeline, scheduled });
+  writeDashboard(d, { stale, qs, g, links, ready, tasks, pipeline, scheduled, thin, trend });
   console.log(L.join("\n"));
   console.log(`\nSaved ${path.relative(ROOT, mdPath)} and reports/dashboard.html`);
 }
@@ -214,6 +282,8 @@ table{width:100%;border-collapse:collapse;background:#151b24;border-radius:10px;
 <div class="kpis"><div class="kpi"><b>${d.live.length}</b><span>live articles</span></div><div class="kpi"><b>${r.scheduled.length}</b><span>scheduled</span></div><div class="kpi"><b>${Object.entries(r.pipeline).filter(([s]) => !["published", "needs-updating"].includes(s)).reduce((n, [, v]) => n + v, 0)}</b><span>in pipeline</span></div><div class="kpi"><b>${r.stale.length}</b><span>need re-verifying</span></div><div class="kpi"><b>${r.qs.filter((c) => !c.answered).length}</b><span>open questions</span></div>
 ${d.gsc ? `<div class="kpi"><b>${d.gsc.totals.clicks}</b><span>search clicks</span></div><div class="kpi"><b>${d.gsc.totals.impressions}</b><span>impressions</span></div><div class="kpi"><b>${(d.gsc.totals.ctr * 100).toFixed(1)}%</b><span>CTR</span></div>` : ""}</div>
 <h2>What to do next</h2><div class="wrap"><table><tr><th>#</th><th>Task</th><th>Item</th><th>Why</th></tr>${r.tasks.slice(0, 12).map((t, i) => `<tr><td>${i + 1}</td><td>${esc(t.kind)}</td><td>${esc(t.what)}</td><td class="muted">${esc(t.why)}</td></tr>`).join("")}</table></div>
+<h2>Guides to deepen</h2>${r.thin.length ? `<div class="wrap"><table><tr><th>Article</th><th>Depth</th><th>Words</th><th>Rows</th><th>Sources</th></tr>${r.thin.slice(0, 15).map((x) => `<tr><td>${esc(x.a.title)}</td><td>${x.score}/${x.want}</td><td>${x.words}</td><td>${x.rows}</td><td>${x.pubs}</td></tr>`).join("")}</table></div>` : `<p class="muted">Every guide meets its depth target.</p>`}
+<h2>Last 7 nights</h2>${r.trend.nights.length ? `<div class="wrap"><table><tr><th>Night</th><th>New</th><th>Deepened</th><th>Confirmed</th><th>Corrections</th></tr>${r.trend.nights.map((n) => `<tr><td>${esc(n.date)}</td><td>${n.new ?? "-"}</td><td>${n.deepened ?? "-"}</td><td>${n.confirmed ?? "-"}</td><td>${n.corrections ?? "-"}</td></tr>`).join("")}</table></div>` : `<p class="muted">No nightly runs logged yet.</p>`}
 <h2>Top pages (Search Console)</h2>${gscRows.length ? `<div class="wrap"><table><tr><th>Page</th><th>Clicks</th><th>Impr.</th><th>CTR</th><th>Pos.</th></tr>${gscRows.map((p) => `<tr><td>${esc(p.page)}</td><td>${p.clicks}</td><td>${p.impressions}</td><td>${(p.ctr * 100).toFixed(1)}%</td><td>${p.position.toFixed(1)}</td></tr>`).join("")}</table></div>` : `<p class="muted">No data yet. Import a Search Console export.</p>`}
 <h2>Content by section</h2><div class="wrap"><table><tr><th>Section</th><th>Live pages</th></tr>${Object.entries(byCat).map(([c, n]) => `<tr><td>${esc(c)}</td><td>${n}</td></tr>`).join("")}</table></div>
 <h2>Articles</h2><div class="wrap"><table><tr><th>Article</th><th>Status</th><th>Confidence</th><th>Last verified</th><th>Review by</th></tr>${d.all.map((a) => `<tr><td>${esc(a.title)}</td><td>${esc(a.status)}${isScheduled(a, today) ? " (scheduled " + a.publishDate + ")" : ""}</td><td>${esc(a.confidence)}</td><td>${a.lastVerified || "-"}</td><td>${a.reviewBy || "-"}</td></tr>`).join("")}</table></div>

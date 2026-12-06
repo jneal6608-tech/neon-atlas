@@ -12,8 +12,10 @@ const TARGETS = [
   { id: "editions", name: "GTA VI editions page", url: "https://www.rockstargames.com/VI/editions" },
   { id: "leonida", name: "Only in Leonida (characters & places)", url: "https://www.rockstargames.com/VI/only-in-leonida" },
   { id: "store", name: "Rockstar Store GTA VI page + FAQ", url: "https://store.rockstargames.com/game/buy-gta-vi", mode: "json-values" },
-  { id: "newswire", name: "Rockstar Newswire", url: "https://www.rockstargames.com/newswire" },
-  { id: "support", name: "Rockstar Support: GTA VI platforms & editions", url: "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions" },
+  // The Newswire and Support pages draw their text with JavaScript, so a plain fetch sees an empty shell:
+  // "render" opens them in a real (headless) browser instead.
+  { id: "newswire", name: "Rockstar Newswire", url: "https://www.rockstargames.com/newswire", render: true },
+  { id: "support", name: "Rockstar Support: GTA VI platforms & editions", url: "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions", render: true },
 ];
 const STATE = path.join(ROOT, "data/watch-state.json");
 const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, "utf8")) : {};
@@ -29,13 +31,40 @@ function extract(html, mode) {
   return [...new Set(lines.map((l) => decode(l).replace(/\s+/g, " ").trim()).filter((l) => l.length > 3 && l.length < 600 && !/^[\d\s.,:%-]+$/.test(l)))].sort();
 }
 
+// Headless browser for pages that need JavaScript (or that refuse a plain fetch). Started only when needed.
+let browser = null;
+async function rendered(url) {
+  if (!browser) {
+    const { chromium } = await import("./pw.mjs");
+    browser = await chromium.launch();
+  }
+  const page = await browser.newPage({ userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" });
+  try {
+    const r = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
+    await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {});
+    await page.waitForTimeout(3000); // let late lists (Newswire posts) finish drawing
+    if (r && r.status() >= 400) throw new Error(`HTTP ${r.status()} (browser)`);
+    return await page.content();
+  } finally { await page.close(); }
+}
+async function plain(url) {
+  const r = await fetch(url, { headers: { Accept: "text/html" }, signal: AbortSignal.timeout(45000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return r.text();
+}
+
 const changes = [];
 const failures = [];
 for (const t of TARGETS) {
   try {
-    const r = await fetch(t.url, { headers: { Accept: "text/html" }, signal: AbortSignal.timeout(45000) });
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    const lines = extract(await r.text(), t.mode);
+    let lines = null, why = "";
+    if (!t.render) {
+      try { lines = extract(await plain(t.url), t.mode); if (lines.length < 5) { why = "page returned almost no text"; lines = null; } } catch (e) { why = e.message; }
+    }
+    if (!lines) {
+      // fall back to (or start with) a real browser
+      try { lines = extract(await rendered(t.url), t.mode); } catch (e) { throw new Error(why ? `${why}; browser: ${e.message}` : e.message); }
+    }
     if (lines.length < 5) throw new Error("page returned almost no text");
     const prev = state[t.id];
     if (prev) {
@@ -46,6 +75,7 @@ for (const t of TARGETS) {
     state[t.id] = { lines, checked: new Date().toISOString(), url: t.url };
   } catch (e) { failures.push(`${t.name}: ${e.message}`); }
 }
+if (browser) await browser.close().catch(() => {});
 fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + "\n");
 
 let md = "";

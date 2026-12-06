@@ -27,6 +27,7 @@ faqs:
 
 ## The 4 video games
 
+<!-- checklist -->
 | Game | Type | Where to play |
 | --- | --- | --- |
 | **Tenebrae Lux** | Black-and-white puzzle game | Console at home |

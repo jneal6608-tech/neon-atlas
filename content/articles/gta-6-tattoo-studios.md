@@ -32,6 +32,7 @@ Studios stay closed during the opening, then appear once **free roam starts in C
 
 ## All 11 tattoo studios (reported)
 
+<!-- checklist -->
 | Studio | Area | Style it's known for |
 | --- | --- | --- |
 | **Inkomplete Tattoo Co.** | Rockridge, Vice-Dale County | Old school |
