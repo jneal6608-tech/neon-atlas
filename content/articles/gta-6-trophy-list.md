@@ -9,8 +9,9 @@ publishedAt: '2026-11-29T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 trophy list
 publishDate: '2026-11-29'
-updated: '2026-12-02'
+updated: '2026-12-05'
 updateLog:
+  - { date: '2026-12-05', note: 'Linked our new Target Decks and collectible cards guides.' }
   - { date: '2026-12-02', note: 'Linked our new secret bunker tank guide.' }
   - { date: '2026-12-01', note: 'Added how to get Bad Luck, I Guess, and linked our new video games and Challenges guides.' }
   - { date: '2026-11-30', note: 'Linked our new drone race, meditation, bank vault and Criminal Profile guides.' }
@@ -67,7 +68,7 @@ faqs:
 | **Stick Fiddler** | Bronze | Reach the end of any **arcade game**. See [video games](article:gta-6-arcade-video-games) |
 | **Strangers & Freaks** | Silver | Finish **8** Strangers & Freaks side-mission strands |
 | **Positive Mental Attitude** | Bronze | Meditate at every **meditation spot** until the counter hits 18 (both characters count). See [meditation spots](article:gta-6-meditation-spots) |
-| **Fair Game** (hidden) | Bronze | Hunt a special animal from Bret's hunting target decks. See [hunting](article:gta-6-hunting) |
+| **Fair Game** (hidden) | Bronze | Hunt a special animal from Bret's hunting target decks. See [Target Decks and unique animals](article:gta-6-bret-target-decks-unique-animals) |
 | **One Last Thing** | Bronze | Complete **50 of the 80 Challenges**. See [all 80 challenges](article:gta-6-challenges-list) |
 | **Personal Best** (hidden) | Bronze | Max out **Strength** for both characters. See [gyms](article:gta-6-gyms-strength-cardio-focus) |
 | **The Goodtime State** | Bronze | Clear the map fog across **all of Leonida**. See the [map](article:gta-6-map-leonida-regions) |
@@ -76,7 +77,7 @@ faqs:
 
 | Trophy | Type | How to get it (reported) |
 | --- | --- | --- |
-| **Don't Touch My Deck** | Silver | Complete any **3 collectible card sets**. See [collectibles](article:gta-6-collectibles) |
+| **Don't Touch My Deck** | Silver | Complete any **3 collectible card sets**. See [collectible cards](article:gta-6-collectible-cards) |
 | **You WAiNKer!** | Silver | Scan **100 locations** with the Waink app (landmarks, curiosities, sculptures, tags) |
 | **Whip It Good** | Bronze | Scan **100 different vehicles** with the [Waink app](article:gta-6-waink-app-car-scanner) |
 
