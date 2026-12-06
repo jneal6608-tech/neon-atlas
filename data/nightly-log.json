@@ -1,0 +1,9 @@
+{
+ "about": "One line per nightly run, written by the nightly task, so it can see its own output and pace (and the report can show the trend). new = new guides, deepened = old guides made more detailed, confirmed = claims upgraded to confirmed, corrections = facts fixed (also logged in data/corrections.json), shots = screenshots added to docs/SCREENSHOTS.md (null = not recorded).",
+ "items": [
+  { "date": "2026-12-02", "pr": 61, "new": 3, "deepened": 1, "confirmed": 0, "corrections": 1, "shots": null },
+  { "date": "2026-12-03", "pr": 62, "new": 2, "deepened": 1, "confirmed": 0, "corrections": 0, "shots": null },
+  { "date": "2026-12-04", "pr": 64, "new": 2, "deepened": 1, "confirmed": 0, "corrections": 1, "shots": null },
+  { "date": "2026-12-05", "pr": 65, "new": 3, "deepened": 1, "confirmed": 1, "corrections": 1, "shots": null }
+ ]
+}

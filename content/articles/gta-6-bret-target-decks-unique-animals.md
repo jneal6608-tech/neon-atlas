@@ -34,6 +34,7 @@ faqs:
 
 ## All 15 Target Decks (reported)
 
+<!-- checklist -->
 | # | Deck | Animals |
 | --- | --- | --- |
 | 1 | Adrenal Glands and Venison | Whitetail buck, whitetail doe |
@@ -56,6 +57,7 @@ faqs:
 
 ## The 8 unique animals (reported)
 
+<!-- checklist -->
 | Animal | Where | Pays up to |
 | --- | --- | --- |
 | **Unique Crocodile** | Swamp island between **Wetman Bay** and **Cottonmouth Lake**, Grassrivers | About **$28,250** |

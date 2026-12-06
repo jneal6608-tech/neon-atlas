@@ -46,6 +46,7 @@ Check your count under **Progress → Collections → Exploration → Discovered
 
 **Style magazines:**
 
+<!-- checklist -->
 | Style | For | Where |
 | --- | --- | --- |
 | **Mutton Chops** | Jason | **Plaza Island Motel**, Watson Bay: on a table right of the reception desk |
@@ -56,6 +57,7 @@ Check your count under **Progress → Collections → Exploration → Discovered
 
 **Magazines and books:**
 
+<!-- checklist -->
 | Read | Where |
 | --- | --- |
 | **Bombazo!** | Magazine rack inside the **24/7** in Vice City |

@@ -6,6 +6,11 @@ gameplay, or fills a gap an article says we haven't captured yet.
 - **No story spoilers.** Skip cutscenes, mission names, Story Recap and anything that shows what happens in the story.
 - Crop to the game screen only, with no room, people or reflections. Save the picture fresh before it goes on the site.
 - When a shot is used, tick its box. When a new article needs a picture, the nightly run adds a line.
+- **Where:** each new line says where to stand and what should be on screen. A **Reference** link, when there is one,
+  goes to a guide page that shows the spot, so you can see the angle. It is only for finding the spot: we never copy
+  other sites' pictures, so the shot itself must be yours.
+- Until you take a shot, the article uses an official Rockstar image if one fits (the nightly run looks for the
+  closest match on rockstargames.com) and says so in the caption.
 
 ## New guides (2026-11-21)
 

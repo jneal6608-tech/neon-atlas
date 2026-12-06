@@ -72,7 +72,15 @@ await p.fill("#sq", "lucia"); await p.press("#sq", "Enter"); await p.waitForSele
 const href = await p.getAttribute("#search-results li a", "href");
 const r = await p.request.get(BASE + href);
 if (r.status() !== 200) fail("search", `result link ${href} returned ${r.status()}`);
-// fan-theory voting: empty state, then a vote is counted and remembered
+// fan-theory voting: empty state, then a vote is counted and remembered (skipped while theories are paused)
+const theoriesPaused = Boolean(JSON.parse(fs.readFileSync(path.join(ROOT, "data/theories.json"), "utf8")).paused);
+if (theoriesPaused) {
+  await p.goto(BASE + "/theories/");
+  if (!/paused/i.test(await p.textContent("h1"))) fail("theories", "paused /theories/ page should say theories are paused");
+  if (await p.$(".theory-feature, .vote")) fail("theories", "paused theories still show a theory");
+  await p.goto(BASE + "/");
+  if (await p.$(".theory-feature")) fail("theories", "homepage shows a theory while paused");
+} else {
 await p.goto(BASE + "/theories/");
 await p.waitForFunction(() => !document.querySelector(".vote .vote-btn").disabled);
 const firstVote = await p.$eval(".vote:not([data-settled]) ", (v) => v.dataset.theory);
@@ -81,6 +89,17 @@ await p.click(`.vote[data-theory="${firstVote}"] .vote-yes`);
 await p.waitForFunction((id) => document.querySelector(`.vote[data-theory="${id}"] .vote-result`).textContent.includes("You said: Believe it"), firstVote);
 await p.reload();
 await p.waitForFunction((id) => document.querySelector(`.vote[data-theory="${id}"] .vote-yes`).getAttribute("aria-pressed") === "true", firstVote);
+}
+// "mark as found" checklists: a tick updates the count and survives a reload
+await p.goto(BASE + "/guides/gta-6-collectible-cards/");
+await p.waitForSelector(".checklist .ck");
+if (!/^0 of \d+ found$/.test((await p.textContent(".check-count")).trim())) fail("checklist", `count should start at 0 (got "${await p.textContent(".check-count")}")`);
+await p.click(".checklist .ck >> nth=0");
+if (!/^1 of /.test((await p.textContent(".check-count")).trim())) fail("checklist", "tick did not update the count");
+await p.reload(); await p.waitForSelector(".checklist .ck");
+if (!(await p.isChecked(".checklist .ck >> nth=0"))) fail("checklist", "tick was not remembered after reload");
+await p.click(".check-clear");
+if (!/^0 of /.test((await p.textContent(".check-count")).trim())) fail("checklist", "Clear ticks did not reset the count");
 // contact form validation + mailto fallback
 await p.goto(BASE + "/contact/");
 await p.click("#contact-form button[type=submit]");

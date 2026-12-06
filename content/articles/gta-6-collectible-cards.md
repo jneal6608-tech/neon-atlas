@@ -30,6 +30,7 @@ faqs:
 
 ## All 18 sets
 
+<!-- checklist -->
 | Set | Cards | Type |
 | --- | --- | --- |
 | **Vice City Flamingos** | 24 | Baseball |

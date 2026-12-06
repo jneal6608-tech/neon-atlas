@@ -36,6 +36,7 @@ faqs:
 
 ## Best random events for cash (reported)
 
+<!-- checklist -->
 | Event | Area | What to do | Reward |
 | --- | --- | --- | --- |
 | **Armored Truck Robbery** | Vice City | Grab the bag once the robbery goes down | About **$15,000** |
@@ -48,6 +49,7 @@ faqs:
 
 ## Best random events for guns (reported)
 
+<!-- checklist -->
 | Event | Area | What to do | Reward |
 | --- | --- | --- | --- |
 | **Bikers About to Kill a Man** | Waning Sands | Save him, then check the bikers' truck | **Moreland 850** shotgun |
