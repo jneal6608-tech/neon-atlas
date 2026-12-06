@@ -1,5 +1,6 @@
 {
  "about": "GTA VI fan theories shown at /theories/ and on the homepage. Updated nightly by the Claude research task (see docs/THEORIES.md), which opens a pull request. These are fan ideas, not facts: every item needs at least one source that shows fans discussing it. 'for' = what fans point to; 'against' = official Rockstar facts or strong counter-points. status: open | likely | long-shot | confirmed | debunked. trend: rising | steady | cooling. Items are shown in this order. image = an official image name from docs/THEORIES.md (credited Image: Rockstar Games); related = article slugs the theory is shown inside. Keep each id stable forever: votes are stored by id.",
+ "paused": "2026-12-06: paused at the owner's request so nobody (the owner included) is spoiled before finishing the game. Delete this line to bring theories back. The nightly task does not update theories while this is set.",
  "updated": "2026-12-02",
  "items": [
   {

@@ -42,6 +42,7 @@ faqs:
 
 ## Easy watches to start with (reported)
 
+<!-- checklist -->
 | Watch | Area | Where |
 | --- | --- | --- |
 | **Novak Laurent Alcazar** | Key Lento | Party house on Dolphin Dr: take the outside stairs up, first bedroom on the left, next to a magazine. After Chapter 1 |

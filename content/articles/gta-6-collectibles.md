@@ -41,14 +41,18 @@ faqs:
       **Waink landmark scans** and **meteorite chunks**, among others.
   - q: Where do you get trading cards in GTA 6?
     a: >-
-      Players report trading cards are hidden around the map, come in **sets**,
-      and are sold at **pawnshops**.
+      Players report **480 cards** in **18 sets**, hidden around the map. You
+      can sell them at **pawn shops** without losing set progress.
 updateLog:
+  - date: '2026-12-05'
+    note: >-
+      Fixed the card count (480 cards in 18 sets, not about 100) and added
+      magazines and luxury watches, with links to our new guides.
   - date: '2026-11-24'
     note: >-
       Confirmed counts from our Progress → Stats page: 267 standout vehicles and
       127 unique weapon variants.
-updated: '2026-11-24'
+updated: '2026-12-05'
 lastVerified: '2026-11-24'
 ---
 **GTA 6 is packed with collectibles.** Here are the types players have found so far. They're great for exploring Leonida and count toward 100% completion. No story spoilers.
@@ -59,7 +63,9 @@ lastVerified: '2026-11-24'
 | Collectible | What it is | Reported count |
 | --- | --- | --- |
 | **Pink flamingos** | Hidden flamingo figures around Vice City and the islands | About 125 |
-| **Trading cards** | Cards hidden around the map, in sets; pawnshops sell them | About 100, in 18 sets |
+| **Trading cards** | Cards hidden around the map, in sets; sell them at pawn shops. See [collectible cards](article:gta-6-collectible-cards) | **480**, in 18 sets |
+| **Magazines, books and comics** | Read them, or scan style magazines for new looks. See [magazines](article:gta-6-magazines-styles) | 34 (30 needed) |
+| **Luxury watches** | Hidden in houses and safes. See [luxury watches](article:gta-6-luxury-watches) | 34 |
 | **Waink scans** | Scan landmarks and sculptures with the Waink phone app | About 112 (100 needed) |
 | **Meteorite chunks** | Rare space rocks hidden in hard-to-reach spots | Not settled |
 

@@ -26,6 +26,7 @@ faqs:
 
 ## The two ranges
 
+<!-- checklist -->
 | Range | Where | Gold medals |
 | --- | --- | --- |
 | **Rodgers Ranch & Shooting Range** | Port Gellhorn (Kelly County) | 24 |

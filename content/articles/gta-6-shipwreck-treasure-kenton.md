@@ -44,6 +44,7 @@ faqs:
 
 ## All 7 treasure sets (reported)
 
+<!-- checklist -->
 | Wreck | Area | Items |
 | --- | --- | --- |
 | **Nuestra Señora de la Ética Laxa** | Key Lento | 5 |

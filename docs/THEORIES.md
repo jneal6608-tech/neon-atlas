@@ -1,5 +1,10 @@
 # Fan theories and community votes
 
+> **Paused (2026-12-06).** At the owner's request, theories are switched off until they've finished the game, so
+> nobody is spoiled. `"paused"` in `data/theories.json` hides them everywhere (nav, homepage, articles, search,
+> sitemap, llms.txt) and `/theories/` shows a short "paused" note (noindex) so old links still work. The nightly task
+> doesn't touch theories while it's set. To bring them back, delete the `"paused"` line.
+
 `/theories/` lists the GTA VI fan theories people are debating right now. The top three that aren't debunked also
 appear on the homepage. Each theory shows what fans point to, the case against it (from Rockstar's official
 information), where fans are discussing it, and a shared "Believe it / Doubt it" vote.
