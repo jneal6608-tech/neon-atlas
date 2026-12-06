@@ -10,6 +10,14 @@
 // - Only hosts on the cloud environment's network list are reachable (Settings → environment → Allowed domains).
 import fs from "node:fs";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
+
+// Node's built-in fetch ignores HTTPS_PROXY unless NODE_USE_ENV_PROXY=1 (Node >= 22.21): re-run with it set, so
+// pages go through the environment's proxy like curl and the browser do.
+if ((process.env.HTTPS_PROXY || process.env.https_proxy) && !process.env.NODE_USE_ENV_PROXY) {
+  const r = spawnSync(process.execPath, process.argv.slice(1), { stdio: "inherit", env: { ...process.env, NODE_USE_ENV_PROXY: "1", NODE_NO_WARNINGS: "1" } });
+  process.exit(r.status ?? 1);
+}
 
 const args = process.argv.slice(2);
 const opt = (n, d) => { const i = args.indexOf("--" + n); return i > -1 ? args[i + 1] : d; };
@@ -99,12 +107,13 @@ for (const u of urls) {
     try {
       const r = await fetch(u, { headers: { "User-Agent": UA, Accept: "text/html" }, redirect: "follow", signal: AbortSignal.timeout(30000) });
       if (r.ok) html = await r.text();
-    } catch (e) { if (/fetch failed/.test(e.message) && /ENOTFOUND|ECONNREFUSED|tunnel|403/i.test(String(e.cause))) throw new Error(`not reachable from this environment (${e.cause?.code || e.cause}): the host may need adding to the network list`); }
+    } catch { /* blocked or unreachable by plain fetch: the browser below tries next */ }
     if (html) res = await viaBrowser(u, html);
     if (!res || res.lines.join(" ").length < 600) { how = "browser"; res = await viaBrowser(u, null); }
   } catch (e) {
     failed++;
-    console.log(`=== ${u}\nFAILED: ${e.message}\n`);
+    const hint = /ERR_TUNNEL|ERR_NAME_NOT_RESOLVED|ENOTFOUND/.test(e.message) ? " (the host may need adding to the environment's Allowed domains)" : /HTTP 40[13]/.test(e.message) ? " (the site turned away automated readers; use another source)" : "";
+    console.log(`=== ${u}\nFAILED: ${e.message.split("\n")[0]}${hint}\n`);
     continue;
   }
   let lines = res.lines;
