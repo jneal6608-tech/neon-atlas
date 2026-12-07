@@ -13,13 +13,17 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 physical copy disc
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-03'
-lastVerified: '2026-12-03'
+updated: '2026-12-06'
+lastVerified: '2026-12-06'
 related:
   - gta-6-pre-load-guide
   - gta-6-editions-standard-vs-ultimate
   - gta-6-release-date-time
 sources:
+  - type: official
+    title: 'Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store'
+    url: 'https://www.rockstargames.com/newswire/article/759127o57o8148/shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockst'
+    publisher: 'Rockstar Games'
   - type: official
     title: 'Rockstar Store: Grand Theft Auto VI (physical version FAQ)'
     url: 'https://store.rockstargames.com/game/buy-gta-vi'
@@ -33,6 +37,7 @@ sources:
     publisher: Rockstar Games
     accessed: '2026-11-19'
 updateLog:
+  - { date: '2026-12-06', note: 'Added the UK and Canada holiday order date (December 17) from Rockstar’s Newswire.' }
   - date: '2026-12-03'
     note: >-
       Added the Rockstar Store's free Leonida map and cover art poster with
@@ -119,7 +124,7 @@ Rockstar's regions for PlayStation codes from its store:
 ## Shipping and cancellations (Rockstar Store)
 
 - **Back in stock (December 2, 2026):** the store lists the physical (code-in-box) version at **$79.99** with a **Buy Now** button, "while supplies last." Estimated shipping is **1–7 days**, depending on the shipping option.
-- **Free map poster (from December 3, 2026):** the Rockstar Store adds a free **Double-Sided Leonida Map and Cover Art Poster** to any physical order, "while supplies last," one per order. You can also buy the poster on its own for **$0.99**. Rockstar says to **order by December 14, 2026** for delivery by Christmas.
+- **Free map poster (from December 3, 2026):** the Rockstar Store adds a free **Double-Sided Leonida Map and Cover Art Poster** to any physical order, "while supplies last," one per order. You can also buy the poster on its own for **$0.99**. For delivery by **December 24**, Rockstar's Newswire says to order by **December 14** in the **US and EU**, or by **December 17** in the **UK and Canada**.
 - **Stock comes and goes:** it sold out on November 26, came back on November 30, sold out again on December 1, and returned on December 2. If you want one, buy it while it's listed.
 - Other retailers may still have stock, or you can buy the **digital** version on the PlayStation Store or Microsoft Store.
 - The Rockstar Store ships to Austria, Belgium, Canada, Czechia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Spain, Sweden, Switzerland, the United Kingdom and the United States.
