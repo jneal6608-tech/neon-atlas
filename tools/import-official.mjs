@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Imports official GTA VI images you downloaded from Rockstar's own media pages, so character and region
 // galleries (and quiz results) show real pictures, credited "Image: Rockstar Games".
-//   node tools/import-official.mjs [folder-with-downloaded-images] [--force]   (default folder: .official-cache/ from tools/fetch-official.mjs)
+//   node tools/import-official.mjs [folder-with-downloaded-images] [--force] [--prune]   (default folder: .official-cache/ from tools/fetch-official.mjs)
+//   --prune deletes official art not listed in data/official-art.json (hand-copied covers too), so use it with care.
 // Article/home images: data/official-art.json says which Rockstar image each article uses.
 // It looks for files named like Rockstar's (e.g. Jason_Duval_01.jpg, Lucia_Caminos_12.jpg, Vice_City_03.jpg),
 // picks the lowest-numbered one per character/region, crops and resizes it (characters 600x750, regions 960x540),
@@ -65,8 +66,9 @@ for (const [name, { src, focus = "50% 50%" }] of Object.entries(ARTMAP)) {
   }
   found.push(`art/${name} ← ${path.basename(match)}${made ? "" : " (kept existing; --force to replace)"}`);
 }
-// Remove official art whose entry was deleted from the map, so the original artwork comes back.
-for (const f of fs.readdirSync(artDir)) {
+// --prune: remove official art that has no entry in the map, so the original artwork comes back. Off by default:
+// many article covers are official images copied in by hand (not listed in the map), and they must not vanish.
+if (process.argv.includes("--prune")) for (const f of fs.readdirSync(artDir)) {
   const base = f.replace(/(-card|-share)?\.jpg$/, "");
   if (!ARTMAP[base]) { fs.rmSync(path.join(artDir, f)); console.log(`removed art/${f} (no longer in data/official-art.json)`); }
 }
