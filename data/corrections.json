@@ -1,9 +1,10 @@
 {
  "about": "Every fact we had wrong and fixed, so the nightly task learns which sources and kinds of claim to trust. Add one item per correction: the page, what we said, what is right, how we know (rockstar | own-play | agreement), and which publishers had it wrong or right (leave a list empty if unknown; never guess). `node tools/editorial.mjs report` turns this into a source track record.",
  "items": [
-  { "date": "2026-11-22", "slug": "gta-6-how-to-switch-characters", "claim": "Partner menu button", "was": "A different button", "now": "Hold Right on the D-pad", "how": "own-play", "wrongSources": [], "rightSources": ["Neon Atlas"] },
-  { "date": "2026-12-02", "slug": "gta-6-clothes-outfits-haircuts", "claim": "Which tattoo studios need the Ultimate Edition", "was": "Tattoos tied to the Ultimate Edition", "now": "11 studios; only Electric Fang is Ultimate-only", "how": "agreement", "wrongSources": [], "rightSources": [] },
-  { "date": "2026-12-04", "slug": "gta-6-free-unique-weapons", "claim": "Number of unique weapons", "was": "An estimate from guides", "now": "127, from our own Progress page", "how": "own-play", "wrongSources": [], "rightSources": ["Neon Atlas"] },
-  { "date": "2026-12-05", "slug": "gta-6-collectibles", "claim": "Number of collectible cards", "was": "About 100", "now": "480 cards in 18 sets", "how": "agreement", "wrongSources": [], "rightSources": ["KeenGamer", "Gfinity", "games.gg"] }
+  { "date": "2026-11-22", "slug": "gta-6-how-to-switch-characters", "claim": "Partner menu button", "was": "A different button", "now": "Hold Right on the D-pad", "how": "own-play", "wrongSources": [], "rightSources": ["Neon Atlas"]},
+  { "date": "2026-12-02", "slug": "gta-6-clothes-outfits-haircuts", "claim": "Which tattoo studios need the Ultimate Edition", "was": "Tattoos tied to the Ultimate Edition", "now": "11 studios; only Electric Fang is Ultimate-only", "how": "agreement", "wrongSources": [], "rightSources": []},
+  { "date": "2026-12-04", "slug": "gta-6-free-unique-weapons", "claim": "Number of unique weapons", "was": "An estimate from guides", "now": "127, from our own Progress page", "how": "own-play", "wrongSources": [], "rightSources": ["Neon Atlas"]},
+  { "date": "2026-12-05", "slug": "gta-6-collectibles", "claim": "Number of collectible cards", "was": "About 100", "now": "480 cards in 18 sets", "how": "agreement", "wrongSources": [], "rightSources": ["KeenGamer", "Gfinity", "games.gg"]},
+  { "date": "2026-12-07", "slug": "gta-6-first-person-mode", "claim": "First-person phone glitch", "was": "A working glitch, with steps", "now": "Fixed by the November 30 update (930.087.001); how-to removed", "how": "agreement", "wrongSources": [], "rightSources": ["Gfinity", "Insider Gaming"]}
  ]
 }
