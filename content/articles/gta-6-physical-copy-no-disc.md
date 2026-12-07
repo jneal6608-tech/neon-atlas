@@ -13,8 +13,8 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 physical copy disc
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-06'
-lastVerified: '2026-12-06'
+updated: '2026-12-07'
+lastVerified: '2026-12-07'
 related:
   - gta-6-pre-load-guide
   - gta-6-editions-standard-vs-ultimate
@@ -37,6 +37,7 @@ sources:
     publisher: Rockstar Games
     accessed: '2026-11-19'
 updateLog:
+  - { date: '2026-12-07', note: 'The Rockstar Store shows the physical (code-in-box) version as Sold Out again.' }
   - { date: '2026-12-06', note: 'Added the UK and Canada holiday order date (December 17) from Rockstar’s Newswire.' }
   - date: '2026-12-03'
     note: >-
@@ -70,10 +71,10 @@ updateLog:
 faqs:
   - q: Is the GTA 6 physical copy sold out?
     a: >-
-      Not right now on the **Rockstar Store**: on December 2 it was back in
-      stock at **$79.99** (while supplies last). It has sold out and come back
-      a few times since November 26, so if you want one, don't wait too long.
-      Digital is always on sale too.
+      Yes, on the **Rockstar Store** right now: it shows **Sold Out** again as
+      of **December 7**. It has sold out and come back a few times since
+      November 26, so check back. Digital is always on sale on the PlayStation
+      Store and Microsoft Store.
   - q: Does GTA 6 come on a disc?
     a: >-
       No. Rockstar says the physical version "will only contain a download code
@@ -117,15 +118,15 @@ Rockstar's regions for PlayStation codes from its store:
 | Any other country the Rockstar Store ships to | Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, India, Ireland, Israel, Italy, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, South Africa, Spain, Sweden, Switzerland, Turkey or Ukraine |
 
 > [!CONFIRMED]
-> **Update, December 2, 2026:** the physical (code-in-box) version is **back in stock** on the Rockstar Store at **$79.99**, "while supplies last," with shipping in 1–7 days. It sold out on November 26, came back on November 30, and sold out again on December 1.
+> **Update, December 7, 2026:** the physical (code-in-box) version is **sold out** on the Rockstar Store again: the buy button says **Sold Out** and no price is listed. It was back in stock at **$79.99** from December 2. Before that it sold out on November 26, came back on November 30, and sold out on December 1.
 
 **Xbox codes are not region-locked.** Rockstar's store says: "Xbox: Codes purchased are not region-locked."
 
 ## Shipping and cancellations (Rockstar Store)
 
-- **Back in stock (December 2, 2026):** the store lists the physical (code-in-box) version at **$79.99** with a **Buy Now** button, "while supplies last." Estimated shipping is **1–7 days**, depending on the shipping option.
+- **Sold out (December 7, 2026):** the store shows the physical (code-in-box) version as **Sold Out**, with no price. When it's in stock it's **$79.99**, with shipping in **1–7 days** depending on the shipping option.
 - **Free map poster (from December 3, 2026):** the Rockstar Store adds a free **Double-Sided Leonida Map and Cover Art Poster** to any physical order, "while supplies last," one per order. You can also buy the poster on its own for **$0.99**. For delivery by **December 24**, Rockstar's Newswire says to order by **December 14** in the **US and EU**, or by **December 17** in the **UK and Canada**.
-- **Stock comes and goes:** it sold out on November 26, came back on November 30, sold out again on December 1, and returned on December 2. If you want one, buy it while it's listed.
+- **Stock comes and goes:** it sold out on November 26, came back on November 30, sold out again on December 1, returned on December 2, and sold out again by December 7. If you want one, buy it while it's listed.
 - Other retailers may still have stock, or you can buy the **digital** version on the PlayStation Store or Microsoft Store.
 - The Rockstar Store ships to Austria, Belgium, Canada, Czechia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Spain, Sweden, Switzerland, the United Kingdom and the United States.
 - **Pre-order cancellations:** the store removed its pre-order cancellation note at launch. For a problem with an order, contact Rockstar Support.
