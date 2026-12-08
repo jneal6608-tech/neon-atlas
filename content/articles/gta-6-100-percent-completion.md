@@ -52,7 +52,7 @@ Pause menu → **Progress → Stats**. **100% Completion** sits at the top of th
 | **Basketball hoops** | **90 of 100** |
 | **Animals studied** | **100 of 255** |
 | **Vehicles discovered** | About **200** (guides disagree) |
-| **Stunts** | About **300** (guides disagree). See [stunt jumps](article:gta-6-stunt-jumps) |
+| **Stunts** | About **300** (guides disagree). See [stunt jumps](article:gta-6-stunt-jumps) and [base jumps](article:gta-6-parachute-base-jumps) |
 | **Shooting range golds** | All **42**. See [shooting ranges](article:gta-6-shooting-range) |
 | **Mini golf** | **2 of 3** courses. See [mini golf](article:gta-6-mini-golf) |
 

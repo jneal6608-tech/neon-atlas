@@ -7,7 +7,7 @@ category: gameplay
 status: published
 publishedAt: '2026-11-19T21:17:59Z'
 confidence: confirmed
-targetQuery: gta 6 radio stations
+targetQuery: gta 6 vehicle menu
 publishDate: '2026-11-19'
 related: [gta-6-gas-refuel, gta-6-phone-while-driving, gta-6-vehicles-named-so-far]
 sources:
@@ -20,6 +20,8 @@ faqs:
   - { q: "Does GTA 6 have podcasts?", a: "Yes. The **On Demand** tab has shows with episodes, like podcasts. Pick a show and press **Square** to view its episodes." }
 ---
 **Every car in GTA 6 has a menu with three tabs: Vehicle, Radio and On Demand.** That's where you control your headlights, hazard lights, engine and trunk, pick a radio station, or play on-demand shows with episodes, like podcasts.
+
+Looking for every station, its hosts and the two secret playlists? See [all GTA 6 radio stations](article:gta-6-radio-stations).
 
 ![GTA 6 vehicle menu on the Radio tab: station logos for Gloriana Blues Radio, Honey, Kaleidoscope FM, LJR and La Ola, with Jason's '70 Ganado panel in the corner](/assets/uploads/gta-6-vehicle-menu-radio.jpg)
 

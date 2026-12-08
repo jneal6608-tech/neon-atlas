@@ -60,7 +60,7 @@ faqs:
 | **Vice Got a Price!** | Platinum | Unlock every other trophy |
 | **A Long Road** | Gold | Reach **100% completion**. See the [checklist](article:gta-6-100-percent-completion) |
 | **Master of None** | Bronze | Try 9 activities once each: fishing, hunting, golf, shooting range, pool, sink a basketball shot, an arcade game, win a race, a stunt. See [activities](article:gta-6-activities-pool-basketball-gym) |
-| **Cunning Stunts** | Silver | Complete **250 stunts** (stunt jumps, under-bridge and knife flights, base jumps). See [stunt jumps](article:gta-6-stunt-jumps) |
+| **Cunning Stunts** | Silver | Complete **250 stunts** (stunt jumps, under-bridge and knife flights, base jumps). See [stunt jumps](article:gta-6-stunt-jumps) and [base jumps](article:gta-6-parachute-base-jumps) |
 | **The Shootist** | Silver | Gold medal in **every shooting range challenge** (42 golds). See [shooting ranges](article:gta-6-shooting-range) |
 | **Earn Cash, Not Kudos** | Bronze | Win **20 different races**. Repeat wins don't count. See [street races](article:gta-6-street-races) |
 | **Top Fun** | Bronze | Win a **drone race** at every location. See [drone races](article:gta-6-drone-races-top-fun) |
