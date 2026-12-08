@@ -4,3 +4,6 @@ reports/*.html
 .env
 .official-cache/
 .wrangler/
+
+# temporary worktrees for nightly helper agents
+.claude/worktrees/

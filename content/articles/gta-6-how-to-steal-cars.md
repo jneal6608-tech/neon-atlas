@@ -127,4 +127,5 @@ See [garages](article:gta-6-garages-properties) and [car customization](article:
 ## Free cars worth taking
 
 - A purple supercar with nitrous on Waxman Island: see [free supercar](article:gta-6-waxman-island-emerus).
+- The quickest cars and where they park: [fastest cars](article:gta-6-fastest-cars).
 - Upgrade what you take: [car customization](article:gta-6-car-customization).

@@ -73,7 +73,7 @@ faqs:
 - The **Unique Coyote** just shows as "Coyote" until you pick it up.
 - Bret **collects the big ones** himself; the coyote and fox you deliver.
 - Guides disagree on the **white fox's reward**: one says cash, another says Bret gives you a **Karin Rebel truck** you can register.
-- There's also a big **white crocodile** at the **Leaf Links** golf course near Vice City, reportedly worth up to about **$25,000**. It's separate from the 8.
+- There's also a big **white crocodile** at the **Leaf Links** [golf course](article:gta-6-golf) near Vice City, reportedly worth up to about **$25,000**. It's separate from the 8.
 
 ## Which rifle to use
 

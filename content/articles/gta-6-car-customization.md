@@ -75,7 +75,7 @@ We took Lucia's Growler to **Euroform Automotive**, a mod shop. Switch tabs with
 | **Pro Builds** | **Full Kits** and **Wheel Kits**: ready-made looks in one go |
 | **Cosmetics** | **Respray**, **Customizable Liveries**, **Decals**, **Underglow**, **Plates** |
 | **Bodywork** | **Hood, Spoiler, Front Bumper, Rear Bumper, Towing, Mirrors, Windows, Roof** and more (12 options) |
-| **Performance** | **Full Engine, Induction, Transmission, Boost** |
+| **Performance** | **Full Engine, Induction, Transmission, Boost** (see [nitrous boost](article:gta-6-nitrous-boost)) |
 | **Wheels** | **Tire Style, Rim Style, Rim Colors, Calipers** |
 | **Interior** | **Steering Wheel, Seats, Upholstery Material, Upholstery Color, Stitching, Trim** |
 

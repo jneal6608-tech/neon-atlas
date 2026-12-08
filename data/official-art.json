@@ -29,5 +29,7 @@
   "gta-6-trailers": { "src": "GTAVI_An_Extended_Look_poster", "focus": "55% 40%" },
   "gta-6-vehicles-named-so-far": { "src": "ULTIMATE_EDITION_GROTTI_CHEETAH_01", "focus": "45% 60%" },
   "gta-6-wanted-level": { "src": "Vice_City_06", "focus": "50% 50%" },
-  "is-gta-6-on-pc": { "src": "DreQuan_Priest_04", "focus": "60% 40%" }
+  "is-gta-6-on-pc": { "src": "DreQuan_Priest_04", "focus": "60% 40%" },
+  "gta-6-radio-stations": { "src": "DreQuan_Priest_04", "focus": "60% 40%" },
+  "gta-6-parachute-base-jumps": { "src": "Mount_Kalaga_National_Park_02", "focus": "50% 50%" }
 }
