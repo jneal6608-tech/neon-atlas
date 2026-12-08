@@ -61,3 +61,4 @@ The default PS5 controls list a **"Waink App"** on the D-pad (see our [controls 
 - **Scan before you grab.** An unlocked car with no alarm and no tracker is the easiest one to take.
 - **Alarms bring attention.** If an alarm goes off, watch your [wanted level](article:gta-6-wanted-level).
 - **Need fuel?** Taken cars still need gas: see [refueling in GTA 6](article:gta-6-gas-refuel).
+- **Scanning places, not cars?** The same app scans landmarks, statues and street tags for 100%: see [every WAiNK scan spot](article:gta-6-waink-scan-locations) and [No Flusher tags](article:gta-6-no-flusher-tags).

@@ -23,6 +23,9 @@ sources:
   - { type: reported, title: "7 Fastest Cars in GTA 6, Ranked by Speed", url: "https://beebom.com/gta-6-fastest-cars/", publisher: "Beebom" }
   - { type: reported, title: "GTA 6 Fastest Motorcycles Ranked", url: "https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/", publisher: "games.gg" }
   - { type: reported, title: "Fastest Motorcycles & Bikes in GTA 6: Ranked by Speed", url: "https://www.gtaboss.gg/gta-6/fastest-motorcycles", publisher: "GTA Boss" }
+updated: '2026-12-08'
+updateLog:
+  - { date: '2026-12-08', note: 'Andrew Node’s Thrax needs any 10 of the 15 No Flusher tags, not "all 10"; linked the new tag guide.' }
 faqs:
   - { q: "What is the fastest car in GTA 6?", a: "**Andrew Node's Thrax**, a one-off version of the Truffade Thrax with a **9.2/10** Speed rating. Several outlets that played the game agree on that number. It sits in a mansion garage on **Starfish Island**, players report." }
   - { q: "What is the fastest normal car in GTA 6?", a: "The **Progen Emerus**, at **8.3/10**, just ahead of the **Pegassi Vitello** at **8.2**. Some guides rate the regular **Truffade Thrax** at **8.7**, but not every list includes it." }
@@ -132,7 +135,7 @@ Tick them off as you go. "Key Cloner" and "cut-off tool" both unlock in **Chapte
 <!-- checklist -->
 | Vehicle | Speed | Area | Where exactly | What you need | Register |
 | --- | --- | --- | --- | --- | --- |
-| **Andrew Node's Thrax** | 9.2 | Starfish Island | Garage of Andrew Node's mansion. Scan all **10 No Flusher tags** around Vice Beach with Waink, follow the texts to the hideout (code **8554013**), and read the laptop for the address | No Key Cloner, **no tracker**; get past the security | **$70,000** (GTABase, PC Gamer) |
+| **Andrew Node's Thrax** | 9.2 | Starfish Island | Garage of Andrew Node's mansion. Scan any **10 of the 15 [No Flusher tags](article:gta-6-no-flusher-tags)** around Vice Beach with Waink, follow the texts to the hideout (code **8554013**), and read the laptop for the address | No Key Cloner, **no tracker**; get past the security | **$70,000** (GTABase, PC Gamer) |
 | **Black Widow Emerus** | 8.9 | Port Vice City (east side) | Yellow **SCOOP** container near the cargo ships, by a **D-38** marking on the ground. You'll be wanted for trespassing on the docks | **Cut-off tool**; no tracker | **$29,900** |
 | **Honeycomb Emerus** | 8.9 | Crosstown, Vice City | **Dolos Exotic Car Rental** on North Vice Avenue, across from the hospital. Armed guards; it doesn't always spawn, so come back or reload | Key Cloner; **Advanced Tracker** | **$59,900** |
 | **Thrax** (regular) | 8.7 | Hamlet | On the back of a trailer at **Boone Speedway**; reload if it isn't there (Insider Gaming). Beebom says it's also on Randy's car wish list | Varies | Not reported |

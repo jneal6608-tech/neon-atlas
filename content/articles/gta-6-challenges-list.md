@@ -66,7 +66,7 @@ faqs:
 
 | Challenge | What to do |
 | --- | --- |
-| WAiNK Locations | Scan 4 landmarks, curiosities or sculptures with the [Waink app](article:gta-6-waink-app-car-scanner) |
+| WAiNK Locations | Scan 4 landmarks, curiosities or sculptures with the [Waink app](article:gta-6-waink-app-car-scanner). See [every scan spot](article:gta-6-waink-scan-locations) |
 | Skyscrapers | Reach the top of the 5 tallest skyscrapers in Vice-Dale County |
 | Collectible Cards | Find 3 collectible cards in each of the 5 counties. See [collectibles](article:gta-6-collectibles) |
 | Encyclopedia | Discover 100 animals, vehicles and weapons combined |
