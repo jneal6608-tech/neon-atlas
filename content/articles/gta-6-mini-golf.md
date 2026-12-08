@@ -52,12 +52,16 @@ faqs:
       Guides say you need to play **2 of the 3** mini golf courses. The
       full-size golf courses don't count.
 updateLog:
+  - date: '2026-12-07'
+    note: >-
+      Full-size golf: named the two courses and dropped the "18-hole" claim,
+      since guides disagree on hole counts; linked the new golf guide.
   - date: '2026-11-24'
     note: >-
       New cover from our own round at Frontier Adventure Golf; confirmed the
       putting controls.
-updated: '2026-11-24'
-lastVerified: '2026-11-24'
+updated: '2026-12-07'
+lastVerified: '2026-12-07'
 ---
 **GTA 6 has three mini golf courses, and one of them is free.** Here's where they are and how to play, with no story spoilers.
 
@@ -95,4 +99,4 @@ We played **Frontier Adventure Golf**, the **Wild West** course, at night. To pu
 
 ## Full-size golf
 
-GTA 6 also reportedly has **2 full 18-hole golf courses**, but they don't count toward the 100% checklist. For more things to do, see [activities](article:gta-6-activities-pool-basketball-gym) and [fishing](article:gta-6-fishing).
+GTA 6 also has **2 full-size golf courses**, Leaf Links and Mount Hailes, but they don't count toward the 100% checklist. Guides disagree on how many holes each has. See the [golf guide](article:gta-6-golf) for where they are, how to get in and the controls. For more things to do, see [activities](article:gta-6-activities-pool-basketball-gym) and [fishing](article:gta-6-fishing).

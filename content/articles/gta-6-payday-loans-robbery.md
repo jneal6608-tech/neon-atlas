@@ -49,7 +49,7 @@ Together they reportedly hold about **$42,000–110,000** in marked bills.
 2. **Threaten the teller** and take the cash from the counter. Threats don't hurt your [Criminal Profile](article:gta-6-criminal-profile); killing does.
 3. Find the **white alarm panel** on the wall (**Focus** highlights it) and switch it off.
 4. Shoot out the **cameras** (use Focus to spot them) and destroy the **recorder** in the security room.
-5. Get into the **back room**. Use the **Snap Gun** on locked doors to stay quiet. Players report some small safes open with a **screwdriver**.
+5. Get into the **back room**. Use the **Snap Gun** on locked doors to stay quiet. Players report some small safes open with a **screwdriver**. More safes and codes: [safe locations](article:gta-6-safe-locations).
 6. Open the **safe**. If it needs an **explosive**, plant it **last**: the blast sets off the alarm.
 7. **Escape**, swap cars or outfits once you're out of sight, and lose your [wanted level](article:gta-6-wanted-level) completely before the next store.
 

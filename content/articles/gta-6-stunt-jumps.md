@@ -44,5 +44,5 @@ See the regions in our [map guide](article:gta-6-map-leonida-regions).
 ## Tracking and 100%
 
 - Your count lives under **Progress → Activities → Stunts**, split by region.
-- Stunt jumps are one of **four stunt types** (BASE jumps are another), and 100% reportedly needs **hundreds** of stunts in total.
+- Stunt jumps are one of **four stunt types** (BASE jumps are another: see [parachuting and all 25 base jumps](article:gta-6-parachute-base-jumps)), and 100% reportedly needs **hundreds** of stunts in total.
 - More on the long haul: [how long to 100%](article:gta-6-how-long-to-beat) and [collectibles](article:gta-6-collectibles).

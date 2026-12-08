@@ -12,7 +12,7 @@ npm test
 
 **Which picture goes on which article** is set in `data/official-art.json`: `src` is the start of Rockstar's file name
 (e.g. `Vice_City_06`), `focus` is the crop centre. Change an entry and run `npm run import-official -- --force` to redo the
-crops; delete an entry to remove that official image (the page then uses our own screenshot if there is one, otherwise no picture). A new article gets an official image by adding a line there.
+crops; to remove an official image, delete its entry and run `npm run import-official -- --prune` (the page then uses our own screenshot if there is one, otherwise no picture). `--prune` also deletes covers that were copied in by hand and aren't listed, so check what it will remove first. A new article gets an official image by adding a line there.
 When Rockstar releases new screenshots (the watcher reports it), run `npm run fetch-official` again; only new files download.
 
 ## The manual way
