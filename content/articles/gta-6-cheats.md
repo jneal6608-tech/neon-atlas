@@ -92,7 +92,7 @@ faqs:
 
 | Cheat | What it does | How to unlock (after the story) | D-pad code | Status |
 | --- | --- | --- | --- | --- |
-| **Max Ammo** | Refills all your ammo | **25 bronze medals** or better at shooting ranges | Down, Up, Right, Down, Left, Left, Up, Up, Down, Left | Confirmed |
+| **Max Ammo** | Refills all your ammo | **25 bronze medals** or better at [shooting ranges](article:gta-6-shooting-range) | Down, Up, Right, Down, Left, Left, Up, Up, Down, Left | Confirmed |
 | **Infinite Ammo** | Ammo never runs out | **25 silver medals** or better at shooting ranges | Down, Up, Right, Down, Left, Left, Up, Down, Down, Down | Confirmed |
 | **No Reload** | Infinite ammo and no reloading | **25 gold medals** at shooting ranges | Down, Up, Right, Down, Left, Left, Up, Down, Down, Up | Confirmed |
 | **Attack Force** | Bullets and punches send people flying | Finish the story | Down, Up, Left, Left, Right, Down, Down, Up, Down | Confirmed |

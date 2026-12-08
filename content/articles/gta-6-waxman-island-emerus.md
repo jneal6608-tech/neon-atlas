@@ -66,7 +66,7 @@ lastVerified: '2026-11-24'
 ## Where it is
 
 - **Waxman Island**, east of Vice City, at a shipping and storage yard near the island's **Pay 'n' Spray**. It's listed as a **robbery opportunity** on the map.
-- The car is a purple **Progen Emerus** (some guides call it the "Purple Drank" Emerus) with **nitrous**, inside a **shipping container**.
+- The car is a purple **Progen Emerus** (some guides call it the "Purple Drank" Emerus) with **[nitrous](article:gta-6-nitrous-boost)**, inside a **shipping container**.
 
 ## What else is there
 

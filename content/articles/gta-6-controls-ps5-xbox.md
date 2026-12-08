@@ -84,7 +84,7 @@ updateLog:
 ## Controls worth changing
 
 - **Movement speed:** ours was set to **Walk**, which caps you at a walk even with the stick fully pushed. Change it in Settings → Gameplay → Movement Speed.
-- **Hold or press:** Settings → Gameplay lets you switch Aiming, Interact, Loadout, Nitrous and Directional Button Actions between hold and press.
+- **Hold or press:** Settings → Gameplay lets you switch Aiming, Interact, Loadout, [Nitrous](article:gta-6-nitrous-boost) and Directional Button Actions between hold and press.
 - **Focus** is on **L3 + R3** by default, with one alternative.
 - **Map button:** the touch pad can be changed in Settings → Controller → Touch Pad Button.
 
