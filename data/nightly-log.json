@@ -4,6 +4,7 @@
   { "date": "2026-12-02", "pr": 61, "new": 3, "deepened": 1, "confirmed": 0, "corrections": 1, "shots": null },
   { "date": "2026-12-03", "pr": 62, "new": 2, "deepened": 1, "confirmed": 0, "corrections": 0, "shots": null },
   { "date": "2026-12-04", "pr": 64, "new": 2, "deepened": 1, "confirmed": 0, "corrections": 1, "shots": null },
-  { "date": "2026-12-05", "pr": 65, "new": 3, "deepened": 1, "confirmed": 1, "corrections": 1, "shots": null }
+  { "date": "2026-12-05", "pr": 65, "new": 3, "deepened": 1, "confirmed": 1, "corrections": 1, "shots": null },
+  { "date": "2026-12-07", "pr": null, "new": 7, "deepened": 8, "confirmed": 13, "corrections": 8, "shots": 23, "notes": "Ran helpers 2 at a time, saving after each item, after 4 at once ran out of usage on 12-06 and lost the night. KeenGamer, Dot Esports, GameSpot refuse the reader (403); many smaller guide hosts still blocked by the proxy; Game8 shows a sign-up wall. Rockstar Support down (502/503), so patch notes are reported. GTABase shows cheat codes as button icons. No outlet publishes per-tier shooting gold scores or measured car top speeds." }
  ]
 }
