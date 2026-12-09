@@ -102,6 +102,8 @@ faqs:
       Yes. For example, the legendary **Assassin Nipper .38** silenced pistol is
       free in the Keys early on.
 updateLog:
+  - date: '2026-12-09'
+    note: 'From our own game: you can rob a gun store, but you can''t steal the guns.'
   - date: '2026-12-08'
     note: >-
       Re-checked every claim. Added all 24 gun stores as a checklist with their
@@ -116,7 +118,7 @@ updateLog:
     note: >-
       Added our own gun store screenshots: Iron & Oak, the gun locker and the
       buy menu.
-updated: '2026-12-08'
+updated: '2026-12-09'
 lastVerified: '2026-12-08'
 ---
 **GTA 6 has 24 gun stores, but only 6 sell everything.** Here's every store, what each one stocks, what guns cost and how the shelves fill up, with no story spoilers.
@@ -219,6 +221,8 @@ From the store menus (reported unless the box at the top says confirmed). Every 
 | Hauners H-AT | Rocket launcher | $16,000 |
 
 The counter also sells **body armor**, a **parachute bag** ($300), an **Ammo Pack** ($950, refills all standard ammo) and an **Explosives Pack** ($1,500, refills grenades and sticky bombs), games.gg reports. Packs go to your **vehicle's trunk**, GTABase says, so you can restock on the go.
+
+**Can you just rob one?** You can hold up the counter like any store, but in our own game **the guns can't be stolen**, so you still have to buy them. See [stick-ups](article:gta-6-rob-stores-stick-ups).
 
 ## Free guns first
 
