@@ -14,12 +14,13 @@ sources:
   - { type: official, title: "Rockstar Store: Grand Theft Auto VI", url: "https://store.rockstargames.com/game/buy-gta-vi", publisher: "Rockstar Games", accessed: 2026-11-15 }
   - { type: community, title: "Neon Atlas: GTA VI on PS5, launch day (our own copy)", url: "https://neonatlasguide.com/vehicles/gta-6-vehicles-named-so-far/", publisher: "Neon Atlas", accessed: 2026-11-19 }
 updateLog:
+  - { date: '2026-12-09', note: 'Linked the Classic Car Collection to our new Wyman''s cars guide.' }
   - date: '2026-11-22'
     note: "Added Lucia's Growler from our own screenshot."
   - { date: 2026-11-19, note: "Added Jason's '70 Vapid Ganado pickup, seen in the game." }
 faqs:
   - { q: "What cars are confirmed in GTA 6?", a: "Rockstar has named the **'95 Grotti Cheetah**, **'67 Vapid Dominator Buggy** and **'55 Vapid Stanier Sedan**, plus items called **Shitzu Squalo**, **Ganado Retro Build**, **Jason's Safehouse Vehicles** and a **Classic Car Collection**." }
-updated: '2026-11-22'
+updated: '2026-12-09'
 lastVerified: '2026-11-22'
 ---
 **Before launch, Rockstar named a handful of GTA VI vehicles, all in its edition and pre-order bonus listings.** For cars we've found in the game itself, see [standout vehicles](article:gta-6-standout-vehicles) and [car customization](article:gta-6-car-customization).
@@ -36,7 +37,7 @@ lastVerified: '2026-11-22'
 | Shitzu Squalo | Ultimate Edition |
 | Ganado Retro Build | Ultimate Edition |
 | Jason's Safehouse Vehicles | Ultimate Edition |
-| Classic Car Collection | Ultimate Edition |
+| Classic Car Collection | Ultimate Edition: Wyman's five rebuilt classics, see [Wyman's cars](article:gta-6-wymans-cars) |
 | '55 Vapid Stanier Sedan (and Garage) | Vintage Vice City Pack, the pre-order bonus |
 
 The year prefixes ('95, '67, '55) are part of Rockstar's names.

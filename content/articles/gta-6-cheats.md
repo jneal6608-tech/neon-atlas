@@ -10,9 +10,10 @@ publishedAt: '2026-11-20T23:22:54Z'
 confidence: mixed
 targetQuery: gta 6 cheats
 publishDate: '2026-11-20'
-updated: '2026-12-07'
+updated: '2026-12-09'
 lastVerified: '2026-12-07'
 updateLog:
+  - { date: '2026-12-09', note: 'Linked the new Cocaine Flamingos guide from the Inflatable Flamingo cheat.' }
   - { date: '2026-12-07', note: 'Rewrote the guide now that cheats are known: all 61 cheats with effects and unlock tasks, every D-pad code found so far (18 confirmed by several outlets), how to enter them, and the saving and trophy catch. Corrected: cheats do not unlock during the story; the list only opens after the ending.' }
 related: [gta-6-trophy-list, gta-6-challenges-list, gta-6-how-to-make-money]
 sources:
@@ -131,7 +132,7 @@ faqs:
 | **Truffade Thrax** | **All** Shopping challenges | Not found | – |
 | **Western Zombie Bobber** | **All** Criminal challenges | Not found | – |
 | **Hauners P-996 Lazer** (jet) | **Every** challenge | Not found | – |
-| **Inflatable Flamingo** | Destroy **50 cocaine flamingos** | Not found | – |
+| **Inflatable Flamingo** | Destroy **50 [cocaine flamingos](article:gta-6-cocaine-flamingos)** | Not found | – |
 
 - Challenges are tracked in the Progress menu: see the [challenges list](article:gta-6-challenges-list).
 

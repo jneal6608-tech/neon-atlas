@@ -75,7 +75,7 @@ Pause menu → **Progress → Stats → 100% Completion**. On our copy it was st
 | **Underwater discoveries** | **33 of 33** | [Underwater discoveries](article:gta-6-underwater-discoveries) |
 | **Magazines, books & comics** (book swaps included) | **30 of 34** | [Magazines and styles](article:gta-6-magazines-styles) |
 | **Meditation spots** | **15 of 18** | [Meditation spots](article:gta-6-meditation-spots) |
-| **Cocaine flamingos destroyed** | **100 of 125** | [Collectibles](article:gta-6-collectibles) |
+| **Cocaine flamingos destroyed** | **100 of 125** | [All 125 Cocaine Flamingos](article:gta-6-cocaine-flamingos) |
 | **Unique playlists** | **2 of 2** | [Radio stations](article:gta-6-radio-stations) (secret playlists) |
 | **Discovered styles** | **70 of 79** | [Magazines and styles](article:gta-6-magazines-styles), [luxury watches](article:gta-6-luxury-watches) |
 | **Unique races won** | **30 of 40** | [All 40 unique races](article:gta-6-unique-races) |
