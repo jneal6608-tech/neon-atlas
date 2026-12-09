@@ -120,7 +120,7 @@ All 42 golds give **The Shootist** trophy and count toward 100%. One guide, GTA 
 | **Nightmare KZ-59** (assault rifle) | Gold on every Rodgers Ranch course | $2,630 |
 | **Hillinger M306 TMR** (marksman rifle) | Gold on every course at both ranges | $2,550 |
 
-Wraps and guns are **unlocked to buy** at the range shops, not given free. Guides also report **permanent Focus boosts** from the ranges: PowerPyx and Insider Gaming say every challenge you finish adds a little, and GTA Boss says gold on a whole range adds more, plus a new tattoo design. See [tattoo studios](article:gta-6-tattoo-studios) and [Ammu-Nation and weapons](article:gta-6-ammu-nation-weapons).
+Wraps and guns are **unlocked to buy** at the range shops, not given free. Every gun's price and where else to get it: [all weapons](article:gta-6-weapons-list). Guides also report **permanent Focus boosts** from the ranges: PowerPyx and Insider Gaming say every challenge you finish adds a little, and GTA Boss says gold on a whole range adds more, plus a new tattoo design. See [tattoo studios](article:gta-6-tattoo-studios) and [Ammu-Nation and weapons](article:gta-6-ammu-nation-weapons).
 
 ## Range medals unlock three cheats
 
