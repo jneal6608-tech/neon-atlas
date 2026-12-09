@@ -77,6 +77,10 @@ faqs:
       Stick-ups hit **convenience stores, liquor stores and fast-food places**,
       and you can try almost any store you can walk into. **Pawn shops** and
       **jewelry stores** are separate Smash 'n' Grab jobs.
+  - q: Can you rob a gun store in GTA 6?
+    a: >-
+      Yes. In our own game you can hold up a gun store's counter like any other
+      store, but you **can't steal the guns**: you still have to buy them.
   - q: How do you rob a store in GTA 6?
     a: >-
       Walk in, **aim at the cashier** and press **Triangle** for the register
@@ -103,13 +107,17 @@ updateLog:
       its typical take, the 50 of 91 Stick Ups for 100%, cooldowns, wanted
       level and safe codes. Fixed: there are 20 jewelry stores (35 was jewelry
       stores and pawn shops together).
-updated: '2026-12-08'
-lastVerified: '2026-12-08'
+  - date: '2026-12-09'
+    note: >-
+      Confirmed in our own game: gun stores can be robbed, but you can't steal
+      the guns.
+updated: '2026-12-09'
+lastVerified: '2026-12-09'
 ---
 **You can rob stores in GTA 6 once stick-ups unlock in Chapter 2,** and it's not just convenience stores. Here's every kind of store you can hit, what each pays and how to get away, with no story spoilers.
 
 > [!CONFIRMED]
-> From our own playthrough: stick-ups unlock in **Chapter 2**, the map's **Robberies** tab, and the on-screen prompts (**Triangle: Cash**, **Square: "Anything else?"**). Confirmed by several outlets: **100% needs 50 of the 91 Stick Ups** the game tracks ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [PowerPyx](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/), [FinalBoss](https://finalboss.io/gta-6-smash-n-grab-locations), [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist)). Store and bank **safe codes change every robbery**, so a code from a list won't work there (see [safe locations](article:gta-6-safe-locations)).
+> From our own playthrough: stick-ups unlock in **Chapter 2**, the map's **Robberies** tab, the on-screen prompts (**Triangle: Cash**, **Square: "Anything else?"**), and that **gun stores can be robbed**, but **the guns themselves can't be stolen**. Confirmed by several outlets: **100% needs 50 of the 91 Stick Ups** the game tracks ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [PowerPyx](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/), [FinalBoss](https://finalboss.io/gta-6-smash-n-grab-locations), [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist)). Store and bank **safe codes change every robbery**, so a code from a list won't work there (see [safe locations](article:gta-6-safe-locations)).
 
 > [!REPORTED]
 > Payouts, store counts, cooldowns and the wanted level come from players' guides (sources below). Guides **disagree on how much a register holds**: games.gg says a couple hundred dollars, GTABase up to a couple of thousand. Each map icon shows that store's own take range.
@@ -126,7 +134,7 @@ lastVerified: '2026-12-08'
 | **Liquor stores** | 14 (PowerPyx) | Chapter 2 | A couple hundred to a couple of thousand dollars | Yes, as **Stick Ups** |
 | **Fast-food places** | 21 on the map (PowerPyx) | Chapter 2 | A couple hundred to a couple of thousand dollars | Yes, as **Stick Ups** |
 | **Other shops** (phone repair, clothes and more) | Almost any you can walk into | Chapter 2 | Usually a couple of thousand at most | No |
-| **Gun stores** | | Chapter 2 | Not listed by guides | No |
+| **Gun stores** | 24 | Chapter 2 | The **register cash** only: you **can't steal the guns** (our own play) | No |
 | **Pawn shops** | 15 | Chapter 2 | About $1,000 to $25,000 (with jewelry stores) | Yes, as **Smash 'n' Grabs** |
 | **Jewelry stores** | 20 | Chapter 3 | About $1,000 to $25,000 (with pawn shops) | Yes, as **Smash 'n' Grabs** |
 | **Payday Loans** | 7 | Chapter 3 | About $2,000 to $25,000 | Yes, all 7 |
