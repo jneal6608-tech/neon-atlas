@@ -1,65 +1,138 @@
 ---
-title: "GTA 6 100% Completion Checklist: Everything You Need"
-seoTitle: "GTA 6 100% Completion Checklist: Every Requirement"
-description: "What you need for 100% completion in GTA 6: robberies, collectibles, stunts, activities and more, with the counts players report and where to track them in-game."
-answer: "100% in GTA 6 means finishing the **story** plus a long list of side goals: robberies (**gang operations**, **Smash 'n' Grabs**, **stick-ups**), **fencing** loot, collectibles (**flamingos, card sets, magazines**), **animals**, **vehicles**, **stunts**, **shooting range golds** and **activities**. The game tracks it under **Progress → Stats → 100% Completion**, which unlocks once you're further in."
+title: "GTA 6 100% Completion Checklist: All 35 Requirements"
+seoTitle: "GTA 6 100% Completion Checklist: All 35 Requirements"
+description: "Every row of GTA 6's in-game 100% Completion list, with the exact target for each: robberies, fencing, collectibles, activities, stunts and discoveries."
+answer: "GTA 6's in-game **100% Completion** list has **35 requirements** in three groups: **Story & Tasks** (12), **Exploration & Activities** (20) and **Discovery** (3). Many only need part of a category (for example **50 of 91 stick-ups** or **200 of 277 vehicles**). The list opens under **Progress → Stats → 100% Completion** once you **finish the story**, but everything you do before then counts. Reaching 100% unlocks the **A Long Road** trophy."
 category: guides
 status: published
 publishedAt: '2026-11-28T23:46:39Z'
 confidence: mixed
 targetQuery: gta 6 100% completion
 publishDate: '2026-11-28'
-updated: '2026-12-04'
+updated: '2026-12-08'
+lastVerified: '2026-12-08'
 updateLog:
+  - { date: '2026-12-08', note: 'Rebuilt the checklist with all 35 rows of the in-game 100% list and the exact target for each (added optional tasks, bank jobs, payday loans, vaults, the four fencing totals, Kenton sets, meditations, playlists, races, race challenge golds, video games, pool, drone trials, challenges, target decks and weapons). Most targets are now confirmed by several outlets. Settled the shooting range row (all 42 golds) and noted the race challenge disagreement. Each row links to our guide for it.' }
   - { date: '2026-12-04', note: 'Added Styles (70 of 79, including luxury watches) to the checklist.' }
-related: [gta-6-how-long-to-beat, gta-6-collectibles, gta-6-stunt-jumps]
+related: [gta-6-how-long-to-beat, gta-6-collectibles, gta-6-trophy-list]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI Progress Stats on our PS5 (our own copy)", url: "https://neonatlasguide.com/guides/gta-6-100-percent-completion/", publisher: "Neon Atlas", accessed: 2026-11-28 }
-  - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
+  - { type: reported, title: "GTA 6 100% Completion Guide & Interactive Checklist", url: "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 100% Completion Checklist and Requirements", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 100% Completion Checklist: Every Requirement and What Counts", url: "https://finalboss.io/gta-6-100-percent-completion", publisher: "FinalBoss" }
+  - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
+  - { type: reported, title: "GTA 6 100% Completion Checklist", url: "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist", publisher: "GTA Boss" }
   - { type: reported, title: "GTA 6 100% Completion Checklist: Every Requirement Listed", url: "https://metaforge.app/gta-6/gta-6-100-percent-completion-checklist", publisher: "Metaforge" }
 faqs:
-  - { q: "How do you get 100% in GTA 6?", a: "Finish the story plus side goals: robberies, fencing, collectibles, animals, vehicles, stunts, shooting range golds and activities. Track it under **Progress → Stats → 100% Completion**." }
-  - { q: "How long does 100% take in GTA 6?", a: "Reportedly around **200 hours**.." }
-  - { q: "Where do you see your 100% progress in GTA 6?", a: "Pause menu → **Progress → Stats**. On our copy, **100% Completion** showed as **locked** early on." }
+  - { q: "How do you get 100% in GTA 6?", a: "Meet all **35 targets** on the in-game list: finish the story, then reach each target for robberies, fencing, collectibles, activities, stunts, challenges and discoveries. Many targets only need part of a category." }
+  - { q: "When does the 100% checklist unlock in GTA 6?", a: "Once you **finish the main story**. Until then it shows as locked under Progress → Stats, but everything you do before that still counts." }
+  - { q: "Is anything missable for 100% in GTA 6?", a: "No, guides agree. Every requirement can still be done in free roam after the story." }
+  - { q: "Do you need gold or just bronze at the shooting ranges for 100%?", a: "**Gold.** The row is literally **42 of 42 Shooting Range Gold Medals**, confirmed by several outlets." }
+  - { q: "How many race challenge golds do you need for 100% in GTA 6?", a: "**10 of the 13** race challenges, say GTABase, games.gg and FinalBoss. Push Square's list says 30, which doesn't fit with only 13 challenges." }
+  - { q: "How long does 100% take in GTA 6?", a: "Reportedly around **200 hours**, story included." }
 ---
-**100% in GTA 6 is a big job: well over 100 hours of side content on top of the story.** Here's what counts, with no story spoilers.
+**100% in GTA 6 is a big job: well over 100 hours of side content on top of the story.** Here's every row of the in-game list, with the exact target, and no story spoilers.
+
+> [!CONFIRMED]
+> **The 35 rows and their targets are confirmed by several outlets.** [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/), [FinalBoss](https://finalboss.io/gta-6-100-percent-completion) and [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist) all copy the same list from their own games, with the same number for every row except **Race Challenge gold medals** (see below). That the list opens only **after the story** also comes from all four.
 
 > [!REPORTED]
-> Where to track it is from our own PS5 copy. The requirement counts come from players' guides (sources below). They agree on most things but give different numbers for **stunts, vehicles and challenges**, so trust your own in-game tracker.
+> How much each row is worth (the percentages) comes from GTABase alone. The tips are from players' guides. Where to track it is from our own PS5.
 
 ## Where to track it
 
 ![GTA 6 Progress Stats page with a locked 100% Completion option at the top of the list](/assets/uploads/gta-6-progress-stats-partner.jpg)
 
-Pause menu → **Progress → Stats**. **100% Completion** sits at the top of the list. On ours it was still **locked**, so it opens up later.
+Pause menu → **Progress → Stats → 100% Completion**. On our copy it was still **locked**: it opens once you **finish the main story**. Everything you do before then already counts, and **nothing is missable**, so you can mop up in free roam afterwards. Most rows also have their own counter elsewhere under **Progress** (Collections, Activities, Challenges).
 
-## The checklist (reported)
+## Story & Tasks (12 rows)
 
-| Category | What players report you need |
+<!-- checklist -->
+| Requirement | Target | Our guide |
+| --- | --- | --- |
+| **Story completion** | Finish the main story | [How long it takes](article:gta-6-how-long-to-beat) |
+| **Optional tasks** | **100** | Side jobs, Strangers & Freaks, car deliveries, Cal's [fishing](article:gta-6-fishing) challenges and [meditations](article:gta-6-meditation-spots) all count |
+| **Gang operations cleared** | **39 of 39** | [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
+| **Bank jobs fully completed** | **22 of 22** | [Banks and vaults](article:gta-6-bank-vaults-armored-trucks) |
+| **Payday loan jobs fully completed** | **7 of 7** | [Payday loans](article:gta-6-payday-loans-robbery) |
+| **Smash 'n' Grabs fully completed** | **34 of 35** | [Smash 'n' Grabs](article:gta-6-smash-n-grab) |
+| **Stick ups fully completed** | **50 of 91** | [Stick-ups](article:gta-6-rob-stores-stick-ups) |
+| **Narcotics fenced** | **$100,000** | [Fences](article:gta-6-fence-stolen-goods) |
+| **Jewelry fenced** | **$100,000** | [Fences](article:gta-6-fence-stolen-goods) |
+| **Marked bills fenced** | **$250,000** | [Fences](article:gta-6-fence-stolen-goods) |
+| **Vaults hit** | **8 of 8** | [Banks and vaults](article:gta-6-bank-vaults-armored-trucks) |
+| **Vehicles fenced** | **$200,000** | [Stealing cars](article:gta-6-how-to-steal-cars) |
+
+## Exploration & Activities (20 rows)
+
+<!-- checklist -->
+| Requirement | Target | Our guide |
+| --- | --- | --- |
+| **Kenton sets completed** | **5 of 7** | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| **Collectible card sets** | **15 of 18** | [Collectible cards](article:gta-6-collectible-cards) |
+| **WAiNK locations scanned** | **100** | [Waink scan locations](article:gta-6-waink-scan-locations), [Waink app](article:gta-6-waink-app-car-scanner) |
+| **Underwater discoveries** | **33 of 33** | [Underwater discoveries](article:gta-6-underwater-discoveries) |
+| **Magazines, books & comics** (book swaps included) | **30 of 34** | [Magazines and styles](article:gta-6-magazines-styles) |
+| **Meditation spots** | **15 of 18** | [Meditation spots](article:gta-6-meditation-spots) |
+| **Cocaine flamingos destroyed** | **100 of 125** | [Collectibles](article:gta-6-collectibles) |
+| **Unique playlists** | **2 of 2** | [Radio stations](article:gta-6-radio-stations) (secret playlists) |
+| **Discovered styles** | **70 of 79** | [Magazines and styles](article:gta-6-magazines-styles), [luxury watches](article:gta-6-luxury-watches) |
+| **Unique races won** | **30 of 40** | [Races](article:gta-6-street-races) |
+| **Race challenge gold medals** | **10 of 13** (reported, see below) | [Races](article:gta-6-street-races) |
+| **Shooting range gold medals** | **42 of 42** | [Shooting ranges](article:gta-6-shooting-range) |
+| **Video games played** | **4 of 4** | [Arcade and video games](article:gta-6-arcade-video-games) |
+| **Pool opponents defeated** | **5 of 7** | [Pool, basketball and gyms](article:gta-6-activities-pool-basketball-gym) |
+| **Mini golf locations played** | **2 of 3** | [Mini golf](article:gta-6-mini-golf) |
+| **Basketball hoops** | Score at **90 of 100** different hoops | [Pool, basketball and gyms](article:gta-6-activities-pool-basketball-gym) |
+| **Drone time trials** | **42 of 42** | [Drone races](article:gta-6-drone-races-top-fun) |
+| **Stunts** | **300 of 397** | [Stunt jumps](article:gta-6-stunt-jumps), [base jumps](article:gta-6-parachute-base-jumps) |
+| **Challenges** | **70 of 80** | [All challenges](article:gta-6-challenges-list) |
+| **Bret's Target Decks** | **15 of 15** | [Target Decks](article:gta-6-bret-target-decks-unique-animals) |
+
+## Discovery (3 rows)
+
+<!-- checklist -->
+| Requirement | Target | Our guide |
+| --- | --- | --- |
+| **Base model vehicles** | **200 of 277** scanned | [Waink app](article:gta-6-waink-app-car-scanner) |
+| **Standard issue weapons** | **50 of 66** found | [Weapons list](article:gta-6-weapons-list), [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
+| **Animals** | **100 of 255** studied | [Studying animals](article:gta-6-study-animals-binoculars) |
+
+## Two rows guides argue about
+
+- **Race challenge golds:** GTABase, games.gg and FinalBoss all say **10 of 13**. Push Square's list says **30**, which can't be right if there are only 13 race challenges, so we go with 10 of 13. It stays "reported" until we see it in our own list. These are the 13 medal events, separate from the 40 unique races.
+- **Shooting range golds:** settled. The row itself is **42 of 42 Shooting Range Gold Medals** in all four checklists (and GTA Boss's), so **bronze isn't enough**. One older GTABase activity page says bronze will do, but GTABase's own 100% checklist says 42 golds.
+
+## What each row is worth (reported)
+
+The rows aren't equal, GTABase reports:
+
+| Rows | Worth |
 | --- | --- |
-| **Story** | Finish the main story |
-| **Gang operations** | All **39**. See [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
-| **Smash 'n' Grabs** | **34 of 35**. See [Smash 'n' Grabs](article:gta-6-smash-n-grab) |
-| **Stick-ups** | About **50**. See [robbing stores](article:gta-6-rob-stores-stick-ups) |
-| **Fencing** | Sell set amounts of narcotics, jewelry, marked bills and cars. See [fences](article:gta-6-fence-stolen-goods) |
-| **Waink scans** | **100** |
-| **Flamingos** | **100 of 125**. See [collectibles](article:gta-6-collectibles) |
-| **Card sets** | **15 of 18** |
-| **Magazines and books** | **30 of 34** |
-| **Styles** (magazine styles, magazine tattoos, luxury watches) | **70 of 79**. See [luxury watches](article:gta-6-luxury-watches) |
-| **Underwater discoveries** | All **33**. See [scuba diving](article:gta-6-scuba-gear-diving) |
-| **Basketball hoops** | **90 of 100** |
-| **Animals studied** | **100 of 255** |
-| **Vehicles discovered** | About **200** (guides disagree) |
-| **Stunts** | About **300** (guides disagree). See [stunt jumps](article:gta-6-stunt-jumps) and [base jumps](article:gta-6-parachute-base-jumps) |
-| **Shooting range golds** | All **42**. See [shooting ranges](article:gta-6-shooting-range) |
-| **Mini golf** | **2 of 3** courses. See [mini golf](article:gta-6-mini-golf) |
+| Main story | **50%** |
+| Optional tasks | **6%** |
+| Gang operations | **3%** |
+| The other 9 Story & Tasks rows | **2%** each |
+| Every Exploration & Activities and Discovery row | **1%** each |
 
-Story-related robbery jobs also count; they open up as you progress the story.
+## How each row counts (reported)
+
+- **Robberies:** a job only counts when **every objective** is done: cash drawer **and** safe at a small bank, plus the vault at the 8 large ones; counter cash **and** back-room safe at a payday loan store; the **back-room safe** at a pawn or jewelry store, not just the display cases.
+- **Fencing:** loot only counts once you **sell it** to the right buyer. Randy's car requests are the fastest way to the $200,000 vehicle total, guides say.
+- **Vaults:** they open later, through an optional job in **Chapter 4**.
+- **Video games:** just **start** each of the four. You don't have to play them through.
+- **Mini golf:** any **2 of the 3** courses (King Gator, Frontier, Dino Golf). The full-size golf courses don't count.
+- **Basketball:** each hoop counts once; scoring again at the same hoop does nothing.
+- **Drone trials:** beat par in the first two trials at a site to open the third, which you only need to **finish**.
+- **Stunts:** any mix of stunt jumps, under-the-bridge flights, knife flights and base jumps. Just complete each one; the extra goals on the map icon are optional.
+- **Animals:** you only need to **look at them** through binoculars, not hunt them.
+- **Weapons:** picking a weapon up once registers it, players report.
+- **Bret's Target Decks** are **Jason only**.
 
 ## Tips
 
-- **Bank your money** as you go: the fencing goals add up to hundreds of thousands. See [how to make money](article:gta-6-how-to-make-money).
+- **Scan cars and study animals from day one.** You'll hit 200 vehicles and 100 animals without trying. Include boats and aircraft.
+- **Leave Challenges for last.** You'll finish many of them on the way, then pick off the quickest remaining ones.
+- **Bank your money** as you go: the fencing goals add up to $650,000. See [how to make money](article:gta-6-how-to-make-money).
 - Use **Focus (L3 + R3)** to spot collectibles and animals.
-- Expect around **200 hours**: see [how long to beat](article:gta-6-how-long-to-beat).
+- **A Long Road** (the 100% trophy) is one of many: see the [trophy list](article:gta-6-trophy-list). Expect around **200 hours** in total: see [how long to beat](article:gta-6-how-long-to-beat).

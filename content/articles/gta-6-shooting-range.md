@@ -9,9 +9,10 @@ publishedAt: '2026-11-26T23:47:45Z'
 confidence: mixed
 targetQuery: gta 6 shooting range
 publishDate: '2026-11-26'
-updated: '2026-12-07'
+updated: '2026-12-08'
 lastVerified: '2026-12-07'
 updateLog:
+  - { date: '2026-12-08', note: '100% needs all 42 golds (settled; one GTABase page had said bronze was enough). Linked the full weapons list.' }
   - { date: '2026-12-07', note: 'Added all 12 courses and 42 gold medals as checklists, with the weapon for each tier, tips for every course, rewards, the ammo cheats and the 100% disagreement. The $5 waiver and the 42 golds are now confirmed by several outlets.' }
 related: [gta-6-ammu-nation-weapons, gta-6-cheats, gta-6-trophy-list]
 sources:
@@ -137,5 +138,5 @@ Keep cheats **off** while you chase The Shootist: guides say using one turns tro
 ## 100% completion and The Shootist
 
 - **The Shootist** (silver trophy) needs **gold on all 42 tiers**. See the [trophy list](article:gta-6-trophy-list).
-- **100%:** guides disagree. PowerPyx and FinalBoss say the [100% checklist](article:gta-6-100-percent-completion) needs **every gold**; GTABase says **at least bronze** in each challenge. Since you want the golds for the trophy anyway, aim for gold.
+- **100%:** you need **all 42 golds**. The in-game checklist row is "42 of 42 Shooting Range Gold Medals", confirmed by several outlets (GTABase's 100% checklist, games.gg, FinalBoss, Push Square, GTA Boss). See the [100% checklist](article:gta-6-100-percent-completion).
 - Nothing here is **missable**. You can come back any time, even after the story. See [how long it takes to 100%](article:gta-6-how-long-to-beat).
