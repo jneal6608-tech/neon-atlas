@@ -9,9 +9,10 @@ publishedAt: '2026-11-28T23:46:39Z'
 confidence: mixed
 targetQuery: gta 6 100% completion
 publishDate: '2026-11-28'
-updated: '2026-12-08'
+updated: '2026-12-09'
 lastVerified: '2026-12-08'
 updateLog:
+  - { date: '2026-12-09', note: 'Race rows now link the new unique races guide.' }
   - { date: '2026-12-08', note: 'Rebuilt the checklist with all 35 rows of the in-game 100% list and the exact target for each (added optional tasks, bank jobs, payday loans, vaults, the four fencing totals, Kenton sets, meditations, playlists, races, race challenge golds, video games, pool, drone trials, challenges, target decks and weapons). Most targets are now confirmed by several outlets. Settled the shooting range row (all 42 golds) and noted the race challenge disagreement. Each row links to our guide for it.' }
   - { date: '2026-12-04', note: 'Added Styles (70 of 79, including luxury watches) to the checklist.' }
 related: [gta-6-how-long-to-beat, gta-6-collectibles, gta-6-trophy-list]
@@ -77,8 +78,8 @@ Pause menu → **Progress → Stats → 100% Completion**. On our copy it was st
 | **Cocaine flamingos destroyed** | **100 of 125** | [Collectibles](article:gta-6-collectibles) |
 | **Unique playlists** | **2 of 2** | [Radio stations](article:gta-6-radio-stations) (secret playlists) |
 | **Discovered styles** | **70 of 79** | [Magazines and styles](article:gta-6-magazines-styles), [luxury watches](article:gta-6-luxury-watches) |
-| **Unique races won** | **30 of 40** | [Races](article:gta-6-street-races) |
-| **Race challenge gold medals** | **10 of 13** (reported, see below) | [Races](article:gta-6-street-races) |
+| **Unique races won** | **30 of 40** | [All 40 unique races](article:gta-6-unique-races) |
+| **Race challenge gold medals** | **10 of 13** (reported, see below) | [Race challenges](article:gta-6-unique-races) |
 | **Shooting range gold medals** | **42 of 42** | [Shooting ranges](article:gta-6-shooting-range) |
 | **Video games played** | **4 of 4** | [Arcade and video games](article:gta-6-arcade-video-games) |
 | **Pool opponents defeated** | **5 of 7** | [Pool, basketball and gyms](article:gta-6-activities-pool-basketball-gym) |

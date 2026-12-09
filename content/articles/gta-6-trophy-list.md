@@ -9,8 +9,9 @@ publishedAt: '2026-11-29T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 trophy list
 publishDate: '2026-11-29'
-updated: '2026-12-05'
+updated: '2026-12-09'
 updateLog:
+  - { date: '2026-12-09', note: 'Linked the new unique races guide.' }
   - { date: '2026-12-05', note: 'Linked our new Target Decks and collectible cards guides.' }
   - { date: '2026-12-02', note: 'Linked our new secret bunker tank guide.' }
   - { date: '2026-12-01', note: 'Added how to get Bad Luck, I Guess, and linked our new video games and Challenges guides.' }
@@ -62,7 +63,7 @@ faqs:
 | **Master of None** | Bronze | Try 9 activities once each: fishing, [hunting](article:gta-6-hunting), [golf](article:gta-6-golf), [shooting range](article:gta-6-shooting-range), pool, sink a basketball shot, an arcade game, win a race, a stunt. See [activities](article:gta-6-activities-pool-basketball-gym) |
 | **Cunning Stunts** | Silver | Complete **250 stunts** (stunt jumps, under-bridge and knife flights, base jumps). See [stunt jumps](article:gta-6-stunt-jumps) and [base jumps](article:gta-6-parachute-base-jumps) |
 | **The Shootist** | Silver | Gold medal in **every shooting range challenge** (42 golds). See [shooting ranges](article:gta-6-shooting-range) |
-| **Earn Cash, Not Kudos** | Bronze | Win **20 different races**. Repeat wins don't count. See [street races](article:gta-6-street-races) |
+| **Earn Cash, Not Kudos** | Bronze | Win **20 different races**. Repeat wins don't count. See [all 40 unique races](article:gta-6-unique-races) |
 | **Top Fun** | Bronze | Win a **drone race** at every location. See [drone races](article:gta-6-drone-races-top-fun) |
 | **Baited My Tackle** | Bronze | Beat Cal in a fishing challenge. See [fishing](article:gta-6-fishing) |
 | **Stick Fiddler** | Bronze | Reach the end of any **arcade game**. See [video games](article:gta-6-arcade-video-games) |

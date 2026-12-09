@@ -14,8 +14,9 @@ sources:
   - { type: reported, title: "GTA 6 All Challenges Guide", url: "https://www.powerpyx.com/gta-6-all-challenges-guide/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Trophy Guide & Achievements List (PS5 & Xbox Series X|S)", url: "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", publisher: "GTABase" }
   - { type: reported, title: "What Do You Need to Do to 100% Complete GTA 6?", url: "https://gamerant.com/gta-6-100-percent-checklist/", publisher: "GameRant" }
-updated: '2026-12-08'
+updated: '2026-12-09'
 updateLog:
+  - { date: '2026-12-09', note: 'Linked the new unique races guide from the racing challenges.' }
   - { date: '2026-12-08', note: 'Linked the new WAiNK scan spots and underwater discoveries guides.' }
 faqs:
   - { q: "How many challenges are in GTA 6?", a: "**80**, players report: 10 in each of 8 categories." }
@@ -148,13 +149,13 @@ More on [pool and basketball](article:gta-6-activities-pool-basketball-gym).
 | --- | --- |
 | Vehicle Discovery | Examine or discover 6 different vehicles |
 | Wheelie | Do a wheelie for 0.25 miles |
-| Winning Streak | Finish 1st in 3 races, in a muscle car, a sports car and a supercar. See [street races](article:gta-6-street-races) |
+| Winning Streak | Finish 1st in 3 races, in a muscle car, a sports car and a supercar. See [street races](article:gta-6-street-races) and [unique races](article:gta-6-unique-races) |
 | Throttled | Stay over 100 mph in a motor vehicle for 2 minutes |
 | Drawbridge Jump | Jump a drawbridge by more than 100 feet, 3 times, without leaving the vehicle |
 | Top Speed | Hit 175 mph in a car, truck or motorcycle |
 | Train Landing | Land a plane on a moving train without destroying it. See [planes](article:gta-6-planes-helicopters) |
 | Oceanarium Jump | Parachute from 0.5 miles up or higher into the Vice City Oceanarium's orca or dolphin tank, and survive |
-| Rally Winner | Win races at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway in a row, in one day, without quitting or restarting |
+| Rally Winner | Win races at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway in a row, in one day, without quitting or restarting. See [unique races](article:gta-6-unique-races) |
 | Train Jump | Jump a motorcycle 75 feet or more onto a moving train, twice within 20 minutes |
 
 ## Which 10 to skip

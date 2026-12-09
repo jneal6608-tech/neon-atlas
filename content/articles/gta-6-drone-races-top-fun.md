@@ -9,7 +9,7 @@ publishedAt: '2026-11-30T23:58:00Z'
 confidence: mixed
 targetQuery: gta 6 drone races
 publishDate: '2026-11-30'
-related: [gta-6-trophy-list, gta-6-100-percent-completion, gta-6-street-races]
+related: [gta-6-unique-races, gta-6-street-races, gta-6-100-percent-completion]
 sources:
   - { type: reported, title: "GTA 6 All Top Fun Drone Race Time Trial Locations", url: "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Trophy Guide & Achievements List (PS5 & Xbox Series X|S)", url: "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", publisher: "GTABase" }
