@@ -60,7 +60,7 @@ faqs:
 | Mugging Spree | Take $500 from pedestrians in one day |
 | Cop Car Theft | Stay wanted for 5 minutes in a stolen police car |
 | Cop Weapon Theft | Take a weapon from the trunks of 5 different police cars |
-| Stick Up Spree | Rob 2 stores in each of the 5 counties within 20 minutes |
+| Stick Up Spree | Rob 2 stores in each of the 5 counties within 20 minutes. See [stick-ups](article:gta-6-rob-stores-stick-ups) |
 | Cop Tow | Tow an occupied police car 1 mile without stopping |
 | Carjacking Spree | Register or respray stolen cars from 10 different makers within 30 minutes |
 | Carjacking Pro | Earn $100,000 selling stolen vehicles in one day. See [steal cars](article:gta-6-how-to-steal-cars) |
