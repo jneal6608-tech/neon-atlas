@@ -2,14 +2,16 @@
 title: 'How to Make Money Fast in GTA 6 (Early Game, No Spoilers)'
 seoTitle: 'GTA 6 Money: Best Ways to Make Money Fast Early'
 description: >-
-  The best early ways to make money in GTA 6, as reported by players: looting
-  hideouts, selling stolen cars, diving and more. Plus a tip so you don't lose
+  The best ways to make money in GTA 6, ranked by take and chapter: stolen cars,
+  gang hideouts, jewelry stores, bank vaults and more, plus how to keep your
   cash.
 answer: >-
-  Players report the best early money comes from **looting gang hideouts**,
-  **selling stolen cars** to a buyer contact (from Chapter 2), **treasure
-  diving** and **delivery side jobs**. Bigger payouts like **jewelry robberies**
-  come later as you progress the story.
+  Early on, **loot gang hideouts** (Chapter 1) and **sell stolen cars to
+  Moses** from **Chapter 2** (about **$1,000+** each). **Chapter 3** opens
+  **jewelry stores** (**$10,000–25,000**) and **Randy's high-end cars**
+  (**$30,000+**). The biggest money is **bank vaults**, up to about
+  **$205,000** each, near the end of **Chapter 4**. **Bank your cash** so you
+  don't lose it.
 category: gameplay
 status: published
 featured: true
@@ -28,49 +30,121 @@ sources:
     url: 'https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6'
     publisher: GTABase
   - type: reported
-    title: 'How to Make Money Early in GTA 6: Best Chapter 1 Methods'
-    url: 'https://alcasthq.com/gta-6-make-money-early/'
-    publisher: AlcastHQ
+    title: 'How To Make Money In GTA 6: Full Money-Making Guide'
+    url: 'https://www.gtabase.com/articles/gta-6/gta-6-will-let-you-rob-almost-any-store'
+    publisher: GTABase
   - type: reported
-    title: 'GTA 6 money-making guide: Fastest ways to earn cash in every chapter'
-    url: 'https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/'
-    publisher: G2A News
+    title: 'GTA 6: The fastest ways to make money'
+    url: 'https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/'
+    publisher: PC Gamer
+  - type: reported
+    title: 'How to make money fast in GTA 6: Best ways to earn cash'
+    url: 'https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/'
+    publisher: Dexerto
+  - type: reported
+    title: 'GTA 6 Money-Making Guide: Quickest Ways To Earn Money In GTA 6'
+    url: 'https://insider-gaming.com/gta-6-money-making/'
+    publisher: Insider Gaming
+  - type: reported
+    title: 'How to Make Money Fast in GTA 6 Story Mode'
+    url: 'https://finalboss.io/gta-6-make-money-fast'
+    publisher: FinalBoss
+  - type: reported
+    title: 'GTA 6 All Bank Jobs Locations (Bank Vaults)'
+    url: 'https://www.powerpyx.com/gta-6-all-bank-jobs-locations/'
+    publisher: PowerPyx
+  - type: reported
+    title: 'Store Robbery Guide: Grand Theft Auto 6 Cash and Escapes'
+    url: 'https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-store-robbery-guide/'
+    publisher: games.gg
 faqs:
   - q: What is the fastest way to make money early in GTA 6?
     a: >-
-      Players report **looting gang hideouts** pays best early (roughly
-      $1,000–2,000+ per site), then **selling stolen cars** once that unlocks in
-      Chapter 2.
-  - q: Does money carry over between chapters in GTA 6?
+      **Loot gang hideouts** (Illegal Operations) from Chapter 1, then **sell
+      stolen cars to Moses** once he opens up in **Chapter 2**, at about
+      **$1,000 or more** per car.
+  - q: What is the best way to make money in GTA 6?
     a: >-
-      One guide warns that some early cash doesn't carry over, so **spend or
-      bank it** before moving on. We haven't confirmed this ourselves.
+      **Bank vaults**, near the end of **Chapter 4**: up to about **$205,000**
+      each. Before that, **Randy's high-end cars** (**$30,000+**) and
+      **jewelry stores** (**$10,000–25,000**) from Chapter 3.
+  - q: Do you lose money when you die in GTA 6?
+    a: >-
+      You lose the **cash you're carrying** (and most stash bags) if you're
+      wasted or busted. Money in the **bank** is safe, so deposit it at an ATM.
+  - q: Is there a money cheat in GTA 6?
+    a: >-
+      Yes, but only after you **finish the story**, and nothing from a cheat
+      session is kept, because cheats turn off saving and trophies.
 updateLog:
   - date: '2026-11-24'
     note: Added our own screenshot of a side job paying out through BuckMe.
   - date: '2026-11-22'
     note: Added the map Robberies tab from our own screenshot.
-updated: '2026-11-24'
-lastVerified: '2026-11-24'
+  - date: '2026-12-08'
+    note: >-
+      Re-checked every claim and dollar figure. Added a ranked table of the best
+      money methods with chapter unlocks and links to our guides. Fixed the
+      gang hideout and treasure payouts, replaced the car "daily limit" note
+      with the short cooldown guides agree on, and removed figures and a tip no
+      source could back up.
+updated: '2026-12-08'
+lastVerified: '2026-12-08'
 ---
-**Short on cash in GTA 6? These are the money makers players are reporting so far, early game first.** We've kept it to features only, with no story spoilers.
+**Short on cash in GTA 6? Here's what pays, ranked, and when each method opens up.** We've kept it to features only, with no story spoilers: unlocks are given as chapter numbers.
+
+> [!CONFIRMED]
+> Confirmed by several outlets: **Moses** buys stolen cars from **Chapter 2** for about **$1,000 or more** each, with a **short cooldown** after each sale ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6), [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/), [Insider Gaming](https://insider-gaming.com/gta-6-money-making/), [FinalBoss](https://finalboss.io/gta-6-make-money-fast)). **Chapter 3** opens **jewelry stores** at **$10,000–25,000** and **Randy's high-end cars** at **$30,000+** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6), [Dexerto](https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/), [Insider Gaming](https://insider-gaming.com/gta-6-money-making/)). **Bank vaults** pay up to **$205,000** near the end of **Chapter 4** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6), [PowerPyx](https://www.powerpyx.com/gta-6-all-bank-jobs-locations/), [FinalBoss](https://finalboss.io/gta-6-make-money-fast)).
 
 > [!REPORTED]
-> Payouts and unlock points come from guides written by people playing the game (sources below). They don't all agree, so treat the numbers as rough. We'll confirm them on our own copy.
+> Other payouts come from guides by people playing the game (sources below), and the take on any robbery varies. The BuckMe payout and the Robberies tab are from our own PS5 copy.
 
-## Early game
+## Best money methods ranked
 
-| Method | What you do | Reported payout |
-| --- | --- | --- |
-| **Gang hideouts** | Clear out and loot a gang's stash spot, then sell the goods to a fence | About $1,000–2,000+ per site |
-| **Delivery side jobs** | Drop off packages for a contact | About $900 per drop (one guide) |
-| **Treasure diving** | Dive wrecks for valuables | About $1,400 per wreck early (one guide) |
+Roughly ranked by what a typical job pays. "Opens" is when it unlocks as you progress the story.
+
+| # | Method | Typical take (reported) | Opens | Our guide |
+| --- | --- | --- | --- | --- |
+| 1 | **Bank vaults** | Up to about **$205,000** per vault, in marked bills | Late **Chapter 4** | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
+| 2 | **Gang hideouts** (Illegal Operations) | A few thousand dollars, up to about **$47,000** at the best one | **Chapter 1** (more in Chapter 2) | [Illegal Operations and safe codes](article:gta-6-illegal-operations-safe-codes) |
+| 3 | **Small banks** (drawer + safe) | **$5,000–45,000** | **Chapter 3** | [Bank jobs](article:gta-6-bank-vaults-armored-trucks) |
+| 4 | **Randy's high-end cars** | **$30,000+** per car | **Chapter 3** | [Fastest cars](article:gta-6-fastest-cars) |
+| 5 | **Jewelry stores and pawn shops** (Smash 'n' Grabs) | **$10,000–25,000** for jewelry stores | Pawn shops **Chapter 2**, jewelry **Chapter 3** | [Smash 'n' Grab](article:gta-6-smash-n-grab) |
+| 6 | **Payday Loans** | About **$2,000–25,000** | **Chapter 3** | [Payday Loans](article:gta-6-payday-loans-robbery) |
+| 7 | **Air-drop delivery jobs** (plane) | **$10,000–20,000** per run | **Chapter 4** (Jason only) | |
+| 8 | **Robbing other criminals** | **$1,000–15,000** | Any time | [Random events](article:gta-6-random-events) |
+| 9 | **Demolition derby** wins (Ambrosia Raceway) | **$3,800–6,300** per win | Not stated by guides | |
+| 10 | **Hunting** for Bret | Hundreds to a few thousand; rare animals far more | **Chapter 2** | [Hunting](article:gta-6-hunting) |
+| 11 | **Stolen cars to Moses** | **$1,000–4,000** | **Chapter 2** | [How to steal cars](article:gta-6-how-to-steal-cars) |
+| 12 | **Sunken treasure** | About **$200–2,600** per find (Dexerto) | **Chapter 1** | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| 13 | **Store stick-ups** | A couple hundred to a couple of thousand | **Chapter 2** | [Stick-ups](article:gta-6-rob-stores-stick-ups) |
+| 14 | **Safes** you find around the map | Varies | Any time | [Safe locations](article:gta-6-safe-locations) |
+
+Robbery loot (jewelry, drugs, marked bills) only becomes money once a fence buys it: see [where to sell stolen goods](article:gta-6-fence-stolen-goods).
+
+## Early game (Chapters 1-2)
+
+- **Gang hideouts:** clear a gang's stash spot, crack the safe and sell the goods to a fence. Some pay five figures, Dexerto reports. Codes are in our [safe codes guide](article:gta-6-illegal-operations-safe-codes).
+- **Sunken treasure:** an early side job lets you dive wrecks for valuables and sell them. No shootouts, no police. See [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
+- **Rob other criminals:** if you hear alarms, sirens or gunshots, take down the crooks and grab their bags before the police do. Bring your partner to carry more.
+- **Small jobs add up:** [stick-ups](article:gta-6-rob-stores-stick-ups) from Chapter 2, plus side jobs that pay into your bank (below).
 
 ## From Chapter 2: selling stolen cars
 
-- A buyer contact takes **stolen cars**. Runs reportedly take just **3–5 minutes**.
-- Guides disagree on whether there's a **daily limit**.
-- Scan cars first with the [Waink app](article:gta-6-waink-app-car-scanner) so you pick ones that are easy to take.
+- **Moses** buys ordinary, older cars. Runs take just **3–5 minutes**, GTABase reports.
+- He **won't take a car with a tracker**, so scan it first with the [WAiNK app](article:gta-6-waink-app-car-scanner). He also turns down cars stolen too close to his garage.
+- **Damage lowers the price**, and after each sale there's a **short wait** before he buys another.
+- **Hunting** opens in Chapter 2 as well: Bret pays more for clean kills. See [hunting](article:gta-6-hunting).
+
+## Chapter 3: bigger scores
+
+- **Jewelry stores** (and pawn shops from Chapter 2): crack the safe, smash the cases, sell to a fence. Use the back door. See [Smash 'n' Grab](article:gta-6-smash-n-grab).
+- **Randy's wish list:** high-end cars that pay **$30,000+**. Deliver them undamaged. Want to keep one instead? Register it: see [fastest cars](article:gta-6-fastest-cars).
+- **Small banks and Payday Loans:** marked bills you sell to a fence once you have the Dye Pack Jammer. See [bank jobs](article:gta-6-bank-vaults-armored-trucks) and [Payday Loans](article:gta-6-payday-loans-robbery).
+
+## Chapter 4: bank vaults
+
+The biggest single payday. A vault only opens when an **armored truck** delivers cash, and you get **4 stars** straight away. Full guide: [bank vaults](article:gta-6-bank-vaults-armored-trucks).
 
 ## Where to find money jobs: the Robberies tab
 
@@ -78,7 +152,7 @@ The map's **Robberies** tab (money-bag icon) lists the illegal ways to earn on o
 
 ![GTA 6 map Robberies tab: Targets (Illegal Operations, Smash 'n' Grabs, Stick Ups), vehicle drop-offs (Randy, Moses, Pay 'n' Sprays) and goods drop-offs](/assets/uploads/gta-6-map-robberies-filter.jpg)
 
-How to rob stores: see [stick-ups](article:gta-6-rob-stores-stick-ups). Stealing cars: see [how to steal cars](article:gta-6-how-to-steal-cars).
+Not every robbery is on the map: guides say you can try almost any store you walk into, and some jobs come from tips and people you meet.
 
 ## How you get paid
 
@@ -86,12 +160,10 @@ How to rob stores: see [stick-ups](article:gta-6-rob-stores-stick-ups). Stealing
 
 Side jobs often pay straight into your **bank** through **BuckMe**: ours popped up "**Bucked You $1,980**" and the money went into the bank balance (top right), not our pocket. Bank money stays safe if you die or get busted.
 
-## Later: bigger scores
+## Keep the money you make
 
-As you progress the story, bigger jobs open up, like **jewelry robberies** (reported at roughly $10,000–25,000). We're not listing the late-game jobs to avoid spoilers.
-
-## Tips
-
-- **Don't sit on cash.** One guide says some early money doesn't carry over, so spend or bank it.
+- **Bank your cash.** If you're wasted or busted you lose the cash you're carrying, and probably your stash bags. You can only carry about **$20,000** per character anyway, guides report. See [beginner tips](article:gta-6-beginner-tips).
+- **Sell loot before it's lost.** Stash bags aren't money until a fence buys them. See [where to sell stolen goods](article:gta-6-fence-stolen-goods).
 - **Avoid heat.** Robberies and car thefts bring police: see [wanted level](article:gta-6-wanted-level).
+- **Don't hit the same place twice in a row.** Robbed stores and banks need time to restock, so the second visit pays less.
 - **Spend it well:** see what you can buy in [garages and properties](article:gta-6-garages-properties).

@@ -81,4 +81,4 @@ Check your count under **Progress → Collections → Exploration → Discovered
 
 - The game doesn't list which magazines you've read, so **keep your own list** or use a map.
 - Grab the **Chapter 1** ones in Key Lento early.
-- More collectibles: [all collectibles](article:gta-6-collectibles), [collectible cards](article:gta-6-collectible-cards) and [luxury watches](article:gta-6-luxury-watches).
+- More collectibles: [all collectibles](article:gta-6-collectibles), [WAiNK scan spots](article:gta-6-waink-scan-locations), [collectible cards](article:gta-6-collectible-cards) and [luxury watches](article:gta-6-luxury-watches).

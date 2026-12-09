@@ -61,7 +61,7 @@ GTABase's map lists **53 treasures** in total. The other **12** aren't part of K
 
 ## 100% completion (reported)
 
-You need **5 of Kenton's 7 sets** for 100%, players report, so you can skip the two you find hardest. **Underwater Discoveries** (strange sights on the ocean floor) are a separate list. See the [100% checklist](article:gta-6-100-percent-completion) and [all 80 Challenges](article:gta-6-challenges-list).
+You need **5 of Kenton's 7 sets** for 100%, players report, so you can skip the two you find hardest. **Underwater Discoveries** (strange sights on the ocean floor) are a separate list: see [all 33 underwater discoveries](article:gta-6-underwater-discoveries). See the [100% checklist](article:gta-6-100-percent-completion) and [all 80 Challenges](article:gta-6-challenges-list).
 
 ## Tips
 

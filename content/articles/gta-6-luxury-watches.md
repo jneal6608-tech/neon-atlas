@@ -9,16 +9,22 @@ publishedAt: '2026-12-04T23:58:00Z'
 confidence: mixed
 targetQuery: gta 6 luxury watches
 publishDate: '2026-12-04'
+updated: '2026-12-08'
+lastVerified: '2026-12-08'
+updateLog:
+  - { date: '2026-12-08', note: 'Fixed the Crowex Octane Elite watch: it is at the Palmer Fishing Warehouse on Bobcat Key (west of Watson Bay), on the upstairs table next to the 1886 safe, not inside a Watson Bay safe.' }
 related: [gta-6-collectibles, gta-6-100-percent-completion, gta-6-illegal-operations-safe-codes]
 sources:
   - { type: reported, title: "All GTA 6 Luxury Watch Locations | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=luxury-watch", publisher: "GTABase" }
   - { type: reported, title: "Luxury Watch Locations in Grand Theft Auto 6: Known Finds", url: "https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/", publisher: "games.gg" }
   - { type: reported, title: "All Watch Locations in GTA 6 (Map)", url: "https://www.dexerto.com/wikis/gta-6/watch-locations/", publisher: "Dexerto" }
+  - { type: reported, title: "GTA 6 Palmer Fishing Warehouse Safe Code and Location", url: "https://beebom.com/gta-6-palmer-fishing-warehouse-safe-code/", publisher: "Beebom" }
+  - { type: reported, title: "GTA 6 Guide: Palmer Fishing Warehouse Safe Code", url: "https://games.gg/grand-theft-auto-vi/guides/palmer-fishing-warehouse-safe-code-in-gta-6/", publisher: "games.gg" }
 faqs:
   - { q: "How many luxury watches are in GTA 6?", a: "**34**, players report, though one map lists a few more spots while guides are still being checked." }
   - { q: "Do you need all the watches for 100% in GTA 6?", a: "No. Watches are one of four **Style** groups, and 100% needs **70 of 79** Styles in total. If you get every other Style, you only need **25 watches**." }
   - { q: "Where are luxury watches usually found in GTA 6?", a: "In **bedrooms of big houses**, **safes**, **gang hideouts** during Illegal Operations, and from a few **random events**, players report." }
-  - { q: "What is the safe code for the Crowex Octane watch in Watson Bay?", a: "**1886**, players report, for the upstairs safe." }
+  - { q: "Where is the Crowex Octane 'Elite' watch, and what is the 1886 safe?", a: "At the **Palmer Fishing Warehouse** on Bobcat Key, west of Watson Bay: the watch is on the **table in the middle of the upstairs room** of the northern storage building. The safe in the same room uses code **1886**, players report." }
 ---
 **Luxury watches are GTA 6's most valuable-looking collectible, and you don't need all of them.** Here's where to find them and how they count, with no story spoilers.
 
@@ -47,7 +53,7 @@ faqs:
 | --- | --- | --- |
 | **Novak Laurent Alcazar** | Key Lento | Party house on Dolphin Dr: take the outside stairs up, first bedroom on the left, next to a magazine. After Chapter 1 |
 | **B&G Ark Royal Ashore** | Hamlet | Kitchen of a house, next to a collectible |
-| **Crowex Octane 'Elite'** | Watson Bay | Upstairs **safe**, code **1886** |
+| **Crowex Octane 'Elite'** | Bobcat Key, west of Watson Bay | **Palmer Fishing Warehouse** (a gang hideout): upstairs in the northern storage building, on the middle table. The **safe** in the same room is code **1886** |
 | **Novak Argonaut** | Capri | Upstairs, on a bedroom table |
 | **Crowex Submerge** | Vice City | Knock over a **Domestobot**: a hidden compartment holds the watch and about **$1,800** |
 | **Crowex Submerge 'Ratface'** | Vice Beach | Top-floor penthouse, between bags by the couches (take the left lobby elevator) |

@@ -1,8 +1,8 @@
 ---
 title: "GTA 6 Patch Notes: Every Update So Far and What It Fixed"
 seoTitle: "GTA 6 Patch Notes: Every Update & What It Fixed"
-description: "Every GTA 6 update so far, newest first: version numbers, download sizes and what each one fixed, from the big November 30 patch to the launch fixes. No spoilers."
-answer: "The latest GTA 6 update is **title update 930.087.001** (**01.003.000** on PS5), released **November 30, 2026**, outlets report. It's the biggest so far, with **well over 100 fixes**: crashes, black screens, progress blockers, weather, wanted levels, stores, graphics and AI. Before that, a **November 23** update listed **7 fixes**. No update has added new content yet."
+description: "Every GTA 6 update so far, newest first: version numbers, download sizes and what each one fixed, from the December 8 patch back to the launch fixes. No spoilers."
+answer: "The latest GTA 6 update is **1.003.001** on PS5, released **December 8, 2026**, outlets report: a small patch (about **600 MB** on PS5) that fixes missions that wouldn't progress, autosaves, wanted levels and a known **money glitch**. Before it came the big **November 30** update (**930.087.001**, 01.003.000 on PS5) with well over 100 fixes, and a 7-fix patch on **November 23**."
 category: news
 status: published
 publishedAt: '2026-12-07T23:59:00Z'
@@ -13,31 +13,52 @@ related: [gta-6-stuck-on-loading-screen, gta-6-first-person-mode, gta-6-best-set
 sources:
   - { type: reported, title: "GTA 6 Update 930.087.001 Patch Notes: All Fixes & Changes", url: "https://www.gfinityesports.com/article/gta-6-update-930087001-patch-notes-all-fixes-changes", publisher: "Gfinity" }
   - { type: reported, title: "GTA 6 Patch Notes", url: "https://insider-gaming.com/gta-6-patch-notes/", publisher: "Insider Gaming" }
+  - { type: reported, title: "GTA 6 Title Update 1.003.001 Provides Crucial Mission and Autosave Fixes", url: "https://www.gfinityesports.com/article/gta-6-title-update-1003001-provides-crucial-mission-and-autosave-fixes", publisher: "Gfinity" }
+  - { type: reported, title: "GTA 6 update patch notes for December 8", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/", publisher: "GamesRadar+" }
   - { type: reported, title: "GTA 6 Update Directly Addresses Visual Downgrade Claims and Bugs", url: "https://www.noobfeed.com/news/gta-6-update-visual-downgrade-claims-bugs", publisher: "NoobFeed" }
   - { type: reported, title: "GTA 6 First Patch Notes: What The November 23 Update Fixes", url: "https://thedroidguy.com/gta-6-patch-notes-first-update-1297002", publisher: "TheDroidGuy" }
   - { type: reported, title: "GTA 6 Patch Notes and Updates Tracker", url: "https://beebom.com/gta-6-patch-notes-updates-tracker/", publisher: "Beebom" }
+updated: '2026-12-08'
+lastVerified: '2026-12-08'
+updateLog:
+  - { date: '2026-12-08', note: 'Added the December 8 update (1.003.001 on PS5) and what it fixed, plus answers on the pre-launch day one updates and the money glitch fix.' }
 faqs:
-  - { q: "What is the latest GTA 6 update?", a: "**Title update 930.087.001**, released **November 30, 2026**. On PS5 it shows as **01.003.000**, outlets report." }
-  - { q: "How big is the latest GTA 6 update?", a: "About **1.18 GB on PS5** and **2.34 GB on Xbox Series X|S**, Insider Gaming reports." }
+  - { q: "What is the latest GTA 6 update?", a: "Update **1.003.001** (as PS5 lists it), released **December 8, 2026**, outlets report. It's a small fix patch after the big **November 30** update." }
+  - { q: "How big is the latest GTA 6 update?", a: "About **600 MB on PS5**. On Xbox, outlets disagree: Gfinity says **1.77 GB**, GamesRadar+ says about **1.5 GB**." }
+  - { q: "Was there a GTA 6 day one patch?", a: "Yes, two updates came out before launch: **01.002.000** on November 13 and **01.002.001** on November 16, 2026. Rockstar didn't publish notes for either. The first patch with notes came on November 23." }
+  - { q: "Did the GTA 6 update fix the money glitch?", a: "Yes. The December 8 notes list a fix for a known money glitch, and GamesRadar+ tested it and found the glitch no longer works." }
   - { q: "Did the GTA 6 update add new content?", a: "No. Every update so far has been bug fixes and stability work. No new activities, modes or a 60 fps option have been added." }
   - { q: "Did the update remove the first-person glitch in GTA 6?", a: "Yes. The November 30 notes list a fix for being stuck in a first-person view after using the phone, which is how the glitch worked." }
   - { q: "How do I update GTA 6 on PS5?", a: "Highlight GTA 6 on the home screen, press **Options** and choose **Check for Update**. On Xbox, turn on automatic game updates in **Settings → System → Updates**." }
 ---
-**Rockstar has patched GTA 6 twice since launch, and the second patch was a big one.** Here's every update so far, newest first, with what it fixed. We've left out mission names and anything about the story.
+**Rockstar has patched GTA 6 three times since launch: a small fix, a big one, and now another small one.** Here's every update so far, newest first, with what it fixed. We've left out mission names and anything about the story.
 
 > [!REPORTED]
-> Rockstar posts its notes on its Support site ([launch updates](https://support.rockstargames.com/en-US/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) and [title update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/)), but those pages were down when we checked. This page is from outlets that published the notes (sources below). Version numbers and sizes come from those outlets, and their fix counts differ.
+> Rockstar posts its notes on its Support site ([launch updates](https://support.rockstargames.com/en-US/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) and [title update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/)), but those pages were down when we checked (again on December 8). This page is from outlets that published the notes (sources below). Version numbers and sizes come from those outlets, and their fix counts differ.
 
 ## Every update so far
 
 | Update | Released | Download size | What it did |
 | --- | --- | --- | --- |
+| **1.003.001** (PS5) | **December 8, 2026** | About **600 MB** (PS5); **1.5 to 1.77 GB** (Xbox, outlets differ) | Small fix patch: three story missions that could stop progressing, autosaves, wanted levels, a known money glitch, and graphics |
 | **930.087.001** (PS5 **01.003.000**) | **November 30, 2026** | About **1.18 GB** (PS5), **2.34 GB** (Xbox) | The big one: crashes, black screens, progress blockers, weather, wanted levels, stores, graphics, AI and more |
 | **01.002.002** | **November 23, 2026** | About **604 MB** (PS5), **1.6 GB** (Xbox) | First post-launch patch: **7 fixes** |
 | **01.002.001** | November 16, 2026 (before launch) | About **603 MB** (PS5), **1.59 GB** (Xbox) | No notes published |
 | **01.002.000** | November 13, 2026 (before launch) | About **1.07 GB** | No notes published |
 
-Sizes for the November 30 patch are from [Insider Gaming](https://insider-gaming.com/gta-6-patch-notes/); the others are from [Beebom](https://beebom.com/gta-6-patch-notes-updates-tracker/).
+Sizes for December 8 are from [Gfinity](https://www.gfinityesports.com/article/gta-6-title-update-1003001-provides-crucial-mission-and-autosave-fixes) (600 MB / 1.77 GB) and [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/) (612 MB / about 1.5 GB). Sizes for the November 30 patch are from [Insider Gaming](https://insider-gaming.com/gta-6-patch-notes/); the others are from [Beebom](https://beebom.com/gta-6-patch-notes-updates-tracker/).
+
+## December 8: update 1.003.001
+
+A small patch a week after the big one. Outlets call it **1.003.001**, the version PS5 shows. One outlet also labels it 930.087.001, which is the November 30 update's number, so we use 1.003.001. GamesRadar+ says the notes are on Rockstar's Support site. The fixes, in our words:
+
+- **Missions:** three **story missions** that could stop progressing: one showing up twice in the mission list and crashing when you finished it, one where you couldn't complete an objective, and one where items went missing after you died. We've left out the mission names.
+- **Autosaves:** more fixes for autosaves not working as expected. This was also in the November 30 update, so it's worth [saving manually](article:gta-6-how-to-save) too.
+- **Wanted levels:** wanted levels not being applied correctly. See [wanted levels](article:gta-6-wanted-level).
+- **Getting stuck:** being stuck inside Joey's Mod Shop, and falling through the map while using the phone.
+- **Graphics:** the heat haze effect, character models appearing merged or invisible, and pop-in of distant objects.
+- **Other:** wrong links on in-game Store page tiles, and text problems in several languages.
+- **Money glitch:** a known money glitch is fixed. [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/) tested it after the update and says it no longer works.
 
 ## November 30: title update 930.087.001
 
@@ -111,4 +132,4 @@ The first patch after launch. Rockstar's notes list **seven fixes** under one he
 - **Xbox Series X|S:** go to **Settings → System → Updates** and turn on **Keep my games & apps up to date**.
 - Still crashing or stuck after updating? Try our [loading screen and crash fixes](article:gta-6-stuck-on-loading-screen).
 
-We add each new update here as soon as Rockstar releases it.
+We add each new update here as soon as Rockstar releases it. Last checked **December 8, 2026**.

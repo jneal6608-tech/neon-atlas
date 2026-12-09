@@ -166,7 +166,7 @@ Not every safe needs a code. This small safe in a sneaker store's back room (not
 | Saber Shipping Yard | Guardia Brothers | Little Cuba | **8046** | Map in the office |
 | Saber Shipping Facility | Guardia Brothers | Balsero | 1122 | Most guides say 1122; one also suggests 1965 |
 | Watson Bay Safehouse | La Polilla Negra | Watson Bay | **1819** | Last line of an email on the kitchen computer |
-| Palmer Fishing Warehouse | La Polilla Negra | Watson Bay | 1886 or 1887 | Guides disagree; the ground-floor computer shows yours |
+| Palmer Fishing Warehouse | La Polilla Negra | Watson Bay | 1886 or 1887 | Guides disagree; the ground-floor computer shows yours. A [luxury watch](article:gta-6-luxury-watches) sits on the upstairs table |
 | Leonida Carrier Warehouse | Other criminals | Balsero | **9256** | Get in through the roof hatch |
 | Chatfield Storage & Logistics | Other criminals | Waxman Island | **5800** | Email on a laptop in a yard container. See [Waxman Island](article:gta-6-waxman-island-emerus) |
 

@@ -78,7 +78,7 @@ faqs:
 | Trophy | Type | How to get it (reported) |
 | --- | --- | --- |
 | **Don't Touch My Deck** | Silver | Complete any **3 collectible card sets**. See [collectible cards](article:gta-6-collectible-cards) |
-| **You WAiNKer!** | Silver | Scan **100 locations** with the Waink app (landmarks, curiosities, sculptures, tags) |
+| **You WAiNKer!** | Silver | Scan **100 locations** with the Waink app (landmarks, curiosities, sculptures, tags). See [every WAiNK scan spot](article:gta-6-waink-scan-locations) |
 | **Whip It Good** | Bronze | Scan **100 different vehicles** with the [Waink app](article:gta-6-waink-app-car-scanner) |
 
 ## Robberies and crime
