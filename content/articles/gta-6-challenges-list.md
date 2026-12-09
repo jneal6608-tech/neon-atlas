@@ -14,6 +14,9 @@ sources:
   - { type: reported, title: "GTA 6 All Challenges Guide", url: "https://www.powerpyx.com/gta-6-all-challenges-guide/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Trophy Guide & Achievements List (PS5 & Xbox Series X|S)", url: "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", publisher: "GTABase" }
   - { type: reported, title: "What Do You Need to Do to 100% Complete GTA 6?", url: "https://gamerant.com/gta-6-100-percent-checklist/", publisher: "GameRant" }
+updated: '2026-12-08'
+updateLog:
+  - { date: '2026-12-08', note: 'Linked the new WAiNK scan spots and underwater discoveries guides.' }
 faqs:
   - { q: "How many challenges are in GTA 6?", a: "**80**, players report: 10 in each of 8 categories." }
   - { q: "How many challenges do you need for 100% in GTA 6?", a: "**70 of 80**, players report. The **One Last Thing** trophy needs **50**." }
@@ -57,7 +60,7 @@ faqs:
 | Mugging Spree | Take $500 from pedestrians in one day |
 | Cop Car Theft | Stay wanted for 5 minutes in a stolen police car |
 | Cop Weapon Theft | Take a weapon from the trunks of 5 different police cars |
-| Stick Up Spree | Rob 2 stores in each of the 5 counties within 20 minutes |
+| Stick Up Spree | Rob 2 stores in each of the 5 counties within 20 minutes. See [stick-ups](article:gta-6-rob-stores-stick-ups) |
 | Cop Tow | Tow an occupied police car 1 mile without stopping |
 | Carjacking Spree | Register or respray stolen cars from 10 different makers within 30 minutes |
 | Carjacking Pro | Earn $100,000 selling stolen vehicles in one day. See [steal cars](article:gta-6-how-to-steal-cars) |
@@ -66,11 +69,11 @@ faqs:
 
 | Challenge | What to do |
 | --- | --- |
-| WAiNK Locations | Scan 4 landmarks, curiosities or sculptures with the [Waink app](article:gta-6-waink-app-car-scanner) |
+| WAiNK Locations | Scan 4 landmarks, curiosities or sculptures with the [Waink app](article:gta-6-waink-app-car-scanner). See [every scan spot](article:gta-6-waink-scan-locations) |
 | Skyscrapers | Reach the top of the 5 tallest skyscrapers in Vice-Dale County |
 | Collectible Cards | Find 3 collectible cards in each of the 5 counties. See [collectibles](article:gta-6-collectibles) |
 | Encyclopedia | Discover 100 animals, vehicles and weapons combined |
-| Underwater Discoveries | Find and explore 25 unusual sights on the ocean floor. See [scuba diving](article:gta-6-scuba-gear-diving) |
+| Underwater Discoveries | Find and explore 25 unusual sights on the ocean floor. See [all 33 underwater discoveries](article:gta-6-underwater-discoveries) |
 | Rail Tour | Ride a train for 1 mile in each of the 5 counties in one day |
 | Underwater Treasures | Find 85 underwater treasures |
 | Black Hole Wrecks | Find all 11 |

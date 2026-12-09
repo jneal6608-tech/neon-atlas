@@ -9,8 +9,9 @@ publishedAt: '2026-12-03T23:59:00Z'
 confidence: mixed
 targetQuery: gta 6 free weapons
 publishDate: '2026-12-03'
-updated: '2026-12-04'
+updated: '2026-12-08'
 updateLog:
+  - { date: '2026-12-08', note: 'Linked the new full weapons list (50 of 66 standard weapons for 100%) and noted that guides count 130 unique variants.' }
   - { date: '2026-12-04', note: 'Exact count of unique weapons (127) from our own Progress page; linked our new random events guide.' }
 related: [gta-6-ammu-nation-weapons, gta-6-silenced-pistol-assassin-nipper, gta-6-secret-bunker-tank]
 sources:
@@ -33,7 +34,7 @@ faqs:
 ## How unique weapons work
 
 - **Unique variants** are special versions of normal guns, with their own name, look and **built-in attachments**.
-- There are **127** of them: our own **Progress → Stats** page tracks **Unique Weapon Variants Found** out of 127. Players report they **don't count toward 100%**; the 50 normal weapon discoveries do.
+- There are **127** of them: our own **Progress → Stats** page tracks **Unique Weapon Variants Found** out of 127. Players report they **don't count toward 100%**; the **50 of 66** [standard weapons](article:gta-6-weapons-list) do. Guides list **130** unique variants; we go by our own Progress page.
 - Once you pick one up, it **stays unlocked** for **both characters**. If it's not on your wheel, take it out of the **weapon locker** at a [gun store](article:gta-6-ammu-nation-weapons).
 - You **can't mod** them: the attachments they come with are the ones they keep.
 - A few unique variants come with the **Ultimate Edition**. See [Standard vs Ultimate](article:gta-6-editions-standard-vs-ultimate).

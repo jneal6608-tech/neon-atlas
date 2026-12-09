@@ -94,5 +94,5 @@ Watch the **oxygen bar** (top left) while you dive. And yes, there are **sharks*
 ## Good to know
 
 - **It disappears on land:** walk on solid ground for a bit and the gear despawns, players report. Re-equip from a boat out on the water.
-- **Things to find down there:** shipwrecks, players say, and the giant [kraken easter egg](article:gta-6-kraken). Dive-shop owner **Kenton** pays you to dig up their treasure: see [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
+- **Things to find down there:** shipwrecks, players say (see [all 33 underwater discoveries](article:gta-6-underwater-discoveries)), and the giant [kraken easter egg](article:gta-6-kraken). Dive-shop owner **Kenton** pays you to dig up their treasure: see [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
 - Prefer staying dry? Try [fishing](article:gta-6-fishing).
