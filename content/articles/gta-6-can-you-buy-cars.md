@@ -75,4 +75,4 @@ More in [garages and properties](article:gta-6-garages-properties).
 
 ## If your car gets impounded
 
-If you're **busted** in or near your personal car, police may **impound** it in a secure garage nearby, players report. To get it back you **break into that garage** and drive it out. The **Scooter Bros Premium** upgrade ($12,000 in the phone app) reportedly gets impounded cars out for free.
+If you're **busted** in or near your personal car, police may **impound** it in a secure garage nearby, players report. To get it back you **break into that garage** and drive it out. The **Scooter Bros Premium** upgrade (about **$12,500** in the phone app, GTABase and games.gg report; one guide says $12,000) reportedly gets impounded cars out for free. Every lot and fee is in our [impound lot guide](article:gta-6-impound-lot).

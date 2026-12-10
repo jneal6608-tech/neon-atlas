@@ -113,6 +113,8 @@ Numbers from Dexerto's speed ranking of 126 cars, matched by FinalBoss and Beebo
 
 ## Fastest motorcycles (reported)
 
+Every bike, with controls and the free one-offs, is in our [motorcycles guide](article:gta-6-motorcycles).
+
 | # | Bike | Type | Speed |
 | --- | --- | --- | --- |
 | 1 | Principe **Burnished Alvino** | Standout | **7.6** |

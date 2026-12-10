@@ -96,7 +96,7 @@ The **Gallery** keeps your pictures in albums: **My Photos** (shots you take wit
 
 ![GTA 6 phone My Vehicles screen: Growler, an impounded '72 Tulip and an '84 Bobcat XL in the garage](/assets/uploads/gta-6-my-vehicles-app.jpg)
 
-**My Vehicles** lists your personal car, **impounded** cars and cars in your **garage**.
+**My Vehicles** lists your personal car, **impounded** cars and cars in your **garage**. Lost one? See [how to get your car back](article:gta-6-impound-lot).
 
 ## Tips
 

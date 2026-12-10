@@ -9,7 +9,7 @@ publishedAt: '2026-11-24T23:47:12Z'
 confidence: mixed
 targetQuery: gta 6 standout vehicles
 publishDate: '2026-11-24'
-related: [gta-6-waink-app-car-scanner, gta-6-how-to-steal-cars, gta-6-collectibles]
+related: [gta-6-waink-app-car-scanner, gta-6-how-to-steal-cars, gta-6-motorcycles]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI Progress Stats on our PS5 (our own copy)", url: "https://neonatlasguide.com/vehicles/gta-6-standout-vehicles/", publisher: "Neon Atlas", accessed: 2026-11-24 }
   - { type: reported, title: "List of All Standout Vehicles", url: "https://game8.co/games/GTA-6/archives/638607", publisher: "Game8" }
