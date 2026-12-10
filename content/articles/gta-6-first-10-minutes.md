@@ -12,7 +12,7 @@ publishDate: 2026-11-19
 updated: 2026-11-19
 lastVerified: 2026-11-19
 featured: true
-related: [gta-6-story-what-we-know, gta-6-best-settings, gta-6-controls-ps5-xbox]
+related: [gta-6-beginner-tips, gta-6-best-settings, gta-6-controls-ps5-xbox]
 sources:
   - { type: community, title: "Neon Atlas on YouTube: GTA 6 First 10 Minutes - Lucia's Opening (PS5, No Commentary)", url: "https://www.youtube.com/watch?v=ErM2modOMsM", publisher: "Neon Atlas", accessed: 2026-11-19 }
 faqs:
