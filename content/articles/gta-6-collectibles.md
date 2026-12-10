@@ -150,7 +150,7 @@ These aren't pick-ups, but they sit on the same **100% Completion** list (pause 
 | **Standard issue weapons** | **66** (games.gg) | **50** | [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
 | **Shooting range golds** | **42** | **All 42** | [Shooting ranges](article:gta-6-shooting-range) |
 | **Drone time trials** | **42** | **All 42** | [Drone races](article:gta-6-drone-races-top-fun) |
-| **Basketball hoops** | **100** | **90** | [Pool, basketball and gym](article:gta-6-activities-pool-basketball-gym) |
+| **Basketball hoops** | **100** | **90** | [All 100 basketball hoops](article:gta-6-basketball-hoops) |
 | **Pool opponents** | **7** | **5** | [Pool, basketball and gym](article:gta-6-activities-pool-basketball-gym) |
 | **Unique races** | **40** | **30** | [Street races](article:gta-6-street-races) |
 | **Mini golf courses** | **3** | **2** | [Mini golf](article:gta-6-mini-golf) |

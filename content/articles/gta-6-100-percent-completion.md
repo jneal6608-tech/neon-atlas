@@ -84,7 +84,7 @@ Pause menu → **Progress → Stats → 100% Completion**. On our copy it was st
 | **Video games played** | **4 of 4** | [Arcade and video games](article:gta-6-arcade-video-games) |
 | **Pool opponents defeated** | **5 of 7** | [Pool, basketball and gyms](article:gta-6-activities-pool-basketball-gym) |
 | **Mini golf locations played** | **2 of 3** | [Mini golf](article:gta-6-mini-golf) |
-| **Basketball hoops** | Score at **90 of 100** different hoops | [Pool, basketball and gyms](article:gta-6-activities-pool-basketball-gym) |
+| **Basketball hoops** | Score at **90 of 100** different hoops | [All 100 basketball hoops](article:gta-6-basketball-hoops) |
 | **Drone time trials** | **42 of 42** | [Drone races](article:gta-6-drone-races-top-fun) |
 | **Stunts** | **300 of 397** | [Stunt jumps](article:gta-6-stunt-jumps), [base jumps](article:gta-6-parachute-base-jumps) |
 | **Challenges** | **70 of 80** | [All challenges](article:gta-6-challenges-list) |
