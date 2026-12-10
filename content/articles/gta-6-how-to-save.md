@@ -9,7 +9,7 @@ publishedAt: '2026-11-20T23:47:20Z'
 confidence: mixed
 targetQuery: gta 6 how to save
 publishDate: '2026-11-20'
-related: [gta-6-pause-menu-stats-progress, gta-6-mission-failed, gta-6-stuck-on-loading-screen]
+related: [gta-6-pause-menu-stats-progress, gta-6-beginner-tips, gta-6-stuck-on-loading-screen]
 sources:
   - { type: reported, title: "Here's how to save your game in GTA 6", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-save-game/", publisher: "PC Gamer" }
   - { type: reported, title: "GTA 6 How to Save: Manual, Autosave and Quick Save", url: "https://outputlag.com/guides/gta-6-how-to-save/", publisher: "OutputLag" }

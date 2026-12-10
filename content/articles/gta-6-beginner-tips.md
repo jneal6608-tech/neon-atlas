@@ -5,10 +5,11 @@ description: >-
   GTA 6 beginner tips with no story spoilers: protect your cash, save smart, use
   Focus, settings to change, how to spot enterable buildings and more.
 answer: >-
-  Top GTA 6 beginner tips: **don't carry lots of cash** (you lose it if you die
-  or get busted), **save manually** before big moments, use **Focus (L3 + R3)**
-  to spot hidden things, go **stealthy early** when ammo is short, and change
-  **Movement Speed** and **Motion Blur** in settings.
+  Top GTA 6 beginner tips: **don't carry lots of cash** (you lose your pocket
+  cash when Wasted or Busted), **save manually** because there's **no mission
+  replay**, use **Focus (L3 + R3)** to spot clues and alarmed doors, keep spare
+  guns and outfits in your **car's trunk**, and change **Movement Speed** and
+  **Motion Blur** in settings.
 category: guides
 status: published
 featured: true
@@ -36,6 +37,34 @@ sources:
     title: 'GTA 6 Beginner Tips: 20 Things to Know First'
     url: 'https://outputlag.com/guides/gta-6-beginner-tips/'
     publisher: OutputLag
+  - type: reported
+    title: 'GTA 6: 10 Essential Beginner Tips & Things to Know Before Playing'
+    url: >-
+      https://www.gfinityesports.com/article/gta-6-10-essential-beginner-tips-things-to-know-before-playing
+    publisher: Gfinity
+  - type: reported
+    title: 'GTA 6 beginner''s guide: 6 tips you need to know before starting GTA 6'
+    url: >-
+      https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/
+    publisher: VGC
+  - type: reported
+    title: 'How To Make Money In GTA 6: Full Money-Making Guide'
+    url: >-
+      https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide
+    publisher: GTABase
+  - type: reported
+    title: GTA 6 Is there Mission Replay?
+    url: 'https://www.powerpyx.com/gta-6-is-there-mission-replay'
+    publisher: PowerPyx
+  - type: reported
+    title: Can You Replay Missions in GTA 6? Explained
+    url: >-
+      https://games.gg/grand-theft-auto-vi/guides/can-you-replay-missions-in-gta-6/
+    publisher: games.gg
+  - type: reported
+    title: GTA 6 update patch notes
+    url: 'https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/'
+    publisher: GamesRadar+
   - type: community
     title: 'Neon Atlas: GTA VI settings and controls on PS5 (our own copy)'
     url: 'https://neonatlasguide.com/guides/gta-6-best-settings/'
@@ -44,50 +73,79 @@ sources:
 faqs:
   - q: Do you lose money when you die in GTA 6?
     a: >-
-      Players report you lose the **cash you're carrying** if you die or get
-      busted, so bank it or stash it.
+      Yes: you lose the **cash you're carrying** when you're Wasted or Busted,
+      plus a small BuckMe fee. Money in the bank is safe, so deposit it at an
+      ATM.
+  - q: Can you replay missions in GTA 6?
+    a: >-
+      No. There's **no mission replay** and no chapter select, so the only way
+      back is a **manual save** from before the mission. You get 15 slots.
+  - q: How many weapons can you carry in GTA 6?
+    a: >-
+      **Two sidearms, two longarms and one melee weapon**, plus explosives. The
+      rest wait in your car's trunk or an Ammu-Nation weapon locker.
+  - q: Where do you hide cash before you get a bank account in GTA 6?
+    a: >-
+      Players report a **loose floorboard** in Jason's bedroom works as a cash
+      stash until banking unlocks. Move it to the bank once you can.
   - q: What does Focus do in GTA 6?
     a: >-
       Focus (**L3 + R3** on PS5) highlights things around you, like enemies,
       useful notes and spots where fish are. Players say it's worth using often.
 updateLog:
+  - date: '2026-12-09'
+    note: >-
+      Re-checked all 13 tips. Losing pocket cash, no mission replay and the
+      carry limit are now confirmed by several outlets. Replaced the unsourced
+      "follow random sounds" tip with using your car's trunk as a locker; added
+      the floorboard cash stash, alarmed doors in Focus, what the Nov 23, Nov
+      30 and Dec 8 patches changed (autosaves, wanted levels, a money glitch),
+      and links to our safe codes, money, car theft, weapons, collectibles and
+      100% guides.
   - date: '2026-11-24'
     note: Added our own Focus view screenshot.
   - date: '2026-11-24'
     note: Added our own BuckMe bank screenshot.
-updated: '2026-11-24'
-lastVerified: '2026-11-24'
+updated: '2026-12-09'
+lastVerified: '2026-12-09'
 ---
-**New to GTA 6? These 13 tips will save you money and frustration.** No story spoilers, just how the game works.
+**New to GTA 6? These 13 tips will save you money and frustration.** No story spoilers, just how the game works. Re-checked on **December 9, 2026**, after the November 23, November 30 and December 8 patches.
+
+> [!CONFIRMED]
+> Confirmed by several outlets: you **lose the cash you're carrying** when you're Wasted or Busted ([GTABase](https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide), [Gfinity](https://www.gfinityesports.com/article/gta-6-10-essential-beginner-tips-things-to-know-before-playing), [VGC](https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/), [OutputLag](https://outputlag.com/guides/gta-6-beginner-tips/)); there's **no mission replay**, so manual saves are the only way back ([PowerPyx](https://www.powerpyx.com/gta-6-is-there-mission-replay), [games.gg](https://games.gg/grand-theft-auto-vi/guides/can-you-replay-missions-in-gta-6/), [Gfinity](https://www.gfinityesports.com/article/gta-6-10-essential-beginner-tips-things-to-know-before-playing), [OutputLag](https://outputlag.com/guides/gta-6-beginner-tips/)); and you carry **two sidearms, two longarms and one melee weapon** at a time, as our [weapons list](article:gta-6-weapons-list) sets out.
 
 > [!REPORTED]
-> Most tips come from experienced players and gaming sites (sources below); the settings and controls ones are from our own PS5 copy.
+> The other tips come from experienced players and gaming sites (sources below), where fewer than three outlets give the same detail. The settings, controls, save slots and healing items are from our own PS5 copy.
 
 ## Money and saving
 
-1. **Don't carry a lot of cash.** Players report you lose the cash in your pocket if you **die or get busted**. Stash it at home or put it in the bank.
-2. **Use the BuckMe app.** It shows your checking account and a **Family Savings** goal.
+1. **Don't carry a lot of cash.** When you're **Wasted or Busted** you lose your **pocket cash**, plus a small BuckMe fee, and usually any **stash bags** of loot you were carrying. Money in the bank is safe. GTABase also reports pocket cash tops out at **$20,000 per character**.
+2. **Stash it, then bank it.** You can't bank at first: **BuckMe** unlocks as you progress the story, early on. Until then, players report a **loose floorboard in Jason's bedroom** holds cash (stand by the bed until the Stash prompt shows). Once BuckMe unlocks, put your cash in the bank at an **ATM**. The app shows your checking account and a **Family Savings** goal, and the November 30 patch fixed **interest** not being paid.
 
 ![GTA 6 BuckMe bank app showing a checking account, a Family Savings goal and Perks](/assets/uploads/gta-6-buckme-bank-app.jpg)
-3. **Save by hand before big moments.** Players report there's **no mission replay**, so use a fresh slot first. See [how to save](article:gta-6-how-to-save).
-4. **Early money:** see [how to make money fast](article:gta-6-how-to-make-money).
+3. **Save by hand, in a fresh slot.** There's **no mission replay** and no chapter select, so a manual save from before a mission is the only way back. Pause, then **Game → Save Game**: you get **15 slots**. The autosave uses **one slot that keeps overwriting itself**, and all three patches so far (November 23, November 30 and December 8) fixed autosaves not working properly, so don't rely on it alone. PowerPyx suggests a save at the **start and end of each chapter**. See [how to save](article:gta-6-how-to-save).
+4. **Make money the normal way.** The December 8 patch **fixed a known money glitch**, and GamesRadar+ says it no longer works, so skip the glitch videos. Robberies, [safes](article:gta-6-safe-locations), [selling to fences](article:gta-6-fence-stolen-goods) and [stealing cars](article:gta-6-how-to-steal-cars) pay well: see [how to make money fast](article:gta-6-how-to-make-money).
 
 ## Getting around and exploring
 
-5. **Use Focus (L3 + R3) a lot.** It highlights enemies, useful notes (some have safe codes) and more. The world dims and what matters lights up:
+5. **Use Focus (L3 + R3) a lot.** It highlights enemies, useful notes and more, and it's how you spot **safe code clues** (confirmed by several outlets, see our [safe codes guide](article:gta-6-safe-locations)). Players also report doors glow **white** if they're safe to open and **red** if they're alarmed. The world dims and what matters lights up:
 
 ![GTA 6 Focus view: the street dims to blue-grey while a person ahead is highlighted in red](/assets/uploads/gta-6-focus-view-person.jpg)
-6. **Dark buildings on the map can be entered,** players say; lighter ones usually can't.
-7. **Follow random sounds.** Odd noises and voices can lead to hidden side content.
-8. **Need a lift?** Taxis and the RydeMe app: see [fast travel](article:gta-6-fast-travel).
+6. **Dark buildings on the map can be entered.** Players report **darker blue** buildings on the map have an interior and **light blue** ones don't. Up close, the **minimap** marks the door you can use and shows hidden back rooms and stairs (VGC).
+7. **Your car's trunk is your locker.** You only carry **two sidearms, two longarms and one melee weapon**; the rest of what you own waits in your **personal car's trunk** or an **Ammu-Nation weapon locker**, and guns you bought come back after you die. The trunk also holds **spare outfits** (players report up to 5 per character in a car registered to you). See the [weapons list](article:gta-6-weapons-list).
+8. **No map fast travel.** Call a **taxi** early on or use the **RydeMe** app, then pay to **skip the drive**: see [fast travel](article:gta-6-fast-travel).
 
 ## Fighting and police
 
 9. **Go stealthy early.** You start with little ammo and money, so avoiding fights is often smarter.
 10. **Learn the fight controls:** dodge or parry with **X**, tackle with **sprint + Square**. See [fighting](article:gta-6-fighting-weave-tackle).
-11. **Change your outfit or car to lose the cops:** police remember them. See [wanted level](article:gta-6-wanted-level).
+11. **Change your outfit or car to lose the cops.** Police remember your **clothes, your car and your gun**. Wear a **mask** for a crime, then swap into a spare outfit from the trunk once you're out of sight. Players also report police cars **don't show on the minimap**, so watch the edge markers. The November 30 and December 8 patches fixed wanted levels being applied wrongly (including getting wanted with no witnesses), so if the stars seemed random before, **update the game**. See [wanted level](article:gta-6-wanted-level).
 12. **Carry healing items.** Health only partly comes back on its own: hold **L1** and press **Square** for a health pill. See [how to heal](article:gta-6-healing-body-armor).
 
 ## Settings
 
 13. **Change two settings first:** set **Movement Speed** above Walk, and lower **Motion Blur Strength** (some players set it to 0). See our [settings guide](article:gta-6-best-settings).
+
+## Going for 100%?
+
+Nothing on the 100% list is missable, guides agree, and everything you do before the end of the story counts. You don't need to hunt collectibles on day one: see the [collectibles guide](article:gta-6-collectibles) and the full [100% checklist](article:gta-6-100-percent-completion) when you're ready.

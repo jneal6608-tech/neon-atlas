@@ -53,7 +53,22 @@ sources:
     title: 'How to Master Melee Combat in GTA 6: Punches, Dodges, Grapples'
     url: 'https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples'
     publisher: GTABase
-    accessed: '2026-12-04'
+    accessed: '2026-12-09'
+  - type: reported
+    title: 'GTA 6 Combat & Stealth Guide: Melee, Shooting, Takedowns & Hiding'
+    url: 'https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide'
+    publisher: GTABase
+    accessed: '2026-12-09'
+  - type: reported
+    title: 'Grand Theft Auto 6: How to Block, Dodge and Use Lock-On'
+    url: 'https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-block-dodge-and-use-lock/'
+    publisher: games.gg
+    accessed: '2026-12-09'
+  - type: reported
+    title: 'GTA 6: Melee Combat Guide - How To Attack & Block'
+    url: 'https://www.gfinityesports.com/article/gta-6-melee-combat-guide-how-to-attack-block'
+    publisher: Gfinity
+    accessed: '2026-12-09'
 faqs:
   - q: How do you slap someone in GTA 6?
     a: >-
@@ -70,11 +85,13 @@ faqs:
       In a fist fight, **hold Square** (the melee button on PS5) to do a
       **special attack**. Jason's special attacks include a **body slam**.
   - q: Can you dodge punches in GTA 6?
-    a: Yes. Press **X** as an attack comes in to **dodge or parry** it.
+    a: >-
+      Yes. Tap **Cross** on PS5 (**A** on Xbox) just as an attack comes in to
+      **dodge or parry** it.
   - q: How do you counterattack in GTA 6?
     a: >-
-      **Dodge or parry** an incoming attack with **X**, then press **Square**
-      right after to counterattack.
+      **Dodge or parry** an incoming attack with **Cross / A**, then press
+      **Square / X** right after to counterattack.
   - q: How do you choke someone in GTA 6?
     a: >-
       Grab them with **R2**. If you get them in a **headlock** (easiest from
@@ -100,10 +117,16 @@ faqs:
       Control Scheme: on **Classic**, punch is **Circle / B**, not Square / X.
   - q: Can you block punches in GTA 6?
     a: >-
-      Tap **Cross / A** as a punch comes in to **dodge or parry** it. Two guides
-      also report that **holding** Cross / A blocks; we haven't confirmed the
-      hold ourselves.
+      Yes: **hold Cross** on PS5 (**A** on Xbox) to block. **Tap** it just as a
+      punch comes in to **dodge or parry** instead, then punch to counter.
 updateLog:
+  - date: '2026-12-09'
+    note: >-
+      Re-checked every button. Blocking (hold Cross / A), heavy attacks and the
+      grapple hold are now confirmed by several outlets. Fixed the dodge button,
+      which we had written as "X" (that's Cross on PS5, A on Xbox). Added a
+      full melee controls table, wrestling moves and takedowns, stamina and
+      Strength, lethal vs non-lethal fighting and melee weapons.
   - date: '2026-12-04'
     note: >-
       Added Xbox buttons and the Classic scheme (confirmed by several outlets),
@@ -118,8 +141,8 @@ updateLog:
       play.
   - date: '2026-11-22'
     note: 'Added grabbing and headlock chokes, from our own play.'
-updated: '2026-12-04'
-lastVerified: '2026-12-04'
+updated: '2026-12-09'
+lastVerified: '2026-12-09'
 ---
 **In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a special attack like a body slam.** Fighting is more than mashing punch, though: you can also **grab** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for every move.
 
@@ -139,6 +162,9 @@ Watch the moves in action above: tackling, grabbing, choking and hitting, from o
 
 > [!CONFIRMED]
 > PS5 buttons are from our own play. The Xbox fight button (**X**), grab (**RT**) and the Classic scheme's punch button (**Circle / B**) are confirmed by several outlets that agree (Shacknews, GameSpot, Game Rant, Dexerto and GTABase); we haven't played on Xbox ourselves yet.
+
+> [!CONFIRMED]
+> Confirmed by several outlets: **hold Cross / A to block**, **tap Cross / A** just before a hit to dodge, then **Square / X** to counter; **hold Square / X** for a heavy attack; and while grappling, **hold Square / X** to force your opponent into a weaker hold ([GTABase](https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide), [Dexerto](https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-block-dodge-and-use-lock/), [Gfinity](https://www.gfinityesports.com/article/gta-6-melee-combat-guide-how-to-attack-block)).
 
 ## How to slap someone
 
@@ -170,19 +196,24 @@ When someone is **on the ground**, holding Square makes him **kick** them instea
 | Pick your fists | Hold **L1**, choose Unarmed | Hold **LB**, choose Unarmed |
 | Slap (out of combat) | **Square** | **X** |
 | Punch (once the fight starts) | **Square** | **X** |
-| Dodge or parry an incoming attack | **Cross** | **A** |
+| Lock on and circle your opponent (reported) | Hold **L2** | Hold **LT** |
+| Block | **Hold Cross** | **Hold A** |
+| Dodge or parry an incoming attack | **Tap Cross** just before the hit | **Tap A** just before the hit |
 | Counterattack (after a dodge or parry) | **Square** | **X** |
 | Body slam / special attack | **Hold Square** | **Hold X** |
 | Kick someone who's down | **Hold Square** (when they're on the ground) | **Hold X** |
 | Grab | **R2** | **RT** |
 | Hit while grabbing | **Square** | **X** |
+| Force them into a weaker hold (while grabbing) | **Hold Square** | **Hold X** |
+| Throw (reported) | Hold **R2**, flick the left stick, press **R2** again | Hold **RT**, flick the left stick, press **RT** again |
+| Stealth takedown | Sneak up behind, **R2**, then **mash Square** | Sneak up behind, **RT**, then **mash X** |
 | Choke (from a headlock) | **R2** to get the headlock, then **mash Square** | **RT**, then **mash X** |
 | Tackle | **Sprint (L3)**, then **Square** | **Sprint (click left stick)**, then **X** |
 
-These are the **Default** scheme. On **Classic**, the fight button moves to **Circle / B**.
+These are the **Default** scheme. On **Classic**, the fight button moves to **Circle / B**, and GTABase says block and dodge move to **Square / X**. Check **Settings → Control Scheme** if your buttons don't match.
 
 > [!REPORTED]
-> Xbox buttons other than X and RT (A to dodge, LB for the weapon wheel, the left stick to sprint) come from Dexerto and GTABase and sit in the same spot as the PS5 buttons we use, but we haven't checked them on an Xbox ourselves.
+> **LB** for the weapon wheel and **clicking the left stick** to sprint on Xbox come from Dexerto and GTABase and sit in the same spot as the PS5 buttons we use, but we haven't checked them on an Xbox ourselves. **Lock-on** (hold L2 / LT) comes from GTABase and Dexerto; games.gg notes that how lock-on behaves depends on **Settings → Gameplay → Targeting**. The **throw** is only in Dexerto's list so far.
 
 ## Get ready to fight
 
@@ -192,12 +223,12 @@ These are the **Default** scheme. On **Classic**, the fight button moves to **Ci
 ## Dodge, parry and counterattack
 
 1. Watch for an **incoming attack**.
-2. Press **X** as it comes in to **dodge** (weave out of the way) or **parry** it.
+2. Tap **Cross** (**A** on Xbox) as it comes in to **dodge** (weave out of the way) or **parry** it.
 3. After a **successful** dodge or parry, press **Square** to **counterattack**.
 
 Time it right: press it too early or too late and you take the hit. On Xbox, it's **A** to dodge and **X** to counter.
 
-**Blocking:** Dexerto and GTABase report that **holding** Cross / A **blocks** punches instead of dodging them. We haven't confirmed the hold ourselves; the tap-to-dodge timing above is what we use.
+**Blocking:** **hold** Cross / A to **block** punches instead of dodging them (confirmed by several outlets). Blocking is safer when you can't read the timing; dodging is what opens them up for a counter.
 
 ## Grab and choke
 
@@ -211,7 +242,7 @@ Time it right: press it too early or too late and you take the hit. On Xbox, it'
 ### Throw someone
 
 > [!REPORTED]
-> Dexerto reports you can **throw** someone you've grabbed: **hold R2 / RT**, **flick the left stick** in a direction, then press **R2 / RT** again. Game Rant reports Jason can also **suplex** people from a grab. We haven't tested either ourselves yet.
+> Dexerto reports you can **throw** someone you've grabbed: **hold R2 / RT**, **flick the left stick** in a direction, then press **R2 / RT** again. Throwing someone into **water** or off a **height** counts as a **lethal** move, GTABase says. We haven't tested the throw ourselves yet.
 
 ## Tackle someone who runs
 
@@ -221,7 +252,46 @@ If someone runs away from a fight:
 2. When you're close, press **Square** while still sprinting.
 3. Your character **tackles them to the ground**.
 
+## Wrestling moves and takedowns
+
+GTA 6 has a hidden set of wrestling moves. There are no button prompts for most of them: they come from a **grab** (R2 / RT) plus the **left stick** direction and the fight button, or from a **running strike**.
+
+> [!REPORTED]
+> From GTABase, Dexerto and Game Rant. Several moves are reportedly **Jason only** or **Lucia only**. We've tested the grab, headlock choke and tackle ourselves, not the rest.
+
+| Move | Who | How (PS5 / Xbox) |
+| --- | --- | --- |
+| **Stealth takedown** | Both | Sneak up behind someone who hasn't seen you, **R2 / RT**, then **mash Square / X** |
+| **Spear** (running tackle) | Both | Sprint (**click L3** / left stick) at them and press or hold **Square / X** as you arrive |
+| **Dropkick** | Jason | Run (push the stick forward without clicking it) and press **Square / X** as you reach them |
+| **Flying kick** | Lucia | Same as the dropkick: run and press **Square / X** |
+| **German suplex** | Jason | Grab from **behind**, hold **Square / X** briefly and let go, then **pull the left stick back** and press **Square / X** again |
+| **Flying triangle choke** | Lucia | Grab from the **front**, pull the left stick **down**, tap **Square / X**, then mash it |
+
+- **The suplex is all timing.** Game Rant says that if you keep holding or mashing Square / X through the grab, you just choke them instead. Let go between the two presses.
+- **Grab from behind or from the front** for different moves. GTABase lists more it has seen, including a **body slam**, **clothesline**, **spinebuster**, **sleeper** and **running knee**.
+- **Soften them up first.** Tough opponents shove you off if you grab them at full health, so land a couple of punches before you try a wrestling move.
+
+## Stamina and Strength
+
+- **Fighting uses stamina.** When it runs out, your attacks get weaker until it recovers, GTABase says, and Gfinity says blocking uses it too. Back off for a moment if you're out of breath.
+- **Cardio** raises your max stamina and **Strength** raises your max health, and players report Strength makes you hit harder. Train both: see [Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
+- **Heal mid-fight** by stepping away first: using a healing item takes a second. See [healing](article:gta-6-healing-body-armor).
+
+## Lethal or non-lethal?
+
+- **Fists are usually non-lethal**, which keeps your **Criminal Profile** cleaner than a gunfight. See [Criminal Profile](article:gta-6-criminal-profile).
+- **Throwing someone into water or off a height** counts as **lethal**, GTABase says.
+- **Fighting in public draws police.** Watch your [wanted level](article:gta-6-wanted-level).
+
+## Melee weapons
+
+- The same buttons work with a **melee weapon** in your hand: **Square / X** to swing, **hold** for a heavy attack.
+- You carry **one melee weapon** at a time. The standard set has **9**, including the **baseball bat**, **brass knuckles**, **knife**, **hammer**, **golf club** and **wrench**. Full list and prices: [GTA 6 weapons list](article:gta-6-weapons-list).
+- **Up close with a gun**, the fight button does a quick melee hit, and GTABase says you can **disarm** a gunman by pressing it when you're right next to them.
+
 ## Tips
 
-- **Fighting in public draws police.** Watch your [wanted level](article:gta-6-wanted-level).
-- **Get stronger:** lifting weights raises your **Strength** stat. See [GTA 6 activities](article:gta-6-activities-pool-basketball-gym).
+- **Read, then hit.** Don't mash: wait for their swing, dodge, then counter.
+- **Practise somewhere quiet**, away from police, so you learn the dodge timing without a wanted level.
+- **Get stronger:** lifting weights raises your **Strength** stat. See [GTA 6 gyms](article:gta-6-gyms-strength-cardio-focus) and [activities](article:gta-6-activities-pool-basketball-gym).

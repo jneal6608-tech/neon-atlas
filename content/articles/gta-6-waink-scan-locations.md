@@ -9,7 +9,7 @@ publishedAt: '2026-12-08T23:57:00Z'
 confidence: mixed
 targetQuery: gta 6 waink locations
 publishDate: '2026-12-08'
-related: [gta-6-no-flusher-tags, gta-6-magazines-styles, gta-6-waink-app-car-scanner]
+related: [gta-6-no-flusher-tags, gta-6-magazines-styles, gta-6-waink-app-car-scanner, gta-6-clothes-outfits-haircuts]
 sources:
   - { type: reported, title: "GTA 6 WAiNK Landmarks: All 31 Locations", url: "https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks", publisher: "GTA Boss" }
   - { type: reported, title: "GTA 6 WAiNK Curiosities: All 35 Locations", url: "https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities", publisher: "GTA Boss" }
@@ -195,7 +195,7 @@ The fifth set is 15 toilet symbols on the sidewalks of **Ocean Beach (10)**, **W
 
 **AHOL starter spots** (FinalBoss): a mattress on the outside stairs of apartments on **SW 4th St, Tequesta**; a tire behind **J&M Multi Services, Rockridge**; a wheel by the **Euroform Automotive** door on Papaya Lane, **Little Cuba**; a fridge under the billboard at **NE 10th St and Mirimar Dr, Crosstown**; and a mattress in the alley behind **Cirque de Cuisine, Ocean Beach**. We'll add the full list once guides finish mapping it.
 
-The **1010 Murals** (5) look similar but use the phone's **Camera** app from marked spots, not WAiNK.
+The **1010 Murals** (5) look similar but use the phone's **Camera** app from marked spots, not WAiNK. See [all 5 1010 murals](article:gta-6-1010-murals).
 
 ## 100% and trophies
 

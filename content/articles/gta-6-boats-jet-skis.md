@@ -124,7 +124,7 @@ Boats use the same buttons as a car, games.gg reports:
 
 - **Buy:** no. Guides agree there's **no boat shop** in Leonida. See [can you buy cars](article:gta-6-can-you-buy-cars).
 - **Register:** no. Unlike cars, you **can't register** a boat at Pay 'n' Spray or with Moses, so it has no tracker and isn't kept as yours.
-- **Store:** guides disagree. GTABase lists **Washington Beach Marina** as a free marina property where you can store boats; games.gg and Dot Esports say a parked boat may simply be gone when you come back. Until we test it, remember where you left yours.
+- **Store:** guides disagree. GTABase lists **Washington Beach Marina** as a free marina property where you can store boats; games.gg and Dot Esports say a parked boat may simply be gone when you come back. Until we test it, remember where you left yours. More in our [garages guide](article:gta-6-garages-properties).
 
 ## Tips
 

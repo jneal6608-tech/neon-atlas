@@ -182,7 +182,7 @@ Buy rockets and grenades at the same Expanded stores.
 
 ## Melee weapons (9)
 
-These are the 9 melee weapons PowerPyx and GTA Boss list for the standard set. Dexerto and GTA Boss list store prices for two of them; for the rest, pick one up when you see it.
+These are the 9 melee weapons PowerPyx and GTA Boss list for the standard set. For fists, blocks and takedowns, see [how to fight](article:gta-6-fighting-weave-tackle). Dexerto and GTA Boss list store prices for two of them; for the rest, pick one up when you see it.
 
 <!-- checklist -->
 | Weapon | Price | Where to get it |

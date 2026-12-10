@@ -15,7 +15,7 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 standard vs ultimate edition
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-04'
+updated: '2026-12-09'
 lastVerified: '2026-12-04'
 related:
   - gta-6-pre-order-bonus-vintage-vice-city-pack
@@ -77,6 +77,7 @@ faqs:
       PlayStation Store or Microsoft Store "at any time" after buying the game.
 updatedAt: '2026-11-20T23:21:41.481Z'
 updateLog:
+  - { date: '2026-12-09', note: 'Linked the Classic Car Collection to our new Wyman''s cars guide.' }
   - date: '2026-12-04'
     note: >-
       Ultimate price ($99.99) is now confirmed by several outlets that agree;
@@ -115,7 +116,7 @@ These are the item names exactly as Rockstar lists them. They **don't all unlock
 - Shitzu Squalo
 - Ganado Retro Build
 - Jason's Safehouse Vehicles
-- Classic Car Collection
+- Classic Car Collection (Wyman's five rebuilt cars: see [Wyman's cars](article:gta-6-wymans-cars))
 
 **Weapons**
 - Hawk & Little Morgan Revolvers

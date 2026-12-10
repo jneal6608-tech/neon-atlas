@@ -83,6 +83,11 @@ faqs:
       **125 Cocaine Flamingos**, players report. You shoot them to destroy them,
       and **100** count toward 100%.
 updateLog:
+  - date: '2026-12-09'
+    note: >-
+      Moved the Cocaine Flamingo details to a new full guide with all 125
+      spots, and linked it and our new 1010 murals and Wyman's cars guides
+      from the table.
   - date: '2026-12-08'
     note: >-
       Rebuilt as the full collectibles hub: one table of every collectible and
@@ -98,7 +103,7 @@ updateLog:
     note: >-
       Confirmed counts from our Progress → Stats page: 267 standout vehicles and
       127 unique weapon variants.
-updated: '2026-12-08'
+updated: '2026-12-09'
 lastVerified: '2026-12-08'
 ---
 **GTA 6 has more than a dozen collectible lists, and 100% needs most of them but rarely every item.** Here's every type in one place: how many there are, how many count, where to track them and our full guide for each. No story spoilers.
@@ -115,7 +120,7 @@ lastVerified: '2026-12-08'
 | Collectible | Total | Whose count | 100% needs | Our guide |
 | --- | --- | --- | --- | --- |
 | **Collectible cards** | **480** in **18 sets** | GTA Boss, games.gg, Gfinity | **15 of 18** full sets | [Collectible cards](article:gta-6-collectible-cards) |
-| **Cocaine Flamingos** | **125** | GTA Boss, games.gg | **100** | This page (below) |
+| **Cocaine Flamingos** | **125** | GTA Boss, games.gg, PowerPyx | **100** | [Cocaine Flamingos](article:gta-6-cocaine-flamingos) |
 | **WAiNK locations** | **108** (31 landmarks, 35 curiosities, 23 sculptures, 15 No Flusher tags, 4 Peewees billboards) | GTA Boss, Gfinity, FinalBoss | **100**, from any set | [WAiNK scan locations](article:gta-6-waink-scan-locations), [No Flusher tags](article:gta-6-no-flusher-tags) |
 | **Styles** | **79** (13 Jason magazine styles, 15 Lucia magazine styles, 17 magazine tattoos, **34 luxury watches**) | GTA Boss, games.gg | **70** | [Magazines and styles](article:gta-6-magazines-styles), [luxury watches](article:gta-6-luxury-watches) |
 | **Magazines, books and comics** | **34** (27 reads + 7 Book Swaps) | GTA Boss, games.gg | **30** | [Magazines and styles](article:gta-6-magazines-styles) |
@@ -124,12 +129,12 @@ lastVerified: '2026-12-08'
 | **Kenton's treasure sets** | **7** sets (about 41 items) | GTA Boss, games.gg | **5** sets | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
 | **Secret radio playlists** | **2** (unlocked by scanning posters) | GTA Boss, games.gg, Push Square | **Both** | [Radio stations](article:gta-6-radio-stations) |
 | **AHOL street art** | **112** | GTA Boss, FinalBoss | Not on the list | [WAiNK scan locations](article:gta-6-waink-scan-locations) |
-| **1010 murals** | **5** (photographed with the phone camera) | GTA Boss, FinalBoss | Not on the list | None yet |
-| **Wyman's cars** | **5** (Ultimate Edition only) | GTA Boss | Not on the list | None yet |
+| **1010 murals** | **5** (photographed with the phone camera) | GTA Boss, FinalBoss, PowerPyx | Not on the list | [1010 murals](article:gta-6-1010-murals) |
+| **Wyman's cars** | **5** cars from **15** wrecks (Ultimate Edition only) | GTA Boss, Push Square, GTABase | Not on the list | [Wyman's cars](article:gta-6-wymans-cars) |
 | **Standout vehicles** | **267** | Our own Progress page | Not on the list | [Standout vehicles](article:gta-6-standout-vehicles) |
 | **Unique weapon variants** | **127** | Our own Progress page | Not on the list | [Free unique weapons](article:gta-6-free-unique-weapons) |
 
-**Cocaine Flamingos** are pink flamingo figures with **black-and-white beaks**, hidden around Leonida; you **shoot** them to destroy them, games.gg says. Plain decorative flamingos have yellow-and-black beaks, so check the beak before you fire.
+**Cocaine Flamingos** are pink lawn flamingos with a **black-and-white beak**: shoot one to destroy it. All 125 spots, by county, are in our [Cocaine Flamingos guide](article:gta-6-cocaine-flamingos).
 
 ## Other lists the game counts
 
@@ -145,7 +150,7 @@ These aren't pick-ups, but they sit on the same **100% Completion** list (pause 
 | **Standard issue weapons** | **66** (games.gg) | **50** | [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
 | **Shooting range golds** | **42** | **All 42** | [Shooting ranges](article:gta-6-shooting-range) |
 | **Drone time trials** | **42** | **All 42** | [Drone races](article:gta-6-drone-races-top-fun) |
-| **Basketball hoops** | **100** | **90** | [Pool, basketball and gym](article:gta-6-activities-pool-basketball-gym) |
+| **Basketball hoops** | **100** | **90** | [All 100 basketball hoops](article:gta-6-basketball-hoops) |
 | **Pool opponents** | **7** | **5** | [Pool, basketball and gym](article:gta-6-activities-pool-basketball-gym) |
 | **Unique races** | **40** | **30** | [Street races](article:gta-6-street-races) |
 | **Mini golf courses** | **3** | **2** | [Mini golf](article:gta-6-mini-golf) |

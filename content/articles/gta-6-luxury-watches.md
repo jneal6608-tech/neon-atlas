@@ -13,7 +13,7 @@ updated: '2026-12-08'
 lastVerified: '2026-12-08'
 updateLog:
   - { date: '2026-12-08', note: 'Fixed the Crowex Octane Elite watch: it is at the Palmer Fishing Warehouse on Bobcat Key (west of Watson Bay), on the upstairs table next to the 1886 safe, not inside a Watson Bay safe.' }
-related: [gta-6-collectibles, gta-6-100-percent-completion, gta-6-illegal-operations-safe-codes]
+related: [gta-6-collectibles, gta-6-100-percent-completion, gta-6-illegal-operations-safe-codes, gta-6-clothes-outfits-haircuts]
 sources:
   - { type: reported, title: "All GTA 6 Luxury Watch Locations | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=luxury-watch", publisher: "GTABase" }
   - { type: reported, title: "Luxury Watch Locations in Grand Theft Auto 6: Known Finds", url: "https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/", publisher: "games.gg" }

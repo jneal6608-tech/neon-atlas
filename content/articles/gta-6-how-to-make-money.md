@@ -77,6 +77,7 @@ faqs:
       Yes, but only after you **finish the story**, and nothing from a cheat
       session is kept, because cheats turn off saving and trophies.
 updateLog:
+  - { date: '2026-12-09', note: 'Demolition derby payout marked unclear (fan sites disagree by half) and linked the new derby guide.' }
   - date: '2026-11-24'
     note: Added our own screenshot of a side job paying out through BuckMe.
   - date: '2026-11-22'
@@ -88,7 +89,7 @@ updateLog:
       gang hideout and treasure payouts, replaced the car "daily limit" note
       with the short cooldown guides agree on, and removed figures and a tip no
       source could back up.
-updated: '2026-12-08'
+updated: '2026-12-09'
 lastVerified: '2026-12-08'
 ---
 **Short on cash in GTA 6? Here's what pays, ranked, and when each method opens up.** We've kept it to features only, with no story spoilers: unlocks are given as chapter numbers.
@@ -113,7 +114,7 @@ Roughly ranked by what a typical job pays. "Opens" is when it unlocks as you pro
 | 6 | **Payday Loans** | About **$2,000–25,000** | **Chapter 3** | [Payday Loans](article:gta-6-payday-loans-robbery) |
 | 7 | **Air-drop delivery jobs** (plane) | **$10,000–20,000** per run | **Chapter 4** (Jason only) | |
 | 8 | **Robbing other criminals** | **$1,000–15,000** | Any time | [Random events](article:gta-6-random-events) |
-| 9 | **Demolition derby** wins (Ambrosia Raceway) | **$3,800–6,300** per win | Not stated by guides | |
+| 9 | **Demolition derby** wins (Ambrosia Raceway) | Unclear: fan sites quote about **$1,900–3,150** or **$3,800–6,300** per win; check the race card | Not stated by guides | [Demolition derby](article:gta-6-demolition-derby) |
 | 10 | **Hunting** for Bret | Hundreds to a few thousand; rare animals far more | **Chapter 2** | [Hunting](article:gta-6-hunting) |
 | 11 | **Stolen cars to Moses** | **$1,000–4,000** | **Chapter 2** | [How to steal cars](article:gta-6-how-to-steal-cars) |
 | 12 | **Sunken treasure** | About **$200–2,600** per find (Dexerto) | **Chapter 1** | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
