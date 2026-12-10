@@ -62,7 +62,7 @@ Pause menu → **Progress → Stats → 100% Completion**. On our copy it was st
 | **Jewelry fenced** | **$100,000** | [Fences](article:gta-6-fence-stolen-goods) |
 | **Marked bills fenced** | **$250,000** | [Fences](article:gta-6-fence-stolen-goods) |
 | **Vaults hit** | **8 of 8** | [Banks and vaults](article:gta-6-bank-vaults-armored-trucks) |
-| **Vehicles fenced** | **$200,000** | [Stealing cars](article:gta-6-how-to-steal-cars) |
+| **Vehicles fenced** | **$200,000** | [Stealing cars](article:gta-6-how-to-steal-cars), [car fences](article:gta-6-fence-stolen-goods) |
 
 ## Exploration & Activities (20 rows)
 

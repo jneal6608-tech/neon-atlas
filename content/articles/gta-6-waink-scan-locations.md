@@ -9,7 +9,7 @@ publishedAt: '2026-12-08T23:57:00Z'
 confidence: mixed
 targetQuery: gta 6 waink locations
 publishDate: '2026-12-08'
-related: [gta-6-no-flusher-tags, gta-6-magazines-styles, gta-6-waink-app-car-scanner]
+related: [gta-6-no-flusher-tags, gta-6-magazines-styles, gta-6-waink-app-car-scanner, gta-6-clothes-outfits-haircuts]
 sources:
   - { type: reported, title: "GTA 6 WAiNK Landmarks: All 31 Locations", url: "https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks", publisher: "GTA Boss" }
   - { type: reported, title: "GTA 6 WAiNK Curiosities: All 35 Locations", url: "https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities", publisher: "GTA Boss" }

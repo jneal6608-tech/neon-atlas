@@ -101,7 +101,7 @@ faqs:
 
 | Trophy | Type | How to get it (reported) |
 | --- | --- | --- |
-| **Little Boxes** | Bronze | Buy all **8 garages** for sale in the Vice City Real Estate app. Free garages don't count. See [can you buy cars?](article:gta-6-can-you-buy-cars) |
+| **Little Boxes** | Bronze | Buy all **8 garages** for sale in the Vice City Real Estate app. Free garages don't count. See [every garage and price](article:gta-6-garages-properties) |
 | **On the Spot** | Bronze | Register **10 vehicles** to the Scooter Bros app |
 | **Treat Yo Self** | Bronze | Spend **$100,000** in shops |
 | **Catch Me If You Can** (hidden) | Bronze | Steal a **passenger jet** from an airport gate, take off and fly about 1 km away |
