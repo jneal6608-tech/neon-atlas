@@ -9,6 +9,9 @@ publishedAt: '2026-12-07T23:57:00Z'
 confidence: mixed
 targetQuery: gta 6 radio stations list
 publishDate: '2026-12-07'
+updated: '2026-12-11'
+updateLog:
+  - { date: '2026-12-11', note: 'Original Score by Justice is out now (Rockstar Newswire, December 11).' }
 related: [gta-6-vehicle-menu-radio-podcasts, gta-6-waink-app-car-scanner, gta-6-100-percent-completion]
 sources:
   - { type: official, title: "The Music of Grand Theft Auto VI: In-Game Radio Stations", url: "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations", publisher: "Rockstar Games" }
@@ -32,7 +35,7 @@ faqs:
   - { q: "Can you listen to the radio on foot in GTA 6?", a: "Yes. Rockstar says radio and podcasts work **on foot** through **headphones and earbuds** connected to Jason's and Lucia's phones. Players report you buy them at **Simply Sound** in Vice City." }
   - { q: "What are the secret radio stations in GTA 6?", a: "**The Vault Radio** (scan one poster inside The Vault nightclub in Vice City) and **The Sniper of La Perle** (scan four posters in La Perle and Crosstown). The Sniper of La Perle plays from **On Demand**, not the Radio tab." }
   - { q: "Does GTA 6 have podcasts?", a: "Yes, for the first time in the series, Rockstar says. The **On Demand** tab has shows like **Drunk Kings**, **The Safe Trap**, **Final Act** and **Vice City True Stories**, each with episodes." }
-  - { q: "When does the GTA 6 score by Justice come out?", a: "**December 11, 2026**, on streaming, CD and vinyl, Rockstar says. It has **30 tracks** plus digital bonus tracks." }
+  - { q: "When does the GTA 6 score by Justice come out?", a: "It's **out now**: Rockstar released it on **December 11, 2026**, on streaming, CD and vinyl. It has **30 tracks** plus digital bonus tracks." }
 ---
 **GTA 6 has the biggest radio line-up in the series: around 20 music stations, two talk stations, podcasts and two secret playlists.** Here's every station with its genre, hosts and a few artists you'll hear, how to change station anywhere, and every official soundtrack album.
 
@@ -150,7 +153,7 @@ Two extra playlists are hidden in Vice City. You unlock them by scanning posters
 | --- | --- | --- |
 | **Grand Theft Auto VI: The Album** | **34 original songs**, made with Atlantic Records: Playboi Carti, Lana Del Rey, Don Toliver, Dua Lipa, JENNIE, JHAYCO, Zara Larsson, Gunna, Burna Boy, Travis Scott and more | **Out now** (November 20, 2026): streaming, plus limited vinyl and CD |
 | **The Album (Deluxe Edition)** | **Bonus tracks** from the game: The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip, Real Dimez x Sexyy Red and more | **Out now** (November 23, 2026) on streaming |
-| **Original Score by Justice** | The game's **adaptive score** by the French duo **Justice**: **30 tracks** plus digital bonus tracks, including "Flower in a Hurricane" (feat. Tame Impala, SZA and King Gizzard & The Lizard Wizard) and "Pusher" (feat. Gesaffelstein) | **December 11, 2026**: streaming, CD and vinyl |
+| **Original Score by Justice** | The game's **adaptive score** by the French duo **Justice**: **30 tracks** plus digital bonus tracks, including "Flower in a Hurricane" (feat. Tame Impala, SZA and King Gizzard & The Lizard Wizard) and "Pusher" (feat. Gesaffelstein) | **Out now** (December 11, 2026): streaming, CD and vinyl |
 | **Vice City Dreamin'** (CircoLoco Records) | **Every track from CircoLoco Records Radio**: Skream, Prospa, ANOTR, Jimi Jules, PAWSA, Jamback and more. The single "Addicted" by **Larry Latenight** is out now | **March 2027** |
 
 - **Deluxe track count:** Rockstar's Newswire post says **23** bonus tracks, but the official GTA VI music page says **27** and lists tracks 35 to 61. Go by the music page for the full list.
