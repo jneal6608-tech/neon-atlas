@@ -13,7 +13,7 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 physical copy disc
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-08'
+updated: '2026-12-10'
 lastVerified: '2026-12-08'
 related:
   - gta-6-pre-load-guide
@@ -36,7 +36,23 @@ sources:
     url: 'https://www.rockstargames.com/VI/editions'
     publisher: Rockstar Games
     accessed: '2026-11-19'
+  - type: official
+    title: 'Pre-Order The Goodtime State – Vice City Collection Now While Supplies Last'
+    url: 'https://www.rockstargames.com/newswire/article/9k2a49ook82o57/pre-order-the-goodtime-state-vice-city-collection-now-while-supplies-l'
+    publisher: Rockstar Games
+    accessed: '2026-12-10'
+  - type: official
+    title: 'Rockstar Store: Grand Theft Auto VI: The Goodtime State – Vice City Collection'
+    url: 'https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection'
+    publisher: Rockstar Games
+    accessed: '2026-12-10'
+  - type: reported
+    title: "GTA 6 Collector's Box Is $400, Doesn't Include the Game"
+    url: 'https://www.pushsquare.com/news/2026/09/gta-6-collectors-box-is-usd400-doesnt-include-the-game'
+    publisher: Push Square
+    accessed: '2026-12-10'
 updateLog:
+  - { date: '2026-12-10', note: "Added what's in the GTA VI collector's box: Rockstar's Goodtime State – Vice City Collection is a box of 11 collectibles with no game inside, and there is no collector's edition of the game itself." }
   - { date: '2026-12-08', note: 'Back in stock: the Rockstar Store lists the physical (code-in-box) version at $79.99 again, shipping in 1–7 days.' }
   - { date: '2026-12-07', note: 'The Rockstar Store shows the physical (code-in-box) version as Sold Out again.' }
   - { date: '2026-12-06', note: 'Added the UK and Canada holiday order date (December 17) from Rockstar’s Newswire.' }
@@ -70,6 +86,20 @@ updateLog:
       (was November 10), lists 15 more countries for PlayStation codes, and says
       Xbox codes are not region-locked.
 faqs:
+  - q: What is in the GTA 6 collector's box?
+    a: >-
+      Rockstar's only collector's box is **The Goodtime State – Vice City
+      Collection**: **11 collectibles** (a Macca the Gator figure with a stash
+      compartment, Oakley Frogskins sunglasses, a New Era hat, a crossbody bag,
+      a magnetic mirror, a shot glass, a swizzle spoon, a razor blade keychain,
+      9 enamel pins, 9 stickers and a double-sided poster with a map of
+      Leonida). It **doesn't include the game**: Rockstar says the game is sold
+      separately.
+  - q: Is there a GTA 6 collector's edition with the game?
+    a: >-
+      No. The game comes as **Standard** (digital or code in a box) or
+      **Ultimate** (digital only). The only collector's item is the Vice City
+      Collection merchandise box, which has no game or download code in it.
   - q: Is the GTA 6 physical copy sold out?
     a: >-
       Not right now: as of **December 8** the **Rockstar Store** lists it again
@@ -104,6 +134,35 @@ updatedAt: '2026-11-19T23:46:42.008Z'
 - **No disc drive needed.** Because there's no disc, the code works on consoles without a disc drive, as long as it's for the right platform (PS5 or Xbox Series X|S).
 - **Pre-load is over: the game is out.** Before launch, code-in-box copies could pre-load from November 12, the day boxes started shipping. Digital copies have been able to pre-load since November 10.
 - **Only the Standard Edition comes in a box.** Rockstar lists Standard as "Digital or Code in Box" and Ultimate as "Digital" only. See [editions](article:gta-6-editions-standard-vs-ultimate).
+
+## Is there a GTA 6 collector's edition? (What's in the collector's box)
+
+**There's no collector's edition of the game.** Rockstar sells GTA VI as **Standard** (digital or code in a box) or **Ultimate** (digital only). What Rockstar does sell is a merchandise **Collector's Box** called **Grand Theft Auto VI: The Goodtime State – Vice City Collection**, and it **doesn't include the game**.
+
+> [!CONFIRMED]
+> Rockstar's Newswire and Rockstar Store both list the box's contents and say: "Grand Theft Auto VI game sold separately." The box arrived on **November 19**, the game's launch day, as a **limited** item sold "while supplies last."
+
+**What's in the Vice City Collection box (11 items, per Rockstar):**
+
+| Item | What it is |
+| --- | --- |
+| **Macca the Gator figure** | A 6-inch figure of the in-game TV character, with a twist-open stash compartment in the base |
+| **Oakley Frogskins sunglasses** | Matte black, with Prizm Sapphire lenses and a pink GTAVI logo |
+| **New Era 9FORTY snapback hat** | Vice City Leonida embroidery and patches |
+| **Leonida Keys crossbody bag** | Ripstop bag with a patterned lining |
+| **Macca the Gator magnetic mirror** | Pink glass mirror you can use as a tray or hang up |
+| **Chunkee the Manatee shot glass** | With a Rockstar logo on the bottom |
+| **Vice City swizzle spoon** | Decorative spoon with an enamel Vice City logo |
+| **Vice City razor blade keychain** | Metal keychain with GTAVI and Vice City logos |
+| **Leonida Keys enamel pin set** | 9 pins in a metal tin |
+| **Leonida Keys sticker pack** | 9 vinyl stickers in a small stash bag |
+| **Double-sided souvenir poster** | Macca the Gator art on the front, a full **map of Leonida** on the back |
+
+- **Price:** **$399.99** in the US and **£349.99** in the UK, Push Square reports. The box measures about **19 x 13.5 x 12.5 inches** and doesn't get free shipping, the store says.
+- **Adults only:** Rockstar labels it 18+ "adult collectibles", not a toy.
+- **Where to buy:** the [Rockstar Store](https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection). It's limited, so check the store for current stock; Rockstar said details for Asia, Latin America and Australia would follow.
+
+**Want a box with the game?** Buy the regular physical (code-in-box) Standard Edition. Inside is a **download code**, not a disc. From December 3, Rockstar Store physical orders also come with a free **double-sided Leonida map and cover art poster** while supplies last (details below).
 
 ## PlayStation codes are region-locked
 

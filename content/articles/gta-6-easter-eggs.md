@@ -9,7 +9,7 @@ publishedAt: '2026-12-03T23:59:30Z'
 confidence: mixed
 targetQuery: gta 6 easter eggs
 publishDate: '2026-12-03'
-related: [gta-6-kraken, gta-6-secret-bunker-tank, gta-6-clothes-outfits-haircuts]
+related: [gta-6-kraken, gta-6-secret-bunker-tank, gta-6-pets-dogs]
 sources:
   - { type: reported, title: "How to Get Tommy Vercetti Outfit & Bike in GTA 6—Vice City Easter Egg & Location, Explained", url: "https://insider-gaming.com/tommy-vercetti-gta-6-easter-egg/", publisher: "Insider Gaming" }
   - { type: reported, title: "Tommy Vercetti Easter Egg", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/", publisher: "Dexerto" }
