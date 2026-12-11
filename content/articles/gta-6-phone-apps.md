@@ -71,7 +71,7 @@ Open the phone with **Up on the D-pad**. Red dots mark apps with something new.
 | --- | --- |
 | **Waink** | Scans a parked car: locks, alarm, tracker and value. See our [Waink guide](article:gta-6-waink-app-car-scanner). |
 | **RydeMe** | Calls a ride and lets you pay to skip the trip. See [fast travel](article:gta-6-fast-travel). |
-| **BuckMe** | Your **bank**. Money here reportedly survives dying or getting busted; pocket cash doesn't. |
+| **BuckMe** | Your **bank**. Money here reportedly survives dying or getting busted; pocket cash doesn't. See [how BuckMe works](article:gta-6-buckme-bank). |
 | **WhatUp** | Messages and chats. |
 | **Scooter Bros** | Brings a **car you own** to your location (may cost a fee). |
 | **Snapmatic** | A social feed to browse and follow accounts. |

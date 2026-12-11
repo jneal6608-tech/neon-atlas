@@ -163,7 +163,7 @@ Side jobs often pay straight into your **bank** through **BuckMe**: ours popped 
 
 ## Keep the money you make
 
-- **Bank your cash.** If you're wasted or busted you lose the cash you're carrying, and probably your stash bags. You can only carry about **$20,000** per character anyway, guides report. See [beginner tips](article:gta-6-beginner-tips).
+- **Bank your cash.** If you're wasted or busted you lose the cash you're carrying, and probably your stash bags. You can only carry about **$20,000** per character anyway, guides report. See [how the BuckMe bank works](article:gta-6-buckme-bank).
 - **Sell loot before it's lost.** Stash bags aren't money until a fence buys them. See [where to sell stolen goods](article:gta-6-fence-stolen-goods).
 - **Avoid heat.** Robberies and car thefts bring police: see [wanted level](article:gta-6-wanted-level).
 - **Don't hit the same place twice in a row.** Robbed stores and banks need time to restock, so the second visit pays less.
