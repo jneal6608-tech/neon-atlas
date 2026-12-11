@@ -40,7 +40,7 @@ lastVerified: '2026-11-22'
 
 On our own PS5 copy, the save screen sits under **Game → Save**. Each used slot shows your **progress percentage** and the **date and time** you saved, and the counter at the bottom reads **1 / 15**. Press **X** to overwrite a slot or **Square** to delete one.
 
-You can save **almost anywhere**, as long as you're **not in a mission**. You also can't save during the game's opening section.
+You can save **almost anywhere**, as long as you're **not in a mission**. You also can't save during the game's opening section. If a mission goes wrong, see [what the fail screen offers](article:gta-6-mission-failed).
 
 ## Autosave
 
