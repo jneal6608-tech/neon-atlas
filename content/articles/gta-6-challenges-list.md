@@ -59,8 +59,8 @@ faqs:
 | Stick Ups | Rob 3 stores in one day without dying or being arrested. See [stick-ups](article:gta-6-rob-stores-stick-ups) |
 | Carjacking | Carjack 3 vehicles and deliver them to a Pay 'n' Spray in one day |
 | Mugging Spree | Take $500 from pedestrians in one day |
-| Cop Car Theft | Stay wanted for 5 minutes in a stolen police car |
-| Cop Weapon Theft | Take a weapon from the trunks of 5 different police cars |
+| Cop Car Theft | Stay wanted for 5 minutes in a stolen police car. See [police vehicles](article:gta-6-police-emergency-vehicles) |
+| Cop Weapon Theft | Take a weapon from the trunks of 5 different police cars. See [police vehicles](article:gta-6-police-emergency-vehicles) |
 | Stick Up Spree | Rob 2 stores in each of the 5 counties within 20 minutes. See [stick-ups](article:gta-6-rob-stores-stick-ups) |
 | Cop Tow | Tow an occupied police car 1 mile without stopping |
 | Carjacking Spree | Register or respray stolen cars from 10 different makers within 30 minutes |
@@ -75,7 +75,7 @@ faqs:
 | Collectible Cards | Find 3 collectible cards in each of the 5 counties. See [collectibles](article:gta-6-collectibles) |
 | Encyclopedia | Discover 100 animals, vehicles and weapons combined |
 | Underwater Discoveries | Find and explore 25 unusual sights on the ocean floor. See [all 33 underwater discoveries](article:gta-6-underwater-discoveries) |
-| Rail Tour | Ride a train for 1 mile in each of the 5 counties in one day |
+| Rail Tour | Ride a train for 1 mile in each of the 5 counties in one day. See [trains](article:gta-6-trains-buses-ferries) |
 | Underwater Treasures | Find 85 underwater treasures |
 | Black Hole Wrecks | Find all 11 |
 | Road Trip | Drive to every city and town in Leonida in one day, leaving the vehicle only to refuel |

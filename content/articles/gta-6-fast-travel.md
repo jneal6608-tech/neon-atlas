@@ -98,7 +98,7 @@ It reportedly costs about **$100**. Ride the whole way and you don't pay the ski
 
 ## Other ways around
 
-- **Buses, trains and ferries** run around Leonida, but you can't call them. The map's **Vehicles** tab lists every **Bus Stop**, **Train Station** and **Ferry Terminal** (confirmed on our copy):
+- **Buses, trains and ferries** run around Leonida, but you can't call them. The map's **Vehicles** tab lists every **Bus Stop**, **Train Station** and **Ferry Terminal** (confirmed on our copy). Every station, fare and line is in our [public transport guide](article:gta-6-trains-buses-ferries):
 
 ![GTA 6 map Vehicles tab listing Mod Shops, Pay 'n' Sprays, Gas Stations, Car Washes, Electric Chargers, Garages, car drop-offs, and transport: Bus Stops, Train Stations, Ferry Terminals](/assets/uploads/gta-6-map-vehicles-filter.jpg)
 
