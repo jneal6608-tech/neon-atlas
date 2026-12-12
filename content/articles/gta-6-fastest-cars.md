@@ -113,6 +113,8 @@ Numbers from Dexerto's speed ranking of 126 cars, matched by FinalBoss and Beebo
 
 ## Fastest motorcycles (reported)
 
+Every bike, with controls and the free one-offs, is in our [motorcycles guide](article:gta-6-motorcycles).
+
 | # | Bike | Type | Speed |
 | --- | --- | --- | --- |
 | 1 | Principe **Burnished Alvino** | Standout | **7.6** |
@@ -143,7 +145,7 @@ Tick them off as you go. "Key Cloner" and "cut-off tool" both unlock in **Chapte
 | **Royal Ruby Emerus** | 8.6 | Vespucci Island | Guides disagree: PC Gamer says a garage in central Vespucci Island with no tracker; Insider Gaming says it's the key valuable in an **Illegal Operation** | Varies | Not reported |
 | **Dolce Vita RSX** | 8.6 | Vespucci Island (northwest) | Gated villa garage: climb the gate | Key Cloner; alarm and **Standard Tracker** | **$40,650** |
 | **Dante's Vitello** | 8.6 | Starfish Island (west) | Garage of **Dante Fresh's mansion** | Key Cloner; **Advanced Tracker** | **$43,750** |
-| **Purple Drank Emerus** | 8.5 | Waxman Island | Shipping container at a robbery spot. Full guide: [free Emerus](article:gta-6-waxman-island-emerus) | See guide | About $29,000 to $30,000 (guides differ) |
+| **Purple Drank Emerus** | 8.5 | Waxman Island | Shipping container at a robbery spot. Full guide: [free Emerus](article:gta-6-waxman-island-emerus) | See guide | **$29,900** (GTABase, Insider Gaming, games.gg) |
 | **Vitello** (regular) | 8.2 | Waning Sands | Villa garage near the entrance (Beebom, FinalBoss). Beebom also lists a mansion in northwest Capri | Key Cloner | Not reported |
 | **Gauntlet Hellfire** | 7.8 | Hamlet | Back of the **M7 junkyard**, just east of Boone Speedway (Beebom, FinalBoss) | Key Cloner | Not reported |
 | **Furia** | 7.8 | Peacock Estates | Detached garage of a **yellow mansion** on Palladia Lane (Beebom) | Key Cloner | Not reported |

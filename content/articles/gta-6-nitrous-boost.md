@@ -9,7 +9,7 @@ publishedAt: '2026-12-07T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 nitrous
 publishDate: '2026-12-07'
-related: [gta-6-car-customization, gta-6-fastest-cars, gta-6-waxman-island-emerus]
+related: [gta-6-car-customization, gta-6-pay-n-spray-mod-shops, gta-6-fastest-cars]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI on PS5, our own mod shop and settings screenshots", url: "https://neonatlasguide.com/vehicles/gta-6-car-customization/", publisher: "Neon Atlas", accessed: 2026-11-24 }
   - { type: reported, title: "How to Use Nitrous Boost in GTA 6 and Install It at a Mod Shop", url: "https://www.gtabase.com/gta-6/articles/how-to-use-nitrous-boost-in-gta-6-and-install-it-at-a-mod-shop", publisher: "GTABase" }

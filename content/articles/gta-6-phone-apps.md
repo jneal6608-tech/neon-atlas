@@ -71,7 +71,7 @@ Open the phone with **Up on the D-pad**. Red dots mark apps with something new.
 | --- | --- |
 | **Waink** | Scans a parked car: locks, alarm, tracker and value. See our [Waink guide](article:gta-6-waink-app-car-scanner). |
 | **RydeMe** | Calls a ride and lets you pay to skip the trip. See [fast travel](article:gta-6-fast-travel). |
-| **BuckMe** | Your **bank**. Money here reportedly survives dying or getting busted; pocket cash doesn't. |
+| **BuckMe** | Your **bank**. Money here reportedly survives dying or getting busted; pocket cash doesn't. See [how BuckMe works](article:gta-6-buckme-bank). |
 | **WhatUp** | Messages and chats. |
 | **Scooter Bros** | Brings a **car you own** to your location (may cost a fee). |
 | **Snapmatic** | A social feed to browse and follow accounts. |
@@ -96,7 +96,7 @@ The **Gallery** keeps your pictures in albums: **My Photos** (shots you take wit
 
 ![GTA 6 phone My Vehicles screen: Growler, an impounded '72 Tulip and an '84 Bobcat XL in the garage](/assets/uploads/gta-6-my-vehicles-app.jpg)
 
-**My Vehicles** lists your personal car, **impounded** cars and cars in your **garage**.
+**My Vehicles** lists your personal car, **impounded** cars and cars in your **garage**. Lost one? See [how to get your car back](article:gta-6-impound-lot).
 
 ## Tips
 

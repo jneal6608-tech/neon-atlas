@@ -119,12 +119,12 @@ lastVerified: '2026-12-09'
 
 ## Money and saving
 
-1. **Don't carry a lot of cash.** When you're **Wasted or Busted** you lose your **pocket cash**, plus a small BuckMe fee, and usually any **stash bags** of loot you were carrying. Money in the bank is safe. GTABase also reports pocket cash tops out at **$20,000 per character**.
-2. **Stash it, then bank it.** You can't bank at first: **BuckMe** unlocks as you progress the story, early on. Until then, players report a **loose floorboard in Jason's bedroom** holds cash (stand by the bed until the Stash prompt shows). Once BuckMe unlocks, put your cash in the bank at an **ATM**. The app shows your checking account and a **Family Savings** goal, and the November 30 patch fixed **interest** not being paid.
+1. **Don't carry a lot of cash.** When you're **Wasted or Busted** you lose your **pocket cash**, plus a small BuckMe fee, and usually any **stash bags** of loot you were carrying. Money in the bank is safe. GTABase also reports pocket cash tops out at **$20,000 per character**. Everything else you lose is in [Wasted, Busted and mission failed](article:gta-6-mission-failed).
+2. **Stash it, then bank it.** You can't bank at first: **BuckMe** unlocks as you progress the story, early on. Until then, players report a **loose floorboard in Jason's bedroom** holds cash (stand by the bed until the Stash prompt shows). Once BuckMe unlocks, put your cash in the bank at an **ATM** (how it all works: [the BuckMe bank](article:gta-6-buckme-bank)). The app shows your checking account and a **Family Savings** goal, and the November 30 patch fixed **interest** not being paid.
 
 ![GTA 6 BuckMe bank app showing a checking account, a Family Savings goal and Perks](/assets/uploads/gta-6-buckme-bank-app.jpg)
 3. **Save by hand, in a fresh slot.** There's **no mission replay** and no chapter select, so a manual save from before a mission is the only way back. Pause, then **Game → Save Game**: you get **15 slots**. The autosave uses **one slot that keeps overwriting itself**, and all three patches so far (November 23, November 30 and December 8) fixed autosaves not working properly, so don't rely on it alone. PowerPyx suggests a save at the **start and end of each chapter**. See [how to save](article:gta-6-how-to-save).
-4. **Make money the normal way.** The December 8 patch **fixed a known money glitch**, and GamesRadar+ says it no longer works, so skip the glitch videos. Robberies, [safes](article:gta-6-safe-locations), [selling to fences](article:gta-6-fence-stolen-goods) and [stealing cars](article:gta-6-how-to-steal-cars) pay well: see [how to make money fast](article:gta-6-how-to-make-money).
+4. **Make money the normal way.** A well-known **money glitch** no longer works after the December 8 patch, GamesRadar+ found (Rockstar's notes don't mention it), so skip the glitch videos. Robberies, [safes](article:gta-6-safe-locations), [selling to fences](article:gta-6-fence-stolen-goods) and [stealing cars](article:gta-6-how-to-steal-cars) pay well: see [how to make money fast](article:gta-6-how-to-make-money).
 
 ## Getting around and exploring
 
