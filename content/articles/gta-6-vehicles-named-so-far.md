@@ -8,7 +8,7 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 cars
 publishDate: 2026-11-15
-related: [gta-6-editions-standard-vs-ultimate, gta-6-pre-order-bonus-vintage-vice-city-pack, gta-6-map-leonida-regions]
+related: [gta-6-all-cars-list, gta-6-editions-standard-vs-ultimate, gta-6-pre-order-bonus-vintage-vice-city-pack]
 sources:
   - { type: official, title: "Grand Theft Auto VI: Choose Your Edition", url: "https://www.rockstargames.com/VI/editions", publisher: "Rockstar Games", accessed: 2026-11-15 }
   - { type: official, title: "Rockstar Store: Grand Theft Auto VI", url: "https://store.rockstargames.com/game/buy-gta-vi", publisher: "Rockstar Games", accessed: 2026-11-15 }

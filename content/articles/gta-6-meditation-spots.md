@@ -71,7 +71,7 @@ See the [map of Leonida](article:gta-6-map-leonida-regions) for these areas.
 
 | Goal | What you need |
 | --- | --- |
-| **Positive Mental Attitude** (Bronze) | Meditate at **every spot** (the counter reaches 18). Guides disagree on whether the missable early spot is needed |
+| **Positive Mental Attitude** (Bronze) | Meditate at **every spot** (the counter reaches 18). Guides disagree on whether the missable early spot is needed: PowerPyx and FinalBoss say no, Beebom isn't sure. See [missables](article:gta-6-missables) |
 | **100% completion** | **15 of 18** meditations, so missing the early one is fine |
 
 More in our [trophy list](article:gta-6-trophy-list) and [100% checklist](article:gta-6-100-percent-completion).
