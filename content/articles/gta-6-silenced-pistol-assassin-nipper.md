@@ -76,6 +76,8 @@ faqs:
       a **suppressor**. A small suppressor icon then shows on its weapon wheel
       slot.
 updateLog:
+  - date: '2026-12-12'
+    note: Linked the new stealth guide.
   - date: '2026-12-09'
     note: >-
       Re-checked the location, unlock and what the gun does. The wreck's name
@@ -87,7 +89,7 @@ updateLog:
     note: >-
       New cover and a section on adding a suppressor to any pistol, from our own
       screenshots.
-updated: '2026-12-09'
+updated: '2026-12-12'
 lastVerified: '2026-12-09'
 ---
 **GTA 6's legendary silenced pistol is free if you know where to look, and you can grab it in Chapter 1.** Here's where it is, what makes it different and how to keep it, with no story spoilers.
@@ -146,6 +148,8 @@ Once it's fitted, the pistol's slot on your **weapon wheel** (hold **L1**) shows
 ![Close-up of the GTA 6 weapon wheel pistol slot with the small suppressor icon in the top-right corner](/assets/uploads/gta-6-weapon-wheel-suppressor-icon.jpg)
 
 Most other pistols hit harder than the Nipper, games.gg says, so a suppressor on a bigger pistol is worth buying once you have the money. Prices are in our [Ammu-Nation guide](article:gta-6-ammu-nation-weapons).
+
+For crouching, tagging and silent takedowns, see our [stealth guide](article:gta-6-stealth-whistle-tag).
 
 ## Bonus: Smuggler Gorse 425 shotgun
 

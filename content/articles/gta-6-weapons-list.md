@@ -43,6 +43,7 @@ faqs:
 
 ## How weapons work
 
+- **Not sure what to buy?** Our [best guns guide](article:gta-6-best-guns) picks one per class.
 - **66 standard weapons:** **53 guns, 9 melee weapons and 4 explosives**, by PowerPyx's and FinalBoss's count of the in-game list. Track them under **Progress → Weapons**.
 - **Whose count?** Totals online vary. GamesRadar's class-by-class list lands on about the same guns. Some trackers say about **51**, but those were partly built from trailers and previews, so we go with the 53 counted from the game's own list. GTABase's database lists **207** weapons because it adds every unique variant.
 - **Unique variants** are extra: special versions of normal guns with their own name and fixed attachments. Our own Progress page counts **127**; PowerPyx, FinalBoss and GTABase list **130**. They **don't count** for 100%. See [free unique weapons](article:gta-6-free-unique-weapons).

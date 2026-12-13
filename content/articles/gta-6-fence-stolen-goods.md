@@ -22,9 +22,10 @@ sources:
   - { type: reported, title: "GTA 6 Randy's Wish List Pegassi Vitello Location and Payout", url: "https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-vitello-location-and-payout-4c81", publisher: "GTA BOOM" }
   - { type: reported, title: "GTA 6 All Cocaine Flamingo Locations", url: "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
-updated: '2026-12-09'
+updated: '2026-12-12'
 lastVerified: '2026-12-09'
 updateLog:
+  - { date: '2026-12-12', note: "Linked the new vehicle trackers guide." }
   - date: '2026-12-09'
     note: "Re-checked every fence. The seven fences, their areas, when they open and who pays best are now confirmed by several outlets. Added a checklist with a landmark for each fence, what each buys, who stays after the story, cocaine flamingo packages, the four fencing goals for 100% and which fence to use for each, garage and partner pickups, and Moses's and Randy's rules for cars."
   - date: '2026-12-04'
@@ -59,7 +60,7 @@ Open the map's **Robberies** tab (money-bag icon) and look under **Drop-offs**: 
 | **Brian** | Key Lento (south tip) | **Brian's Lockup** (drop box) | Narcotics, jewelry, marked bills | Nothing: lowest rates | Chapter 1 | Chapter 1 only |
 | **Donnie** | Key Lento | **Donnie's Trailer** (drop box) | Narcotics, jewelry, marked bills | Narcotics, a little | Chapter 1 | Chapter 1 only |
 | **Dunk** | Port Gellhorn (south), Kelly County | **Dunk's Trailer** (drop box in his car's trunk) | Narcotics, jewelry, marked bills | Nothing: low rates | Chapter 2 | Yes |
-| **Moses** | Port Gellhorn, Kelly County | **Watkins Auto Parts** (his garage) | Cars **without a tracker** that he wants | Clean, undamaged cars | Chapter 2 | Yes |
+| **Moses** | Port Gellhorn, Kelly County | **Watkins Auto Parts** (his garage) | Cars **without a tracker** ([trackers explained](article:gta-6-vehicle-trackers)) that he wants | Clean, undamaged cars | Chapter 2 | Yes |
 | **Tyrone** | La Perle, Vice City | **Tyrone's apartment** (pays on the spot) | Narcotics, jewelry, marked bills | **Narcotics** | Chapter 3 | Yes |
 | **Yasmani** | Little Cuba, Vice City | **Yasmani's shop** (pays on the spot) | Narcotics, jewelry, marked bills | **Jewelry and marked bills** | Chapter 3 | Yes |
 | **Randy** | Balsero, Vice City | **Randy's showroom** at Leonida Auto World | High-end cars on his **wish list**, even with **advanced trackers** | Wish-list cars in good condition | Chapter 3 | Yes |

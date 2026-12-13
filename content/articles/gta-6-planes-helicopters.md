@@ -9,10 +9,11 @@ publishedAt: '2026-11-26T23:47:45Z'
 confidence: mixed
 targetQuery: gta 6 planes
 publishDate: '2026-11-26'
-updated: '2026-12-09'
+updated: '2026-12-12'
 lastVerified: '2026-12-09'
 updateLog:
   - { date: '2026-12-09', note: 'Rebuilt as a full guide: a checklist of every helipad, airstrip, airport and dock where guides find aircraft, plane and helicopter controls for PS5 and Xbox, landing tips, fuel, parachutes, and which planes you can keep. Re-checked the Southwind helicopter, the airport and the no-license detail against more guides.' }
+  - { date: '2026-12-12', note: "Linked the new map fog guide." }
 related: [gta-6-steal-fighter-jet, gta-6-parachute-base-jumps, gta-6-boats-jet-skis]
 sources:
   - { type: community, title: "Neon Atlas: stealing a fighter jet on our PS5 (our own video and screenshots)", url: "https://youtu.be/BQGdLu0MlC0", publisher: "Neon Atlas", accessed: 2026-11-26 }
@@ -123,7 +124,7 @@ Let go of everything and a helicopter **hovers** on its own (GTABase). That make
 
 ## Fuel
 
-Planes use fuel, FinalBoss reports. Turn on the **fuel gauge** in the UI settings and check it with **D-pad Down**. When it turns **yellow**, land at the nearest strip. Long flights are the fastest way to clear the map fog for **The Goodtime State** trophy; see the [map guide](article:gta-6-map-leonida-regions).
+Planes use fuel, FinalBoss reports. Turn on the **fuel gauge** in the UI settings and check it with **D-pad Down**. When it turns **yellow**, land at the nearest strip. Long flights are the fastest way to clear the map fog for **The Goodtime State** trophy; see the [map guide](article:gta-6-map-leonida-regions). For the best route, see [how to reveal the full map](article:gta-6-reveal-full-map).
 
 ## Parachutes
 
