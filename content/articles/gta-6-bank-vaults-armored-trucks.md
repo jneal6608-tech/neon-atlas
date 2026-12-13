@@ -9,10 +9,11 @@ publishedAt: '2026-11-30T23:58:00Z'
 confidence: mixed
 targetQuery: gta 6 bank vault
 publishDate: '2026-11-30'
-updated: '2026-12-08'
+updated: '2026-12-12'
 lastVerified: '2026-12-08'
 updateLog:
   - { date: '2026-12-08', note: 'Added all 22 bank jobs as checklists (area, security, take range), what to bring, tips per bank type and repeat cooldowns. Fixed: bank safe codes change every robbery, and the two Payday Loans jobs are needed for the $10,000 truck tips, not to open vaults.' }
+  - { date: '2026-12-12', note: "Linked the new masks guide." }
 related: [gta-6-fence-stolen-goods, gta-6-wanted-level, gta-6-how-to-make-money]
 sources:
   - { type: reported, title: "GTA 6 All Bank Jobs Locations (Bank Vaults)", url: "https://www.powerpyx.com/gta-6-all-bank-jobs-locations/", publisher: "PowerPyx" }
@@ -106,7 +107,7 @@ Each has a **vault**, a **cash drawer** and a **safe**. All eight are in Vice Ci
 | Item | Why |
 | --- | --- |
 | **Dye Pack Jammer** (Chapter 3) | Stops dye packs ruining marked bills, and fences won't buy them without it |
-| **Mask** | Hides your face from witnesses and cameras. Put it on before you go in |
+| **Mask** | Hides your face from witnesses and cameras. Put it on before you go in ([where to buy one](article:gta-6-masks)) |
 | **Snap Gun** (Chapter 3, from Yasmani's jobs) | Opens locked back doors quietly |
 | **Suppressed pistol** | Shoots out cameras and guards without a scene. See [silenced pistol](article:gta-6-silenced-pistol-assassin-nipper) |
 | **Explosive** (grenade or similar) | Thrown into an open vault, it pops all the deposit boxes at once |

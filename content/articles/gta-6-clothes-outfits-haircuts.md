@@ -98,6 +98,7 @@ faqs:
       Tattoo** needs the **Ultimate Edition**. The other 10 are in every
       edition.
 updateLog:
+  - { date: '2026-12-12', note: "Linked the new masks guide." }
   - date: '2026-12-09'
     note: >-
       Re-checked everything and made it a full guide: all 67 clothing stores by
@@ -112,7 +113,7 @@ updateLog:
       studios are open to everyone. Linked our new tattoo studios guide.
   - date: '2026-11-24'
     note: Added our own clothing store screenshot.
-updated: '2026-12-09'
+updated: '2026-12-12'
 lastVerified: '2026-12-09'
 ---
 **You can change your clothes, hair and tattoos in GTA 6,** and a new look can even help you lose the cops. Here's where to shop, how outfits work, the free outfits worth getting, and how styles count for 100%, with no story spoilers.
@@ -286,7 +287,7 @@ The in-game [100% list](article:gta-6-100-percent-completion) has a **Discovered
 
 ## Lose the police with a new look
 
-Police describe you by your **clothes**, your **car** and whether you're together. Wear a **mask** for crimes, then change your outfit (and accessories, and car) to shake a description. GTABase adds that if you're wanted with no spare outfit, you can **steal an outfit** from a clothing store. See [wanted level](article:gta-6-wanted-level).
+Police describe you by your **clothes**, your **car** and whether you're together. Wear a **mask** for crimes ([where to buy masks](article:gta-6-masks)), then change your outfit (and accessories, and car) to shake a description. GTABase adds that if you're wanted with no spare outfit, you can **steal an outfit** from a clothing store. See [wanted level](article:gta-6-wanted-level).
 
 ## Body shape
 

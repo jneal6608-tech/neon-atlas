@@ -45,7 +45,7 @@ Together they reportedly hold about **$42,000–110,000** in marked bills.
 
 ## How to rob one
 
-1. **Mask up** and park close to the exit.
+1. **Mask up** ([masks guide](article:gta-6-masks)) and park close to the exit.
 2. **Threaten the teller** and take the cash from the counter. Threats don't hurt your [Criminal Profile](article:gta-6-criminal-profile); killing does.
 3. Find the **white alarm panel** on the wall (**Focus** highlights it) and switch it off.
 4. Shoot out the **cameras** (use Focus to spot them) and destroy the **recorder** in the security room.

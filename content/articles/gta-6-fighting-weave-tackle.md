@@ -69,6 +69,16 @@ sources:
     url: 'https://www.gfinityesports.com/article/gta-6-melee-combat-guide-how-to-attack-block'
     publisher: Gfinity
     accessed: '2026-12-09'
+  - type: reported
+    title: 'GTA 6 Guide: How to Unlock Ten Pin Achievement'
+    url: 'https://games.gg/grand-theft-auto-vi/guides/how-to-unlock-ten-pin-achievement-in-gta-6/'
+    publisher: games.gg
+    accessed: '2026-12-12'
+  - type: reported
+    title: Ten Pin Trophy & Achievement Walkthrough in GTA 6
+    url: 'https://insider-gaming.com/ten-pin-gta-6/'
+    publisher: Insider Gaming
+    accessed: '2026-12-12'
 faqs:
   - q: How do you slap someone in GTA 6?
     a: >-
@@ -115,11 +125,22 @@ faqs:
       You're probably holding a weapon: pick **Unarmed** (the fist) on the
       weapon wheel first. If the button still does nothing, check Settings →
       Control Scheme: on **Classic**, punch is **Circle / B**, not Square / X.
+  - q: How do you kick people off a bike in GTA 6?
+    a: >-
+      Ride a **bicycle, scooter or motorcycle** alongside someone and press
+      **Square** (PS5) or **X** (Xbox) to kick them. Kicking **10 people within
+      60 seconds** earns the **Ten Pin** trophy; a crowded beach makes it easy.
   - q: Can you block punches in GTA 6?
     a: >-
       Yes: **hold Cross** on PS5 (**A** on Xbox) to block. **Tap** it just as a
       punch comes in to **dodge or parry** instead, then punch to counter.
 updateLog:
+  - date: '2026-12-12'
+    note: >-
+      Added the kick from a bike, and the fighting trophy and challenge: Ten
+      Pin (kick 10 people from a bike within 60 seconds, with where to do it)
+      and Melee Combat (5 melee knockouts in a row), plus the Attack Force
+      cheat.
   - date: '2026-12-09'
     note: >-
       Re-checked every button. Blocking (hold Cross / A), heavy attacks and the
@@ -141,7 +162,7 @@ updateLog:
       play.
   - date: '2026-11-22'
     note: 'Added grabbing and headlock chokes, from our own play.'
-updated: '2026-12-09'
+updated: '2026-12-12'
 lastVerified: '2026-12-09'
 ---
 **In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a special attack like a body slam.** Fighting is more than mashing punch, though: you can also **grab** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for every move.
@@ -209,6 +230,7 @@ When someone is **on the ground**, holding Square makes him **kick** them instea
 | Stealth takedown | Sneak up behind, **R2**, then **mash Square** | Sneak up behind, **RT**, then **mash X** |
 | Choke (from a headlock) | **R2** to get the headlock, then **mash Square** | **RT**, then **mash X** |
 | Tackle | **Sprint (L3)**, then **Square** | **Sprint (click left stick)**, then **X** |
+| Kick someone from a bike (reported) | Ride alongside, press **Square** | Ride alongside, press **X** |
 
 These are the **Default** scheme. On **Classic**, the fight button moves to **Circle / B**, and GTABase says block and dodge move to **Square / X**. Check **Settings → Control Scheme** if your buttons don't match.
 
@@ -289,6 +311,16 @@ GTA 6 has a hidden set of wrestling moves. There are no button prompts for most 
 - The same buttons work with a **melee weapon** in your hand: **Square / X** to swing, **hold** for a heavy attack.
 - You carry **one melee weapon** at a time. The standard set has **9**, including the **baseball bat**, **brass knuckles**, **knife**, **hammer**, **golf club** and **wrench**. Full list and prices: [GTA 6 weapons list](article:gta-6-weapons-list).
 - **Up close with a gun**, the fight button does a quick melee hit, and GTABase says you can **disarm** a gunman by pressing it when you're right next to them.
+
+## Fighting trophies, challenges and cheats
+
+| Goal | What to do | How |
+| --- | --- | --- |
+| **Ten Pin** (hidden trophy) | "Bowl 'em over with a melee drive-by": kick **10 people from a bike within 60 seconds** | Get any **bicycle, scooter or motorcycle**, ride onto the sand at **Vice Beach** (lots of people, no traffic) and press **Square / X** as you pass each person. Shoreline Marina, with bike and scooter rentals opposite, also works. Running people over doesn't count: it has to be a kick |
+| **Melee Combat** (challenge) | **5 melee knockouts or kills in a row** without dying | Fists or a melee weapon. Pick fights one at a time and dodge, then counter. See [all 80 challenges](article:gta-6-challenges-list) |
+| **Attack Force** (cheat) | Punches and bullets send people flying | Unlocks after the story. See [cheats](article:gta-6-cheats) |
+
+The Ten Pin method comes from games.gg and Insider Gaming, which agree on the bike kick, the 10 people and the 60 seconds. More trophies: [trophy list](article:gta-6-trophy-list).
 
 ## Tips
 

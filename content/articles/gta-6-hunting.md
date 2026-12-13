@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 Hunting: How to Unlock It and Sell Animals"
 seoTitle: "GTA 6 Hunting: How to Unlock It and Sell Carcasses"
-description: "How hunting works in GTA 6: when it unlocks, how to get pristine carcasses, the right rifle for each animal size, what carcasses sell for and where to sell them."
+description: "How hunting works in GTA 6: when it unlocks, how to get pristine carcasses, the right rifle for each size, carcass prices for common, rare and unique animals."
 answer: "Hunting **unlocks in Chapter 2** through a side mission as you progress the story, and you **sell carcasses to Bret** at **Killtelligence Provisions** in Mount Kalaga National Park. For a **pristine** carcass (the best price), use the **right rifle for the animal's size** and kill it with **one shot to the head or heart**; **Focus (L3 + R3)** shows the vital spots."
 category: gameplay
 status: published
@@ -9,11 +9,12 @@ publishedAt: '2026-11-22T23:47:22Z'
 confidence: mixed
 targetQuery: gta 6 hunting
 publishDate: '2026-11-22'
-updated: '2026-12-07'
-lastVerified: '2026-12-07'
+updated: '2026-12-12'
+lastVerified: '2026-12-12'
 updateLog:
   - { date: '2026-12-05', note: 'Linked our new Target Decks and unique animals guide.' }
   - { date: '2026-12-07', note: 'Added how to get pristine carcasses (the three quality grades, studying animals, the right rifle for each size), example sell prices, where and how to sell to Bret, and transport tips. The pristine rule and the big-game rifle are now confirmed by several outlets.' }
+  - { date: '2026-12-12', note: 'Re-checked the pristine guide and added a price table for common, rare and unique animals (Beebom''s pristine prices), the two secret hunts (the Golf Course Alligator and the giant crab), how big kills reach Bret (a photo, he collects them), and a best-money hunting route. The Chapter 2 unlock with Bret and his Pristine-or-Good rule are now confirmed by several outlets.' }
 related: [gta-6-bret-target-decks-unique-animals, gta-6-fishing, gta-6-how-to-make-money]
 sources:
   - { type: reported, title: "How to Get Pristine Animal Carcasses in GTA 6", url: "https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6", publisher: "GTABase" }
@@ -26,24 +27,28 @@ sources:
   - { type: reported, title: "How to Hunt in GTA 6 and Sell Carcasses", url: "https://consolepulse.com/playstation/gta/guides/gta-6-hunting-guide", publisher: "ConsolePulse" }
   - { type: reported, title: "Hunting", url: "https://www.gtabase.com/side-missions/gta-6/hunting", publisher: "GTABase" }
   - { type: reported, title: "How to sell illegal goods and stolen items in GTA 6", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-stolen-goods-illegal/", publisher: "GamesRadar+" }
+  - { type: reported, title: "Best Animals to Hunt in GTA 6", url: "https://beebom.com/best-animals-to-hunt-in-gta-6/", publisher: "Beebom" }
+  - { type: reported, title: "Every Legendary Animal Location in GTA 6", url: "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/", publisher: "GamesFuze" }
 faqs:
   - { q: "How do you unlock hunting in GTA 6?", a: "Players report it unlocks in **Chapter 2** through a side mission with Bret, as you progress the story. It isn't missable." }
   - { q: "Where do you sell animals in GTA 6?", a: "To **Bret** at **Killtelligence Provisions**, his hunting store in **Mount Kalaga National Park**, Lummox County. Take the carcass round the back of the building." }
   - { q: "How do you get a pristine carcass in GTA 6?", a: "Use the **right rifle for the animal's size** and kill it with **one shot to the head or heart**. Turn on **Focus (L3 + R3)** to see the vital spots." }
   - { q: "What is the best weapon for hunting in GTA 6?", a: "It depends on size: the **SM-69** for big animals like deer, bears and alligators, the **Hawk & Little Mediator** for medium ones like foxes and coyotes, and the **Wortham W-22** for small game and birds." }
-  - { q: "Can you sell a ruined carcass in GTA 6?", a: "No. Bret only buys **Pristine** or **Good** carcasses, players report. Animals hit by a car or with too big a gun end up ruined." }
+  - { q: "Can you sell a ruined carcass in GTA 6?", a: "No. Bret only buys **Pristine** or **Good** carcasses. Animals hit by a car or shot with too big a gun end up ruined." }
+  - { q: "What animal pays the most in GTA 6?", a: "The **Unique Crocodile** from Bret's Target Decks, about **$28,250** pristine. Among common animals, the **Leonida Panther** pays about **$1,300** and the **American Black Bear** about **$840**, Beebom reports; rare colour variants pay around **$1,850 to $3,650**." }
+  - { q: "Do you have to carry a bear back to Bret?", a: "No. Small carcasses go in your vehicle, but for big kills Bret **collects them himself**: guides say you take a **photo** of the kill with your phone and send it to him." }
 ---
 **GTA 6 has hunting, and clean kills are where the money is.** Here's how to unlock it, get pristine carcasses and sell them, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** a **pristine** carcass needs **one shot to the head or heart**, and the **SM-69** rifle is the one for **big game**. [GTABase](https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6), [Game Rant](https://gamerant.com/gta-6-best-hunting-weapons-animal-conditions/) and Dexerto ([head or heart](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-coyote/), [SM-69 for bears](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/american-black-bear/)) all played the game and agree.
+> **Confirmed by several outlets:** a **pristine** carcass needs **one shot to the head or heart**, and the **SM-69** rifle is the one for **big game**. [GTABase](https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6), [Game Rant](https://gamerant.com/gta-6-best-hunting-weapons-animal-conditions/) and Dexerto ([head or heart](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-coyote/), [SM-69 for bears](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/american-black-bear/)) all played the game and agree. Hunting **unlocks in Chapter 2** with **Bret's** tutorial, where he hands you the rifle ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6), [Game Rant](https://gamerant.com/gta-6-hunting-unlock-guide/), [Dexerto](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-coyote/)), and you sell by taking the carcass **round the back** of his store and hanging it up ([Game Rant](https://gamerant.com/gta-6-hunting-unlock-guide/), [GTABase](https://www.gtabase.com/side-missions/gta-6/hunting), [Dexerto](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-coyote/)).
 
 > [!REPORTED]
-> Everything else comes from guides by people playing the game (sources below). Some older pages mixed in Red Dead Redemption 2 details, so we've only used guides written from GTA 6 itself. Full price lists for all the animals aren't out yet, so the prices below are examples.
+> Everything else comes from guides by people playing the game (sources below). Some older pages mixed in Red Dead Redemption 2 details, so we've only used guides written from GTA 6 itself. Prices for common and rare animals come mainly from **Beebom**; the unique animal prices also match our own [Target Decks guide](article:gta-6-bret-target-decks-unique-animals).
 
 ## Unlocking hunting
 
-Players report hunting **unlocks in Chapter 2** through a short **side mission** with **Bret**, a hunting tutorial, as you progress the story. It's **not missable**: you can go any time after it opens up. Guides say hunting is **Jason's** activity.
+Hunting **unlocks in Chapter 2** through a short **side mission** with **Bret Vogel**, a hunting tutorial, as you progress the story. Bret texts you, and his store is in **Lummox County**. It's **not missable**: you can go any time after it opens up. Hunting is **Jason's** activity, guides agree.
 
 Bret gives you the **SM-69** hunting rifle during the tutorial, and his store becomes the place to **sell** what you bring in. After that, he sends you **Target Decks**, lists of animals to hunt, including 8 big-money **unique animals**: see [all 15 Target Decks and unique animals](article:gta-6-bret-target-decks-unique-animals).
 
@@ -74,16 +79,34 @@ Bret gives you the **SM-69** hunting rifle during the tutorial, and his store be
 
 Guides name the big-game rifle differently: some call it the **Killtelligence SM-69**, others the **Shrewsbury SM-69**. Guides also disagree on which rifle Bret's **first Target Deck** gives you: Beebom says the **W-22**, Game Rant says the **Mediator**. Either way, you'll want all three, because later decks mix sizes.
 
-## What carcasses sell for (examples)
+## What carcasses sell for
 
-| Animal | Pristine | Good |
-| --- | --- | --- |
-| **Nutria** (small) | **$320** | $180 |
-| **Unique animals** from Target Decks | Up to about **$28,250** (Unique Crocodile) | Less |
+Pristine prices Bret pays, from Beebom's price list unless noted. **Common** animals are everywhere, **rare** ones are colour variants you'll see now and then, and **unique** animals are one-off hunts.
 
-- In Beebom's nutria example, a Good carcass pays only a bit over **half** of a Pristine one, so a careful shot is worth it.
-- Animals on Bret's **current Target Deck** pay **extra**, players report.
-- The **unique animals** are the real money. See where all 8 are in [Target Decks and unique animals](article:gta-6-bret-target-decks-unique-animals).
+<!-- checklist -->
+| Animal | Where to hunt (reported) | Common | Rare variant | Unique (one-off) |
+| --- | --- | --- | --- | --- |
+| **Nutria** (small) | Not listed | **$320** ($180 Good) | - | - |
+| **American Red Fox** | Gellhorn, Moreau, Pelican Valley | **$450** | Golden **$2,300**, Black **$1,850** | White Fox, Emerald Springs: **$18,250** |
+| **Northern Coyote** | Grassrivers, northern Leonida | **$420** | Black **$2,500**, Silver **$2,850** | North of Belville: **$16,750** |
+| **Wild Boar** | Mount Kalaga, Bonanza, Adler Creek | **$480** | Spotted **$2,500** | Wild Hog Point: **$18,250** |
+| **American Alligator** | Grassrivers, Buckskin Swamp, Pelican Valley, Emerald Springs | **$570** | Albino **$3,650** | Swamp Alligator **$13,750**; Golf Course Alligator up to **$25,000** |
+| **American Black Bear** | Mount Kalaga, Big Pine, Grayson | **$840** | - | South of Hamlet: **$12,000** |
+| **Leonida Panther** | Grassrivers, Gellhorn | **$1,300** | Black Panther **$3,400** | Belpoint Island: **$15,000** |
+| **American Crocodile** | Unique one: swamp island between Wetman Bay and Cottonmouth Lake | Not listed | - | Unique Crocodile: **$28,250** (the top payout) |
+| **Whitetail deer** | Unique one: northern coast, northeast of Grayson | Not listed | Piebald buck (Target Deck) | Unique Buck: **$11,250** |
+| **Karkinos** (giant crab) | An island in **Wetman Bay**, north of Key Lento | - | - | **$20,250** |
+
+- A **Good** carcass pays a lot less: in Beebom's nutria example, only a bit over **half** of a Pristine one.
+- Animals on Bret's **current Target Deck** pay **extra**, Dexerto and other guides report.
+- **Unique animals pay once.** For steady money, rare variants and Target Deck animals are better. Where all 8 of Bret's uniques are: [Target Decks and unique animals](article:gta-6-bret-target-decks-unique-animals).
+
+## Secret hunts
+
+Beyond Bret's 8 unique animals, guides list two hidden ones that don't need a text from him:
+
+- **Golf Course Alligator:** around the **pond by the 4th hole** at **Leaf Links** golf course, Vice City. Beebom says it pays up to **$25,000**. Golf course security can turn hostile if they see your rifle, GamesFuze warns, so be quick. More on the course: [golf](article:gta-6-golf).
+- **Karkinos**, a giant crab: on an **island in Wetman Bay**, north of Key Lento and west of Cottonmouth Lake. GamesFuze says it shows up after you investigate an abandoned research outpost; Beebom puts its payout at **$20,250**. Bring a big-game rifle.
 
 ## Where and how to sell
 
@@ -93,9 +116,17 @@ Guides name the big-game rifle differently: some call it the **Killtelligence SM
 
 ## Getting carcasses to Bret
 
-- Pick up the carcass and put it in your vehicle. **Small** carcasses go in the **trunk stash**; one guide says Bret **collects big kills himself**.
+- Pick up the carcass and put it in your vehicle. **Small** carcasses go in the **trunk stash**.
+- **Big kills** like bears: Bret **collects them himself**, Dexerto and Beebom report. Beebom says you just **take a photo** of the kill with your phone and send it to him.
 - A **pickup truck** or big off-roader is easiest. Game Rant uses a **Karin Contender**, which it says has **6 storage slots**.
 - Vehicles have **limited storage**, shared with other goods you carry, so check your space before a long trip.
+
+## A good money route
+
+1. **Start with Bret's Target Deck** animals: they pay extra.
+2. Hunt **rare variants** when you see them (about **$1,850 to $3,650** each, pristine).
+3. Do the **unique animals** for the big one-off payouts: the **Unique Crocodile** (about $28,250), **Golf Course Alligator** (up to $25,000) and **Karkinos** (about $20,250) pay most.
+4. Always **Study** first and switch to the recommended rifle: a Good carcass can halve your pay.
 
 ## Progress and 100%
 
