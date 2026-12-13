@@ -82,7 +82,7 @@ faqs:
   - q: How much do garages cost in GTA 6?
     a: >-
       **$5,000 to $50,000** each, **$200,000** for all 8. Once you reach
-      **BuckMe Gold** (deposit $100,000 in Family Savings) every garage is
+      **BuckMe Gold** (it comes with the story in Chapter 3) every garage is
       **20% off**, so all 8 cost **$160,000**.
   - q: How many cars can a garage hold in GTA 6?
     a: >-
@@ -99,6 +99,10 @@ faqs:
       as a free place to store boats, but other guides say you can't keep or
       register a boat at all.
 updateLog:
+  - date: '2026-12-10'
+    note: >-
+      Fixed how you reach BuckMe Gold: it comes with the story in Chapter 3, not
+      by putting $100,000 in Family Savings. Linked our new BuckMe bank guide.
   - date: '2026-12-09'
     note: >-
       Re-checked everything. Fixed garage prices: $5,000 to $50,000 is the full
@@ -114,7 +118,7 @@ updateLog:
     note: Answered whether you can buy businesses (not so far; garages only).
   - date: '2026-11-24'
     note: Added our own map screenshot of a garage.
-updated: '2026-12-09'
+updated: '2026-12-10'
 lastVerified: '2026-12-09'
 ---
 **In GTA 6 you can own garages for your cars, but no houses or businesses.** Here's every garage you can buy or be given, where it is, what it costs and how many cars it holds, plus the safehouses you get along the way. No story spoilers.
@@ -130,7 +134,7 @@ lastVerified: '2026-12-09'
 - **Unlock:** after a **Chapter 2** story mission for Moses you get the free **Port Gellhorn Station Garage** and the **Vice City Real Estate** app. Buy garages in the app or by driving up to them. The map shows prices for garages on sale and whether yours are full.
 - **One registered car per space.** A garage space is what lets you keep a car for good. Register a stolen car with **Moses** in Chapter 2, then at any **Pay 'n' Spray** from Chapter 3, and store it in a garage. See [can you buy cars?](article:gta-6-can-you-buy-cars) and [how to steal cars](article:gta-6-how-to-steal-cars).
 - **Price buys location, not space.** A $50,000 garage holds the same one car as a $5,000 one.
-- **BuckMe Gold:** deposit **$100,000** into your BuckMe **Family Savings** to reach Gold and get 20% off every garage. If you plan to buy all 8, waiting saves **$40,000**.
+- **BuckMe Gold:** your BuckMe account reaches **Gold** as you progress the story, in **Chapter 3**, guides report; it isn't bought or earned by saving. Gold gives 20% off every garage, so if you plan to buy all 8, waiting saves **$40,000**. See [BuckMe and the bank](article:gta-6-buckme-bank).
 - **Fence from your garage:** once Yasmani is a fence (Chapter 3) you can leave loot at a garage and choose who buys it. See [fences](article:gta-6-fence-stolen-goods).
 
 ![GTA 6 map showing Port Gellhorn Station Garage, Parking Full, with an '84 Bobcat XL stored](/assets/uploads/gta-6-map-station-garage.jpg)

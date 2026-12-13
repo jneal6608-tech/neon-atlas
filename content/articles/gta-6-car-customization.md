@@ -1,7 +1,6 @@
 ---
 title: 'GTA 6 Car Customization: How to Upgrade and Mod Your Cars'
 seoTitle: "GTA 6 Car Customization: Every Mod Shop Upgrade"
-GTA 6 Car Customization: 'Mod Shops, Upgrades & Repairs" Upgrades"'
 description: "Every GTA 6 mod shop tab from our PS5: Pro Builds, Cosmetics, Bodywork, Performance, Wheels and Interior, plus Pay 'n' Spray, registering and selling."
 answer: >-
   Take your car to a **mod shop** (we used **Euroform Automotive**). It has 6
@@ -62,7 +61,7 @@ lastVerified: '2026-11-24'
 
 ## Finding a mod shop
 
-Open the map and pick the **Vehicles** tab (the car icon). On our copy it lists **Mod Shops**, **Pay 'n' Sprays**, **Gas Stations**, **Car Washes**, **Electric Chargers** and **Garages**; pick one to see the nearest.
+Open the map and pick the **Vehicles** tab (the car icon). On our copy it lists **Mod Shops**, **Pay 'n' Sprays**, **Gas Stations**, **Car Washes**, **Electric Chargers** and **Garages**; pick one to see the nearest. Every shop, with its area, is in our [Pay 'n' Spray and mod shop locations](article:gta-6-pay-n-spray-mod-shops) guide.
 
 ![GTA 6 map Vehicles tab listing Mod Shops, Pay 'n' Sprays, Gas Stations, Car Washes, Electric Chargers, Garages, car drop-offs, and transport: Bus Stops, Train Stations, Ferry Terminals](/assets/uploads/gta-6-map-vehicles-filter.jpg)
 

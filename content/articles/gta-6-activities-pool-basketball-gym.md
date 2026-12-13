@@ -158,7 +158,7 @@ The other **10 tables** have no opponent; they're free practice and don't count 
 
 ### Pool rewards and challenges
 
-- Each win pays a little **cash**, and games.gg reports wins also add **Focus** points.
+- Each win pays a little **cash**, and games.gg reports wins also add **Focus** points (more in [gyms and stats](article:gta-6-gyms-strength-cardio-focus)).
 - Playing pool once is one of the nine activities for the **Master of None** trophy. See the [trophy list](article:gta-6-trophy-list).
 - Three [challenges](article:gta-6-challenges-list) use pool: **Pool Streak** (win at 3 different places in one day without losing or quitting), **Triple Bank** (bank the cue ball off 3 rails before potting a ball) and **8-Ball Break** (win by sinking the 8-ball on the break).
 

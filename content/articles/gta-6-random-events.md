@@ -21,7 +21,7 @@ faqs:
   - { q: "Do random events repeat in GTA 6?", a: "Some do, players report, and some only happen at night or after you've progressed further. If you miss one, come back later." }
   - { q: "Do random events count toward 100% in GTA 6?", a: "Guides don't list them as a 100% requirement, but some give watches and guns that help with other goals." }
 ---
-**Drive around Leonida long enough and the game throws things at you: crashes, robberies, people asking for help.** Some are worth stopping for. Here's how random events work and the best ones, with no story spoilers.
+**Drive around Leonida long enough and the game throws things at you: crashes, robberies, people asking for help.** Some are worth stopping for. Here's how random events work and the best ones, with no story spoilers. For everything else to do between missions, see [things to do in GTA 6](article:gta-6-things-to-do).
 
 > [!REPORTED]
 > From a community map of random events and other players' guides (sources below). Rewards can vary from one playthrough to the next, so treat cash amounts as examples.

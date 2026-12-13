@@ -134,7 +134,7 @@ The menu has eight tabs. Switch tabs with **L1** and **R1**.
 ## Camera
 
 - **On foot and vehicles:** camera Height (ours: Medium), follow speeds and follow delays for driver and passenger.
-- **Comfort:** Camera Preferences (remembers your camera for on foot, vehicles, bikes, boats and aircraft), Weapon Sway, Camera Shake, Camera Bob, Phone Display.
+- **Comfort:** Camera Preferences (remembers your camera for on foot, vehicles, bikes, boats and aircraft), Weapon Sway, Camera Shake, Camera Bob, Phone Display (see [using your phone while driving](article:gta-6-phone-while-driving)).
 - **Aircraft and underwater:** follow speeds and roll options.
 - **Cinematic:** Cinematic Kill Shot Frequency, Cinematic Vehicle Crash Frequency (slow-motion moments), Idle Camera.
 
