@@ -146,7 +146,7 @@ These aren't pick-ups, but they sit on the same **100% Completion** list (pause 
 | **Challenges** | **80** | **70** | [Challenges list](article:gta-6-challenges-list) |
 | **Bret's Target Decks** | **15** | **All 15** | [Target Decks](article:gta-6-bret-target-decks-unique-animals) |
 | **Animals studied** | **255** | **100** | [Studying animals](article:gta-6-study-animals-binoculars) |
-| **Base model vehicles** | **277** (games.gg) | **200** | [WAiNK car scanner](article:gta-6-waink-app-car-scanner) |
+| **Base model vehicles** | **277** (games.gg) | **200** | [WAiNK car scanner](article:gta-6-waink-app-car-scanner), [full car list](article:gta-6-all-cars-list) |
 | **Standard issue weapons** | **66** (games.gg) | **50** | [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
 | **Shooting range golds** | **42** | **All 42** | [Shooting ranges](article:gta-6-shooting-range) |
 | **Drone time trials** | **42** | **All 42** | [Drone races](article:gta-6-drone-races-top-fun) |

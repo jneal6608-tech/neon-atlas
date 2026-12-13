@@ -9,7 +9,7 @@ publishedAt: '2026-11-19T21:08:19Z'
 confidence: confirmed
 targetQuery: gta 6 waink app
 publishDate: '2026-11-19'
-related: [gta-6-wanted-level, gta-6-gas-refuel, gta-6-vehicles-named-so-far]
+related: [gta-6-all-cars-list, gta-6-wanted-level, gta-6-gas-refuel]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI car scan on PS5, our own screenshot (November 19, 2026)", url: "https://neonatlasguide.com/", publisher: "Neon Atlas", accessed: 2026-11-19 }
   - { type: reported, title: "All Apps on GTA 6 Phone and Their Uses", url: "https://beebom.com/all-gta-6-phone-apps/", publisher: "Beebom" }

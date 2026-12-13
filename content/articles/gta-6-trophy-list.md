@@ -52,7 +52,7 @@ faqs:
 - **Cheats turn trophies off** (and saving) for that session, players report. See [cheats](article:gta-6-cheats).
 - **Almost nothing is missable.** Nearly everything can be done after the story. Two things to watch:
   - **Criminal Profile:** pushing it to the lowest tier is **permanent**, and players say that makes **Actions Speak Louder** harder.
-  - **Meditation:** one early meditation spot may stop being available later. It isn't confirmed whether the trophy needs it.
+  - **Meditation:** one early meditation spot may stop being available later. PowerPyx and FinalBoss say the trophy doesn't need it; Beebom isn't sure. Everything else you can miss is in our [missables guide](article:gta-6-missables).
 
 ## Activities and side content
 
