@@ -44,7 +44,7 @@ faqs:
 
 ![GTA 6 Progress Stats page with a locked 100% Completion option at the top of the list](/assets/uploads/gta-6-progress-stats-partner.jpg)
 
-Pause menu → **Progress → Stats → 100% Completion**. On our copy it was still **locked**: it opens once you **finish the main story**. Everything you do before then already counts, and **nothing is missable**, so you can mop up in free roam afterwards. Most rows also have their own counter elsewhere under **Progress** (Collections, Activities, Challenges).
+Pause menu → **Progress → Stats → 100% Completion**. On our copy it was still **locked**: it opens once you **finish the main story**. Everything you do before then already counts, and **nothing is missable**, so you can mop up in free roam afterwards. A few optional extras can be missed: see [missables](article:gta-6-missables). Most rows also have their own counter elsewhere under **Progress** (Collections, Activities, Challenges).
 
 ## Story & Tasks (12 rows)
 
@@ -95,7 +95,7 @@ Pause menu → **Progress → Stats → 100% Completion**. On our copy it was st
 <!-- checklist -->
 | Requirement | Target | Our guide |
 | --- | --- | --- |
-| **Base model vehicles** | **200 of 277** scanned | [Waink app](article:gta-6-waink-app-car-scanner) |
+| **Base model vehicles** | **200 of 277** scanned | [Waink app](article:gta-6-waink-app-car-scanner), [every car](article:gta-6-all-cars-list) |
 | **Standard issue weapons** | **50 of 66** found | [Weapons list](article:gta-6-weapons-list), [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
 | **Animals** | **100 of 255** studied | [Studying animals](article:gta-6-study-animals-binoculars) |
 

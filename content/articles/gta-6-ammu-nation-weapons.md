@@ -191,7 +191,7 @@ Five of the six Expanded stores are in **Vice-Dale County**, so Vice City and Ha
 ## How stock unlocks
 
 - **Stock grows as you buy.** Many guns show as **locked** at first and open up after you buy other guns from the shop, Dexerto and games.gg report. Your first visit isn't the store's full range.
-- **Bank account:** some guns, including the **Duke 556**, **Wortham W-14**, **Shrewsbury Drifter** and **Shrewsbury Hobo**, show **Requires a bank account** until you open one.
+- **Bank account:** some guns, including the **Duke 556**, **Wortham W-14**, **Shrewsbury Drifter** and **Shrewsbury Hobo**, show **Requires a bank account** until you open one (see [the BuckMe bank](article:gta-6-buckme-bank)).
 - **LMGs** can show **sold out** early on, NoobFeed reports.
 - **Shooting range rewards:** gold medals unlock range-only guns to buy, like the **Hillinger M306 TMR**. See [shooting ranges](article:gta-6-shooting-range).
 - If a gun is locked, **read the requirement** on that item before driving to another store, FinalBoss advises.

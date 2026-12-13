@@ -83,7 +83,7 @@ See the [100% checklist](article:gta-6-100-percent-completion) and [trophy list]
 
 - Players report the **Vicki** card (**Delights Dancers**) can't be found after **Chapter 2**.
 - The **Jason** card in the same set only appears from **Chapter 3**.
-- Some pickup spots at the **Starlet Motel** in Port Gellhorn reportedly close at the end of Chapter 2.
+- Some pickup spots at the **Starlet Motel** in Port Gellhorn reportedly close at the end of Chapter 2. Guides disagree on which card is at risk: games.gg says it's the **Victor Maravilla** card on the kitchen fridge, not Vicki. Grab all three to be safe; see [every missable](article:gta-6-missables).
 - **Save manually** before you move on to a new chapter, just in case.
 
 ## Tips

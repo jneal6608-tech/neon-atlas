@@ -71,6 +71,8 @@ Check your count under **Progress → Collections → Exploration → Discovered
 
 ## Missable magazines (reported)
 
+The full chapter-by-chapter list is in our [missables guide](article:gta-6-missables).
+
 - **Passion B.C.**, **Lethal by Design** and **Ashes of Glory** in **Key Lento**: **Chapter 1 only**.
 - **Two Pricks in the Bush** (book, Bayside apartment, Vice City): until the **end of Chapter 3**.
 - **Children of Wizard Wang** (comic): in **Port Gellhorn** until Chapter 2; another copy turns up in **Stockyard** from Chapter 3.
