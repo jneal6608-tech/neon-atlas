@@ -111,8 +111,16 @@ updateLog:
     note: >-
       Confirmed in our own game: gun stores can be robbed, but you can't steal
       the guns.
-updated: '2026-12-09'
-lastVerified: '2026-12-09'
+  - date: '2026-12-12'
+    note: >-
+      Re-checked every number and step against PowerPyx, games.gg, GTABase,
+      Gfinity and FinalBoss: all still match. Added a gun store section (our own
+      play: you can rob the counter, not the guns), the red heat area that stays
+      after you lose the stars, police not showing on the minimap, the $200
+      Pay 'n' Spray respray, and links to our new masks, stealth and map fog
+      guides.
+updated: '2026-12-12'
+lastVerified: '2026-12-12'
 ---
 **You can rob stores in GTA 6 once stick-ups unlock in Chapter 2,** and it's not just convenience stores. Here's every kind of store you can hit, what each pays and how to get away, with no story spoilers.
 
@@ -154,7 +162,7 @@ Open the map and pick the **Robberies** tab (the money-bag icon). On our PS5 cop
 - **Drop-offs, vehicles:** contacts who pay for **stolen cars**, plus **Pay 'n' Sprays**.
 - **Drop-offs, goods:** a contact who takes stolen goods.
 
-Pick any entry to see the nearest ones on the map. Stick Ups appear as you uncover the map, and a finished one changes colour.
+Pick any entry to see the nearest ones on the map. Stick Ups appear as you **uncover the map**, PowerPyx reports, so clearing the map fog early shows you far more targets (see [reveal the full map](article:gta-6-reveal-full-map)). A finished one changes colour. For bigger targets, hovering over the icon shows an **estimated take**, GTABase notes.
 
 ## A stick-up on our PS5
 
@@ -162,9 +170,13 @@ Pick any entry to see the nearest ones on the map. Stick Ups appear as you uncov
 
 Aim at the cashier and the prompts appear: **Triangle: Cash** to take the register money, and **Square: "Anything else?"** to push for more.
 
+## Can you rob a gun store?
+
+**Yes, but only the till.** In our own game, a gun store's counter can be held up like any other store, and you get the register cash. What you **can't** do is steal the guns: you still have to buy them. Gun store robberies aren't marked Stick Ups, so they don't count for 100%. To get guns without paying, see our [free weapons guide](article:gta-6-free-unique-weapons); prices are in the [gun store guide](article:gta-6-ammu-nation-weapons).
+
 ## How a stick-up works
 
-1. **Park a getaway car** outside and put on a **mask**, hat or glasses so cameras can't pick out your face.
+1. **Park a getaway car** outside and put on a **mask**, hat or glasses so cameras can't pick out your face. A raised bandana or ski mask works best; see [where to buy masks](article:gta-6-masks). You can rob as Jason, as Lucia or as both.
 2. Walk in and **aim at the cashier** (L2).
 3. Press **Triangle** for the cash. Some cashiers empty the register for you; otherwise open it yourself and **pick up every stack**.
 4. Keep your aim on them, or they may fight back or run.
@@ -181,13 +193,17 @@ Aim at the cashier and the prompts appear: **Triangle: Cash** to take the regist
 ## Wanted level, cameras and cooldowns
 
 - A stick-up gives you **1 or 2 stars**, players report. See [wanted level](article:gta-6-wanted-level).
+- **Police cars don't show on the minimap**, games.gg notes, so watch the road.
+- **Losing the stars isn't the end.** A **red heat area** stays on the map around the store; leave it before you relax or come back, games.gg says.
+- Police remember your **car** and **outfit**: a Pay 'n' Spray respray (about **$200**, games.gg) or a change of clothes clears them. Quiet tricks like a silenced pistol are in our [stealth guide](article:gta-6-stealth-whistle-tag).
 - **Cameras:** police can use footage to identify you. GTABase reports normal CCTV is stored on site and can be **destroyed**, but cloud footage can't.
-- **Cooldown:** a robbed store **closes for a while**, then reopens. Going back too soon brings a faster police response, and guides say the take is smaller until it restocks. Rob a different store instead.
+- **Cooldown:** a robbed store **closes for a while**, then reopens. Going back while its heat area is still active brings a faster police response (games.gg), and Gfinity says robbing a place again before it restocks limits the take. Rob a different store instead.
 - **November 30 update:** it fixed stores that **stayed closed too long or didn't close at all** after a robbery. See [patch notes](article:gta-6-patch-notes-updates).
 
 ## Stick-ups for 100% and challenges
 
 - **100%:** rob **50 different Stick Ups** out of the 91 the game tracks. Repeating a store doesn't add to the count. One older PowerPyx page says stick-ups aren't needed, but its newer 100% checklist lists 50 of 91, as GTABase, FinalBoss and Push Square do.
+- **Smash 'n' Grabs** are separate: **34 of 35** for 100%. See [Smash 'n' Grabs](article:gta-6-smash-n-grab).
 - **Stick Up Spree challenge:** rob **2 stores in each of the 5 counties** within **20 minutes**. See [challenges](article:gta-6-challenges-list).
 - Full list: [100% checklist](article:gta-6-100-percent-completion).
 
