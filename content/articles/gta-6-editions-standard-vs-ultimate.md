@@ -15,7 +15,7 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 standard vs ultimate edition
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-09'
+updated: '2026-12-10'
 lastVerified: '2026-12-04'
 related:
   - gta-6-pre-order-bonus-vintage-vice-city-pack
@@ -77,6 +77,7 @@ faqs:
       PlayStation Store or Microsoft Store "at any time" after buying the game.
 updatedAt: '2026-11-20T23:21:41.481Z'
 updateLog:
+  - { date: '2026-12-10', note: 'The collector''s box: it doesn''t include the game, and there''s no collector''s edition of the game. Linked the full contents.' }
   - { date: '2026-12-09', note: 'Linked the Classic Car Collection to our new Wyman''s cars guide.' }
   - date: '2026-12-04'
     note: >-
@@ -158,4 +159,4 @@ The free **Vintage Vice City Pack** offer ended on **November 20, 2026**; Rockst
 
 ## Is there a collector's edition?
 
-Rockstar's site promotes a **"Collector's Box: The Vice City Collection"** in its merchandise section. It's listed under Shop alongside other merchandise, separate from the game editions. We haven't verified what it contains, so check Rockstar's store before buying.
+Rockstar's site promotes a **"Collector's Box: The Vice City Collection"** in its merchandise section. It's listed under Shop alongside other merchandise, separate from the game editions, and it **doesn't include the game**. There's no collector's edition of the game itself. See [what's in the collector's box](article:gta-6-physical-copy-no-disc).

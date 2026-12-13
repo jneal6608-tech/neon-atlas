@@ -172,7 +172,7 @@ Register it to make it yours. In **Chapter 2** that's with **Moses**; from **Cha
 ![GTA 6 phone My Vehicles screen listing the Growler, an impounded '72 Tulip and an '84 Bobcat XL in the garage](/assets/uploads/gta-6-my-vehicles-app.jpg)
 
 - Not ready to pay? **Park it in a garage** for now, and don't buy mods until it's registered: a mod shop warns the money may be lost.
-- If the police **impound** your car, you can steal it back from the lot.
+- If the police **impound** your car, you can steal it back from the lot. See [every impound lot](article:gta-6-impound-lot).
 
 See [garages](article:gta-6-garages-properties) and [car customization](article:gta-6-car-customization).
 
