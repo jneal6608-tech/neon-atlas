@@ -317,3 +317,29 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Pristine study card:** the binoculars Study card on an animal in Mount Kalaga showing the recommended weapon and value range. Reference: https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6. Article: `gta-6-hunting`
 - [ ] **Selling to Bret:** behind Bret's store, hanging a carcass with the payout on screen. Reference: https://gamerant.com/gta-6-hunting-unlock-guide/. Article: `gta-6-hunting`
 - [ ] **Bike kick:** on the Vice Beach sand on a bicycle, mid-kick at a pedestrian. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-unlock-ten-pin-achievement-in-gta-6/. Article: `gta-6-fighting-weave-tackle`
+
+## New guides (2026-12-13)
+
+- [ ] **Millport jewelry box:** at the Millport jewelry box stash with the pickup prompt or its value on screen. Reference: https://www.gtabase.com/gta-6/map/. Article: `gta-6-hidden-packages`
+- [ ] **Watson Bay shed:** the keypad on the runaway-bag shed with the code entry screen showing. Reference: https://www.gtabase.com/gta-6/map/. Article: `gta-6-hidden-packages`
+- [ ] **Randy's list:** Map → Robberies with Randy's Wish List open and its crossed-off names visible. Reference: https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/. Article: `gta-6-randys-wish-list`
+- [ ] **Banshee showroom:** inside Sunrise Premium Autos with the Banshee in frame. Reference: https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations. Article: `gta-6-randys-wish-list`
+- [ ] **Stamina message:** the "Max stamina increased" message after The Final Flush. Reference: https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/. Article: `gta-6-permanent-stat-boosts`
+- [ ] **Stats screen:** the stats screen showing the health, stamina and Focus bars. Reference: https://insider-gaming.com/. Article: `gta-6-permanent-stat-boosts`
+- [ ] **WAiNK scan card:** a full WAiNK scan card showing Sell Value and Cost to Register. Reference: https://www.gtaboss.gg/. Article: `gta-6-waink-app-car-scanner`
+- [ ] **Pay 'n' Spray tracker:** the Pay 'n' Spray menu offering Standard Tracker registration. Reference: https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6. Article: `gta-6-fastest-cars`
+- [ ] **Police Parking jump:** the jump ramp at Vice-Dale Police Parking with the jump icon on the minimap. Reference: https://www.powerpyx.com/. Article: `gta-6-stunt-jumps`
+- [ ] **Armor on:** the Items tab with the vest selected, then the HUD with the blue armor bar. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-get-and-equip-body-armor-in-gta-6/. Article: `gta-6-healing-body-armor`
+- [ ] **Ammu-Nation vest:** the gun store menu showing body armor at $250. Reference: https://www.dexerto.com/wikis/gta-6/equipment/body-armor/. Article: `gta-6-healing-body-armor`
+- [ ] **Key Lento Rusty Anchor card:** inside The Rusty Anchor in northwest Key Lento, by the Captain's Log Room, with the card on screen. Reference: https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough. Article: `gta-6-key-lento-collectibles`
+- [ ] **Badger R&D Tower WAiNK scan:** on Sunset Dr in Key Lento with the WAiNK app scanning the Badger R&D Tower. Reference: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks. Article: `gta-6-key-lento-collectibles`
+- [ ] **Port Gellhorn caged court:** the four-hoop caged basketball court on Gellhorn Ave with a hoop in view. Reference: https://www.pushsquare.com/guides/gta-6-port-gellhorn-collectibles-and-secrets-walkthrough. Article: `gta-6-port-gellhorn-collectibles`
+- [ ] **Gellhorn Fun Fair scan:** the WAiNK app aimed at the big wheel at the fair off Orchard Ave. Reference: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks. Article: `gta-6-port-gellhorn-collectibles`
+- [ ] **Can't save prompt:** Pause → Game with Save Game greyed out while wanted. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-how-to-save. Article: `gta-6-how-to-save`
+- [ ] **Load Game autosave slot:** the Load Game screen showing the Autosave entry above the manual saves. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-how-to-save. Article: `gta-6-how-to-save`
+- [ ] **RydeMe in-car prompts:** inside a RydeMe car with the Skip Journey ($100) and Hurry Up ($5) prompts on screen. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-fast-travel. Article: `gta-6-fast-travel`
+- [ ] **Paradise Taxi contact:** phone Contacts with Paradise Taxi highlighted. Reference: https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6. Article: `gta-6-fast-travel`
+- [ ] **Boat and jet ski in Key Lento:** the dock with the fishing boat and the jet ski on its trailer (Chapter 1). Reference: https://gta.guide/gta-6/guides/boats-and-jet-skis. Article: `gta-6-boats-jet-skis`
+- [ ] **Anchor in the vehicle menu:** on a boat in open water with the vehicle menu's Anchor tile lowered. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-get-a-boat-and-drive/. Article: `gta-6-boats-jet-skis`
+- [ ] **Discovered Styles counter:** Progress → Collections → Exploration → Discovered Styles, showing the watch count out of 34. Reference: https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/. Article: `gta-6-luxury-watches`
+- [ ] **Kingpin Bowling Orca watch:** the security-monitor room in Kingpin Bowling, Port Gellhorn, with the watch on the round table. Reference: https://beebom.com/gta-6-luxury-watches-locations/. Article: `gta-6-luxury-watches`
