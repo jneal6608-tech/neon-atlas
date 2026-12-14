@@ -31,5 +31,6 @@
   "gta-6-wanted-level": { "src": "Vice_City_06", "focus": "50% 50%" },
   "is-gta-6-on-pc": { "src": "DreQuan_Priest_04", "focus": "60% 40%" },
   "gta-6-radio-stations": { "src": "DreQuan_Priest_04", "focus": "60% 40%" },
-  "gta-6-parachute-base-jumps": { "src": "Mount_Kalaga_National_Park_02", "focus": "50% 50%" }
+  "gta-6-parachute-base-jumps": { "src": "Mount_Kalaga_National_Park_02", "focus": "50% 50%" },
+  "gta-6-strangers-and-freaks": { "src": "Ambrosia_03", "focus": "50% 45%" }
 }
