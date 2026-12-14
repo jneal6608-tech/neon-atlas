@@ -99,6 +99,8 @@ faqs:
       as a free place to store boats, but other guides say you can't keep or
       register a boat at all.
 updateLog:
+  - date: '2026-12-13'
+    note: Safehouses aren't where you save; saving is from the pause menu. Linked the saving guide.
   - date: '2026-12-10'
     note: >-
       Fixed how you reach BuckMe Gold: it comes with the story in Chapter 3, not
@@ -118,7 +120,7 @@ updateLog:
     note: Answered whether you can buy businesses (not so far; garages only).
   - date: '2026-11-24'
     note: Added our own map screenshot of a garage.
-updated: '2026-12-10'
+updated: '2026-12-13'
 lastVerified: '2026-12-09'
 ---
 **In GTA 6 you can own garages for your cars, but no houses or businesses.** Here's every garage you can buy or be given, where it is, what it costs and how many cars it holds, plus the safehouses you get along the way. No story spoilers.
@@ -207,7 +209,7 @@ GTABase lists **Washington Beach Marina** (Vice Beach) as a free property where 
 
 ## Safehouses
 
-**Safehouses aren't for sale.** They come with the story: places to **save**, **sleep** and **change clothes**. GTABase lists five:
+**Safehouses aren't for sale.** They come with the story: places to **sleep** and **change clothes** (you save from the pause menu, anywhere in free roam: see [how to save](article:gta-6-how-to-save)). GTABase lists five:
 
 <!-- checklist -->
 | Safehouse | Area |
