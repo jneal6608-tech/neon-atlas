@@ -26,7 +26,7 @@
   "gta-6-servers-down": { "src": "Port_Gellhorn_04", "focus": "50% 50%" },
   "gta-6-story-what-we-know": { "src": "Lucia_Caminos_05", "focus": "55% 35%" },
   "gta-6-stuck-on-loading-screen": { "src": "Vice_City_08", "focus": "50% 50%" },
-  "gta-6-trailers": { "src": "Jason_Duval_05", "focus": "50% 45%" },
+  "gta-6-trailers": { "src": "Boobie_Ike_03", "focus": "50% 40%" },
   "gta-6-vehicles-named-so-far": { "src": "ULTIMATE_EDITION_ONE_EYED_WILLIE_01", "focus": "50% 50%" },
   "gta-6-wanted-level": { "src": "Vice_City_06", "focus": "50% 50%" },
   "is-gta-6-on-pc": { "src": "Raul_Bautista_01", "focus": "50% 45%" },
@@ -53,7 +53,7 @@
   "gta-6-shooting-range": { "src": "ULTIMATE_EDITION_HAWK_AND_LITTLE_MORGAN_REVOLVERS_01", "focus": "50% 45%" },
   "gta-6-wymans-cars": { "src": "ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_01", "focus": "50% 45%" },
   "gta-6-waink-scan-locations": { "src": "Vice_City_05", "focus": "50% 45%" },
-  "gta-6-no-flusher-tags": { "src": "Port_Gellhorn_03", "focus": "50% 45%" },
+  "gta-6-no-flusher-tags": { "src": "Real_Dimez_02", "focus": "50% 45%" },
   "gta-6-safe-locations": { "src": "Raul_Bautista_02", "focus": "50% 45%" },
   "gta-6-street-races": { "src": "ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01", "focus": "50% 45%" },
   "gta-6-collectibles": { "src": "Cal_Hampton_01", "focus": "50% 45%" },
@@ -67,5 +67,8 @@
   "gta-6-vehicle-trackers": { "src": "VINTAGE_VICE_CITY_PACK_VAPID_STANIER_02", "focus": "50% 45%" },
   "gta-6-unique-races": { "src": "VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01", "focus": "50% 45%" },
   "gta-6-key-lento-collectibles": { "src": "Leonida_Keys_03", "focus": "50% 50%" },
-  "gta-6-port-gellhorn-collectibles": { "src": "Port_Gellhorn_05", "focus": "50% 50%" }
+  "gta-6-port-gellhorn-collectibles": { "src": "Port_Gellhorn_05", "focus": "50% 50%" },
+  "gta-6-hidden-packages": { "src": "Port_Gellhorn_03", "focus": "50% 50%" },
+  "gta-6-randys-wish-list": { "src": "ULTIMATE_EDITION_GROTTI_CHEETAH_04", "focus": "50% 50%" },
+  "gta-6-permanent-stat-boosts": { "src": "Jason_Duval_05", "focus": "50% 45%" }
 }
