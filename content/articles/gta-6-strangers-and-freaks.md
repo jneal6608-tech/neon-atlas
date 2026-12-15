@@ -12,7 +12,7 @@ publishDate: '2026-12-14'
 updated: '2026-12-15'
 lastVerified: '2026-12-15'
 updateLog:
-  - { date: '2026-12-15', note: 'Rebuilt as a full guide to all 24 side characters guides list, not just the strands that count for the trophy (we wrongly called those 9 "every" strand). Every character now has where and how it starts, chapter, time and who can play, each mission with its start spot and reward, and missables, checked against GTABase and PowerPyx mission by mission. Added the hidden quests GTABase files with them and how random events differ. Fixed Frank''s Waffles to Tequesta (one guide says a Vice-Dale strip mall), Freddie to one mission after an unmarked first break-in, Moses to start after the Chapter 2 mission Daily Driver, and noted where guides disagree (Freddie''s cash, Kirk''s last job, Shayna''s chapter).' }
+  - { date: '2026-12-15', note: 'Rebuilt as a full guide to all 24 side characters guides list, not just the strands that count for the trophy (we wrongly called those 9 "every" strand). Every character now has where and how it starts, chapter, time and who can play, each mission with its start spot and reward, and missables, checked against GTABase and PowerPyx mission by mission. Added the hidden quests GTABase files with them and how random events differ. Fixed Frank''s Waffles to Tequesta (one guide says a Vice-Dale strip mall), Freddie to one mission after an unmarked first break-in, Moses to start partway through Chapter 2, and noted where guides disagree (Freddie''s cash, Kirk''s last job, Shayna''s chapter).' }
 related: [gta-6-things-to-do, gta-6-100-percent-completion, gta-6-missables]
 sources:
   - { type: reported, title: "GTA 6 Strangers & Freaks and Side Missions List", url: "https://www.gtabase.com/gta-6/strangers-missions/", publisher: "GTABase" }
@@ -275,7 +275,7 @@ Every site: [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
 
 **Jobs:** a fishing contest.
 
-- **How it starts:** Cal **texts Jason** after the Chapter 1 story mission **Feng Shui**, challenging him at a spot in **Gambit Bay**.
+- **How it starts:** Cal **texts Jason** partway through **Chapter 1** as you progress the story, challenging him at a spot in **Gambit Bay**.
 - **Who:** Jason.
 - **Rewards:** PowerPyx lists a **Focus boost** and the **Baited My Tackle** trophy.
 
@@ -327,7 +327,7 @@ In the second job the sellers ask **$5,000**; GTABase says you can haggle to **$
 
 **Jobs:** steal six vehicles to order.
 
-- **How it starts:** after the Chapter 2 story mission **Daily Driver**, Moses sends the first vehicle.
+- **How it starts:** partway through **Chapter 2** as you progress the story, Moses sends the first vehicle.
 - **Who:** either.
 - **Rewards:** **$18,610** for all six plus a condition bonus, then **Moses' Sultan**, a unique car, in the small garage beside his shop (GTABase and PowerPyx).
 
@@ -343,7 +343,7 @@ GTABase says the Vamos shed keypad code is **2727** (on signs at the homestead).
 
 **Jobs:** hunting, starting with a tutorial hunt.
 
-- **How it starts:** some time after the Chapter 2 story mission **Coffee Break**, Bret **texts Jason**. His cabin (**Killtelligence Provisions**, GTABase) is in the far north of **Lummox County**.
+- **How it starts:** partway through **Chapter 2** as you progress the story, Bret **texts Jason**. His cabin (**Killtelligence Provisions**, GTABase) is in the far north of **Lummox County**.
 - **Who:** **Jason only, without Lucia.**
 - **Rewards:** **$500** and the unique **Killtelligence SM-69** rifle, then cash for each of **15 target decks** and the **Fair Game** trophy. All 15 decks count for 100%.
 
@@ -359,7 +359,7 @@ Every deck: [Bret's target decks](article:gta-6-bret-target-decks-unique-animals
 
 **Jobs:** dirt-bike crew jobs.
 
-- **How it starts:** marked after the Chapter 2 story mission **Coffee Break**, at the **Thrillbilly Mud Club**, Kelly County.
+- **How it starts:** marked partway through **Chapter 2** as you progress the story, at the **Thrillbilly Mud Club**, Kelly County.
 - **When:** the first two in Chapter 2; the rest come by call or text in **Chapter 3**.
 - **Who:** either; **Mall Rats is solo only**.
 - **Rewards:** **$24,000** in job pay plus up to **$2,500** from the first race, and **The Lone Rider** trophy.
@@ -414,7 +414,7 @@ Every wreck: [Wyman's cars](article:gta-6-wymans-cars).
 
 **Jobs:** deliveries and errands for a "wellness" company called Cellerica.
 
-- **How it starts:** a **call to Lucia** in Chapter 3, usually after **Mami Knows Best** and **Car Service**, then a text with Andy's new address in **Belville**.
+- **How it starts:** a **call to Lucia** partway through **Chapter 3** as you progress the story, then a text with Andy's new address in **Belville**.
 - **Who:** **Lucia only.**
 - **Rewards:** a **Pure Manifestick** and **Cellerica Cap**, **$1,800**, then **$10,000** plus your **$5,000** fee back, and the **Road to Rehabilitation** trophy.
 
@@ -526,7 +526,7 @@ Use the **AudaCity dirt bike** waiting at each of the first five stunts, not the
 
 **Jobs:** a single party.
 
-- **How it starts:** you meet Eddie at the **Y Hotel** bar in Ocean Beach during the Chapter 4 story mission **Pool Day**; a text invite follows a few days later.
+- **How it starts:** you meet Eddie at the **Y Hotel** bar in Ocean Beach early in **Chapter 4** as you progress the story; a text invite follows a few days later.
 - **Where:** the party is in **Heathcliff Heights** (GTABase, FinalBoss).
 - **Who:** either, **solo**.
 - **Reward:** none. Guides advise not paying when he asks for **$50,000**.
@@ -540,7 +540,7 @@ Use the **AudaCity dirt bike** waiting at each of the first five stunts, not the
 
 **Jobs:** fly a plane and drop packages on marked spots against the clock.
 
-- **How it starts:** a **call** early in Chapter 4, shortly after **Pool Day**. Go to **Sundown Private Airfield**, Leonard County.
+- **How it starts:** a **call** early in **Chapter 4** as you progress the story. Go to **Sundown Private Airfield**, Leonard County.
 - **Who:** **Jason only.**
 - **Rewards:** **$12,000** and the unique **KZ-59** rifle (on a table in the hangar's back room, GTABase), then **$20,000** per delivery run if all **7 packages** land in time: **$92,000** in all.
 - **Tips:** avoid the **red circles** (they bring a wanted level), lower the landing gear, and leave the plane at the hangar you took it from, or Pete docks your pay.
@@ -561,7 +561,7 @@ The two "Pete's Deliveries" jobs appear together and can be done in either order
 **Jobs:** one pickup for Lucia.
 
 - **How it starts:** drive **near Hamlet** as **Lucia** and she gets a text asking for a ride.
-- **When:** guides disagree: GTABase lists **Chapter 3**; PowerPyx says **Chapter 4**, after the story mission **Lawyer Up**.
+- **When:** guides disagree: GTABase lists **Chapter 3**; PowerPyx says **Chapter 4**.
 - **Who:** **Lucia only.**
 - **Reward:** up to about **$6,500** in goods to fence (GTABase and PowerPyx).
 - **Missable:** **yes**, timed.
