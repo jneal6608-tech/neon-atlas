@@ -29,14 +29,17 @@ faqs:
   - { q: "When do races unlock in GTA 6?", a: "The Thrillbilly Mud Club opens in **Chapter 2** and the Hit 'N Run VC street races in **Chapter 3**, as you progress the story. Gellhorn opens after its introduction event, and the other venues show up when you drive near them, players report." }
   - { q: "Are drone races part of the 40 unique races?", a: "No. The 42 Top Fun drone time trials are a separate row on the 100% list, with their own trophy." }
   - { q: "Do races cost money in GTA 6?", a: "Yes. Each race has an **entry fee**, and you pay a **rental fee** if you use one of the organizer's vehicles. A win pays back more than you spend." }
+updateLog:
+  - { date: "2026-12-15", note: "Added our own Rialto Run results screen (Hit 'N Run VC): 6 racers, winner 3:20.274." }
+updated: '2026-12-15'
 ---
 **GTA 6 has 40 unique races, and you only need to win 30 of them for 100%.** Here's every racing group, where to find it and how it unlocks, with no story spoilers.
 
 > [!CONFIRMED]
-> **There are 40 unique races, and 100% needs 30 wins.** This is confirmed by several outlets: the "30 of 40 Unique Races Won" row appears on the in-game 100% list as reported by [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/), [FinalBoss](https://finalboss.io/gta-6-all-race-locations) and [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist).
+> **There are 40 unique races, and 100% needs 30 wins**: the in-game 100% list has a "30 of 40 Unique Races Won" row.
 
 > [!CONFIRMED]
-> **The Hit 'N Run VC street races unlock in Chapter 3, starting in Salton.** Confirmed by several outlets: [PowerPyx](https://www.powerpyx.com/gta-6-all-unique-race-locations/), [GTABase](https://www.gtabase.com/gta-6/articles/how-to-participate-in-street-races-in-gta-6) and [Push Square](https://www.pushsquare.com/guides/gta-6-join-a-street-race-yago-walkthrough).
+> **The Hit 'N Run VC street races unlock in Chapter 3, starting in Salton.**
 
 > [!REPORTED]
 > Everything else comes from guides by people playing the game (sources below). The group sizes match across PowerPyx, GTABase and FinalBoss. Race names come from GTABase's race map. Which meet each street race starts from, and which Animal Crackers race is at which ranch, comes from fan race maps, so treat those columns as a guide.
@@ -67,6 +70,8 @@ See the [map of Leonida](article:gta-6-map-leonida-regions) for where these area
 
 **Unlock:** partway through **Chapter 3** you're added to the Hit 'N Run VC group chat and get a **Join a Street Race** marker in **Salton**. That first race is **Shoreline**, and it pays **$3,000** for a win (GTABase, Push Square). For the first race you can rent one of **three cars** for about **$600–$900**; the dearest is the fastest. Finish it and the other meets open up. Full walk-through: [street races](article:gta-6-street-races).
 
+![GTA 6 Rialto Run results for Hit 'N Run VC: six racers, with Benicio "BB" first in 3:20.274 and Lucia fifth in 3:29.411](/assets/uploads/gta-6-rialto-run-results.jpg)
+
 Meets, per PowerPyx and GTABase: **Salton** (3 races), **La Perle** (2), **Ocean Beach** (2, at a parking garage) and **Gloriana Key** (2).
 
 <!-- checklist -->
@@ -78,7 +83,7 @@ Meets, per PowerPyx and GTABase: **Salton** (3 races), **La Perle** (2), **Ocean
 | **Little Cuba Run** | La Perle | |
 | **Mural Tour** | La Perle | |
 | **Beach Blast** | Ocean Beach | |
-| **Rialto Run** | Ocean Beach | |
+| **Rialto Run** | Ocean Beach | Our run: **6** racers, one lap; the winner's time was **3:20.274** |
 | **Port Cruise** | Gloriana Key | |
 | **The Tunnel** | Gloriana Key | |
 

@@ -1,9 +1,9 @@
 ---
-title: 'GTA 6 Best Settings on PS5: Every Option Explained'
+title: 'GTA 6 Best Settings on PS5: Every Tab Explained'
 seoTitle: 'GTA 6 Best Settings (PS5): What to Change First'
 description: >-
-  Every GTA VI settings tab on PS5, checked on launch night: what each option
-  does, what to change first, and why there is no performance mode toggle.
+  Every GTA VI settings tab on PS5, checked on our own console: what the options
+  do, what to change first, and why there is no performance mode toggle.
 answer: >-
   On PS5, change **Movement Speed** first (ours was set to **Walk**), turn on
   **Subtitles**, and switch on **Mute Licensed Music** if you record or stream.
@@ -53,7 +53,7 @@ faqs:
       Partial: "Aiming will move towards a nearby target but will not lock on")
       and an Aim Assist Strength slider.
 updatedAt: '2026-11-19T05:31:44.283Z'
-updated: '2026-11-19'
+updated: '2026-12-15'
 lastVerified: '2026-11-19'
 updateLog:
   - date: '2026-11-19'

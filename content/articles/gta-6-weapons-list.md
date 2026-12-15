@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Weapons List: Every Gun, Price and How to Get It"
-seoTitle: "GTA 6 Weapons List: Every Gun, Price & Where to Buy"
-description: "Every standard weapon in GTA 6 by class: 53 guns, 9 melee and 4 explosives, with Ammu-Nation prices, where to buy each, carry limits and what counts for 100%."
+title: "GTA 6 Weapons List: Guns, Prices and How to Get Them"
+seoTitle: "GTA 6 Weapons List: Guns, Prices & Where to Buy"
+description: "The standard weapons in GTA 6 by class: 53 guns, 9 melee and 4 explosives, with Ammu-Nation prices, where to buy each, carry limits and what counts for 100%."
 answer: "GTA 6 has **66 standard weapons**: **53 guns, 9 melee weapons and 4 explosives**. For **100%** you need **any 50 of the 66**, and just **holding** a weapon once counts. Most are sold at **Ammu-Nation**; **LMGs and launchers** are only at the **6 Expanded stores**. You can carry **two sidearms, two longarms and one melee weapon** at a time."
 category: gameplay
 status: published
@@ -14,6 +14,7 @@ sources:
   - { type: reported, title: "GTA 6 All Weapons", url: "https://www.powerpyx.com/?p=379995", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 100% Completion Checklist & Guide", url: "https://www.powerpyx.com/gta-6-100-completion-checklist/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Weapons Guide: Standard Guns, Unique Variants and What Counts for 100%", url: "https://finalboss.io/gta-6-weapons-list", publisher: "FinalBoss" }
+  - { type: reported, title: "Hauners H-AT", url: "https://www.dexerto.com/wikis/gta-6/weapons/launchers/hauners-h-at/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6 Ammu-Nation Locations: All 24 Gun Stores", url: "https://finalboss.io/gta-6-ammu-nation-locations", publisher: "FinalBoss" }
   - { type: reported, title: "GTA 6 100% Completion Checklist and Requirements", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/", publisher: "games.gg" }
   - { type: reported, title: "GTA 6 Guide: All Ammu-Nation Gun Store Locations", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-24-ammu-nation-locations-and-stock/", publisher: "games.gg" }
@@ -32,6 +33,10 @@ faqs:
   - { q: "How many guns can you carry in GTA 6?", a: "**Two sidearms and two longarms**, plus **one melee weapon** and your explosives. Everything else you own waits in an **Ammu-Nation weapon locker** or your **vehicle's trunk**." }
   - { q: "Where do you buy a rocket launcher in GTA 6?", a: "At one of the **6 Expanded Ammu-Nation** stores. The **Hauners H-AT** costs **$16,000**. You can also find one for free early on." }
   - { q: "Why are some guns locked at Ammu-Nation?", a: "Stores start with a smaller range and add more as you **buy guns**. A few, like the **Duke 556**, show **Requires a bank account** until you have one, and the **Hillinger M306 TMR** needs gold at every shooting range course." }
+updateLog:
+  - { date: "2026-12-15", note: "Added our own Progress → Weapons screenshot: the Guns tab lists 52 entries on our copy (guides count 53); title no longer says every gun." }
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 ---
 **GTA 6 has 66 standard weapons, and you only need 50 of them for 100%.** Here's every one by class, with its price, where to buy it and what unlocks it, with no story spoilers.
 
@@ -39,13 +44,16 @@ faqs:
 > From guides by people playing the game (sources below). Prices are what the Ammu-Nation menus show, as recorded by **GTA Boss** and **Dexerto** (they agree on every price they both list). Weapon names follow the store menus; a few early lists spell some of them differently. Stock and prices can change with patches.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the **Standard Issue Weapons** goal for 100% is **50 of 66**, holding a weapon once registers it, and melee weapons and explosives count ([games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/), [PowerPyx](https://www.powerpyx.com/gta-6-100-completion-checklist/), [FinalBoss](https://finalboss.io/gta-6-weapons-list); [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist) also lists 50). You carry **two sidearms, two longarms and one melee weapon**, plus explosives ([GTABase](https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide), [Beebom](https://beebom.com/gta-6-weapon-wheel-inventory-explained/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-24-ammu-nation-locations-and-stock/)). These prices match across three outlets ([games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-24-ammu-nation-locations-and-stock/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons), [Dexerto](https://www.dexerto.com/wikis/gta-6/weapons/)): **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Gorse 425 $850, Shrewsbury Drifter $1,150, Shrewsbury Hobo $1,325, Fortune & Son Laird 350 $950, Wortham W-14 $1,400, Duke 556 $1,450**. The **Hauners H-AT** rocket launcher costs **$16,000** at Expanded stores ([Dexerto](https://www.dexerto.com/wikis/gta-6/weapons/launchers/hauners-h-at/), [FinalBoss](https://finalboss.io/gta-6-ammu-nation-locations), [NoobFeed](https://www.noobfeed.com/articles/gta-6-rocket-launcher-location)).
+> The **Standard Issue Weapons** goal for 100% is **50 of 66**, holding a weapon once registers it, and melee weapons and explosives count. You carry **two sidearms, two longarms and one melee weapon**, plus explosives. Ammu-Nation prices: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Gorse 425 $850, Shrewsbury Drifter $1,150, Shrewsbury Hobo $1,325, Fortune & Son Laird 350 $950, Wortham W-14 $1,400, Duke 556 $1,450**. The **Hauners H-AT** rocket launcher costs **$16,000** at Expanded stores.
 
 ## How weapons work
 
+![GTA 6 Progress Weapons page on the Guns tab, with the Scorpio Nipper .38 selected and its damage, accuracy, handling and range bars, and the counter at 1 of 52](/assets/uploads/gta-6-progress-weapons-guns.jpg)
+
 - **Not sure what to buy?** Our [best guns guide](article:gta-6-best-guns) picks one per class.
-- **66 standard weapons:** **53 guns, 9 melee weapons and 4 explosives**, by PowerPyx's and FinalBoss's count of the in-game list. Track them under **Progress → Weapons**.
-- **Whose count?** Totals online vary. GamesRadar's class-by-class list lands on about the same guns. Some trackers say about **51**, but those were partly built from trailers and previews, so we go with the 53 counted from the game's own list. GTABase's database lists **207** weapons because it adds every unique variant.
+- **66 standard weapons:** **53 guns, 9 melee weapons and 4 explosives**, by PowerPyx's and FinalBoss's count of the in-game list. Track them under **Progress → Weapons**, which has **Guns, Melee, Explosives** and **Variants** tabs.
+- **Our own count:** on our copy the **Guns** tab lists **52** entries (the counter reads 1 / 52), one fewer than PowerPyx's and FinalBoss's **53**. Weapons you haven't found still show there as locked tiles, so 52 is the tab's full length on our game. We're checking the Melee and Explosives tabs to see where the difference sits. Each weapon's page also shows its **standard issue stats**: damage, accuracy, handling and range.
+- **Whose count?** Totals online vary. GamesRadar's class-by-class list lands on about the same guns. Some trackers say about **51**; we go with the 53 counted from the game's own list. GTABase's database lists **207** weapons because it adds every unique variant.
 - **Unique variants** are extra: special versions of normal guns with their own name and fixed attachments. Our own Progress page counts **127**; PowerPyx, FinalBoss and GTABase list **130**. They **don't count** for 100%. See [free unique weapons](article:gta-6-free-unique-weapons).
 - **Owned weapons are shared** by Jason and Lucia. If you drop one, get it back from an **Ammu-Nation weapon locker** or your **personal vehicle's trunk**.
 - **Guns you pick up** from enemies count as discovered, but you don't keep them as owned guns unless you buy them, players report.

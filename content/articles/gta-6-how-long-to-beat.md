@@ -7,8 +7,8 @@ description: >-
 answer: >-
   Reviewers who finished it put GTA 6's **main story at about 50–60 hours**
   (around 40 if you rush), **80–100+ hours** with side content, and **200+
-  hours for 100%** or the Platinum. The story has **five chapters**. Rockstar
-  hasn't published an official length.
+  hours for 100%** or the Platinum. The story has **five chapters**. There's
+  no official length from Rockstar.
 category: gameplay
 status: published
 publishedAt: '2026-11-20T23:47:20Z'
@@ -68,24 +68,18 @@ faqs:
       thinks a full 100% save could take **300 hours or more**.
   - q: How many chapters does GTA 6 have?
     a: >-
-      **Five.** Several outlets agree on that. We don't list the missions in
+      **Five.** We don't list the missions in
       each one, to keep this page spoiler-free.
   - q: Can you keep playing after you beat GTA 6?
     a: >-
       Yes. Free roam carries on after the credits, and the 100% checklist only
       opens once the story is done. Guides say nothing on it is missable.
-  - q: Did Rockstar say GTA 6 takes 80 hours?
-    a: >-
-      Not as an official length. Rockstar North's Rob Nelson told The New York
-      Times that **his own playthrough** took about **80 hours**, including some
-      optional content, on a build from months before launch.
 updateLog:
   - date: '2026-12-11'
     note: >-
       Re-checked every figure against reviewers who finished the game (Screen
       Rant, Push Square, Pure Xbox, VGC) and the trophy guides. Story + side
-      content is now 80–100+ hours (was 70–110), 100% is 200+ hours, and five
-      chapters is confirmed by several outlets. Added a table of whose number
+      content is now 80–100+ hours (was 70–110) and 100% is 200+ hours. Added a table of whose number
       is whose, with dates, and explained Rockstar's 80-hour quote. We couldn't
       read HowLongToBeat itself.
   - date: '2026-11-24'
@@ -98,10 +92,10 @@ lastVerified: '2026-12-11'
 **GTA 6's main story takes about 50 to 60 hours, say reviewers who finished it.** Add side content and it's 80 to 100+ hours. Finishing everything (100%) takes 200 hours or more. No spoilers here, just the numbers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the story is split into **five chapters** ([Screen Rant](https://screenrant.com/gta-6-main-story-length-completion/), [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series), [FinalBoss](https://finalboss.io/gta-6-how-long-to-beat)). The **100% checklist** opens once you finish the story, and what you did before still counts (confirmed on our [100% guide](article:gta-6-100-percent-completion)).
+> The story is split into **five chapters**. The **100% checklist** opens once you finish the story, and what you did before still counts (see our [100% guide](article:gta-6-100-percent-completion)).
 
 > [!REPORTED]
-> Rockstar hasn't published an official length. The hours below are what each reviewer or guide reported (named in the table), and they depend a lot on how much side content each one did. We couldn't read HowLongToBeat itself, and no outlet we trust has quoted its player averages for GTA 6 yet.
+> There's no official length from Rockstar. The hours below are what each reviewer or guide reported (named in the table), and they depend a lot on how much side content each one did. We couldn't read HowLongToBeat itself, and no outlet we trust has quoted its player averages for GTA 6.
 
 ## The short answer
 
@@ -123,10 +117,6 @@ lastVerified: '2026-12-11'
 | [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series) trophy roadmap (Dec 9, 2026) | Not given | Not given | About **200 h** to the Platinum |
 | [FinalBoss](https://finalboss.io/gta-6-how-long-to-beat) (updated Dec 11, 2026) | **60–80 h**, including some optional jobs | Not given | Not given |
 | Our own copy (Nov 24, 2026) | About **45 h** at our pace (49.5% after 22 h) | | |
-
-## Rockstar's "80 hours"
-
-Before launch, Rockstar North's **Rob Nelson** told The New York Times that **his own playthrough** took about **80 hours**. That run included the main story plus some optional goals that tie into it, and it was played months before release ([Pure Xbox](https://www.purexbox.com/news/2026/08/gta-6-dev-hints-at-lengthy-80-hour-runtime-but-with-a-potential-catch-or-two), [Insider Gaming](https://insider-gaming.com/gta-6-playthrough-80-hours-rockstar/)). It's one developer's run, not an official story length, and it sits close to what reviewers report for story plus some side content.
 
 ## Our own pace
 
@@ -151,4 +141,4 @@ Our **Progress → Stats** page showed **49.5% story completion** after **22 hou
 
 ## How many missions?
 
-We've left out a mission count. Guides written before launch gave different totals, and we haven't seen a count from reviewers who finished the game that several outlets agree on. We also don't list mission names, so this page stays spoiler-free.
+We've left out a mission count, because guides give different totals. We also don't list mission names, so this page stays spoiler-free.

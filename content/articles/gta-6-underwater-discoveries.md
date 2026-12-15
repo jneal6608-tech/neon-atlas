@@ -15,9 +15,13 @@ sources:
   - { type: reported, title: "GTA 6: All 33 Underwater Discoveries & Locations Guide", url: "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide", publisher: "Gfinity" }
   - { type: reported, title: "GTA 6 Kenton Diving: All 33 Underwater Discoveries", url: "https://finalboss.io/gta-6-kenton-underwater-discoveries", publisher: "FinalBoss" }
   - { type: reported, title: "Secret Underwater Research Facility Location in Grand Theft Auto 6", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-underwater-research-facility-location/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 100% Completion Guide & Interactive Checklist", url: "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist", publisher: "GTABase" }
+  - { type: reported, title: "GTA 6 100% Completion Checklist and Requirements", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 100% Completion Checklist", url: "https://finalboss.io/gta-6-100-percent-completion", publisher: "FinalBoss" }
+  - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
 faqs:
-  - { q: "How many Underwater Discoveries are in GTA 6?", a: "**33**, confirmed by several outlets: GTABase, Gfinity and FinalBoss all count 33." }
-  - { q: "Do you need all Underwater Discoveries for 100% in GTA 6?", a: "Yes, **all 33** are on the 100% list, confirmed by several outlets. The separate **Underwater Discoveries** challenge only asks for **25**." }
+  - { q: "How many Underwater Discoveries are in GTA 6?", a: "**33**. Your total shows as x / 33 in the Progress menu." }
+  - { q: "Do you need all Underwater Discoveries for 100% in GTA 6?", a: "Yes, **all 33** are on the 100% list. The separate **Underwater Discoveries** challenge only asks for **25**." }
   - { q: "Where do you see Underwater Discoveries progress in GTA 6?", a: "Pause menu → **Progress → Collections → Exploration → Underwater Discoveries**, which shows how many of the 33 you've found." }
   - { q: "Do you need scuba gear for Underwater Discoveries?", a: "For most of them, yes. Scuba gear unlocks as you progress the story (Chapter 1), when Kenton's dive jobs in Key Lento open up. You equip it from the back of a boat that carries it." }
   - { q: "Are Kenton's treasures the same as Underwater Discoveries?", a: "No. Six of Kenton's wrecks are also discoveries, but his treasure sets are a separate collection with their own 100% target (5 of 7 sets), and the Belpoint Strait treasure site isn't a discovery at all." }
@@ -25,7 +29,7 @@ faqs:
 **Under the sea around Leonida are 33 hidden sights: shipwrecks, crashed planes, giant bones and secret labs.** Here's every one, with no story spoilers.
 
 > [!CONFIRMED]
-> **33 Underwater Discoveries** is confirmed by several outlets: [GTABase](https://www.gtabase.com/gta-6/map/?feature=underwater), [Gfinity](https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide) and [FinalBoss](https://finalboss.io/gta-6-kenton-underwater-discoveries) all give the same total, and GTABase and Gfinity give the same 33 names. That **all 33** are needed for 100% is confirmed by the 100% checklists of [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/), [FinalBoss](https://finalboss.io/gta-6-100-percent-completion) and [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist).
+> There are **33 Underwater Discoveries**, and **all 33** are needed for 100%.
 
 > [!REPORTED]
 > The rest is from players' guides (sources below). The count and names are GTABase's and Gfinity's; the **area for each one comes mainly from Gfinity's list**, so use your map to close in. We'll check the spots on our own copy.
@@ -127,7 +131,7 @@ Six of the discoveries are **Kenton's wrecks**, so you'll tick those off while t
 
 | Goal | What you need |
 | --- | --- |
-| **100% completion** | All **33** discoveries, confirmed by several outlets (GTABase, games.gg, FinalBoss, Push Square). See the [100% checklist](article:gta-6-100-percent-completion) |
+| **100% completion** | All **33** discoveries. See the [100% checklist](article:gta-6-100-percent-completion) |
 | **Underwater Discoveries** challenge | **25** of them. See [all challenges](article:gta-6-challenges-list) |
 | **Underwater Treasures** challenge | **85** treasures (a different list: doubloons, relics and the like) |
 

@@ -31,9 +31,22 @@ This repository has two parts:
   states it, (2) our own play shows it, or (3) **confirmed by agreement**: at least three independent trusted sources
   (established gaming outlets or guide sites that clearly played the game themselves, not one outlet repeating
   another) say the same specific thing (same button, number, place or price), no trusted source contradicts it, nothing
-  in our own play contradicts it, and Claude has checked it and judges it correct. Use `> [!CONFIRMED]`, link every
-  agreeing source, and write "confirmed by several outlets" (never "confirmed by Rockstar") for (3). If sources
+  in our own play contradicts it, and Claude has checked it and judges it correct. Use `> [!CONFIRMED]` and state the fact plainly: **readers never see source counts or "confirmed by several outlets"** (user rule, 2026-12-15: "that's just for us to know"). Keep every agreeing source in the page's frontmatter `sources:` list and in data/corrections.json. If sources
   disagree, or there are fewer than three, it stays reported. If later evidence contradicts it, downgrade and log it.
+- **Match every screenshot the user sends to the checklist (user rule, 2026-12-15).** Work out which item each photo
+  is on the user's screenshot checklist (https://claude.ai/artifact/TtqP3eTYf2v4VvxjiK3aKT, items match
+  `docs/SCREENSHOTS.md`), tick it in both places, use it where it fits, and tell the user what each photo counted as
+  and what it is still missing. Read the checklist's done.json first so the user's own ticks are kept.
 - **Use the user's own game pictures first.** When the user has sent screenshots for a topic, use one as that article's
   cover (`assets/ours/art/<slug>.jpg`, `-card`, `-share`), which the build prefers over official Rockstar art, so covers
   vary and show real gameplay. Every new post gets `publishedAt` (exact time) so Recent news lists it first.
+- **The game is out (user rule, 2026-12-15).** It released November 19, 2026. No pre-release language anywhere: no
+  "so far", "what we know", "expected", "will", "hasn't confirmed", trailer or leak evidence. Write about the game as it
+  is now, from sources that played it.
+- **Exact, never overclaimed (user rule, 2026-12-15).** Never title or describe a list as "every", "all" or "complete"
+  unless it matches the full in-game list (an in-game total or Rockstar's number); otherwise say how many we verified.
+  Trophies are a fun fact, never the reason a list stops. Guides say exactly where (area + landmark), how, and when
+  (chapter, time of day, who can play), with pictures.
+- **The site's goal:** people arrive from Google and AI search, get the exact answer, keep browsing, and see ads (the
+  income source once ads are approved). Judge every improvement by that.
+

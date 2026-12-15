@@ -20,7 +20,7 @@ faqs:
   - { q: "Can you buy cars in GTA 6?", a: "No. Players report there's no car website and no dealership that sells to you. You steal a car and **register** it to keep it." }
   - { q: "How do you keep a car in GTA 6?", a: "Steal it, take it to a **Pay 'n' Spray** (or Moses early on) and pick **Services → Register**. It becomes your personal vehicle." }
   - { q: "How much does it cost to register a car in GTA 6?", a: "Reportedly **$1,400 to $100,000**, depending on the car. Your **first** registration with Moses is reportedly free." }
-  - { q: "Can you buy boats, planes or helicopters in GTA 6?", a: "Not so far. Players report boats and aircraft can't be bought or registered; you can only use them for a while." }
+  - { q: "Can you buy boats, planes or helicopters in GTA 6?", a: "No. Players report boats and aircraft can't be bought or registered; you can only use them for a while." }
 ---
 **You can't buy cars in GTA 6, but you can still own as many as you can store.** Here's how it works, with no story spoilers.
 
@@ -29,7 +29,7 @@ faqs:
 
 ## Can you buy a car?
 
-**No.** Players report there's **no in-game car website** like the ones in GTA V, and the showrooms you can walk into **don't sell** to you. Nothing has been announced about adding car buying later.
+**No.** Players report there's **no in-game car website** like the ones in GTA V, and the showrooms you can walk into **don't sell** to you.
 
 ## How to own a car instead
 

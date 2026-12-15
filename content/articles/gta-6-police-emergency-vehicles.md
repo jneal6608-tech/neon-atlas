@@ -33,7 +33,7 @@ faqs:
 **GTA 6 is full of police cruisers, ambulances and fire trucks, and you can take almost any of them for a spin.** Here's every police and emergency vehicle guides list, where they spawn, what happens when you steal one, and what's in a cop car's trunk, with no story spoilers.
 
 > [!REPORTED]
-> From vehicle databases and guides by people playing the game (sources below). Spawn spots come from GTABase's heatmaps: they show where a vehicle turns up most, not a guaranteed spot. Guides don't all list the same vehicles yet; where they differ, we say so.
+> From vehicle databases and guides by people playing the game (sources below). Spawn spots come from GTABase's heatmaps: they show where a vehicle turns up most, not a guaranteed spot. Guides don't all list the same vehicles; where they differ, we say so.
 
 ## The quick version
 
@@ -109,7 +109,7 @@ GTABase lists **30** vehicles in GTA 6's **Emergency** class. Here they are, gro
 | --- | --- |
 | **Interstate Stockade '99** | Armored cash truck. These matter for robbing bank vaults: see [bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 
-**No coast guard (yet):** no guide we read lists a coast guard boat by that name. Police boats and the airboat are what's listed so far. Military vehicles like the tank are a different class: see [secret bunker and tank](article:gta-6-secret-bunker-tank).
+**No coast guard:** no guide we read lists a coast guard boat by that name. Police boats and the airboat are what's listed. Military vehicles like the tank are a different class: see [secret bunker and tank](article:gta-6-secret-bunker-tank).
 
 ## How they count for 100%
 
@@ -142,7 +142,7 @@ Police cars sit **parked outside police stations**, and PC Gamer names stations 
 
 That's **14** stations, plus the extra branches GTA Boss lists. Don't expect to walk into every building: games.gg says free-roam access to station interiors isn't confirmed.
 
-**Fire stations:** there's no trusted full list yet, so check the spawn spots above first. Fire stations are worth a look too: a fire truck is parked by the **Vice-Dale County Fire Rescue** station, next to hoop 32 in our [basketball hoops](article:gta-6-basketball-hoops) guide.
+**Fire stations:** there's no trusted full list, so check the spawn spots above first. Fire stations are worth a look too: a fire truck is parked by the **Vice-Dale County Fire Rescue** station, next to hoop 32 in our [basketball hoops](article:gta-6-basketball-hoops) guide.
 
 ## How to steal a police car or ambulance
 

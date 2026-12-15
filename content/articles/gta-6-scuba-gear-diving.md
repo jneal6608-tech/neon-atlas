@@ -85,11 +85,10 @@ faqs:
 updateLog:
   - date: '2026-12-12'
     note: >-
-      Re-checked and expanded: every free scuba gear spot after Chapter 1
+      Re-checked and expanded: the free scuba gear spots after Chapter 1
       (Kenton's boat, Vice City, Capri, Port Gellhorn and more), what the kit
       includes, the metal detector and more dive controls, and what to dive
-      for. Kenton's boat and the kit contents are now confirmed by several
-      outlets.
+      for. Kenton's boat and the kit contents are now confirmed.
   - date: '2026-12-02'
     note: Linked our new shipwreck treasure guide.
   - date: '2026-11-24'
@@ -97,10 +96,10 @@ updateLog:
 updated: '2026-12-12'
 lastVerified: '2026-12-12'
 ---
-**Scuba gear in GTA 6 is free, but you have to know where it's lying around.** Here's how it unlocks, every spot to pick it up after Chapter 1, the dive controls and what to dive for, with no story spoilers.
+**Scuba gear in GTA 6 is free, but you have to know where it's lying around.** Here's how it unlocks, where to pick it up after Chapter 1, the dive controls and what to dive for, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** scuba diving unlocks with **Island Dreams**, an early **Chapter 1** side mission with **Kenton** ([Game Rant](https://gamerant.com/gta-6-scuba-gear-location/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-find-scuba-gear-in-gta-6/), [Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-scuba-dive)). After Chapter 1, **Kenton's boat** at his dive shop in Key Lento still has a free kit ([GTABase](https://www.gtabase.com/gta-6/articles/where-to-get-scuba-gear-in-gta-6-after-chapter-1), [Insider Gaming](https://insider-gaming.com/gta-6-scuba-gear-location/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-find-scuba-gear-in-gta-6/)). The kit comes with a **metal detector** and a **speargun** ([Game Rant](https://gamerant.com/gta-6-scuba-gear-location/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-find-scuba-gear-in-gta-6/), [Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-scuba-dive)), and you never have to buy one: free kits lie on **docks and boats** around Leonida ([GTABase](https://www.gtabase.com/gta-6/articles/where-to-get-scuba-gear-in-gta-6-after-chapter-1), [Game Rant](https://gamerant.com/gta-6-scuba-gear-location/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-find-scuba-gear-in-gta-6/)).
+> Scuba diving unlocks with **Island Dreams**, an early **Chapter 1** side mission with **Kenton**. After Chapter 1, **Kenton's boat** at his dive shop in Key Lento still has a free kit. The kit comes with a **metal detector** and a **speargun**, and you never have to buy one: free kits lie on **docks and boats** around Leonida.
 
 > [!REPORTED]
 > The other pickup spots and the extra controls come from players' guides (sources below); most spots are listed by one or two guides, so look around the dock if a kit isn't exactly where we say. The underwater screenshot is from our own PS5 copy.
@@ -159,6 +158,7 @@ Watch the **oxygen bar** (top left) while you dive. You can swim underwater with
 | --- | --- | --- |
 | **Kenton's shipwreck treasure** | **7 treasure sets** he buys from you; **5** count for 100% | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
 | **Underwater Discoveries** | **33** wrecks, reefs, planes and **Burg** facilities, all for 100% | [Underwater discoveries](article:gta-6-underwater-discoveries) |
+| **Ghost lighthouse wreck** | A night-only dive east of the St. Lucia Lighthouse for the **Cursed Knife** | [Ghost Ship and lighthouse](article:gta-6-ghost-ship-lighthouse) |
 | **Free guns** | The **Drug Mule KZ-59** rifle lies by a sunken speedboat off **Riquezas Keys** | [Free unique weapons](article:gta-6-free-unique-weapons) |
 | **A sunken yacht safe** | A **luxury watch** in a safe off Capri | [Luxury watches](article:gta-6-luxury-watches) |
 | **The kraken** | A huge easter egg on the sea floor off Vice City | [Kraken](article:gta-6-kraken) |

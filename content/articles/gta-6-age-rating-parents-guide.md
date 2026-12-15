@@ -8,7 +8,7 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 age rating
 publishDate: 2026-11-15
-updated: 2026-11-15
+updated: '2026-12-15'
 lastVerified: 2026-11-15
 related: [gta-6-editions-standard-vs-ultimate, gta-6-characters, is-gta-6-on-pc]
 sources:
@@ -19,7 +19,7 @@ faqs:
   - { q: "What age is GTA 6 for?", a: "Rockstar's store lists a **minimum age of 17** for GTA VI in the US. Ratings in other regions are set by local boards (PEGI in Europe, for example); check the listing in your region." }
   - { q: "Does GTA 6 have in-game purchases?", a: "Yes. Rockstar's official site lists **\"In-Game Purchases\"** next to the rating." }
 ---
-**GTA VI is for adults.** The Rockstar Store lists a **minimum age of 17** for the US release, and Rockstar's official site lists content descriptors covering violence, sex, nudity, drugs and strong language, plus **in-game purchases**.
+**GTA VI is for adults.** The Rockstar Store lists a **minimum age of 17** in the US, and Rockstar's official site lists content descriptors covering violence, sex, nudity, drugs and strong language, plus **in-game purchases**.
 
 > [!CONFIRMED]
 > Content descriptors on Rockstar's official GTA VI site: **Blood and Gore, Intense Violence, Mature Humor, Nudity, Strong Language, Strong Sexual Content, Use of Drugs and Alcohol.** Interactive element: **In-Game Purchases.** The Rockstar Store product data lists a required minimum age of 17.
@@ -39,11 +39,11 @@ These descriptor names are the ones the US ratings board (ESRB) uses. In plain t
 | Mature Humor | Humour that includes adult themes |
 | In-Game Purchases | Players can buy extra content with real money |
 
-Definitions are summarized from the [ESRB ratings guide](https://www.esrb.org/ratings-guide/). The official story setup also centers on crime: in Rockstar's words, the leads end up "in the middle of a criminal conspiracy" (see [story](article:gta-6-story-what-we-know)).
+Definitions are summarized from the [ESRB ratings guide](https://www.esrb.org/ratings-guide/). The game itself is built around crime: you play as criminals, and activities include robbing banks and stores, stealing cars and selling stolen goods (see [the main characters](article:gta-6-characters)).
 
 ## Outside the US
 
-Each region has its own ratings board (PEGI in most of Europe, the USK in Germany, the ACB in Australia, and so on). We haven't verified the final rating from each board yet. The rating printed on the store listing in your country is the one that applies.
+Each region has its own ratings board (PEGI in most of Europe, the USK in Germany, the ACB in Australia, and so on). The rating printed on the store listing or box in your country is the one that applies.
 
 ## Parental controls that matter for GTA VI
 
@@ -52,7 +52,3 @@ Each region has its own ratings board (PEGI in most of Europe, the USK in German
 - **Online communication:** limit who a child account can message or voice chat with.
 
 Set these up in the **PlayStation Family** or **Xbox Family Settings** app, or in the console's family settings menus.
-
-## What we don't know yet
-
-Rockstar hasn't detailed what the in-game purchases are, or whether GTA VI includes online multiplayer at launch. We'll update this page once that's confirmed.

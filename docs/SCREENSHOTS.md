@@ -28,7 +28,7 @@ gameplay, or fills a gap an article says we haven't captured yet.
 - [ ] **After a "Failed" screen:** the retry or checkpoint options. Article: `gta-6-mission-failed`
 - [x] **Low or empty gas tank** (the fuel gauge). Article: `gta-6-gas-refuel`
 - [x] **A garage or property:** one you own, or one for sale. Article: `gta-6-garages-properties`
-- [ ] **Picking up a collectible,** or Progress → Collections. Article: `gta-6-collectibles`
+- [x] **Picking up a collectible,** or Progress → Collections. Article: `gta-6-collectibles`
 - [x] **A side job paying out** (the money on screen). Article: `gta-6-how-to-make-money`
 - [x] **Progress → Stats** with the completion percentage (not Story Recap). Article: `gta-6-how-long-to-beat`
 - [x] **A few different cars** with their names showing. Article: `gta-6-vehicles-named-so-far`
@@ -68,9 +68,9 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 ## New guides (2026-11-24)
 
 - [x] **A gym** (inside, or the membership prompt). Article: `gta-6-gyms-strength-cardio-focus`
-- [ ] **Running on a treadmill or riding a bike** for Cardio. Article: `gta-6-gyms-strength-cardio-focus`
+- [x] **Running on a treadmill or riding a bike** for Cardio. Article: `gta-6-gyms-strength-cardio-focus`
 - [x] **A standout vehicle** (a rare car, or its Waink scan). Article: `gta-6-standout-vehicles`
-- [ ] **Progress → Vehicles → Standout** list. Article: `gta-6-standout-vehicles`
+- [x] **Progress → Vehicles → Standout** list. Article: `gta-6-standout-vehicles`
 
 ## Still needed for covers (2026-11-25)
 
@@ -92,7 +92,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 ## New guides (2026-11-27)
 
 - [ ] **Putting on body armor** (the Items tab, or the blue armor bar). Article: `gta-6-healing-body-armor`
-- [ ] **A street race** (the start line, or the race menu). Article: `gta-6-street-races`
+- [x] **A street race** (the start line, or the race menu). Article: `gta-6-street-races`
 
 ## New guides (2026-11-28)
 
@@ -102,7 +102,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 ## New guides (2026-11-29)
 
 - [ ] **Studying an animal through binoculars** (the Study icon lit up). Article: `gta-6-study-animals-binoculars`
-- [ ] **Progress → Animals** (the animal log page). Article: `gta-6-study-animals-binoculars`
+- [x] **Progress → Animals** (the animal log page). Article: `gta-6-study-animals-binoculars`
 - [ ] **First-person look-around** (hold L2, press R3 while standing still). Article: `gta-6-first-person-mode`
 - [ ] **Settings → Camera → Phone Display** option. Article: `gta-6-first-person-mode`
 - [ ] **Pay 'n' Spray → Services → Register** on a stolen car. Article: `gta-6-can-you-buy-cars`
@@ -118,7 +118,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **The JoySystem console menu at home** (the list of video games). Article: `gta-6-arcade-video-games`
 - [ ] **A Bang For Your Buck arcade machine.** Article: `gta-6-arcade-video-games`
-- [ ] **Progress → Challenges** (the challenge list with ticks). Article: `gta-6-challenges-list`
+- [x] **Progress → Challenges** (the challenge list with ticks). Article: `gta-6-challenges-list`
 - [ ] **Inside a Payday Loans store** (the counter, alarm panel or back-room safe). Article: `gta-6-payday-loans-robbery`
 
 ## New guides (2026-12-02)
@@ -140,14 +140,14 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **Picking up a luxury watch** (the watch name on screen). Article: `gta-6-luxury-watches`
 - [ ] **Progress → Styles** (or wherever the game lists watches and magazine styles). Article: `gta-6-luxury-watches`
-- [ ] **A random event happening** (a roadside crash, a robbery or someone waving you down). Article: `gta-6-random-events`
+- [x] **A random event happening** (a roadside crash, a robbery or someone waving you down). Article: `gta-6-random-events`
 - [ ] **Looting a trunk at a random event** (cash or a gun inside). Article: `gta-6-random-events`
 
 ## New guides (2026-12-05)
 
 - [ ] **Map → Activities → Target Deck** (Bret's hunting list). Article: `gta-6-bret-target-decks-unique-animals`
 - [ ] **A unique animal** in your scope or binoculars (or its name after you pick it up). Article: `gta-6-bret-target-decks-unique-animals`
-- [ ] **Picking up a collectible card** (the set counter at the top right). Article: `gta-6-collectible-cards`
+- [x] **Picking up a collectible card** (the set counter at the top right). Article: `gta-6-collectible-cards`
 - [ ] **Scanning a style magazine with WAiNK.** Article: `gta-6-magazines-styles`
 
 ## New guides (2026-12-07)
@@ -157,7 +157,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Robbery Opportunity icon:** map with Robberies → Illegal Operations filter, hovering an unvisited "Robbery Opportunity" showing the key valuables count. Reference: https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/. Article: `gta-6-illegal-operations-safe-codes`
 - [ ] **Smash 'n' Grab map card:** map Robberies → Smash 'n' Grabs, a jewelry store selected showing security level and take value. Reference: https://www.gtabase.com/gta-6/map/?feature=smash-n-grab. Article: `gta-6-smash-n-grab`
 - [ ] **Jewelry back-room safe:** back room of any jewelry store with the safe keypad and the "Safe Code?" or Plant Explosive prompt on screen. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/. Article: `gta-6-smash-n-grab`
-- [ ] **Radio wheel on foot:** anywhere in Vice City wearing headphones, hold D-pad Left, with the Radio tab and a station highlighted. Reference: https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-turn-on-the-radio/. Article: `gta-6-radio-stations`
+- [x] **Radio wheel on foot:** anywhere in Vice City wearing headphones, hold D-pad Left, with the Radio tab and a station highlighted. Reference: https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-turn-on-the-radio/. Article: `gta-6-radio-stations`
 - [ ] **The Vault poster:** inside The Vault nightclub, downtown Vice City, the red Vault poster by the entrance or ticket window with the WAiNK scan prompt showing. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-secret-radio-stations. Article: `gta-6-radio-stations`
 - [ ] **Cheats list:** Progress menu → Cheats after the story, showing the list with unlock tasks (no story content visible). Reference: https://beebom.com/gta-6-cheat-codes/. Article: `gta-6-cheats`
 - [ ] **Money cheat entered:** phone out with L1+R1 held, the $250,000 message and the "saving and trophies disabled" warning on screen. Reference: https://www.gtaboom.com/gta-6-cheats-9nd6. Article: `gta-6-cheats`
@@ -182,7 +182,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **No Flusher collection page:** pause menu → Progress → Collections → WAiNK Locations → No Flusher Tags showing the counter. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags. Article: `gta-6-no-flusher-tags`
 - [ ] **WAiNK landmark scan:** at the end of the Downtown pier with WAiNK open on the Dock Ring Ferris wheel and the "WAiNK it" prompt showing. Reference: https://finalboss.io/gta-6-waink-scan-locations. Article: `gta-6-waink-scan-locations`
 - [ ] **Peewees billboard:** on the ground at the US-10/US-35 interchange in Balsero, facing the west side of the pink Mr Enigma billboard, with WAiNK open. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-peewees-billboards. Article: `gta-6-waink-scan-locations`
-- [ ] **Collections tabs:** pause menu → Progress → Collections showing the Kenton's Treasures, Collectible Cards, WAiNK Locations and Exploration tabs with counters. Reference: https://www.gtaboss.gg/gta-6/collectibles. Article: `gta-6-collectibles`
+- [x] **Collections tabs:** pause menu → Progress → Collections showing the Kenton's Treasures, Collectible Cards, WAiNK Locations and Exploration tabs with counters. Reference: https://www.gtaboss.gg/gta-6/collectibles. Article: `gta-6-collectibles`
 - [ ] **Progress weapons page:** pause menu → Progress → Weapons with the Standard Issue Weapons counter (x of 66) visible. Reference: https://www.powerpyx.com/gta-6-100-completion-checklist/. Article: `gta-6-weapons-list`
 - [ ] **Launcher at an Expanded store:** at the Big Shots (Hamlet) counter, the buy menu on the Hauners H-AT showing $16,000 and its stats. Reference: https://www.dexerto.com/wikis/gta-6/weapons/launchers/hauners-h-at/. Article: `gta-6-weapons-list`
 - [ ] **Stock type on map:** Map → Ammu-Nations, hovering an Expanded store icon so its stock label and feature icons show. Reference: https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/. Article: `gta-6-ammu-nation-weapons`
@@ -242,7 +242,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Scooter Bros Retrieve screen:** phone → Scooter Bros → Impounded Vehicles, with the Retrieve fee on screen. Reference: https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6. Article: `gta-6-impound-lot`
 - [ ] **Pay 'n' Spray list:** map → Vehicles → Pay 'n' Sprays opened, with the shop names and the x / 19 counter at bottom left. Reference: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/. Article: `gta-6-pay-n-spray-mod-shops`
 - [ ] **Mod Shops list:** map → Vehicles → Mod Shops opened, with every shop name and its counter. Reference: https://www.powerpyx.com/gta-6-all-mod-shops-locations/. Article: `gta-6-pay-n-spray-mod-shops`
-- [ ] **Burnished Alvino:** Starfish Island, the middle south-side property, small garage left of the courtyard, with the bike in view. Reference: https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/. Article: `gta-6-motorcycles`
+- [ ] **Burnished Alvino:** Starfish Island, the mansion on the southeast side, open garage bay left of the courtyard, with the bike in view. Reference: https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/. Article: `gta-6-motorcycles`
 - [ ] **Bikes progress list:** pause → Progress → Vehicles → Bikes, with the x / 29 counter. Reference: https://www.powerpyx.com/gta-6-all-bikes/. Article: `gta-6-motorcycles`
 - [ ] **Cheats list:** Pause > Progress > Cheats, with the list open showing a few cheats with their unlock tasks. Reference: https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes. Article: `gta-6-cheats`
 - [ ] **Cheat warning:** just after entering a cheat on the phone, the on-screen notice that saving and trophies are off. Reference: https://www.gtaboom.com/gta-6-cheats-9nd6. Article: `gta-6-cheats`
@@ -254,8 +254,8 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Mission panel:** the pause menu during a mission with the right-hand mission panel open (crop out the mission name). Reference: https://beebom.com/gta-6-cancel-or-restart-mission/. Article: `gta-6-mission-failed`
 - [ ] **ATM menu:** at the ATM outside Chuck's Tackle & Shot in Key Lento, with the Deposit / Withdraw / Transactions menu on screen. Reference: https://beebom.com/gta-6-atm-locations/. Article: `gta-6-buckme-bank`
 - [ ] **BuckMe tiers:** BuckMe app scrolled to the account-limit / Perks screen showing your tier (Silver, Gold or Premium) and its discount. Reference: https://games.gg/grand-theft-auto-vi/guides/when-do-buckme-limits-increase-gta-6/. Article: `gta-6-buckme-bank`
-- [ ] **Gym reception:** at Grand Majestic Gym in Tequesta, the $250 membership prompt at the front desk, or a treadmill workout in progress. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gym-locations-membership-prices/. Article: `gta-6-gyms-strength-cardio-focus`
-- [ ] **Fitness app:** the phone's Fitness app showing Strength, Cardio and Focus levels and the workout window. Reference: https://beebom.com/how-to-increase-stats-in-gta-6/. Article: `gta-6-gyms-strength-cardio-focus`
+- [x] **Gym reception:** at Grand Majestic Gym in Tequesta, the $250 membership prompt at the front desk, or a treadmill workout in progress. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gym-locations-membership-prices/. Article: `gta-6-gyms-strength-cardio-focus`
+- [x] **Fitness app:** the phone's Fitness app showing Strength, Cardio and Focus levels and the workout window. Reference: https://beebom.com/how-to-increase-stats-in-gta-6/. Article: `gta-6-gyms-strength-cardio-focus`
 - [ ] **Switch prompt on foot:** free roam with your partner nearby, hold D-pad right so the partner menu and both portraits with the R1 prompt are on screen. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-character-switching. Article: `gta-6-how-to-switch-characters`
 - [ ] **Greyed-out partner:** hold D-pad right when the partner's portrait is dark or grey (partner busy). Reference: https://beebom.com/gta-6-dual-protagonists-switching-system-guide/. Article: `gta-6-how-to-switch-characters`
 - [ ] **Phone Display setting:** Pause → Settings → Camera, scroll to Comfort with Phone Display highlighted (Default / First Person). Reference: https://www.gtabase.com/gta-6/articles/gta-6-phone-guide-every-app-explained. Article: `gta-6-phone-while-driving`
@@ -269,7 +269,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **Starlet Motel kitchen card:** in the Starlet Motel kitchen in Port Gellhorn during Chapter 2, with the Victor Maravilla card visible on the fridge. Reference: https://games.gg/grand-theft-auto-vi/guides/all-chapter-2-missables-in-gta-6/. Article: `gta-6-missables`
 - [ ] **Del Rio Boulevard Garage door:** at the garage beside Auntie's Place in La Perle, with the keypad and the bow drawn by the door on screen. Reference: https://games.gg/grand-theft-auto-vi/guides/all-chapter-3-missables-in-gta-6/. Article: `gta-6-missables`
-- [ ] **Vehicle database:** Progress → the vehicle database page, showing the class list with base-model counts. Reference: https://www.powerpyx.com/gta-6-all-vehicles/. Article: `gta-6-all-cars-list`
+- [x] **Vehicle database:** Progress → the vehicle database page, showing the class list with base-model counts. Reference: https://www.powerpyx.com/gta-6-all-vehicles/. Article: `gta-6-all-cars-list`
 - [ ] **Busy-road scan:** a WAiNK scan of a passing supercar on an Ocean Beach street, with the scan panel showing the car's name. Reference: https://www.gtabase.com/gta-6/vehicles/best-vehicles/?class=super. Article: `gta-6-all-cars-list`
 - [ ] **Emerus in its container:** inside the Chatfield Storage & Logistics yard on Waxman Island (next to the Pay 'n' Spray), the purple Emerus in its open shipping container. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-waxman-island-safe-code-purple-drank-emerus/. Article: `gta-6-waxman-island-emerus`
 - [ ] **Emerus Waink scan:** the Waink scan card for the Purple Drank Emerus, showing Access, Security, Tracker, Sell Value and Cost to Register (settles the tracker disagreement). Reference: https://insider-gaming.com/progen-purple-drank-emerus-gta-6/. Article: `gta-6-waxman-island-emerus`
@@ -305,9 +305,9 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Gun store hold-up:** aiming at a gun store clerk with the Cash prompt showing. Reference: https://www.gtabase.com/articles/gta-6/gta-6-will-let-you-rob-almost-any-store. Article: `gta-6-rob-stores-stick-ups`
 - [ ] **Tracker icon:** driving a stolen car with a red Advanced tracker, the tracker icon above the mini-map. Reference: https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6. Article: `gta-6-vehicle-trackers`
 - [ ] **WAiNK tracker scan:** a parked supercar in Vice Beach or Capri with the WAiNK scan card showing the tracker type and cost to register. Reference: https://beebom.com/gta-6-vehicle-trackers/. Article: `gta-6-vehicle-trackers`
-- [ ] **FF-50 in store:** at an Expanded gun store, the Fairview FF-50 menu with its price and stat bars. Reference: https://beebom.com/gta-6-best-weapons/. Article: `gta-6-best-guns`
+- [x] **FF-50 in store:** at an Expanded gun store, the Fairview FF-50 menu with its price and stat bars. Reference: https://beebom.com/gta-6-best-weapons/. Article: `gta-6-best-guns`
 - [ ] **Weapon wheel loadout:** the weapon wheel with a pistol, SMG, rifle and sniper rifle equipped. Reference: https://www.gtabase.com/gta-6/articles/best-guns-to-buy-in-gta-6. Article: `gta-6-best-guns`
-- [ ] **Map Activities filter:** the pause map with the Activities filter open, showing racing, drone and sports icons. Reference: https://www.gtabase.com/gta-6/articles/best-things-to-do-in-gta-6-outside-main-story. Article: `gta-6-things-to-do`
+- [x] **Map Activities filter:** the pause map with the Activities filter open, showing racing, drone and sports icons. Reference: https://www.gtabase.com/gta-6/articles/best-things-to-do-in-gta-6-outside-main-story. Article: `gta-6-things-to-do`
 - [ ] **Scuba kit on Kenton's boat:** at the Key Lento dive shop, the Scuba Gear prompt at the back of the boat by the yellow tanks. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-find-scuba-gear-in-gta-6/. Article: `gta-6-scuba-gear-diving`
 - [ ] **Vice City scuba kit:** at the marina by the Rialto Islands bridge, the kit behind the white cooler. Reference: https://insider-gaming.com/gta-6-scuba-gear-location/. Article: `gta-6-scuba-gear-diving`
 - [ ] **Photo Studio save:** inside Photo Studio with the Save Photo prompt on screen. Reference: https://games.gg/grand-theft-auto-vi/guides/where-photo-studio-pictures-are-saved-grand-theft-auto-6/. Article: `gta-6-photo-studio`
@@ -317,3 +317,106 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Pristine study card:** the binoculars Study card on an animal in Mount Kalaga showing the recommended weapon and value range. Reference: https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6. Article: `gta-6-hunting`
 - [ ] **Selling to Bret:** behind Bret's store, hanging a carcass with the payout on screen. Reference: https://gamerant.com/gta-6-hunting-unlock-guide/. Article: `gta-6-hunting`
 - [ ] **Bike kick:** on the Vice Beach sand on a bicycle, mid-kick at a pedestrian. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-unlock-ten-pin-achievement-in-gta-6/. Article: `gta-6-fighting-weave-tackle`
+
+## New guides (2026-12-13)
+
+- [ ] **Millport jewelry box:** at the Millport jewelry box stash with the pickup prompt or its value on screen. Reference: https://www.gtabase.com/gta-6/map/. Article: `gta-6-hidden-packages`
+- [ ] **Watson Bay shed:** the keypad on the runaway-bag shed with the code entry screen showing. Reference: https://www.gtabase.com/gta-6/map/. Article: `gta-6-hidden-packages`
+- [ ] **Randy's list:** Map → Robberies with Randy's Wish List open and its crossed-off names visible. Reference: https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/. Article: `gta-6-randys-wish-list`
+- [ ] **Banshee showroom:** inside Sunrise Premium Autos with the Banshee in frame. Reference: https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations. Article: `gta-6-randys-wish-list`
+- [ ] **Stamina message:** the "Max stamina increased" message after The Final Flush. Reference: https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/. Article: `gta-6-permanent-stat-boosts`
+- [ ] **Stats screen:** the stats screen showing the health, stamina and Focus bars. Reference: https://insider-gaming.com/. Article: `gta-6-permanent-stat-boosts`
+- [ ] **WAiNK scan card:** a full WAiNK scan card showing Sell Value and Cost to Register. Reference: https://www.gtaboss.gg/. Article: `gta-6-waink-app-car-scanner`
+- [ ] **Pay 'n' Spray tracker:** the Pay 'n' Spray menu offering Standard Tracker registration. Reference: https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6. Article: `gta-6-fastest-cars`
+- [ ] **Police Parking jump:** the jump ramp at Vice-Dale Police Parking with the jump icon on the minimap. Reference: https://www.powerpyx.com/. Article: `gta-6-stunt-jumps`
+- [ ] **Armor on:** the Items tab with the vest selected, then the HUD with the blue armor bar. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-get-and-equip-body-armor-in-gta-6/. Article: `gta-6-healing-body-armor`
+- [ ] **Ammu-Nation vest:** the gun store menu showing body armor at $250. Reference: https://www.dexerto.com/wikis/gta-6/equipment/body-armor/. Article: `gta-6-healing-body-armor`
+- [ ] **Key Lento Rusty Anchor card:** inside The Rusty Anchor in northwest Key Lento, by the Captain's Log Room, with the card on screen. Reference: https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough. Article: `gta-6-key-lento-collectibles`
+- [ ] **Badger R&D Tower WAiNK scan:** on Sunset Dr in Key Lento with the WAiNK app scanning the Badger R&D Tower. Reference: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks. Article: `gta-6-key-lento-collectibles`
+- [ ] **Port Gellhorn caged court:** the four-hoop caged basketball court on Gellhorn Ave with a hoop in view. Reference: https://www.pushsquare.com/guides/gta-6-port-gellhorn-collectibles-and-secrets-walkthrough. Article: `gta-6-port-gellhorn-collectibles`
+- [ ] **Gellhorn Fun Fair scan:** the WAiNK app aimed at the big wheel at the fair off Orchard Ave. Reference: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks. Article: `gta-6-port-gellhorn-collectibles`
+- [ ] **Can't save prompt:** Pause → Game with Save Game greyed out while wanted. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-how-to-save. Article: `gta-6-how-to-save`
+- [ ] **Load Game autosave slot:** the Load Game screen showing the Autosave entry above the manual saves. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-how-to-save. Article: `gta-6-how-to-save`
+- [ ] **RydeMe in-car prompts:** inside a RydeMe car with the Skip Journey ($100) and Hurry Up ($5) prompts on screen. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-fast-travel. Article: `gta-6-fast-travel`
+- [ ] **Paradise Taxi contact:** phone Contacts with Paradise Taxi highlighted. Reference: https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6. Article: `gta-6-fast-travel`
+- [ ] **Boat and jet ski in Key Lento:** the dock with the fishing boat and the jet ski on its trailer (Chapter 1). Reference: https://gta.guide/gta-6/guides/boats-and-jet-skis. Article: `gta-6-boats-jet-skis`
+- [ ] **Anchor in the vehicle menu:** on a boat in open water with the vehicle menu's Anchor tile lowered. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-get-a-boat-and-drive/. Article: `gta-6-boats-jet-skis`
+- [ ] **Discovered Styles counter:** Progress → Collections → Exploration → Discovered Styles, showing the watch count out of 34. Reference: https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/. Article: `gta-6-luxury-watches`
+- [ ] **Kingpin Bowling Orca watch:** the security-monitor room in Kingpin Bowling, Port Gellhorn, with the watch on the round table. Reference: https://beebom.com/gta-6-luxury-watches-locations/. Article: `gta-6-luxury-watches`
+
+## New guides (2026-12-14)
+
+- [ ] **Ghost lighthouse at night:** at the foot of the St. Lucia Lighthouse on Little Hardin Island after midnight, fog rolling in, tower and lit walkway in view. Reference: https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough-and-where-to-find-the-ghost-lighthouse. Article: `gta-6-ghost-ship-lighthouse`
+- [ ] **Cursed Knife pickup:** on the seabed east of the lighthouse, the small wooden wreck with the Cursed Knife prompt and the metal detector on screen. Reference: https://www.gtaboom.com/gta-6-ghost-lighthouse-cursed-knife-ghost-ship-guide-6682. Article: `gta-6-ghost-ship-lighthouse`
+- [x] **Tenebrae Lux first board:** JoySystem at home, Tenebrae Lux's first sliding board with towers and flat pieces visible. Reference: https://games.gg/grand-theft-auto-vi/guides/gta-6-tenebrae-lux-minigame/. Article: `gta-6-tenebrae-lux` (would replace the portrait cover)
+- [ ] **Tenebrae Lux phone room:** the bunker phone room with the calendar and wall phone in view. Reference: https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions. Article: `gta-6-tenebrae-lux`
+- [ ] **UFO roadside car:** night, the dirt pull-off northwest of the Starlet Motel, the parked car with doors open and lights flashing. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-ufo-abduction. Article: `gta-6-ufo-aliens`
+- [ ] **Alien base gate:** the fenced compound and radio tower near Southpoint Airfield, south of Hamlet, by day. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-ufo-abduction. Article: `gta-6-ufo-aliens`
+- [ ] **Brainwashing TV room:** in the Big Pine bunker, the chair facing the TV with the sit prompt. Reference: https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/. Article: `gta-6-president-russo-conspiracy` (would replace the portrait cover)
+- [ ] **Hospital keypad:** the keypad right of reception in the brainwashing facility. Reference: https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing. Article: `gta-6-president-russo-conspiracy`
+- [ ] **Big Pine hatch:** the ground hatch with the keypad on the nearby tree, by day. Reference: https://www.gtabase.com/gta-6/strangers/president-russos-bunkers. Article: `gta-6-secret-bunker-tank`
+- [ ] **Styles progress:** Progress → Collections → Exploration → Discovered Styles counter (x of 79). Reference: https://www.powerpyx.com/gta-6-100-completion-checklist/. Article: `gta-6-clothes-outfits-haircuts`
+- [ ] **Strangers & Freaks flyer:** in Skeeter's bar in Hamlet, Kirk's Skunk Ape flyer on the wall. Reference: https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape. Article: `gta-6-strangers-and-freaks`
+- [ ] **Missing Persons poster:** inside the Starlet Motel office in Port Gellhorn, with the poster on screen. Reference: https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists. Article: `gta-6-strangers-and-freaks`
+- [ ] **Phone plugins:** the phone's Settings with the plugin list (cop scanner, Key Cloner). Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-phone-apps. Article: `gta-6-phone-apps`
+- [ ] **Scooter Bros app:** the car list with the delivery price and the Upgrade to Premium option. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-phone-apps. Article: `gta-6-phone-apps`
+- [ ] **Progress → Stats (standout total):** the Stats page showing standout vehicles found "x of ..." to settle 267 vs 281 (the Standout tab itself is done, 2026-12-15). Reference: https://www.powerpyx.com/?p=380595. Article: `gta-6-standout-vehicles`
+- [ ] **Burnished Alvino:** the open garage bay left of the courtyard of the southeast Starfish Island mansion. Reference: https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/. Article: `gta-6-motorcycles`
+- [ ] **Vehicle menu, Windows option:** hold D-pad Left, Vehicle tab, Windows (or Roof in a convertible) highlighted. Reference: https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c. Article: `gta-6-vehicle-menu-radio-podcasts`
+- [ ] **Southwind seaplanes:** the Sherwin Boatworks hangar with the Mammoth Dodos and the Maverick on the dock. Reference: https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/. Article: `gta-6-planes-helicopters`
+
+## Strangers & Freaks start points (2026-12-15)
+
+- [ ] **Dr. Merle poster:** inside the men's restroom at the north tip of Corsair Key, framing the "Stop! Don't Flush" QR poster. Reference: https://www.gtabase.com/gta-6/strangers/the-final-flush. Article: `gta-6-strangers-and-freaks`
+- [ ] **Frank's Waffles:** outside Frank's Waffles in Tequesta at night, with the mission marker. Reference: https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Freddie's compound:** east side of the green-fenced compound north of Lake Leonida, with the loader and orange container. Reference: https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses. Article: `gta-6-strangers-and-freaks`
+- [ ] **Scarlet Sun's stand:** Grayson parking lot by the main road, with her purple sign and rainbow umbrella. Reference: https://www.gtabase.com/gta-6/strangers/scarlet-sun. Article: `gta-6-strangers-and-freaks`
+- [ ] **Dodos Rising protest:** protesters by the freeway south of VCIA, or outside the Vice City Oceanarium on Catalan Key. Reference: https://www.gtabase.com/gta-6/strangers/bring-out-the-chimp. Article: `gta-6-strangers-and-freaks`
+- [ ] **Shirley:** Jason at the gate of Shirley's house next to his in Key Lento (Chapter 1 only). Reference: https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Kenton's shop:** front of Kenton's dive shop in Key Lento, with the KR map icon. Reference: https://www.gtabase.com/gta-6/strangers/search-the-dive-sites. Article: `gta-6-strangers-and-freaks`
+- [ ] **Cal's fishing spot:** the Gambit Bay contest marker from a boat. Reference: https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Kyle's flyer:** the "Pilot Wanted" flyer outside the Starlet Motel reception, Port Gellhorn. Reference: https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Moses' shop:** Moses' auto shop in Port Gellhorn, with the small side garage. Reference: https://www.powerpyx.com/gta-6-collect-moses-gift-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Bret's cabin:** Killtelligence Provisions cabin in north Lummox County, with the mission marker. Reference: https://www.gtabase.com/gta-6/strangers/veteran-hunted. Article: `gta-6-strangers-and-freaks`
+- [ ] **Thrillbilly Mud Club:** entrance and track, Kelly County. Reference: https://www.gtabase.com/gta-6/missions/thrillbillies. Article: `gta-6-strangers-and-freaks`
+- [ ] **Yago street race:** the Salton race start. Reference: https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Andy's house:** Andy's house in Belville as Lucia, with the mission marker. Reference: https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain. Article: `gta-6-strangers-and-freaks`
+- [ ] **Yasmani's shop:** front of the Vape & Smoke Shop in Little Cuba. Reference: https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Randy's garage:** Leonida Auto World in Balsero. Reference: https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Dunk's trailer:** Dunk's trailer in Kelly County, with the sell menu. Reference: https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips. Article: `gta-6-strangers-and-freaks`
+- [ ] **AudaCity poster:** the stunt-show poster in the Bayside Apartment lobby. Reference: https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Sundown Private Airfield:** the hangar at Sundown Private Airfield, Leonard County, as Jason. Reference: https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch. Article: `gta-6-strangers-and-freaks`
+
+## Received 2026-12-15 (used)
+
+- [x] **Highway at night in a supercar** (VCI Airport / Kelly County signs). Used: `gta-6-all-cars-list` cover.
+- [x] **Yasmani's shop loading screen.** Used: `gta-6-payday-loans-robbery` cover.
+- [x] **Mall stairs in body armor with a rifle** (Sixth & Harper). Used: `gta-6-best-guns` cover.
+- [x] **Progress → Challenges, Combat tab.** Used: `gta-6-challenges-list` cover.
+- [x] **Progress → Animals, Cats & Dogs tab.** Used: `gta-6-pets-dogs` cover.
+- [x] **Progress → Collections, Kenton's Treasures.** Used: `gta-6-shipwreck-treasure-kenton` cover (and a new wreck noted on the page).
+- [x] **Progress → Vehicles, Standout tab.** Used to fix the Ultra-Luxe count (17).
+- [x] **Collectible card in hand (Right Wing).** Used: `gta-6-collectible-cards` cover.
+- Not used: the nightclub loading screen (not a fit for an ad-supported page).
+
+## Received 2026-12-15, second batch (used)
+
+- [x] **Progress → Collections, Collectible Cards tab** (1 / 18). Used: `gta-6-collectibles` cover and inline on `gta-6-collectible-cards`.
+- [x] **Progress → Weapons, Guns tab** (1 / 52). Used: `gta-6-weapons-list` cover and inline. The Standard Issue Weapons "x of 66" counter is still needed.
+- [x] **Progress → Vehicles, Cars tab** (9 classes, Coupes 10 / 18). Used: inline on `gta-6-all-cars-list`.
+- [x] **Progress → Stats, General tab** (100% Completion locked). Used: `gta-6-pause-menu-stats-progress` cover and inline on `gta-6-100-percent-completion`.
+- [x] **Progress → Stats, Lucia tab, Time & Money.** Used: inline on `gta-6-pause-menu-stats-progress`.
+- [x] **Map → Activities list** (14 entries). Used: `gta-6-things-to-do` cover (money display cropped out).
+- [x] **A Lucia random event** (police stop by a mural wall, Vice City). Used: `gta-6-random-events` cover and inline (subtitles cropped out).
+
+## Received 2026-12-15, third batch (used)
+
+- [x] **Treadmill at the gym** (Score 3 / 100, Program 8%). Used: `gta-6-gyms-strength-cardio-focus` cover.
+- [x] **Venus Fitness front desk** (Buy Membership $600). Used: inline on the gyms page (cash display cropped out).
+- [x] **Phone Fitness app** (Strength 1/4, Cardio 2/4, Focus 1/4). Used: inline on the gyms page.
+- [x] **Workout Complete, Reached level 2/4** notice on the street. Used: inline on the gyms page.
+- [x] **Fairview FF-50 in the store** ($3,975, reduced $3,577). Used: inline on `gta-6-best-guns`.
+- [x] **Tenebrae Lux first board.** Used: `gta-6-tenebrae-lux` cover (narration subtitle cropped out).
+- [x] **Street race start (GO!)**. Used: `gta-6-street-races` cover (subtitle cropped out).
+- [x] **Rialto Run results** (Hit 'N Run VC). Used: `gta-6-unique-races` cover and inline (cash display cropped out).
+- [x] **Radio wheel on foot** (AfroBank FM). Used: `gta-6-radio-stations` cover.

@@ -98,7 +98,7 @@ updateLog:
 **GTA 6 has plenty to do between missions.** This page covers the bar and sports activities: pool, basketball and lifting weights, with where to find them, how they count for 100% and what's not in the game. No story spoilers.
 
 > [!CONFIRMED]
-> **Pool has 17 tables and 7 opponents, and you need to beat 5 different ones for 100%**: confirmed by several outlets. [PowerPyx](https://www.powerpyx.com/gta-6-all-pool-opponent-locations), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-play-pool-and-find-opponents/) and [GTABase](https://www.gtabase.com/side-missions/gta-6/pool) all give the same numbers, and the venues below match between PowerPyx, games.gg and [FinalBoss](https://finalboss.io/gta-6-golf-mini-golf-locations). The pool view, R2 power, the bench press and the basketball icon are from our own PS5.
+> **Pool has 17 tables and 7 opponents, and you need to beat 5 different ones for 100%.** The seven opponent venues are in the table below. The pool view, R2 power, the bench press and the basketball icon are from our own PS5.
 
 > [!REPORTED]
 > Stakes, solo-table spots, rewards and the tips are from players' guides (sources below) and may vary.

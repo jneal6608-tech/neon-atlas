@@ -18,17 +18,17 @@ sources:
   - { type: reported, title: "GTA 6 Cocaine Flamingo Locations: Belpoint, Watson Bay and La Perle", url: "https://finalboss.io/gta-6-cocaine-flamingo-locations", publisher: "FinalBoss" }
   - { type: reported, title: "All Cocaine Flamingo Locations in GTA 6 (Map)", url: "https://www.dexerto.com/wikis/gta-6/cocaine-flamingo-locations/", publisher: "Dexerto" }
 faqs:
-  - { q: "How many Cocaine Flamingos are in GTA 6?", a: "**125**, by several guides' count. PowerPyx lists all 125; GTA Boss has mapped 114 spots, some of which hold two or three flamingos." }
+  - { q: "How many Cocaine Flamingos are in GTA 6?", a: "**125**. PowerPyx lists all 125; GTA Boss has mapped 114 spots, some of which hold two or three flamingos." }
   - { q: "How many Cocaine Flamingos do you need for 100%?", a: "**Any 100 of the 125.** You can skip the 25 hardest ones." }
   - { q: "How do you destroy a Cocaine Flamingo?", a: "**Shoot its body** with any gun. It breaks, drops a package of cocaine and the counter goes up. Push Square says a **baseball bat** works too." }
   - { q: "How do you tell a Cocaine Flamingo from a normal one?", a: "Look at the **beak**. Cocaine Flamingos have a **black-and-white** beak. Decorative ones have a **black-and-yellow** beak and can't be broken." }
   - { q: "What do you get for Cocaine Flamingos?", a: "A **cocaine package** from each one, which you can sell to a fence. **50** destroyed reportedly unlocks the **Inflatable Flamingo** cheat (cheats work after the story), and **100** ticks off the flamingo line for 100%." }
   - { q: "Can you see which flamingos you've already destroyed?", a: "No. The game only shows a **number**, not which ones, and there's no map icon, PowerPyx says. Tick them off in our tables as you go." }
 ---
-**Cocaine Flamingos are GTA 6's biggest "shoot it" collectible: 125 pink lawn ornaments stuffed with cocaine, spread over every county of Leonida.** You only need 100. Here's every spot we could source, grouped by county with an area and a landmark, plus how to spot the real ones, what you get and the fastest routes. No story spoilers.
+**Cocaine Flamingos are GTA 6's biggest "shoot it" collectible: 125 pink lawn ornaments stuffed with cocaine, spread over every county of Leonida.** You only need 100. Here's every spot we could source, grouped by county with an area and a landmark, plus how to spot the real ones, what you get and the fastest routes. No story spoilers. Doing it town by town? The [Key Lento](article:gta-6-key-lento-collectibles) and [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) walkthroughs include their flamingos.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: there are **125** Cocaine Flamingos, **100** count for 100% completion, you **shoot** them to destroy them, the real ones have a **black-and-white beak** (decorative ones have black-and-yellow), the **cocaine package** inside can be sold to a fence, and your count is under **Progress → Collections → Exploration → Cocaine Flamingos**, which only appears after your first one ([PowerPyx](https://www.powerpyx.com/?p=373486), [Push Square](https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations), [games.gg](https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/), [GTA Boss](https://www.gtaboss.gg/gta-6/collectibles/cocaine-flamingos), [FinalBoss](https://finalboss.io/gta-6-cocaine-flamingo-locations)).
+> There are **125** Cocaine Flamingos and **100** count for 100% completion. You **shoot** them to destroy them, the real ones have a **black-and-white beak** (decorative ones have black-and-yellow), the **cocaine package** inside can be sold to a fence, and your count is under **Progress → Collections → Exploration → Cocaine Flamingos**, which only appears after your first one.
 
 > [!REPORTED]
 > The location list below is **PowerPyx's full list of 125**, rewritten in our own words and grouped by county. We checked it against the other maps: Push Square's own Key Lento and Port Gellhorn finds, and the Belpoint, Watson Bay and La Perle spots from games.gg, FinalBoss and Dexerto, all match PowerPyx. **GTA Boss** has mapped **114 spots** (some hold two or three flamingos), and a few of its pins sit at landmarks PowerPyx describes differently. Use **Focus** at each spot and trust your in-game counter.
@@ -235,7 +235,7 @@ Those clusters alone give you **62**. Add Vice City's scattered ones while you d
 
 ## Where guides disagree
 
-- **How many are mapped.** PowerPyx lists **125**. **GTA Boss** has **114 pins**, because some pins cover two or three flamingos. Push Square's page is still a work in progress (14 found when we checked), and games.gg, FinalBoss and Dexerto each cover only 5 to 15.
+- **How many are mapped.** PowerPyx lists **125**. **GTA Boss** has **114 pins**, because some pins cover two or three flamingos. Push Square's page listed only 14 when we checked, and games.gg, FinalBoss and Dexerto each cover only 5 to 15.
 - **A few landmarks.** GTA Boss puts pins at a few places PowerPyx doesn't name (for example a police station in Lummox County, marked "use Focus"). If a spot in our list comes up empty, check your counter: you may already have it.
 
 ## Tips

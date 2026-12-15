@@ -9,10 +9,11 @@ publishedAt: '2026-11-27T23:47:54Z'
 confidence: mixed
 targetQuery: gta 6 street races
 publishDate: '2026-11-27'
-updated: '2026-12-09'
+updated: '2026-12-15'
 lastVerified: '2026-12-09'
 updateLog:
-  - { date: '2026-12-09', note: 'Rebuilt as our racing hub: all 6 racing groups and where they are, race types, Race Challenges, how buy-ins, rentals and payouts work, car upgrades, tips, and trophy and 100% needs. Re-checked every claim: the Chapter 3 unlock, Salton start and $3,000 first prize are now confirmed by several outlets. Removed the line saying bikes cannot enter, which we could not verify. Linked our new unique races and demolition derby guides.' }
+  - { date: "2026-12-15", note: "Added a race start (cover) and the results screen from our own play." }
+  - { date: '2026-12-09', note: 'Rebuilt as our racing hub: all 6 racing groups and where they are, race types, Race Challenges, how buy-ins, rentals and payouts work, car upgrades, tips, and trophy and 100% needs. Re-checked every claim: the Chapter 3 unlock, Salton start and $3,000 first prize are now confirmed. Removed the line saying bikes cannot enter, which we could not verify. Linked our new unique races and demolition derby guides.' }
 related: [gta-6-unique-races, gta-6-demolition-derby, gta-6-car-customization]
 sources:
   - { type: reported, title: "GTA 6 Join a Street Race Walkthrough", url: "https://www.powerpyx.com/?p=369787", publisher: "PowerPyx" }
@@ -36,7 +37,7 @@ faqs:
 **Street racing opens in Chapter 3, and after that GTA 6 has 40 races to win across Leonida.** This page is how racing works; for every race by name, see our [unique races guide](article:gta-6-unique-races). No story spoilers.
 
 > [!CONFIRMED]
-> **Street racing unlocks in Chapter 3 with a race in Salton, and first place in that race pays $3,000.** Confirmed by several outlets: [PowerPyx](https://www.powerpyx.com/?p=369787), [GTABase](https://www.gtabase.com/gta-6/strangers/join-a-street-race) and [Push Square](https://www.pushsquare.com/guides/gta-6-join-a-street-race-yago-walkthrough).
+> **Street racing unlocks in Chapter 3 with a race in Salton, and first place in that race pays $3,000.**
 
 > [!REPORTED]
 > The rest is from guides by people playing the game (sources below). The buy-in figure comes from guides we couldn't re-read this time, so treat it as a rough guide.
@@ -78,7 +79,8 @@ Every race by name, with checklists: [unique races](article:gta-6-unique-races).
 2. Read the **race card**: it shows the **buy-in**, the **rental price**, the **rating** range your vehicle must fit, and the **max payout**.
 3. **Pay the buy-in.** Players report about **$300** for the first street race.
 4. **Pick a vehicle.** Use your own if its rating fits, or **rent** one. For the first race there are **three rentals** at **$600–$900**, and the dearest one has the best stats.
-5. **Race** through the checkpoints. **Where you finish decides the prize**: first place pays most.
+5. **Race** through the checkpoints. A **GO!** banner starts it, and the corner shows your **position** and a **timer**. **Where you finish decides the prize**: first place pays most.
+6. **Results:** a table lists every racer's **best lap** and **race time**. Ours on the **Rialto Run** had **6** racers and took about three and a half minutes.
 
 **Bets:** we haven't found any guide reporting side bets on races. The only money in is the buy-in and any rental.
 
@@ -86,10 +88,10 @@ Every race by name, with checklists: [unique races](article:gta-6-unique-races).
 
 | Race | Prize for 1st |
 | --- | --- |
-| **Shoreline** (first street race, Salton) | **$3,000** (confirmed by several outlets) |
+| **Shoreline** (first street race, Salton) | **$3,000** |
 | Every other race | Shown as the **max payout** on its race card |
 
-Renting the $900 car and winning still leaves you about **$1,800** up on the first race. Prizes for the other races aren't listed by the trusted guides we checked, and fan sites disagree, so we don't quote them yet. Racing is a steady earner, not a fast one: see [how to make money](article:gta-6-how-to-make-money) for bigger paydays.
+Renting the $900 car and winning still leaves you about **$1,800** up on the first race. Prizes for the other races aren't listed by the trusted guides we checked, and fan sites disagree, so we don't quote them. Racing is a steady earner, not a fast one: see [how to make money](article:gta-6-how-to-make-money) for bigger paydays.
 
 ## Upgrade your car
 

@@ -1,68 +1,140 @@
 ---
 title: "GTA 6 Vehicle Menu: Lights, Engine, Trunk, Radio and Podcasts"
 seoTitle: "GTA 6 Radio, Headlights & Podcasts: The Vehicle Menu"
-description: "GTA 6's in-car menu: control headlights, hazard lights, the engine and the trunk, pick radio stations, and play On Demand podcast shows."
-answer: "In a car in GTA 6, open the **vehicle menu** to switch between three tabs: **Vehicle** (**headlights**, **hazard lights**, **engine on/off** and the **trunk**), **Radio** (stations like **Kaleidoscope FM** and **La Ola**) and **On Demand** (shows with **episodes**, like podcasts). Flick the right stick to change tabs and use **L1/R1** to scroll."
+description: "GTA 6's in-car menu: how to open it, every option (headlights, hazards, engine, windows, roof, trunk), the radio stations, On Demand podcasts and quick controls."
+answer: "In a car in GTA 6, **hold D-pad Left** to open the menu. It has three tabs: **Radio**, **On Demand** (podcast-style shows) and **Vehicle** (**headlights**, **hazard lights**, **engine**, **windows**, the **roof** on convertibles and the **trunk**). Push the **right stick** to change tab, **L1/R1** (LB/RB) to scroll and **X** (A) to select. **Circle** (B) flicks the headlights without the menu."
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:17:59Z'
-confidence: confirmed
+confidence: mixed
 targetQuery: gta 6 vehicle menu
 publishDate: '2026-11-19'
 related: [gta-6-gas-refuel, gta-6-phone-while-driving, gta-6-vehicles-named-so-far]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI vehicle menu on PS5, our own screenshots (November 19, 2026)", url: "https://neonatlasguide.com/", publisher: "Neon Atlas", accessed: 2026-11-19 }
+  - { type: official, title: "The Music of Grand Theft Auto VI: In-Game Radio Stations", url: "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations", publisher: "Rockstar Games" }
+  - { type: reported, title: "GTA 6 Car Controls: Headlights, Horn and Indicators", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-car-controls-headlights-horn-indicators/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Vehicle Menu and Controller Shortcuts", url: "https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c", publisher: "GTA Boom" }
+  - { type: reported, title: "17 Things You Didn't Know You Could Do With Vehicles in GTA 6", url: "https://insider-gaming.com/gta-6-car-bike-boat-systems/", publisher: "Insider Gaming" }
 faqs:
-  - { q: "How do you turn on headlights in GTA 6?", a: "Open the vehicle menu, go to the **Vehicle** tab and select **Headlights**. They're set to **Automatic** by default; press **X** to turn them off or change them." }
-  - { q: "How do you turn off the engine in GTA 6?", a: "Open the vehicle menu, go to the **Vehicle** tab, select the **engine** (key icon) and press **X**." }
-  - { q: "How do you open the trunk in GTA 6?", a: "Open the vehicle menu, go to the **Vehicle** tab, select the **trunk** and press **X**." }
-  - { q: "What radio stations are in GTA 6?", a: "Stations we've seen so far include **Gloriana Blues Radio**, **Honey**, **Kaleidoscope FM**, **LJR** and **La Ola**. There are more; scroll with L1/R1." }
-  - { q: "Does GTA 6 have podcasts?", a: "Yes. The **On Demand** tab has shows with episodes, like podcasts. Pick a show and press **Square** to view its episodes." }
+  - { q: "How do you open the vehicle menu in GTA 6?", a: "**Hold D-pad Left** in a vehicle. The radio opens first; push the **right stick** to reach the **Vehicle** and **On Demand** tabs." }
+  - { q: "How do you turn on headlights in GTA 6?", a: "Press **Circle** (B on Xbox) to flick them, or open the vehicle menu, go to **Vehicle**, pick **Headlights** and choose a mode. They're on **Automatic** by default." }
+  - { q: "How do you turn off the engine in GTA 6?", a: "Open the vehicle menu, go to the **Vehicle** tab, select the **engine** (key icon) and press **X** (A). To leave a car with the engine still running, **double-tap Triangle** (Y) as you get out, players report." }
+  - { q: "How do you open the trunk or roll down the windows in GTA 6?", a: "Open the vehicle menu, go to **Vehicle**, scroll to **Trunk** (Tailgate on a pickup) or **Windows** and press **X** (A). Convertibles also get a **Roof** option." }
+  - { q: "What radio stations are in GTA 6?", a: "About **20 music stations** and **2 talk stations** (The Wipe and WKTT), plus **2 secret playlists** you unlock by scanning posters. Scroll through them with **L1/R1** (LB/RB)." }
+  - { q: "Does GTA 6 have podcasts?", a: "Yes. The **On Demand** tab has shows with episodes, such as **Drunk Kings**, **The Safe Trap**, **Final Act** and **Vice City True Stories**. Pick a show and press **Square** (X) to view its episodes." }
+updateLog:
+  - { date: '2026-12-14', note: 'Re-checked against three outlets: added how to open the menu (hold D-pad Left), the Windows and Roof options, headlight modes, quick controls (Circle/B lights, double-tap Triangle/Y, indicators, horn), bike and boat menus, the full radio station list and the On Demand shows. Confirmed the menu button and options.' }
+updated: '2026-12-14'
+lastVerified: '2026-12-14'
 ---
-**Every car in GTA 6 has a menu with three tabs: Vehicle, Radio and On Demand.** That's where you control your headlights, hazard lights, engine and trunk, pick a radio station, or play on-demand shows with episodes, like podcasts.
+**Every car in GTA 6 has a menu with three tabs: Radio, On Demand and Vehicle.** That's where you control your headlights, hazards, engine, windows, roof and trunk, pick a radio station, or play podcast-style shows.
 
-Looking for every station, its hosts and the two secret playlists? See [all GTA 6 radio stations](article:gta-6-radio-stations).
+> [!CONFIRMED]
+> **Hold D-pad Left** in a vehicle to open the menu, and its **Vehicle** tab covers the **headlights, hazard lights, engine, windows and trunk** (plus the **roof** on cars that have one). The tabs, the **L1/R1** scrolling, the **Automatic** headlight default and the On Demand buttons are from our own PS5. Rockstar says GTA 6 has **on-demand podcasts** and that radio works **on foot with headphones or earbuds**.
+
+> [!REPORTED]
+> The quick controls (double-tap and hold tricks), bike and boat menus and headlight modes come from players' guides (sources below).
 
 ![GTA 6 vehicle menu on the Radio tab: station logos for Gloriana Blues Radio, Honey, Kaleidoscope FM, LJR and La Ola, with Jason's '70 Ganado panel in the corner](/assets/uploads/gta-6-vehicle-menu-radio.jpg)
 
 ## How the menu works
 
-- **Three tabs:** **Vehicle**, **Radio** and **On Demand**, listed on the left. Flick the **right stick** to move between them.
-- **Scroll** through the options with **L1** and **R1**.
-- The panel in the bottom-right shows your car. Ours: **Vapid, Jason's '70 Ganado, Access: Registered**. Press **R3** to cycle through its info.
+| Action | PS5 | Xbox |
+| --- | --- | --- |
+| **Open the menu** (Radio tab first) | Hold **D-pad Left** | Hold **D-pad Left** |
+| **Change tab** (Radio, On Demand, Vehicle) | **Right stick** | **Right stick** |
+| **Scroll** through options or stations | **L1 / R1** | **LB / RB** |
+| **Select / turn on** | **X** | **A** |
+| **View a show's episodes** (On Demand) | **Square** | **X** |
+| **Cycle the car info panel** | **R3** | Right stick click |
 
-## Vehicle tab: lights, engine and trunk
+- The game **slows down a little** while the menu is open, games.gg says.
+- The panel in the bottom-right shows your car. Ours: **Vapid, Jason's '70 Ganado, Access: Registered**.
+- Changes take effect once you **close the menu**.
+
+## Vehicle tab: every option
 
 ![GTA 6 vehicle menu on the Vehicle tab: Headlights selected and set to Automatic, with the trunk, hazard lights and engine controls beside it](/assets/uploads/gta-6-vehicle-menu-headlights.jpg)
 
-The Vehicle tab controls your car itself. Scroll with **L1/R1** and press **X** to use an option:
+<!-- checklist -->
+| Option | What it does | Notes |
+| --- | --- | --- |
+| **Roof** | Opens or closes a **convertible roof** or **sunroof** | Only on cars that have one; listed first |
+| **Headlights** | Choose a mode: guides list **Automatic**, **Low Beam**, **High Beam** and off | **Automatic** by default (our PS5). No separate fog lights |
+| **Hazard lights** | Turn your hazards on or off (warning-triangle icon) | No direct button |
+| **Engine** | Turn the **engine on or off** (key icon) | |
+| **Windows** | **Roll the windows** down or up | |
+| **Trunk** | **Open or close the trunk** without getting out | Called **Tailgate** on pickups |
 
-| Control | What it does |
+**On bikes**, the Vehicle tab only has **headlights, hazards and the engine**. **On boats**, you also get **Underglow** (turn it off when you're hiding from police), Insider Gaming says.
+
+## Quick controls outside the menu (reported)
+
+| Action | PS5 | Xbox |
+| --- | --- | --- |
+| **Flick headlights** | Tap **Circle** | Tap **B** |
+| **Duck in your seat** | Hold **Circle** | Hold **B** |
+| **Indicators** | Tap **D-pad Left / Right** (tap again to cancel) | Same |
+| **Horn** (and **nitrous** if fitted) | Click **L3** | Click left stick |
+| **Get out and leave the engine running** | Double-tap **Triangle** | Double-tap **Y** |
+| **Radio on or off** | Double-tap **D-pad Left** | Double-tap **D-pad Left** |
+| **Camera, destination, Cinematic Mode, Auto-Drive** | Hold **D-pad Down** | Hold **D-pad Down** |
+
+Tap D-pad Left for an indicator; **hold** it for the menu. More buttons: [controls](article:gta-6-controls-ps5-xbox), [nitrous](article:gta-6-nitrous-boost) and [fuel](article:gta-6-gas-refuel).
+
+## Radio tab: the stations
+
+Highlight a station and press **X** (A) to **turn it on**, then scroll with **L1/R1**. The stations in the game's credits:
+
+<!-- checklist -->
+| Station | Music |
 | --- | --- |
-| **Headlights** | Set to **Automatic** by default; turn them on or off |
-| **Hazard lights** | Turn your hazards on or off (the warning-triangle icon) |
-| **Engine** | Turn the **engine on or off** (the key icon) |
-| **Trunk** | **Open or close the trunk** |
+| **Flash FM** | Pop |
+| **Cocoteo FM** | Modern Latin and reggaeton |
+| **Back Country Radio** | Country |
+| **AfroBank FM** | African music |
+| **The Chamber 106.6** | Metal |
+| **Dirty South Classics** | Southern rap classics |
+| **VCRR** (Vice City Rap Radio) | Modern hip-hop |
+| **CircoLoco Records Radio** | House and techno |
+| **Stockyard FM** | Electronic and indie dance |
+| **Vice City FM** | 1980s pop and new wave |
+| **V-Rock** | Classic rock |
+| **Emotion 98.3** | Soft rock |
+| **Honey FM** | R&B |
+| **Radio On-U** | Reggae and dub |
+| **Worldwide FM** | Jazz, funk and soul |
+| **Kaleidoscope FM** | International pop |
+| **La Ola** | Salsa and classic Latin |
+| **Gloriana Blues Radio** | Blues |
+| **Leonida Jazz Radio** (LJR) | Jazz |
+| **Symphony FM** | Classical |
+| **The Wipe** | Talk |
+| **WKTT** | Talk |
 
-## Radio tab: stations
-
-Stations we've seen so far:
-
-- **Gloriana Blues Radio**
-- **Honey**
-- **Kaleidoscope FM**
-- **LJR**
-- **La Ola**
-
-Highlight a station and press **X** to **turn it on**. There are more to scroll through.
+Two **secret playlists**, **The Vault Radio** and **The Sniper of La Perle**, unlock when you scan posters with WAiNK. Hosts, artists and poster spots: [all GTA 6 radio stations](article:gta-6-radio-stations).
 
 > [!TIP]
 > Recording gameplay for YouTube? Turn on **Mute Licensed Music** in Settings, then Audio, so radio songs don't get your video claimed. See our [settings guide](article:gta-6-best-settings).
 
-## On Demand tab: shows with episodes
+## On Demand tab: podcasts
 
 ![GTA 6 vehicle menu on the On Demand tab: show artwork including Vice City True Stories, Final Act and The Safe Trap, with Play and View Episodes options](/assets/uploads/gta-6-vehicle-menu-on-demand.jpg)
 
-- **On Demand** plays shows with **episodes**, much like podcasts.
-- Shows we spotted include **Vice City True Stories**, **Final Act** and **The Safe Trap**.
-- Press **X** to **play**, or **Square** to **view episodes**.
+**On Demand** plays shows with **episodes**, like podcasts. Press **X** (A) to **play**, or **Square** (X) to **view episodes**.
+
+<!-- checklist -->
+| Show | Host or narrator |
+| --- | --- |
+| **Vice City True Stories** | Billy Corben (narrator) |
+| **Final Act** | Renee Felice Smith |
+| **The Safe Trap** | Freddie Gibbs and The Alchemist |
+| **Drunk Kings** | DJ EFN, DJ Stevie J, Wax, N.O.R.E. and Denzel Curry |
+| **F\*ck, Marry, Murder** | Chloe Fineman and Sarah Sherman |
+
+We spotted the first three on our own PS5; the hosts are from our [radio guide](article:gta-6-radio-stations).
+
+## Listening on foot
+
+Rockstar says you can play the radio and podcasts **on foot** with **headphones or earbuds** on your phone. Guides disagree on where to buy them: GTA Boom says **Zeke's Gadgets** (about **$150**); our [radio guide](article:gta-6-radio-stations) has another guide's pick, **Simply Sound** in Vice City. Then use your phone while walking: see [phone apps](article:gta-6-phone-apps).

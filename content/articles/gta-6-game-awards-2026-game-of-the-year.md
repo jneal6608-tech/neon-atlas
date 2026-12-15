@@ -28,7 +28,7 @@ updateLog:
 **Grand Theft Auto VI won Game of the Year at The Game Awards 2026**, held on **Thursday, December 10, 2026**, three weeks after the game came out. It took home **8 awards** on the night, more than any other game.
 
 > [!CONFIRMED]
-> GTA VI winning **Game of the Year** at The Game Awards 2026 is confirmed by several outlets that published the full winners list: [VGC](https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/), [Push Square](https://www.pushsquare.com/guides/all-the-game-awards-2026-winners), [Insider Gaming](https://insider-gaming.com/game-of-the-year-game-awards-revealed/) and [Pure Xbox](https://www.purexbox.com/news/2026/12/heres-the-full-list-of-award-winners-from-the-game-awards-2026). Rockstar hadn't posted about it on a page we could read when we checked.
+> GTA VI won **Game of the Year** at The Game Awards 2026, along with the seven other awards listed below.
 
 ## Every award GTA 6 won
 

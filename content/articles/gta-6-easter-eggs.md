@@ -9,6 +9,9 @@ publishedAt: '2026-12-03T23:59:30Z'
 confidence: mixed
 targetQuery: gta 6 easter eggs
 publishDate: '2026-12-03'
+updated: '2026-12-14'
+updateLog:
+  - { date: '2026-12-14', note: 'The UFO is the start of a three-part alien quest: it gives the The Truth Is Out There trophy and, once finished, permanent Health, Stamina and Focus boosts (we had said no reward). Linked our new UFO, Ghost Ship and Tenebrae Lux guides.' }
 related: [gta-6-kraken, gta-6-secret-bunker-tank, gta-6-pets-dogs]
 sources:
   - { type: reported, title: "How to Get Tommy Vercetti Outfit & Bike in GTA 6—Vice City Easter Egg & Location, Explained", url: "https://insider-gaming.com/tommy-vercetti-gta-6-easter-egg/", publisher: "Insider Gaming" }
@@ -31,7 +34,7 @@ faqs:
 
 ## Vice City portal: Tommy Vercetti's outfit and bike
 
-The biggest secret so far, and it takes a while. Reward: **Tommy Vercetti's Hawaiian shirt** and a **motorbike** from the 2002 game.
+The biggest secret of the lot, and it takes a while. Reward: **Tommy Vercetti's Hawaiian shirt** and a **motorbike** from the 2002 game.
 
 1. **Climb the radio tower** in **Key Lento** (guides call it the Badger R&D tower). At the top, switch the **power on**, then press the **button behind you**. Note the **LPL** (Leonida Power and Light) poster.
 2. **Visit the 12 LPL substations** around the map **in order**. Each one has blue letters painted on it and a button or lever to use.
@@ -67,10 +70,12 @@ Drive to **Cottonmouth Lake**, just below Hamlet. Listen for a **deep growl**; t
 
 ## The UFO (Kelly County, at night)
 
-From about **Chapter 2**, drive the **dirt roads of Kelly County** at **night**. Look for a man **shouting at the sky** from his car's hood and talk to him. Later, a car with its **doors open and lights flickering** marks the spot (your own lights flicker as you get close). Follow the trail of belongings into the woods, call out, and head for the **bright light**. No reward, just a great scene.
+From about **Chapter 2**, drive the **dirt roads of Kelly County** at **night**. Look for a man **shouting at the sky** from his car's hood and talk to him. Later, a car with its **doors open and lights flickering** marks the spot (your own lights flicker as you get close). Follow the trail of belongings into the woods, call out, and head for the **bright light**. Players report this unlocks the hidden **The Truth Is Out There** trophy and starts a **three-part alien quest** that ends with **permanent Health, Stamina and Focus boosts**. Every step, the code and the base are in our [UFO and alien quest guide](article:gta-6-ufo-aliens).
 
 ## More secrets
 
 - The [kraken](article:gta-6-kraken) under the sea.
 - A free tank and unique guns in the [secret bunker](article:gta-6-secret-bunker-tank).
+- The [Ghost Ship and ghost lighthouse](article:gta-6-ghost-ship-lighthouse), which gives you the Cursed Knife.
+- The hidden puzzle game on your home console: [Tenebrae Lux](article:gta-6-tenebrae-lux).
 - Free guns hidden around the map: [free unique weapons](article:gta-6-free-unique-weapons).

@@ -115,7 +115,7 @@ updateLog:
 **GTA VI's default controls: R2 / RT shoots, L2 / LT aims (and interacts), R1 / RB takes cover, X / A jumps or climbs, L3 / LS runs and the touch pad / View opens the map.** Below is the full layout for PS5 and Xbox, then the hidden controls the game barely mentions. No story spoilers.
 
 > [!CONFIRMED]
-> The PS5 on-foot layout is from GTA VI's own Control Scheme screen on our PS5 (Default scheme), launch night, November 19, 2026. Confirmed by several outlets: the Xbox buttons sit in the same places (RT shoot, LT aim, RB cover, LB loadout, A jump, X melee, Y interact, B crouch, LS run), and the Classic scheme moves run to **Cross / A**, jump to **Square / X**, melee to **Circle / B** and crouch to **L3 / LS** ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Beebom](https://beebom.com/gta-6-controls/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-controls-button-layout-classic-scheme/)).
+> The PS5 on-foot layout is from GTA VI's own Control Scheme screen on our PS5 (Default scheme), photographed on November 19, 2026. The Xbox buttons sit in the same places (RT shoot, LT aim, RB cover, LB loadout, A jump, X melee, Y interact, B crouch, LS run), and the Classic scheme moves run to **Cross / A**, jump to **Square / X**, melee to **Circle / B** and crouch to **L3 / LS**.
 
 ![GTA 6 Control Scheme screen on PS5 showing the default on-foot button layout on a DualSense controller](/assets/uploads/gta-6-ps5-settings-controls-on-foot.jpg)
 
@@ -187,7 +187,7 @@ Melee (block, dodge, grapple, chokehold, tackle) is in our [fighting guide](arti
 | Look behind | Hold **R3** | Hold **RS** |
 
 > [!CONFIRMED]
-> Confirmed by several outlets: **R2 / RT** accelerate, **L2 / LT** brake and reverse, **Cross / A** handbrake, and **hold Circle / B** to duck ([GTABase](https://www.gtabase.com/gta-6/articles/gta-6-driving-tips), [Beebom](https://beebom.com/gta-6-controls/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-controls-button-layout-classic-scheme/)).
+> **R2 / RT** accelerate, **L2 / LT** brake and reverse, **Cross / A** handbrake, and **hold Circle / B** to duck.
 
 More on the vehicle menu in [vehicle menu and radio](article:gta-6-vehicle-menu-radio-podcasts).
 
@@ -215,7 +215,7 @@ Beebom and games.gg give the same buttons for these. Flying tips are in [planes 
 ## Hidden controls the game doesn't explain
 
 > [!CONFIRMED]
-> Confirmed by several outlets: **double-tap Triangle / Y** to get out and leave the engine running; **hold Circle / B** to duck in a car or rest on foot; **double-tap D-pad left** to switch the radio on or off; **Square / X** while driving swings your door at people; **R3 / RS** while driving yells at other drivers; and **hold L2 / LT, press R3 / RS** for a first-person look ([GTABase](https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know), [Push Square](https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you), [Gfinity](https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know), [Beebom](https://beebom.com/gta-6-secret-controls/), [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/)).
+> **Double-tap Triangle / Y** to get out and leave the engine running; **hold Circle / B** to duck in a car or rest on foot; **double-tap D-pad left** to switch the radio on or off; **Square / X** while driving swings your door at people; **R3 / RS** while driving yells at other drivers; and **hold L2 / LT, press R3 / RS** for a first-person look.
 
 ### In a vehicle
 

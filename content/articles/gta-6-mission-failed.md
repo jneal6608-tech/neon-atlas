@@ -108,10 +108,10 @@ updateLog:
 ![GTA 6 mission failed screen: everything tinted red with large "Failed" text over a car stuck in water](/assets/uploads/gta-6-failed.jpg)
 
 > [!CONFIRMED]
-> From our own PS5 copy: the **red "Failed" screen** (above). Confirmed by several outlets: being **Wasted or Busted costs all the cash you're carrying** ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide), [games.gg](https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-die-or-get-arrested-in-gta-6/), [Gfinity](https://www.gfinityesports.com/article/gta-6-10-essential-beginner-tips-things-to-know-before-playing), [VGC](https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/), [OutputLag](https://outputlag.com/guides/gta-6-beginner-tips/)), and there's **no mission replay** ([PowerPyx](https://www.powerpyx.com/gta-6-is-there-mission-replay), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-cancel-or-restart-a-missionin-gta-6/), Gfinity, OutputLag), as our [beginner tips](article:gta-6-beginner-tips) set out.
+> The **red "Failed" screen** (above, from our own PS5 copy). Being **Wasted or Busted costs all the cash you're carrying**, and there's **no mission replay**, as our [beginner tips](article:gta-6-beginner-tips) set out.
 
 > [!REPORTED]
-> The fail screen's options and buttons, the pause-menu mission panel and the details of being Busted come from [Beebom](https://beebom.com/gta-6-cancel-or-restart-mission/) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-cancel-or-restart-a-missionin-gta-6/), which agree with each other; we haven't found a third guide we can read yet, so they're reported.
+> The fail screen's options and buttons, the pause-menu mission panel and the details of being Busted come from [Beebom](https://beebom.com/gta-6-cancel-or-restart-mission/) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-cancel-or-restart-a-missionin-gta-6/), which agree with each other.
 
 ## The fail screen: your three options
 
@@ -169,7 +169,7 @@ During a mission, being **Wasted** or **Busted** sends you to the retry options;
 ## Checkpoints, saving and replays
 
 - **You can't save during a mission.** Save Game is greyed out until you finish or quit it. See [how to save](article:gta-6-how-to-save).
-- **The game autosaves** to its own slot, reportedly after missions. All three updates so far (November 23, November 30 and December 8) fixed autosaves not working properly, so keep **manual saves** too.
+- **The game autosaves** to its own slot, reportedly after missions. The updates on November 23, November 30 and December 8 each fixed autosaves not working properly, so keep **manual saves** too.
 - **No mission replay:** finished missions can't be replayed from a menu, and there are **no gold medals** for missions, PowerPyx reports. To play one again, load a manual save from before it.
 - **Tip from games.gg:** keep a manual save at the **start of each chapter** (a big chapter title card marks it). You get **15 slots**.
 - **Bugs that blocked missions:** the November 30 and December 8 updates fixed several missions that couldn't progress, and one where items went missing after you died. If a mission won't finish, update the game first. See [patch notes](article:gta-6-patch-notes-updates).

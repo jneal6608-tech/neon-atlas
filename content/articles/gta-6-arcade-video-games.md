@@ -9,10 +9,11 @@ publishedAt: '2026-12-01T23:59:00Z'
 confidence: mixed
 targetQuery: gta 6 arcade games
 publishDate: '2026-12-01'
-updated: '2026-12-11'
+updated: '2026-12-14'
 lastVerified: '2026-12-11'
 updateLog:
-  - { date: '2026-12-11', note: 'Re-checked against six guides. Confirmed by several outlets: the four games and where each is played, the Bargain World cabinet, the Chapter 2 console gap, what counts for 100% and the Stick Fiddler trophy. Added the 31 arcade cabinets (15 Bang For Your Buck, 16 Street Trash III, per GTABase) with the areas guides name, what each game plays like, the three-move Tenebrae Lux solution, cost and rewards, tips and FAQs.' }
+  - { date: '2026-12-14', note: 'Added a link to our new full Tenebrae Lux walkthrough (every puzzle, all 11 notes and the secret ending).' }
+  - { date: '2026-12-11', note: 'Re-checked against six guides. Added the 31 arcade cabinets (15 Bang For Your Buck, 16 Street Trash III, per GTABase) with the areas guides name, what each game plays like, the three-move Tenebrae Lux solution, cost and rewards, tips and FAQs.' }
 related: [gta-6-100-percent-completion, gta-6-trophy-list, gta-6-activities-pool-basketball-gym]
 sources:
   - { type: reported, title: "GTA 6 All Video Game Locations (Arcade Games)", url: "https://www.powerpyx.com/gta-6-all-video-game-locations/", publisher: "PowerPyx" }
@@ -34,10 +35,10 @@ faqs:
 **GTA 6 has four little games inside the game: you need to start all four for 100%, and beat one for a trophy.** Here's what they are and exactly where to play, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** there are **4** video games; **Tenebrae Lux**, **Street Trash III** and **Time Jackers Rewind** are on the **home console**, and **Bang For Your Buck** is only on **arcade cabinets**, including one outside **Bargain World in Port Gellhorn**. The home console is **unavailable during Chapter 2** and back from **Chapter 3**. **Starting each game once** counts for 100%, and **finishing every level of any one game** unlocks **Stick Fiddler**. Agreeing sources: [PowerPyx](https://www.powerpyx.com/gta-6-all-video-game-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/), [GTABase](https://www.gtabase.com/gta-6/map?feature=arcade) and [FinalBoss](https://finalboss.io/gta-6-golf-mini-golf-locations).
+> There are **4** video games: **Tenebrae Lux**, **Street Trash III** and **Time Jackers Rewind** are on the **home console**, and **Bang For Your Buck** is only on **arcade cabinets**, including one outside **Bargain World in Port Gellhorn**. The home console is **unavailable during Chapter 2** and back from **Chapter 3**. **Starting each game once** counts for 100%, and **finishing every level of any one game** unlocks **Stick Fiddler**.
 
 > [!REPORTED]
-> The cabinet count (31), which areas they're in, and the gameplay details come from guides (sources below). No guide has published a street-by-street list of all 31 cabinets yet.
+> The cabinet count (31), which areas they're in, and the gameplay details come from guides (sources below). We haven't found a street-by-street list of all 31 cabinets.
 
 ## The 4 video games
 
@@ -62,7 +63,7 @@ You first play Tenebrae Lux and Street Trash III during an early **Chapter 1** s
 
 GTABase and Dexerto both map **31** arcade cabinets around Leonida. GTABase splits them into **15 Bang For Your Buck** and **16 Street Trash III** machines, and Insider Gaming also says Street Trash III turns up on cabinets around Vice City. Walk up to one and interact to play.
 
-Areas the guides name so far. Only the Bargain World cabinet is named by several guides; the others are from Dexerto's map alone, so treat them as a starting point:
+Areas the guides name. Only the Bargain World cabinet is named by several guides; the others are from Dexerto's map alone, so treat them as a starting point:
 
 <!-- checklist -->
 | Cabinet | Area | Landmark / tip |
@@ -84,6 +85,8 @@ A moody black-and-white **puzzle game**. On the first board you slide **towers**
 1. Move the **bottom-left tower up** (it clears two towers and one flat piece).
 2. Move the **middle tower down** (it clears the last flat piece).
 3. Move the **top-right tower down** (it clears the rest).
+
+The boards are **random**, so yours may differ. This page only covers the start: the bunker phone code, the rune bridge, the lighthouse doors, all **11 notes** and the **secret ending** are in our full [Tenebrae Lux walkthrough](article:gta-6-tenebrae-lux).
 
 **Stuck the first time you play it in the story?** OutputLag says you can exit Tenebrae Lux, play Street Trash III instead, then exit again, and the mission moves on.
 

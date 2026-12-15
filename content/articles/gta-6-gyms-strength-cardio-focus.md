@@ -9,10 +9,11 @@ publishedAt: '2026-11-24T23:47:12Z'
 confidence: mixed
 targetQuery: gta 6 gym
 publishDate: '2026-11-24'
-updated: '2026-12-10'
-lastVerified: '2026-12-10'
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 updateLog:
-  - { date: '2026-12-10', note: 'Re-checked every claim. What each stat does, the 4 levels, the free home weights, how Strength, Cardio and Focus go up (including pool, basketball, fishing, golf and the shooting range for Focus), the joint workout and the 9 gyms are now confirmed by several outlets. Added all 9 gyms as a checklist with area and membership price, workout windows, recovery, the fitness challenges and trophy. Removed two claims we could not source again: that Focus rises mainly by using it, and that Focus never drops.' }
+  - { date: "2026-12-15", note: "Added our own gym pictures: the treadmill score screen (cover), the phone Fitness app, the Workout Complete notice, and Venus Fitness's $600 membership at the desk." }
+  - { date: '2026-12-10', note: 'Re-checked every claim. Added all 9 gyms as a checklist with area and membership price, workout windows, recovery, the fitness challenges and trophy. Removed two claims we could not source again: that Focus rises mainly by using it, and that Focus never drops.' }
 related: [gta-6-eat-sleep-fitness, gta-6-activities-pool-basketball-gym, gta-6-fighting-weave-tackle]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI bench press and Progress stats on our PS5 (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-gyms-strength-cardio-focus/", publisher: "Neon Atlas", accessed: 2026-11-24 }
@@ -35,13 +36,13 @@ faqs:
   - { q: "What does Cardio do in GTA 6?", a: "It raises your **max stamina**, so you can sprint and swim for longer." }
   - { q: "Do Jason and Lucia share stats in GTA 6?", a: "No. Each has their own Strength, Cardio and Focus, so train both. A joint gym workout trains them together." }
 ---
-**Jason and Lucia each have three stats you can train: Strength, Cardio and Focus.** Here's what each does, how to raise it and where every gym is, with no story spoilers.
+**Jason and Lucia each have three stats you can train: Strength, Cardio and Focus.** Here's what each does, how to raise it and where every gym is, with no story spoilers. For boosts that raise your health, stamina and Focus for good, see [permanent stat boosts](article:gta-6-permanent-stat-boosts).
 
 > [!CONFIRMED]
-> Confirmed by several outlets: **Strength** raises max health, **Cardio** raises max stamina and **Focus** sets how long Combat Focus lasts ([PowerPyx](https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/), [GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6), [Beebom](https://beebom.com/how-to-increase-stats-in-gta-6/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-fitness-guide/), [FinalBoss](https://finalboss.io/gta-6-increase-stats)); each stat has **4 levels** and Jason and Lucia train **separately** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6), [Beebom](https://beebom.com/how-to-increase-stats-in-gta-6/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-fitness-guide/)); **Jason's house has free weights** in Chapter 1, Cardio rises from **running, cycling, swimming** and gym **treadmills and bikes**, and a **joint workout** trains both characters at once ([PowerPyx](https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/), [Beebom](https://beebom.com/how-to-increase-stats-in-gta-6/), [FinalBoss](https://finalboss.io/gta-6-increase-stats)); Focus rises from **pool**, **fishing**, **golf putting** and **shooting range challenges** ([PowerPyx](https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/), [GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-fitness-guide/)) and from scoring at **basketball** hoops ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-fitness-guide/), [Push Square](https://www.pushsquare.com/guides/guides/gta-6-basketball-hoop-locations)); and there are **9 gyms** ([PowerPyx](https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gym-locations-membership-prices/), [Dexerto](https://www.dexerto.com/wikis/gta-6/gym-locations/)), the cheapest paid one being **Grand Majestic Gym at $250** ([PowerPyx](https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gym-locations-membership-prices/), [GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6)).
+> **Strength** raises max health, **Cardio** raises max stamina and **Focus** sets how long Combat Focus lasts. Each stat has **4 levels**, and Jason and Lucia train **separately**. **Jason's house has free weights** in Chapter 1, Cardio rises from **running, cycling, swimming** and gym **treadmills and bikes**, and a **joint workout** trains both characters at once. Focus rises from **pool**, **fishing**, **golf putting**, **shooting range challenges** and scoring at **basketball** hoops. There are **9 gyms**, and the cheapest paid one is **Grand Majestic Gym at $250**.
 
 > [!REPORTED]
-> The other gym prices come from two guides that agree (PowerPyx and games.gg). The bench press and the 8 gym memberships on our Progress page are from our own PS5 copy.
+> The other gym prices come from PowerPyx and games.gg. The bench press and the 8 gym memberships on our Progress page are from our own PS5 copy.
 
 ## The three stats
 
@@ -53,6 +54,10 @@ faqs:
 
 - **4 levels each**, and **each character has their own**. Our Jason started at Strength 3 and Lucia at 1 (see the [pause menu](article:gta-6-pause-menu-stats-progress)).
 - **Check progress** in the **Fitness app** on your phone, or pause → **Jason & Lucia** → pick a character and scroll down.
+
+![GTA 6 phone Fitness app: Strength Workout level 1 of 4, Cardio Workout level 2 of 4 with "Workout complete. Rest and recover.", Focus level 1 of 4, and Body & Nutrition showing Average, Muscle Low, Body Fat Medium](/assets/uploads/gta-6-phone-fitness-app.jpg)
+
+Our Lucia's Fitness app: each stat shows its **level out of 4** with a ring that fills as you train, and after a session it says **"Workout complete. Rest and recover."** The **Body & Nutrition** card underneath shows body shape, muscle and body fat.
 
 ## How to raise Strength
 
@@ -69,6 +74,10 @@ faqs:
 - **Free punching bag:** get the **heavy bag** from the shed at Jason's house and hang it under the house (games.gg, Beebom).
 - **Fastest:** gym **treadmills** and **exercise bikes**. Machines marked with a **lightning bolt** train Cardio, Beebom says.
 - Cardio also uses **workout windows**, so finish the session.
+- **What a treadmill session looks like:** on our gym treadmill the corner showed a **Score** out of **100**, a **Program** percentage, and an **X** button prompt beside Lucia as she ran.
+- **When it counts:** a **Workout Complete** notice pops up bottom right with your new level (ours: **Reached level 2/4**).
+
+![GTA 6 Lucia walking down a Vice City street after a cardio session, with the Workout Complete, Reached level 2/4 notice bottom right](/assets/uploads/gta-6-workout-complete-cardio.jpg)
 
 ## How to raise Focus
 
@@ -88,13 +97,15 @@ Focus doesn't use the gym. Do activities that need a steady hand:
 All **9 gyms** are in **Vice City** and **Vice Beach**. They show on the map as a **blue dumbbell** once you've uncovered the area: Map → **Activities** → **Fitness** → **Gyms** lists them by name (PowerPyx). Pay once at reception and train as often as you like. games.gg says Jason and Lucia **share** a membership.
 
 <!-- checklist -->
+![GTA 6 Venus Fitness front desk: protein tubs and Venus Fitness shirts behind the counter, with the Buy Membership ($600) prompt](/assets/uploads/gta-6-venus-fitness-membership.jpg)
+
 | Gym | Area | Where | Membership |
 | --- | --- | --- | --- |
 | **Muscle Sands** | Ocean Beach, Vice Beach | Outdoor equipment on the sand | **Free** |
 | **Grand Majestic Gym** | Tequesta, Vice City | Map: Fitness → Gyms | **$250** |
 | **Vice Seven Condominiums Gym** | Tequesta, Vice City | Map: Fitness → Gyms | **$450** |
 | **Dynamix Fitness** | Bayside, Vice City | Map: Fitness → Gyms | **$600** |
-| **Venus Fitness** | Ocean Beach, Vice Beach | Southeast Vice Beach; treadmills and bikes for Cardio | **$600** |
+| **Venus Fitness** | Ocean Beach, Vice Beach | Southeast Vice Beach; treadmills and bikes for Cardio. **$600** at the front desk in our game | **$600** |
 | **Zenith** | Downtown, Vice City | Map: Fitness → Gyms | **$750** |
 | **Aichi Condominiums Outdoor Gym** | Washington Beach, Vice Beach | Outdoor gym | **$950** |
 | **Y Hotel Fitness Club** | Washington Beach, Vice Beach | Second floor of the **Y Hotel** | **$1,200** |

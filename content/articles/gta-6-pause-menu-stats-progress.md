@@ -64,6 +64,8 @@ faqs:
       tab.
 updatedAt: '2026-11-19T06:28:36.420Z'
 updateLog:
+  - date: '2026-12-15'
+    note: "Added Lucia's Progress → Stats Time & Money page from our own screenshot."
   - date: '2026-12-04'
     note: Added how to see which chapter you're in (reported).
   - date: '2026-11-24'
@@ -72,8 +74,8 @@ updateLog:
     note: Added Lucia's stats and the relationship level from our own screenshots.
   - date: '2026-11-19'
     note: Published from our own PS5 pause menu screenshots on launch day.
-updated: '2026-12-04'
-lastVerified: '2026-12-04'
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 ---
 **GTA VI's pause menu has four tabs: Jason & Lucia, Map, Brief and Progress.** Switch between them with **L1** and **R1**. The surprise is the character screen: it tracks **sleep, food, calories, muscle, body fat and strength**, like a fitness tracker for your criminal.
 
@@ -136,7 +138,7 @@ We'll explain how each stat changes once we've tested it.
 
 ![GTA 6 pause menu map of Mariana County, with map filters on the left and map controls on the right](/assets/uploads/gta-6-map-mariana-county.jpg)
 
-- **Counties:** the map is divided into named counties. So far we've seen **Mariana, Vice-Dale, Kelly, Lummox and Leonard** counties. See our [GTA 6 map guide](article:gta-6-map-leonida-regions).
+- **Counties:** the map is divided into five named counties: **Mariana, Vice-Dale, Kelly, Lummox and Leonard**. See our [GTA 6 map guide](article:gta-6-map-leonida-regions).
 - **Filters (left side):** icons for navigation, the map, money, vehicles, weapons, clothing and food, with a D-pad icon beside them.
 - **Controls:** **L3** recenter, **R3** 2D view, **Square** add marker, **X** set destination, **Circle** exit.
 - The top corners show the **time of day** and your **cash**.
@@ -192,3 +194,7 @@ GTA VI's story is split into **chapters**, and some things (like Pay 'n' Spray r
 ![GTA 6 Progress Stats page with General, Jason and Lucia tabs and Partner Progress stats](/assets/uploads/gta-6-progress-stats-partner.jpg)
 
 The **Stats** category has **General, Jason** and **Lucia** tabs. General's sections are **100% Completion** (locked until you finish), **Jason & Lucia, Earnings, Spending, Wanted & Heat, Vehicle Theft & Combat, Deaths & Losses** and **Favorites**. Partner Progress tracks things like **story completion**, **time played** (each character and together), **time holding hands**, **robberies together**, **garages owned**, **standout vehicles found** (of 267), **unique weapon variants** (of 127), **gym memberships** (of 8) and **shops discovered**.
+
+![GTA 6 Progress Stats page on the Lucia tab: Time & Money stats including time played, money earned, BuckMe earned, investments, money spent and money from fencing vehicles, narcotics, jewelry and marked bills](/assets/uploads/gta-6-progress-stats-lucia-money.jpg)
+
+The **Jason** and **Lucia** tabs track each character separately, in **Time & Money, Wellbeing, Crime, Wanted** and **Favorites**. Time & Money lists **time played, money earned, BuckMe earned, investments made, money spent**, what you've made **fencing vehicles, narcotics, jewelry and marked bills**, and **stash bag value lost**. Our Lucia, after about 17.5 hours of play, had earned just over **$2 million**, most of it from fencing marked bills ($1.19 million) and jewelry ($723,000).

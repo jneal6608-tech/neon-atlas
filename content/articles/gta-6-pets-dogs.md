@@ -29,14 +29,14 @@ faqs:
   - { q: "Where is the jet ski dog in GTA 6?", a: "Swim away from your boat in open water off Key Lento and wait for barking: a dog on a jet ski picks you up and takes you to an island where he digs up about **$1,200**." }
 updateLog:
   - date: '2026-12-10'
-    note: "Re-checked and expanded: the petting steps (focus, Praise, then Pet) are now confirmed by several outlets, and we added treat prices, calming guard dogs, Jason's snake Dolores, where to find dogs and cats, the 34-entry Cats & Dogs log, the jet ski dog and other dog encounters, and more FAQs."
+    note: "Re-checked and expanded: the petting steps (focus, Praise, then Pet) are now confirmed, and we added treat prices, calming guard dogs, Jason's snake Dolores, where to find dogs and cats, the 34-entry Cats & Dogs log, the jet ski dog and other dog encounters, and more FAQs."
 updated: '2026-12-10'
 lastVerified: '2026-12-10'
 ---
 **You can't own a dog in GTA 6, but you can pet the ones you meet, and it's worth doing.** Here's how to pet dogs and cats, what treats are for, where to find friendly animals, and the dogs worth looking for. No story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: to pet a dog or cat, hold **L2 / LT** to focus on it, **Praise** it (sometimes a few times) until the **Pet** option appears, then pet it, and petting gives a small **Focus** boost ([GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-pet-animals/), [Game Rant](https://gamerant.com/gta-6-pet-animals-cats-dogs/), [Sportskeeda](https://www.sportskeeda.com/gta/how-tame-guard-dogs-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-pets-can-you-have-a-pet-and-pet-animals/)).
+> To pet a dog or cat, hold **L2 / LT** to focus on it, **Praise** it (sometimes a few times) until the **Pet** option appears, then pet it. Petting gives a small **Focus** boost.
 
 > [!REPORTED]
 > The rest (treat prices, guard dogs, Dolores and the special dogs) comes from guides by people playing the game (sources below). We haven't tested it on our own copy yet.

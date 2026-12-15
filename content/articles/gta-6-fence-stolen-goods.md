@@ -22,26 +22,26 @@ sources:
   - { type: reported, title: "GTA 6 Randy's Wish List Pegassi Vitello Location and Payout", url: "https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-vitello-location-and-payout-4c81", publisher: "GTA BOOM" }
   - { type: reported, title: "GTA 6 All Cocaine Flamingo Locations", url: "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
-updated: '2026-12-12'
+updated: '2026-12-13'
 lastVerified: '2026-12-09'
 updateLog:
   - { date: '2026-12-12', note: "Linked the new vehicle trackers guide." }
   - date: '2026-12-09'
-    note: "Re-checked every fence. The seven fences, their areas, when they open and who pays best are now confirmed by several outlets. Added a checklist with a landmark for each fence, what each buys, who stays after the story, cocaine flamingo packages, the four fencing goals for 100% and which fence to use for each, garage and partner pickups, and Moses's and Randy's rules for cars."
+    note: "Re-checked every fence. Added a checklist with a landmark for each fence, what each buys, who stays after the story, cocaine flamingo packages, the four fencing goals for 100% and which fence to use for each, garage and partner pickups, and Moses's and Randy's rules for cars."
   - date: '2026-12-04'
     note: "Added all 7 fences with where they are, what each pays best for and when they open up; marked bills and selling from your car."
 faqs:
   - { q: "Where do you sell stolen goods in GTA 6?", a: "At a **fence**. They're listed on the map's **Robberies** tab under **Drop-offs**. Vice City fences pay more than the early ones in the Keys and Port Gellhorn, players report." }
-  - { q: "Who pays the most for jewelry in GTA 6?", a: "**Yasmani** in **Little Cuba** is the best buyer for **jewelry and marked bills**, confirmed by several outlets. **Tyrone** in La Perle pays most for narcotics." }
-  - { q: "How many fences are there in GTA 6?", a: "**7**, confirmed by several outlets: five buy goods (**Brian**, **Donnie**, **Dunk**, **Tyrone** and **Yasmani**) and two buy cars (**Moses** and **Randy**)." }
+  - { q: "Who pays the most for jewelry in GTA 6?", a: "**Yasmani** in **Little Cuba** is the best buyer for **jewelry and marked bills**. **Tyrone** in La Perle pays most for narcotics." }
+  - { q: "How many fences are there in GTA 6?", a: "**7**: five buy goods (**Brian**, **Donnie**, **Dunk**, **Tyrone** and **Yasmani**) and two buy cars (**Moses** and **Randy**)." }
   - { q: "How much do you need to fence for 100% in GTA 6?", a: "**$100,000** of narcotics, **$100,000** of jewelry, **$250,000** of marked bills and **$200,000** of vehicles: **$650,000** in all." }
   - { q: "Can you sell cocaine flamingo packages in GTA 6?", a: "Yes. Players report you can sell the packages to a fence for cash. Selling isn't needed for the flamingo collectible, which counts as soon as you shoot the flamingo." }
   - { q: "Where do you sell stolen cars in GTA 6?", a: "**Moses** (Port Gellhorn) buys lower-end cars without trackers; **Randy** (Balsero) pays for higher-end cars on his wish list, players report." }
 ---
-**Robbed a store and got a bag full of loot? You need a fence to turn it into cash.** Here are all seven fences, where to find each one, who pays most for what, and how fencing counts toward 100%, with no story spoilers.
+**Robbed a store and got a bag full of loot? You need a fence to turn it into cash.** Here are all seven fences, where to find each one, who pays most for what, and how fencing counts toward 100%, with no story spoilers. For every car Randy wants and where to find it, see [Randy's wish list](article:gta-6-randys-wish-list).
 
 > [!CONFIRMED]
-> Confirmed by several outlets: there are **7 fences** (five for goods, two for cars); **Brian** and **Donnie** are in **Key Lento** from **Chapter 1**, **Dunk** and **Moses** in **Port Gellhorn** from **Chapter 2**, and **Tyrone** (**La Perle**), **Yasmani** (**Little Cuba**) and **Randy** (**Balsero**) in **Vice City** from **Chapter 3**. **Tyrone** pays best for **narcotics** and **Yasmani** for **jewelry and marked bills**. Sources: [PowerPyx](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/), [GTABase](https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy), [Beebom](https://beebom.com/gta-6-fence-locations/) and [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/) (PC Gamer gives the places and chapters, not the pay).
+> There are **7 fences** (five for goods, two for cars). **Brian** and **Donnie** are in **Key Lento** from **Chapter 1**, **Dunk** and **Moses** in **Port Gellhorn** from **Chapter 2**, and **Tyrone** (**La Perle**), **Yasmani** (**Little Cuba**) and **Randy** (**Balsero**) in **Vice City** from **Chapter 3**. **Tyrone** pays best for **narcotics** and **Yasmani** for **jewelry and marked bills**.
 
 > [!REPORTED]
 > The map listing is from our own PS5 copy. Landmarks, the exact pay ratings, fees and the car rules come from players' guides (sources below), and a few details differ between them; we say where.
@@ -100,7 +100,7 @@ No fence takes **marked bills** until you have the **Dye Pack Jammer**, which a 
 
 ## Fencing for 100%
 
-Four rows of the in-game [100% Completion](article:gta-6-100-percent-completion) list are fencing totals, confirmed by several outlets on that page. They count the **value you sell**, so loot only counts once a fence buys it.
+Four rows of the in-game [100% Completion](article:gta-6-100-percent-completion) list are fencing totals. They count the **value you sell**, so loot only counts once a fence buys it.
 
 <!-- checklist -->
 | 100% row | Target | Best fence |

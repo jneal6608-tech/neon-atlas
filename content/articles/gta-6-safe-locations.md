@@ -1,8 +1,8 @@
 ---
-title: "GTA 6 Safe Locations: Every Safe, Code and What's Inside"
-seoTitle: "GTA 6 Safe Locations: Every Safe, Code & Loot"
+title: "GTA 6 Safe Locations: Safes, Codes and What's Inside"
+seoTitle: "GTA 6 Safe Locations: Codes & Loot by Region"
 description: "Where GTA 6's safes are, region by region: fixed codes, safes that need no code, how to crack or blow one open, what's inside, and how many safes maps count."
-answer: "GTA 6 has **hundreds of safes**: **GTABase's map lists 317** safe spots (Dexerto's has 46 coded ones so far). **Hideout and hidden safes keep the same code for everyone** (for example **Kingpin Bowling 0300**), while **store, pawn shop and bank safes get a new code each robbery**, so find a note or make an employee tell you. Many home and store safes need **no code** at all."
+answer: "GTA 6 has **hundreds of safes**: **GTABase's map lists 317** safe spots (Dexerto's has 46 coded ones). **Hideout and hidden safes keep the same code for everyone** (for example **Kingpin Bowling 0300**), while **store, pawn shop and bank safes get a new code each robbery**, so find a note or make an employee tell you. Many home and store safes need **no code** at all."
 category: guides
 status: published
 publishedAt: '2026-12-07T23:58:00Z'
@@ -27,13 +27,13 @@ faqs:
   - { q: "What is inside safes in GTA 6?", a: "Mostly **cash**, from under **$100** in small home safes to several thousand in hideouts. Some also hold **jewelry**, **drugs**, a **collectible card**, a **luxury watch** or a **unique weapon**." }
   - { q: "Does blowing open a safe hurt the loot in GTA 6?", a: "Players warn that it can: an explosion may damage what's inside, such as a collectible card. It's also loud, so the police come faster. Use the code when you can." }
 ---
-**Safes are everywhere in GTA 6: in back offices, gang hideouts, motels, boats and ordinary homes.** Here's how they work, how many there are, and the fullest list we could build of where they are, with no story spoilers.
+**Safes are everywhere in GTA 6: in back offices, gang hideouts, motels, boats and ordinary homes.** Here's how they work, how many there are, and the fullest list we could build of where they are, with no story spoilers. For loose cash boxes and stashes that aren't safes, see [hidden packages](article:gta-6-hidden-packages).
 
 > [!CONFIRMED]
-> **How safes work** is confirmed by several outlets: hideout and hidden safes keep a **fixed code**, store and bank safes get a **new code every robbery**, you can aim at an employee and pick **Safe Code?**, and **Focus (L3 + R3)** highlights code clues. [GTABase](https://www.gtabase.com/gta-6/map/?feature=safe), [Dexerto](https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/), [GTABoss](https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/) and [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/) all say the same.
+> **How safes work:** hideout and hidden safes keep a **fixed code**, store and bank safes get a **new code every robbery**, you can aim at an employee and pick **Safe Code?**, and **Focus (L3 + R3)** highlights code clues.
 
 > [!CONFIRMED]
-> These **fixed codes** are confirmed by several outlets, which all give the same number: **Kingpin Bowling 0300**, **Brooks Boatworks 6823**, **La Cascara Motel 6969**, **Nova Auto Junkyard 7777**, **Sunrise RV Park 6769**, **Farm Fix Meth Lab 2121**, **Biker Hideout 1982**, **Janjak's Garage 4444**, **Illegal Sneaker Trade 4124**, **Casa Guardia 1965**, **Saber Shipping Yard 8046**, **Watson Bay Safe House 1819**, **Leonida Carrier Warehouse 9256**, **Chatfield Storage & Logistics 5800**, **Black Eagle warehouse** (door **789987**, safe **031462**), **Cottonmouth Lake trailer 44017**, **abandoned laundromat 62412**, **Marbelle Hotel 955214** and the **Pelican Valley outpost 0072**. Sources: [Dexerto](https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/), [GTABoss](https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes), [GTABase](https://www.gtabase.com/gta-6/map/?feature=safe), [NoobFeed](https://www.noobfeed.com/articles/gta-6-all-safe-codes) and, for the three Port Gellhorn codes, [VGC](https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/).
+> **Fixed codes:** **Kingpin Bowling 0300**, **Brooks Boatworks 6823**, **La Cascara Motel 6969**, **Nova Auto Junkyard 7777**, **Sunrise RV Park 6769**, **Farm Fix Meth Lab 2121**, **Biker Hideout 1982**, **Janjak's Garage 4444**, **Illegal Sneaker Trade 4124**, **Casa Guardia 1965**, **Saber Shipping Yard 8046**, **Watson Bay Safe House 1819**, **Leonida Carrier Warehouse 9256**, **Chatfield Storage & Logistics 5800**, **Black Eagle warehouse** (door **789987**, safe **031462**), **Cottonmouth Lake trailer 44017**, **abandoned laundromat 62412**, **Marbelle Hotel 955214** and the **Pelican Valley outpost 0072**.
 
 > [!REPORTED]
 > Everything else (the safe-by-safe list, cash amounts and codes only one map gives) comes from players' maps and guides, mostly GTABase's community map. Where guides disagree, we say so. Codes marked **changes** differ between games: use the clue in yours.
@@ -46,7 +46,7 @@ There's **no official count**, and the maps count different things:
 | --- | --- | --- |
 | **GTABase** map | **317** | Every safe spot players have sent in: stores, homes, hideouts, boats. A few are cash boxes or lockboxes, and some spots hold **2 to 4 safes** in one building |
 | **NoobFeed** | "More than 50" | Safes worth knowing about |
-| **Dexerto** map | **46** | Safes with a known code, so far |
+| **Dexerto** map | **46** | Safes with a known code |
 | **games.gg** | **29** | Safes, keypads and passwords with a **fixed** answer |
 
 So "300+ safes" is **GTABase's** count, and it keeps growing as players add spots. About **124** of its 317 spots need **no code** at all.

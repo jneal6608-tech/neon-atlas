@@ -62,6 +62,10 @@ sources:
     url: 'https://www.dexerto.com/wikis/gta-6/weapons/'
     publisher: Dexerto
   - type: reported
+    title: 'Hauners H-AT (GTA 6 rocket launcher)'
+    url: 'https://www.dexerto.com/wikis/gta-6/weapons/launchers/hauners-h-at/'
+    publisher: Dexerto
+  - type: reported
     title: 'GTA 6 Weapons List: Ratings and Specs by Class'
     url: 'https://www.gtaboss.gg/gta-6/weapons'
     publisher: GTA Boss
@@ -110,8 +114,7 @@ updateLog:
       county, area and stock type, how stock unlocks, the bank account lock,
       packs and store icons. Fixed three gun names (Kozlov KZ-59, Vom Feuer VF5C
       and VF-G1), the cheapest pistol ($550, not $975) and which stores sell
-      sniper rifles. The store count, the 6 Expanded stores and several prices
-      are now confirmed by several outlets.
+      sniper rifles.
   - date: '2026-12-03'
     note: Linked our new guide to free unique weapons.
   - date: '2026-11-24'
@@ -124,7 +127,7 @@ lastVerified: '2026-12-08'
 **GTA 6 has 24 gun stores, but only 6 sell everything.** Here's every store, what each one stocks, what guns cost and how the shelves fill up, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: there are **24 gun stores**, and the **6 Expanded** ones are **Woodhatch, Big Shots, Phil's Ammu-Nation, Black Eagle, Iron & Oak and Prestige Firearms** ([PowerPyx](https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-24-ammu-nation-locations-and-stock/), [FinalBoss](https://finalboss.io/gta-6-ammu-nation-locations); [Dexerto](https://www.dexerto.com/wikis/gta-6/gun-store-locations/) also counts 24). Hovering a store's map icon shows its stock type (**Limited, Standard, Hunting or Expanded**), and Expanded stores carry LMGs and launchers (same three outlets). These prices match across three outlets ([games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-24-ammu-nation-locations-and-stock/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons), [Dexerto](https://www.dexerto.com/wikis/gta-6/weapons/)): **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Laird 350 $950, Duke 556 $1,450**. The **Hauners H-AT** rocket launcher is **$16,000** ([Dexerto](https://www.dexerto.com/wikis/gta-6/weapons/launchers/hauners-h-at/), [FinalBoss](https://finalboss.io/gta-6-ammu-nation-locations), [NoobFeed](https://www.noobfeed.com/articles/gta-6-rocket-launcher-location)).
+> There are **24 gun stores**, and the **6 Expanded** ones are **Woodhatch, Big Shots, Phil's Ammu-Nation, Black Eagle, Iron & Oak and Prestige Firearms**. Hovering a store's map icon shows its stock type (**Limited, Standard, Hunting or Expanded**), and Expanded stores carry LMGs and launchers. Prices: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Laird 350 $950, Duke 556 $1,450**, and the **Hauners H-AT** rocket launcher is **$16,000**.
 
 > [!REPORTED]
 > Everything else comes from players reading the in-game store menus (sources below). Store areas come from games.gg and FinalBoss; Dexerto's map puts Black Eagle in a different county, so look around Balsero if you can't find it. Prices may change with patches, so check in the store before saving up.

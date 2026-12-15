@@ -54,4 +54,4 @@ If only **one save** won't load, try loading a different one. **Don't delete** t
 
 ## 7. Last resort: reinstall
 
-Delete and re-download the game only after the steps above, and only once you've checked your storage space (see the [pre-load guide](article:gta-6-pre-load-guide) for the size).
+Delete and re-download the game only after the steps above, and only once you've checked your storage space (see the [download size guide](article:gta-6-pre-load-guide)).
