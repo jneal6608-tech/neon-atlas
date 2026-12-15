@@ -1,7 +1,7 @@
 ---
 title: Editorial Standards
 description: How Neon Atlas sources, labels, checks, corrects and updates its GTA VI guides, and how we use AI.
-updated: 2026-12-04
+updated: 2026-12-15
 ---
 These are the rules every page on {{siteName}} follows.
 
@@ -16,12 +16,18 @@ These are the rules every page on {{siteName}} follows.
 
 | Label | Meaning |
 | --- | --- |
-| **Confirmed** | Stated by Rockstar or the platform holder, seen in our own copy of the game, or **confirmed by agreement**: at least three independent, trusted outlets that played the game report the same specific detail, none contradicts it, and we've checked it. We link every source. |
-| **Reported** | Reported by a credible outlet, but not yet confirmed in one of those three ways (for example, only one or two outlets, or outlets that disagree). |
+| **Confirmed** | True in one of three ways (below). |
+| **Reported** | Reported by a credible outlet, but not yet confirmed in one of those three ways (for example, outlets that disagree). |
 | **Unconfirmed** | Circulating, but with no reliable source. We include these only to say they are unconfirmed. |
 | **Prediction** | Our own expectation, based on stated reasoning. Never presented as fact. |
 
-"Independent" means each outlet clearly tested it itself (its own screenshots, video or hands-on wording), not one site repeating another. When something is confirmed by agreement rather than by Rockstar, the page says so. If later evidence contradicts a confirmed detail, we change the label and note it in the page's update history.
+**The three ways we confirm something:**
+
+1. **Rockstar or the platform holder says so.**
+2. **We've seen it in our own copy of the game.**
+3. **Trusted outlets agree.** Several independent, trusted outlets that clearly played the game themselves (their own screenshots, video or hands-on wording, not one site repeating another) report the same specific detail, none contradicts it, nothing in our own play contradicts it, and we've checked it.
+
+Confirmed boxes state the facts plainly; the outlets behind them are listed in the page's sources. We never say Rockstar confirmed something unless Rockstar did. If later evidence contradicts a confirmed detail, we change the label and note it in the page's update history.
 
 A page's overall badge reflects its weakest important claim. Individual claims inside the page are labeled where it matters.
 
@@ -39,7 +45,7 @@ Every guide moves through the same pipeline: *research needed → drafting → f
 
 ## 5. Dates
 
-Each page shows two dates: **updated** (when the page last changed) and **facts last verified** (when we last re-checked its sources). Around launch we re-verify launch-critical pages daily.
+Each page shows two dates: **updated** (when the page last changed) and **facts last verified** (when we last re-checked its sources). When the game gets an update, we re-check the pages it affects.
 
 ## 6. Corrections
 
