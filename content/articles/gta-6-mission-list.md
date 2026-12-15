@@ -2,7 +2,7 @@
 title: GTA 6 Mission List (Story Order)
 description: 'TODO: 150–160 characters that answer "gta 6 mission list".'
 answer: 'TODO: the answer in 1–2 sentences, written the moment it''s verified.'
-category: missions
+category: guides
 status: research
 confidence: confirmed
 targetQuery: gta 6 mission list

@@ -11,16 +11,6 @@
       ]
     },
     {
-      "slug": "missions",
-      "name": "Missions",
-      "description": "GTA VI missions: names, tips and anything worth knowing, written from our own play, never guessed.",
-      "upcoming": [
-        "Full mission list in story order",
-        "Tips for tricky missions",
-        "Choices that change outcomes, if any"
-      ]
-    },
-    {
       "slug": "characters",
       "name": "Characters",
       "description": "Who's who in GTA VI, from Rockstar's official character profiles, with clear labels on anything unconfirmed.",

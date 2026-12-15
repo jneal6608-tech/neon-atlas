@@ -149,7 +149,7 @@ function depthOf(a) {
   return { words, rows, sections, pubs, confirmed, reported, listy, score, want };
 }
 function thinGuides(d) {
-  return d.live.filter((a) => ["guides", "gameplay", "missions", "locations", "vehicles"].includes(a.category))
+  return d.live.filter((a) => ["guides", "gameplay", "locations", "vehicles"].includes(a.category))
     .map((a) => ({ a, ...depthOf(a) }))
     .filter((x) => x.score < x.want)
     .sort((x, y) => (x.score - x.want) - (y.score - y.want));
@@ -441,7 +441,7 @@ function live() {
 function prep() {
   const ids = args.slice(1);
   if (!ids.length) throw new Error("usage: prep <backlog-id> [<backlog-id>...]");
-  const CAT = { "gta 6 controls": "gameplay", "gta 6 best settings": "guides", "gta 6 how to save": "gameplay", "gta 6 how to switch characters": "gameplay", "gta 6 beginner tips": "guides", "gta 6 mission list": "missions", "gta 6 stuck on loading screen": "guides", "gta 6 servers down": "news", "gta 6 how long to beat": "gameplay", "gta 6 how to make money": "gameplay", "gta 6 wanted level": "gameplay", "gta 6 cheats": "gameplay" };
+  const CAT = { "gta 6 controls": "gameplay", "gta 6 best settings": "guides", "gta 6 how to save": "gameplay", "gta 6 how to switch characters": "gameplay", "gta 6 beginner tips": "guides", "gta 6 mission list": "guides", "gta 6 stuck on loading screen": "guides", "gta 6 servers down": "news", "gta 6 how long to beat": "gameplay", "gta 6 how to make money": "gameplay", "gta 6 wanted level": "gameplay", "gta 6 cheats": "gameplay" };
   for (const id of ids) {
     const b = findBacklog(id);
     const slug = b.slug || b.targetQuery.replace(/^gta 6 /, "gta-6-").replace(/[^a-z0-9]+/g, "-").replace(/-+$/, "");
