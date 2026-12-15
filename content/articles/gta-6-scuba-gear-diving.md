@@ -159,6 +159,7 @@ Watch the **oxygen bar** (top left) while you dive. You can swim underwater with
 | --- | --- | --- |
 | **Kenton's shipwreck treasure** | **7 treasure sets** he buys from you; **5** count for 100% | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
 | **Underwater Discoveries** | **33** wrecks, reefs, planes and **Burg** facilities, all for 100% | [Underwater discoveries](article:gta-6-underwater-discoveries) |
+| **Ghost lighthouse wreck** | A night-only dive east of the St. Lucia Lighthouse for the **Cursed Knife** | [Ghost Ship and lighthouse](article:gta-6-ghost-ship-lighthouse) |
 | **Free guns** | The **Drug Mule KZ-59** rifle lies by a sunken speedboat off **Riquezas Keys** | [Free unique weapons](article:gta-6-free-unique-weapons) |
 | **A sunken yacht safe** | A **luxury watch** in a safe off Capri | [Luxury watches](article:gta-6-luxury-watches) |
 | **The kraken** | A huge easter egg on the sea floor off Vice City | [Kraken](article:gta-6-kraken) |
