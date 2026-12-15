@@ -12,7 +12,7 @@ publishDate: '2026-11-30'
 updated: '2026-12-11'
 lastVerified: '2026-12-11'
 updateLog:
-  - { date: '2026-12-11', note: 'Re-checked against more guides. The five levels, the separate profiles, Irredeemable being permanent, the cracked-icon warning, the Focus rules and Hold Right to check are now confirmed by several outlets. Added a full table of every level, how to move up and down, the quick check, keeping a backup save, and why early previews called a level "Aggressive".' }
+  - { date: '2026-12-11', note: 'Re-checked against more guides. Added a full table of every level, how to move up and down, the quick check, keeping a backup save, and why early previews called a level "Aggressive".' }
 related: [gta-6-pause-menu-stats-progress, gta-6-wanted-level, gta-6-trophy-list]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI Jason & Lucia stats screen on our PS5 (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-criminal-profile/", publisher: "Neon Atlas", accessed: 2026-11-30 }
@@ -34,17 +34,16 @@ faqs:
 **Your Criminal Profile is GTA 6's record of how you commit crimes: cleanly, or with a trail of bodies.** Here's how it works, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets:
-> - There are **five levels**: **Professional, Hardened, Violent, Psycho** and **Irredeemable** ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho), [Dexerto](https://www.dexerto.com/wikis/gta-6/criminal-profile-system/), [Beebom](https://beebom.com/gta-6-criminal-profile-explained/), [Insider Gaming](https://insider-gaming.com/all-criminal-profiles-explained-gta-6/)). Our own copy shows **Hardened** for both characters.
-> - **Irredeemable is permanent**; the other four can move up and down ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6), [Dexerto](https://www.dexerto.com/wikis/gta-6/criminal-profile-system/), [Beebom](https://beebom.com/gta-6-criminal-profile-explained/), [Insider Gaming](https://insider-gaming.com/all-criminal-profiles-explained-gta-6/)).
-> - The **Psycho icon cracks** as a warning before Irredeemable ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho), [Dexerto](https://www.dexerto.com/wikis/gta-6/criminal-profile-system/), [Beebom](https://beebom.com/gta-6-criminal-profile-explained/)).
-> - **Jason and Lucia have separate profiles** ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho), [Dexerto](https://www.dexerto.com/wikis/gta-6/criminal-profile-system/), [Beebom](https://beebom.com/gta-6-criminal-profile-explained/)).
-> - **Focus:** Professional and Hardened refill it with non-lethal takedowns and careful play; Violent and Psycho refill it with **headshots** ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho), [Dexerto](https://www.dexerto.com/wikis/gta-6/criminal-profile-system/), [Beebom](https://beebom.com/gta-6-criminal-profile-explained/)).
-> - **Hold Right** on the D-pad to check both profiles ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6), [Dexerto](https://www.dexerto.com/wikis/gta-6/criminal-profile-system/), [Insider Gaming](https://insider-gaming.com/all-criminal-profiles-explained-gta-6/)).
-> - **Self-defense** doesn't count against you ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho), [Dexerto](https://www.dexerto.com/wikis/gta-6/criminal-profile-system/), [Insider Gaming](https://insider-gaming.com/all-criminal-profiles-explained-gta-6/)).
+> - There are **five levels**: **Professional, Hardened, Violent, Psycho** and **Irredeemable**. Our own copy shows **Hardened** for both characters.
+> - **Irredeemable is permanent**; the other four can move up and down.
+> - The **Psycho icon cracks** as a warning before Irredeemable.
+> - **Jason and Lucia have separate profiles**.
+> - **Focus:** Professional and Hardened refill it with non-lethal takedowns and careful play; Violent and Psycho refill it with **headshots**.
+> - **Hold Right** on the D-pad to check both profiles.
+> - **Self-defense** doesn't count against you.
 
 > [!REPORTED]
-> Rockstar hasn't published the exact rules. The rest (surrendering, animals, threats, the trophy) comes from guides by people playing the game (sources below), and is marked "players report" or names the guide.
+> Rockstar doesn't publish the exact rules. The rest (surrendering, animals, threats, the trophy) comes from guides by people playing the game (sources below), and is marked "players report" or names the guide.
 
 ## Where to see it
 
