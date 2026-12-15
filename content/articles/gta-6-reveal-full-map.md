@@ -27,7 +27,7 @@ faqs:
 **GTA 6's map starts mostly dark, and the only way to light it up is to go there.** Here's how the map fog works, the fastest way to clear all of it, and why it's worth doing. No story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the pause-menu map hides **unvisited areas** under a dark fog that clears **as you visit each area**, and **flying a plane** is the fastest way to clear it ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-quickly-reveal-the-full-map-in-gta-6), [Push Square](https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-map-unlock-how-to-reveal-full-map/)). Clearing the fog across all of Leonida earns **The Goodtime State** trophy ([Push Square](https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-map-unlock-how-to-reveal-full-map/), [Beebom](https://beebom.com/gta-6-map)). Our own launch-day map shows the fog too: zoomed out, most of Leonida was just county outlines.
+> The pause-menu map hides **unvisited areas** under a dark fog that clears **as you visit each area**, and **flying a plane** is the fastest way to clear it. Clearing the fog across all of Leonida earns **The Goodtime State** trophy. Our own launch-day map shows the fog too: zoomed out, most of Leonida was just county outlines.
 
 > [!REPORTED]
 > Plane spots and flight times are from players' guides (sources below), not our own play yet.

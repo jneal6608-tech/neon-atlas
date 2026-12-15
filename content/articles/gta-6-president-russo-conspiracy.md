@@ -27,7 +27,7 @@ faqs:
 **GTA 6's President Russo conspiracy is a hidden two-part quest: one half gets you a free tank, the other a permanent Focus boost.** Here's every step and code, with no story spoilers: we skip the lore and only give you what you need to play it.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** the quest starts at the **Friends of Freedom memorial** in Downtown Vice City; the brainwashing part starts from a **TV room** in the **second bunker**; the hospital keypad is **090607**; the computer password is **President Russo 0612**; and the rewards are a **permanent max Focus boost**, the **Brainwasher 1922** pistol and the **Brainwash** tattoo. Agreeing sources: [Push Square](https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough), [GTABase](https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing), [Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-complete-the-brainwashing-easter-egg-all-codes-location) and [Beebom](https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/).
+> The quest starts at the **Friends of Freedom memorial** in Downtown Vice City, and the brainwashing part starts from a **TV room** in the **second bunker**. The hospital keypad is **090607**, the computer password is **President Russo 0612**, and the rewards are a **permanent max Focus boost**, the **Brainwasher 1922** pistol and the **Brainwash** tattoo.
 
 > [!REPORTED]
 > The chapter it opens in (Chapter 3) is from GTABase, and the tattoo price is from Push Square only.

@@ -2,7 +2,7 @@
 title: "GTA 6 Secret Bunker: How to Get the Free Tank (All Codes)"
 seoTitle: "GTA 6 Secret Bunker Codes: Free Tank & Rifle"
 description: "How to find GTA 6's two secret bunkers, every keypad and safe code (010317, 2975, 085355), and the free tank, rifle and pistol you get, with no story spoilers."
-answer: "GTA 6 hides **two secret bunkers** in a hidden side quest called **President Russo's Bunkers**. The codes are **010317** (first bunker door, **Sharktooth Island**), **2975** (the safe) and **085355** (the second bunker's hatch, near **Big Pine** in **North Mariana County**). You get **Russo's 1922** pistol, the **Cold War 556** rifle and a **Hauners Ridgway tank**, confirmed by several outlets."
+answer: "GTA 6 hides **two secret bunkers** in a hidden side quest called **President Russo's Bunkers**. The codes are **010317** (first bunker door, **Sharktooth Island**), **2975** (the safe) and **085355** (the second bunker's hatch, near **Big Pine** in **North Mariana County**). You get **Russo's 1922** pistol, the **Cold War 556** rifle and a **Hauners Ridgway tank**."
 category: gameplay
 status: published
 publishedAt: '2026-12-02T23:59:00Z'
@@ -12,7 +12,7 @@ publishDate: '2026-12-02'
 updated: '2026-12-14'
 lastVerified: '2026-12-14'
 updateLog:
-  - { date: '2026-12-14', note: 'Re-checked against Push Square, VGC, Gfinity and GTABase. The three codes, the start, both bunker spots and the three rewards are now confirmed by several outlets. Fixed when it opens: GTABase lists Chapter 3, not Chapter 1. Added that the memorial is best visited in daytime, where the hatch sits between Big Pine and Tola Bay, that there is no trophy for the quest, and a link to the brainwashing follow-up (permanent Focus boost).' }
+  - { date: '2026-12-14', note: 'Re-checked against Push Square, VGC, Gfinity and GTABase. The three codes, the start, both bunker spots and the three rewards are now confirmed. Fixed when it opens: GTABase lists Chapter 3, not Chapter 1. Added that the memorial is best visited in daytime, where the hatch sits between Big Pine and Tola Bay, that there is no trophy for the quest, and a link to the brainwashing follow-up (permanent Focus boost).' }
 related: [gta-6-president-russo-conspiracy, gta-6-steal-fighter-jet, gta-6-illegal-operations-safe-codes]
 sources:
   - { type: reported, title: "GTA 6: President Russo Conspiracy Walkthrough & How to Complete the Brainwashing Mission", url: "https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough", publisher: "Push Square" }
@@ -23,8 +23,8 @@ sources:
   - { type: reported, title: "GTA 6 President's Bunkers Guide", url: "https://holdtoreset.com/gta-6-presidents-bunkers-guide/", publisher: "Hold To Reset" }
   - { type: reported, title: "GTA 6: How to Get the Hauners Ridgway in Chapter 1", url: "https://guided.news/en/guides/gta-6-hauners-ridgway-tank-chapter-1/", publisher: "Guided" }
 faqs:
-  - { q: "What is the GTA 6 bunker door code?", a: "**010317** for the first bunker on **Sharktooth Island**, confirmed by several outlets. The second bunker's hatch is **085355**." }
-  - { q: "What is the safe code in the GTA 6 bunker?", a: "**2975**, confirmed by several outlets. It's the radio code 5-2-9-7 reordered by Protocol #2." }
+  - { q: "What is the GTA 6 bunker door code?", a: "**010317** for the first bunker on **Sharktooth Island**. The second bunker's hatch is **085355**." }
+  - { q: "What is the safe code in the GTA 6 bunker?", a: "**2975**. It's the radio code 5-2-9-7 reordered by Protocol #2." }
   - { q: "When can you do the GTA 6 secret bunker quest?", a: "GTABase lists it from **Chapter 3**. It has no map marker." }
   - { q: "How do you get a free tank in GTA 6?", a: "Finish the hidden bunker quest: the **Hauners Ridgway** tank is in the hangar under the **second bunker** near Big Pine, North Mariana County." }
   - { q: "Can you keep the bunker tank in GTA 6?", a: "You can't register it like a normal car, players report, but you can go back to the bunker for another one if you lose it." }
@@ -32,7 +32,7 @@ faqs:
 **Two hidden bunkers in GTA 6 hold a free tank and two unique guns, if you know the codes.** Here's the route, with no story spoilers: we skip what the clues and recordings say.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** the quest starts at the **Friends of Freedom memorial** in Downtown Vice City; the codes are **010317** (Sharktooth Island door), **2975** (safe) and **085355** (the hatch near **Big Pine**, with its keypad on a tree); and the rewards are **Russo's 1922** pistol, the **Cold War 556** rifle and the **tank**. Agreeing sources: [Push Square](https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough), [VGC](https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/), [Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-complete-the-brainwashing-easter-egg-all-codes-location) and [GTABase](https://www.gtabase.com/gta-6/strangers/president-russos-bunkers).
+> The quest starts at the **Friends of Freedom memorial** in Downtown Vice City. The codes are **010317** (Sharktooth Island door), **2975** (safe) and **085355** (the hatch near **Big Pine**, with its keypad on a tree), and the rewards are **Russo's 1922** pistol, the **Cold War 556** rifle and the **tank**.
 
 > [!REPORTED]
 > When it opens (Chapter 3) is from GTABase. Guides name the second bunker's area differently (details below).

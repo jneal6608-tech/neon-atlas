@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Radio Stations: Every Station, Host, Podcast and Soundtrack Album"
-seoTitle: "GTA 6 Radio Stations: All Stations, DJs & Podcasts"
-description: "Every GTA 6 radio station with its genre, hosts and artists, how to change station in a car or on foot, the podcasts, two secret playlists and the soundtrack albums."
+title: "GTA 6 Radio Stations: Stations, Hosts, Podcasts and Soundtrack Albums"
+seoTitle: "GTA 6 Radio Stations List: Stations, DJs & Podcasts"
+description: "The GTA 6 radio stations with their genre, hosts and artists, how to change station in a car or on foot, the podcasts, two secret playlists and the soundtrack albums."
 answer: "GTA 6 has about **20 music stations** and **2 talk stations** (**The Wipe** and **WKTT**), plus **On Demand podcasts** and **2 secret playlists** you unlock by scanning posters. **Hold Left on the D-pad** to open the radio and use **L1/R1** (LB/RB on Xbox) to change station. With **headphones or earbuds** you can listen **on foot** too, Rockstar says."
 category: gameplay
 status: published
@@ -37,15 +37,15 @@ faqs:
   - { q: "Does GTA 6 have podcasts?", a: "Yes, for the first time in the series, Rockstar says. The **On Demand** tab has shows like **Drunk Kings**, **The Safe Trap**, **Final Act** and **Vice City True Stories**, each with episodes." }
   - { q: "When does the GTA 6 score by Justice come out?", a: "It's **out now**: Rockstar released it on **December 11, 2026**, on streaming, CD and vinyl. It has **30 tracks** plus digital bonus tracks." }
 ---
-**GTA 6 has the biggest radio line-up in the series: around 20 music stations, two talk stations, podcasts and two secret playlists.** Here's every station with its genre, hosts and a few artists you'll hear, how to change station anywhere, and every official soundtrack album.
+**GTA 6 has the biggest radio line-up in the series: around 20 music stations, two talk stations, podcasts and two secret playlists.** Here's each station with its genre, hosts and a few artists you'll hear, how to change station anywhere, and every official soundtrack album.
 
 > [!CONFIRMED]
-> From Rockstar: the six stations it announced (**Cocoteo FM, Back Country Radio, AfroBank FM, The Chamber 106.6, Flash FM, Dirty South Classics**) with their DJs and genres, **CircoLoco Records Radio** (underground house and techno), **on-demand podcasts**, listening **on foot through headphones and earbuds**, and all the album dates and track counts below. We've also seen **Gloriana Blues Radio, Honey, Kaleidoscope FM, LJR (Leonida Jazz Radio)** and **La Ola** in the radio menu on our own PS5.
+> From Rockstar: **Cocoteo FM, Back Country Radio, AfroBank FM, The Chamber 106.6, Flash FM** and **Dirty South Classics** with their DJs and genres, **CircoLoco Records Radio** (underground house and techno), **on-demand podcasts**, listening **on foot through headphones and earbuds**, and all the album dates and track counts below. We've also seen **Gloriana Blues Radio, Honey, Kaleidoscope FM, LJR (Leonida Jazz Radio)** and **La Ola** in the radio menu on our own PS5.
 
 > [!REPORTED]
 > The full station list, hosts' real names and genres for the other stations come from guides by people playing the game (sources below), who read them from the in-game credits and radio. Station counts differ a little between guides.
 
-## Every GTA 6 radio station
+## The GTA 6 radio stations
 
 Hosts are the DJ names used on air, with the real person reported from the game's credits in brackets. Artists are a handful from each station's in-game tracklist.
 
@@ -102,7 +102,7 @@ GTA 6 is the **first GTA with on-demand podcasts**, Rockstar says. They sit in t
 ## How to change the station
 
 > [!CONFIRMED]
-> **Hold Left on the D-pad** to open the radio menu, then **L1/R1** (PS5) or **LB/RB** (Xbox) to move between stations. Confirmed by several outlets: [GTABase](https://www.gtabase.com/gta-6/radio-stations/), [Beebom](https://beebom.com/how-to-turn-on-radio-gta-6/) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-turn-on-the-radio/) all give the same buttons, and L1/R1 scrolling matches our own PS5.
+> **Hold Left on the D-pad** to open the radio menu, then **L1/R1** (PS5) or **LB/RB** (Xbox) to move between stations.
 
 ### In a car (or bike, boat or aircraft)
 
@@ -131,7 +131,7 @@ GTA 6 is the **first GTA with on-demand podcasts**, Rockstar says. They sit in t
 Two extra playlists are hidden in Vice City. You unlock them by scanning posters with the **WAiNK** app on your phone (hold **D-pad Up**, aim and press **R1/RB**, GTA Boss says). See our [WAiNK guide](article:gta-6-waink-app-car-scanner).
 
 > [!CONFIRMED]
-> **One poster** inside **The Vault** nightclub unlocks The Vault Radio, and **four posters** (Aunt Zola's Soul Food, TWA Ponya Tattoo and Drip Drops in **La Perle**, plus the **Jack of Hearts** club in **Crosstown**) unlock The Sniper of La Perle, with the Jack of Hearts one only reachable from **Chapter 3**. Confirmed by several outlets: [VGC](https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/), [Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-unlock-secret-radio-stations-the-vault-the-sniper-of-la-perle), [GTABase](https://www.gtabase.com/gta-6/articles/how-to-unlock-secret-radio-stations-in-gta-6) and [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-secret-radio-stations).
+> **One poster** inside **The Vault** nightclub unlocks The Vault Radio, and **four posters** (Aunt Zola's Soul Food, TWA Ponya Tattoo and Drip Drops in **La Perle**, plus the **Jack of Hearts** club in **Crosstown**) unlock The Sniper of La Perle, with the Jack of Hearts one only reachable from **Chapter 3**.
 
 <!-- checklist -->
 | Poster | Area | Where | Unlocks |
