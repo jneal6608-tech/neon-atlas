@@ -115,19 +115,18 @@ lastVerified: '2026-12-13'
 **GTA 6 doesn't let you fast travel from the map, but taxis and the RydeMe app get you across Leonida in seconds if you pay to skip the drive.** Here's how, what it costs and when it unlocks, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets:
-> - Skipping a taxi or RydeMe trip costs **$100 on top of the fare** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6), [VGC](https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fast-travel-taxi-rydeme-skipping-rides/), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-fast-travel), [NoobFeed](https://www.noobfeed.com/articles/gta-6-fast-travel), [FinalBoss](https://finalboss.io/gta-6-fast-travel)), and **Hurry Up** costs **$5** ([games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fast-travel-taxi-rydeme-skipping-rides/), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-fast-travel), [NoobFeed](https://www.noobfeed.com/articles/gta-6-fast-travel)).
-> - The skip button is **Triangle** (Y on Xbox) ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-fast-travel), [FinalBoss](https://finalboss.io/gta-6-fast-travel)).
-> - **RydeMe** arrives with your **BuckMe bank account** and charges that account, not your pocket cash ([VGC](https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/), [GTABase](https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fast-travel-taxi-rydeme-skipping-rides/), [NoobFeed](https://www.noobfeed.com/articles/gta-6-fast-travel)), and the bank account comes from a **Chapter 1** mission ([Insider Gaming](https://insider-gaming.com/gta-6-chapter-1-mission-list-in-order/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-walkthrough-all-missions-in-order/), [Dexerto](https://www.dexerto.com/wikis/gta-6/mission-list/)).
+> - Skipping a taxi or RydeMe trip costs **$100 on top of the fare**, and **Hurry Up** costs **$5**.
+> - The skip button is **Triangle** (Y on Xbox).
+> - **RydeMe** arrives with your **BuckMe bank account** and charges that account, not your pocket cash, and the bank account comes from a **Chapter 1** mission.
 >
 > Our own PS5 copy shows the RydeMe booking screen, the fare and the Skip prompt (pictures below).
 
 > [!REPORTED]
-> Other details (sample fares, cancellations, the taxi's range) come from fewer guides, by people playing the game.
+> Other details (sample fares, cancellations, the taxi's range) come from guides by people playing the game.
 
 ## Chapter 1 or Chapter 2? RydeMe unlocks in Chapter 1
 
-Guides disagreed on this at launch. **FinalBoss** and **KeenGamer** said RydeMe starts in **Chapter 2**. But the app is tied to your **bank account**: four guides say it installs itself once you open your **BuckMe** account, and three separate Chapter 1 mission lists put that mission (**Buck Me**, about halfway through) in **Chapter 1**. NoobFeed says the same in plain words. So expect RydeMe **partway through Chapter 1**, and use Paradise Taxi until then. See [BuckMe bank](article:gta-6-buckme-bank).
+**FinalBoss** and **KeenGamer** say RydeMe starts in **Chapter 2**. But the app is tied to your **bank account**: it installs itself once you open your **BuckMe** account, and that mission (**Buck Me**, about halfway through) is in **Chapter 1**. So expect RydeMe **partway through Chapter 1**, and use Paradise Taxi until then. See [BuckMe bank](article:gta-6-buckme-bank).
 
 ## Option 1: Paradise Taxi (from the first mission)
 

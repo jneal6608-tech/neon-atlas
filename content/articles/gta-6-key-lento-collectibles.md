@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Key Lento Collectibles: Every Card, Magazine, Flamingo and Secret"
+title: "GTA 6 Key Lento Collectibles: Cards, Magazines, Flamingos and Secrets"
 seoTitle: "GTA 6 Key Lento Collectibles & Secrets Map Guide"
-description: "Every collectible in GTA 6's Key Lento by landmark: 16 cards, magazines, style scans, flamingos, 8 hoops, WAiNK spots, safes, wrecks, stunt jumps and secrets."
+description: "The collectibles in GTA 6's Key Lento by landmark: 16 cards, magazines, style scans, flamingos, 8 hoops, WAiNK spots, safes, wrecks, stunt jumps and secrets."
 answer: "Key Lento holds about **16 collectible cards**, **9 magazines and books** plus a **Book Swap**, **3 style magazines**, **5 Cocaine Flamingos**, **8 basketball hoops**, **5 WAiNK locations**, **5 standout cars**, a **luxury watch** and **3 stunt jumps**, players report. Grab the **five reads in Jason's house** and the **house meditation** before **Chapter 1** ends."
 category: locations
 status: published

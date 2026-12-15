@@ -34,7 +34,7 @@ faqs:
 
 ## Vice City portal: Tommy Vercetti's outfit and bike
 
-The biggest secret so far, and it takes a while. Reward: **Tommy Vercetti's Hawaiian shirt** and a **motorbike** from the 2002 game.
+The biggest secret of the lot, and it takes a while. Reward: **Tommy Vercetti's Hawaiian shirt** and a **motorbike** from the 2002 game.
 
 1. **Climb the radio tower** in **Key Lento** (guides call it the Badger R&D tower). At the top, switch the **power on**, then press the **button behind you**. Note the **LPL** (Leonida Power and Light) poster.
 2. **Visit the 12 LPL substations** around the map **in order**. Each one has blue letters painted on it and a button or lever to use.

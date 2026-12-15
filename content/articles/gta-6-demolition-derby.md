@@ -34,7 +34,7 @@ faqs:
 **GTA 6's demolition derby is two smash-up races at Ambrosia Raceway.** Here's where it is, how it counts, and where to find the six Demolition Derby standout cars, with no story spoilers.
 
 > [!CONFIRMED]
-> **Ambrosia Raceway, in the north of Ambrosia (Kelly County), hosts two demolition races**, and they're part of the 40 unique races. Confirmed by several outlets: [PowerPyx](https://www.powerpyx.com/gta-6-all-unique-race-locations/), [GTABase](https://www.gtabase.com/gta-6/map/?feature=race) and [FinalBoss](https://finalboss.io/gta-6-all-race-locations). [Dexerto's race map](https://www.dexerto.com/wikis/gta-6/race-locations/) also names the two races, Oval and Figure 8.
+> **Ambrosia Raceway, in the north of Ambrosia (Kelly County), hosts two demolition races**, the Oval and the Figure 8, and they're part of the 40 unique races.
 
 > [!REPORTED]
 > The rest is from guides by people playing the game (sources below). The derby car locations come from GTABase's vehicle pages, and The Click's derby car list (seen in search results) agrees.

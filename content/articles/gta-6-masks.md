@@ -28,13 +28,13 @@ faqs:
   - { q: "What is the cheapest mask in GTA 6?", a: "Players report a **Hockey Mask** at **Bargain World** in Port Gellhorn for **$13 to $19**. The cheapest bandanas are **$23** at **Phil's Ammu-Nation** and **Iron & Oak**." }
   - { q: "Is there a free mask in GTA 6?", a: "Yes. Beat **The Gentrifier** at the **backyard wrestling ring in Hamlet**, then search his **trailer** for the **Luchador Mask**. No shop sells it." }
 ---
-**Masks are cheap, and you can have one on before your first robbery.** Here's every shop that sells them, rough prices, the buttons to wear one, and what a mask really does for you when the police turn up. No story spoilers.
+**Masks are cheap, and you can have one on before your first robbery.** Here are the shops that sell them, rough prices, the buttons to wear one, and what a mask really does for you when the police turn up. No story spoilers.
 
 > [!REPORTED]
 > From mask guides by people playing the game (sources below). Shop lists differ a little between guides, and prices change by design, so treat the prices as examples. Where three guides agree, it's marked confirmed.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the first shop that sells masks is **Chuck's Tackle & Shot in Key Lento**, and you put a mask on from the **Items** tab of the weapon wheel (**hold L1, press R1** on PS5; **hold LB, press RB** on Xbox) ([GTABase](https://www.gtabase.com/gta-6/articles/where-to-buy-masks-in-gta-6-and-how-to-equip-them-for-robberies), [Beebom](https://beebom.com/gta-6-mask-location-buy-equip/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-masks-shop-locations-unlocks/)). The free **Luchador Mask** is in **The Gentrifier's trailer** after you beat him at the **backyard wrestling ring in Hamlet** ([GTABase](https://www.gtabase.com/gta-6/articles/where-to-buy-masks-in-gta-6-and-how-to-equip-them-for-robberies), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-masks-shop-locations-unlocks/), [VGC](https://www.videogameschronicle.com/guide/gta-6-wrestling-how-to-become-a-backyard-wrestler-in-gta-6/)).
+> The first shop that sells masks is **Chuck's Tackle & Shot in Key Lento**, and you put a mask on from the **Items** tab of the weapon wheel (**hold L1, press R1** on PS5; **hold LB, press RB** on Xbox). The free **Luchador Mask** is in **The Gentrifier's trailer** after you beat him at the **backyard wrestling ring in Hamlet**.
 
 ## When you can buy your first mask
 
@@ -47,7 +47,7 @@ There are four kinds of face covering:
 - **Ski masks**: one-hole and three-hole designs that cover the whole head.
 - **Hockey masks** and **specialty masks**, like the free Luchador Mask.
 
-## Every shop that sells masks (reported)
+## Shops that sell masks (reported)
 
 Look for a stand or section called **Neckwear**, **Masks** or **Sports Masks**. Gun store areas are from our [gun store list](article:gta-6-ammu-nation-weapons).
 
@@ -101,7 +101,7 @@ When a witness calls the police or an alarm goes off, the police get a **descrip
 - **It hides your face.** Wear a mask during the crime and the police don't get your face, and cameras don't record it, Beebom reports from Rockstar's own Extended Look video.
 - **It doesn't stop the call.** Witnesses can still report you, even if you've switched off the alarm, Dexerto warns. A mask stops them describing your face, not phoning the police.
 - **It doesn't hide the rest.** Your **outfit**, **car**, **gun** and **partner** can still be recognised. Change clothes, swap or respray the car, holster the gun and split up. See [wanted level](article:gta-6-wanted-level).
-- **Take it off once you're clear.** GTABase, games.gg and Dexerto all say to remove the mask (and change your outfit) once you're out of sight, so you don't look like the person the police are hunting.
+- **Take it off once you're clear.** GTABase, games.gg and Dexerto advise removing the mask (and change your outfit) once you're out of sight, so you don't look like the person the police are hunting.
 - **Don't wear it while shopping.** games.gg says a raised mask can alarm shop staff, so lower it when you're just buying things.
 
 How to use it in each kind of job:

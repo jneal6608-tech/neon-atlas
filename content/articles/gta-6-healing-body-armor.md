@@ -12,7 +12,7 @@ publishDate: '2026-11-27'
 updated: '2026-12-13'
 lastVerified: '2026-12-13'
 updateLog:
-  - { date: '2026-12-13', note: "Re-checked against more guides. Body armor's price ($250), where to buy it, how to equip it and police-car armor are now confirmed by several outlets. Added Zombix, first aid kits, the white-line regeneration limit, pill tolerance, pink and orange food hearts, armor in your trunk and the parachute slot, and links to permanent stat boosts." }
+  - { date: '2026-12-13', note: "Re-checked against more guides. Added Zombix, first aid kits, the white-line regeneration limit, pill tolerance, pink and orange food hearts, armor in your trunk and the parachute slot, and links to permanent stat boosts." }
 related: [gta-6-fighting-weave-tackle, gta-6-ammu-nation-weapons, gta-6-permanent-stat-boosts]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI weapon wheel quick-use items on our PS5 (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-healing-body-armor/", publisher: "Neon Atlas", accessed: 2026-11-27 }
@@ -25,16 +25,16 @@ sources:
   - { type: reported, title: "Looking for free guns and body armor in GTA 6? Try the trunks of cop cars", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/", publisher: "PC Gamer" }
 faqs:
   - { q: "How do you heal in GTA 6?", a: "Hold **L1** and press **Square** to take a **Zombix** pill (**LB** + **X** on Xbox). First aid kits, food, drink and sleep help too; health only partly refills on its own." }
-  - { q: "How do you put on body armor in GTA 6?", a: "Hold **L1**, press **R1** for the **Items** tab, highlight the armor slot (bottom left) and press **X** (**A** on Xbox). A **blue bar** above your health shows it's on, confirmed by several outlets. If a parachute is in that slot, tap **R2** to switch." }
+  - { q: "How do you put on body armor in GTA 6?", a: "Hold **L1**, press **R1** for the **Items** tab, highlight the armor slot (bottom left) and press **X** (**A** on Xbox). A **blue bar** above your health shows it's on. If a parachute is in that slot, tap **R2** to switch." }
   - { q: "Does health regenerate in GTA 6?", a: "Only **partly**: it creeps back up to a **white line** on the bar if you avoid damage. To go above it, use Zombix, food or drink, or sleep." }
-  - { q: "How much is body armor in GTA 6?", a: "**$250** for the standard vest at any **Ammu-Nation**, confirmed by several outlets; other colors and designs cost more. Police car trunks sometimes have one for free." }
+  - { q: "How much is body armor in GTA 6?", a: "**$250** for the standard vest at any **Ammu-Nation**; other colors and designs cost more. Police car trunks sometimes have one for free." }
   - { q: "Can you refill body armor in GTA 6?", a: "No. Zombix, adrenaline and snacks only heal health, players report. When the blue bar is gone, put on a new vest." }
   - { q: "How do you raise your max health in GTA 6?", a: "Train **Strength** at a gym, and get the permanent health boosts from the Mill Station Radar Base, a Port Gellhorn side quest and the UFO encounter." }
 ---
 **Health doesn't fully come back on its own in GTA 6, so you need to carry healing items.** Here's every way to heal, how armor works, and how to raise your max health, with no story spoilers.
 
 > [!CONFIRMED]
-> From our own PS5 copy: the weapon wheel has two **quick-use** slots, a health pill on **Square** and adrenaline on **Triangle**. Confirmed by several outlets: **body armor** is sold at **Ammu-Nation** for **$250**, you equip it from the wheel's **Items** tab (**L1**, then **R1**, then **X**), it shows as a **blue bar** above your health, and **police car trunks** can hold a free vest ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6), [Beebom](https://beebom.com/gta-6-body-armor/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-get-and-equip-body-armor-in-gta-6/), [Dexerto](https://www.dexerto.com/wikis/gta-6/equipment/body-armor/), [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/)).
+> From our own PS5 copy: the weapon wheel has two **quick-use** slots, a health pill on **Square** and adrenaline on **Triangle**. **Body armor** is sold at **Ammu-Nation** for **$250**, you equip it from the wheel's **Items** tab (**L1**, then **R1**, then **X**), it shows as a **blue bar** above your health, and **police car trunks** can hold a free vest.
 
 > [!REPORTED]
 > How much each item heals, the regeneration limit and pill tolerance come from players' guides (sources below).

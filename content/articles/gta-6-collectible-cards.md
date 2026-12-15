@@ -15,7 +15,7 @@ sources:
   - { type: reported, title: "GTA 6: All Collectible Cards Guide (Sets, Locations & 100% Rules)", url: "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules", publisher: "Gfinity" }
   - { type: reported, title: "Collectible Cards in Grand Theft Auto 6: All Sets Guide", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-collectible-cards-all-sets-guide/", publisher: "games.gg" }
 faqs:
-  - { q: "How many collectible cards are in GTA 6?", a: "**480 cards** in **18 sets**, confirmed by several outlets." }
+  - { q: "How many collectible cards are in GTA 6?", a: "**480 cards** in **18 sets**." }
   - { q: "How many card sets do you need for 100% in GTA 6?", a: "**15 of 18** sets, players report. The **Don't Touch My Deck** trophy needs any **3**." }
   - { q: "Does selling cards remove them from your sets in GTA 6?", a: "No. Players report a sold card still counts toward its set, so you can sell them for cash." }
   - { q: "Are any collectible cards missable in GTA 6?", a: "Yes, a couple. Players report one **Delights Dancers** card (Vicki) can't be found after **Chapter 2**, so pick it up early." }
@@ -23,7 +23,7 @@ faqs:
 **Cards are GTA 6's biggest collectible: 480 of them, tucked into homes, safes and toolboxes all over Leonida.** Here's how they work, with no story spoilers.
 
 > [!CONFIRMED]
-> **480 cards in 18 sets** is confirmed by several outlets: [KeenGamer](https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/), [Gfinity](https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-collectible-cards-all-sets-guide/) all give the same totals and set sizes.
+> There are **480 cards** in **18 sets**, with the set sizes in the table below.
 
 > [!REPORTED]
 > The rest (prices, 100% rules, missable cards) is from players' guides. Card prices vary between guides.

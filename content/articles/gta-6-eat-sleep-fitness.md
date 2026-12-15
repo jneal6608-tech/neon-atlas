@@ -84,8 +84,8 @@ faqs:
   - q: Where can you eat for free in GTA 6?
     a: >-
       At home. Jason's fridge has **free protein shakes** (press Triangle, or Y
-      on Xbox, to open it) and the cupboard has protein bars. Rockstar says you
-      never have to restock the fridge.
+      on Xbox, to open it) and the cupboard has protein bars. The fridge never
+      runs out.
   - q: Do you have to sleep in GTA 6?
     a: >-
       No, but sleeping in a **safehouse bed** restores your health, skips time
@@ -98,9 +98,8 @@ faqs:
       belly and a double chin rather than a huge gut.
   - q: Can you lose muscle in GTA 6?
     a: >-
-      Yes. Rockstar says muscle fades if you stop maintaining it, and guides
-      report that missing your workout windows can drop a Strength or Cardio
-      level.
+      Yes. Guides report that missing your workout windows can drop a Strength
+      or Cardio level.
   - q: Does eating or sleeping help you work out?
     a: >-
       Yes. A **protein shake or bar** right after a workout shortens the wait
@@ -109,25 +108,21 @@ faqs:
 updateLog:
   - date: '2026-12-11'
     note: >-
-      Re-checked against seven guides and a Rockstar interview. Now confirmed
-      by several outlets: heart-icon food heals, free protein shakes in Jason's
-      fridge, sleeping in a safehouse bed restores health, protein after a
-      workout speeds recovery, and a calorie surplus plus sleep adds body fat.
-      Added where to eat, how sleeping and choosing a wake-up time work, how to
+      Re-checked against seven guides. Added where to eat, how sleeping and choosing a wake-up time work, how to
       gain and lose weight, workout windows, the Fitness app, tips and FAQs.
       Linked the gyms guide.
   - date: '2026-11-24'
     note: Added our own screenshot of eating at a diner.
-updated: '2026-12-13'
+updated: '2026-12-15'
 lastVerified: '2026-12-11'
 ---
 **You don't have to eat or sleep in GTA 6, but both help, and both change how Jason and Lucia look.** Here's how food, sleep and fitness work, with no story spoilers. Some side activities raise your stats for good: see [permanent stat boosts](article:gta-6-permanent-stat-boosts).
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** food and drinks with a **heart icon** heal you; Jason's house has **free protein shakes** in the fridge; **sleeping in a safehouse bed** restores health; a **protein shake or bar after a workout** speeds up recovery; and eating into a **Calorie Surplus**, then sleeping, **adds body fat**. Agreeing sources: [OutputLag](https://outputlag.com/guides/gta-6-how-to-heal/), [Gfinity](https://www.gfinityesports.com/article/how-to-eat-and-drink-in-gta-6-complete-diet-guide), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-heal/), [Push Square](https://www.pushsquare.com/guides/gta-6-workouts-explained-and-why-to-do-them) and [PowerPyx](https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/). Rockstar North's Rob Nelson also said in an interview ([via GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-bit-too-real-for-me-rockstar-will-punish-you-if-jason-and-lucia-dont-get-a-good-nights-sleep-we-track-lots-of-things/)) that the game tracks whether you're **well rested**, that eating **quite a bit** makes them gain weight, and that muscle fades if you **stop maintaining it**.
+> Food and drinks with a **heart icon** heal you; Jason's house has **free protein shakes** in the fridge; **sleeping in a safehouse bed** restores health; a **protein shake or bar after a workout** speeds up recovery; and eating into a **Calorie Surplus**, then sleeping, **adds body fat**.
 
 > [!REPORTED]
-> Exact numbers (how much each food heals, how fast fat goes on, food prices) haven't been published, and some details below come from just one or two guides. We say so where that's the case.
+> The game doesn't show exact numbers (how much each food heals, how fast fat goes on), and some details below come from just one or two guides. We say so where that's the case.
 
 ![GTA 6 pause menu showing Jason's stats: sleep, nutrition, calories, body shape, muscle, body fat and strength](/assets/uploads/gta-6-pause-jason-stats.jpg)
 
@@ -148,11 +143,11 @@ The phone's **Fitness** app shows the same things on the go: whether you're **Hu
 | Where | What you get | Cost |
 | --- | --- | --- |
 | **Jason's house** (fridge and kitchen cupboard) | **Protein shakes** in the fridge, **protein bars** in the cupboard, plus beer, water, apples and coffee nearby | **Free**, and it never runs out |
-| **Fast food** (Burger Shot, Taco Bomb and more) | Meals and drinks | Paid; no full price list published yet |
+| **Fast food** (Burger Shot, Taco Bomb and more) | Meals and drinks | Paid; prices vary |
 | **Cafes, bars, dessert shops, street vendors** | Snacks, drinks, coffee | Paid |
 | **Grocery, liquor and convenience stores** | Snacks and drinks | Paid |
 
-Open the fridge by walking up and pressing **Triangle** (Y on Xbox); it lists each item with the boosts it gives, OutputLag and Gfinity say. Rockstar's Rob Nelson said making you **restock the fridge** was a step too far, so it never empties. OutputLag adds that groceries you buy can stock the cupboard at home with chips and chocolate.
+Open the fridge by walking up and pressing **Triangle** (Y on Xbox); it lists each item with the boosts it gives, OutputLag and Gfinity say. It never empties, so you never have to **restock the fridge**. OutputLag adds that groceries you buy can stock the cupboard at home with chips and chocolate.
 
 ### What food does
 
@@ -175,8 +170,8 @@ You can only sleep in the **bed at a safehouse**. The first one is **Jason's hou
 
 ### What sleep does
 
-- **Restores your health** (confirmed by several outlets). The in-game Help page also says it restores **Focus** and gives **stamina** a short boost, OutputLag and Gfinity quote.
-- **Keeps you Well Rested.** Rockstar says being well rested affects how some attributes **regenerate**.
+- **Restores your health**. The in-game Help page also says it restores **Focus** and gives **stamina** a short boost, OutputLag and Gfinity quote.
+- **Keeps you Well Rested**, the Sleep status on the pause menu.
 - **Helps you recover from workouts** and starts your next **workout window** (Push Square).
 - **Locks in weight changes.** Body fat only changes after you sleep (see below).
 - **Skips time.** One in-game day is about **2 hours 24 minutes** of real time (games.gg), or about **6 minutes per in-game hour** (FinalBoss), so sleeping is much faster than waiting.

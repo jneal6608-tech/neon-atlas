@@ -11,7 +11,7 @@ answer: >-
   County) and the free, abandoned **Dino Golf Challenge** (Frogswater, Kelly
   County). A round costs **$10 for nine holes** or **$15 for all 18** at King
   Gator and Frontier, players report. You need to play **any 2 of the 3** (Dino
-  Golf counts) for 100% completion, confirmed by several outlets.
+  Golf counts) for 100% completion.
 category: gameplay
 status: published
 publishedAt: '2026-11-22T22:15:26Z'
@@ -95,7 +95,7 @@ lastVerified: '2026-12-08'
 **GTA 6 has three mini golf courses, and one of them is free.** Here's where they are and how to play, with no story spoilers.
 
 > [!CONFIRMED]
-> **Any 2 of the 3 courses count for 100%, Dino Golf included**, confirmed by several outlets: [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/) and [FinalBoss](https://finalboss.io/gta-6-100-percent-completion) all name all three courses as options.
+> **Any 2 of the 3 courses count for 100%, Dino Golf included.**
 
 > [!REPORTED]
 > The rest is from guides and maps made by people playing the game (sources below). We've been to Frontier ourselves (below); the prices come from guides.

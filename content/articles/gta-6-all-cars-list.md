@@ -1,7 +1,7 @@
 ---
-title: "Every Car in GTA 6: Full Vehicle List by Class"
-seoTitle: "GTA 6 All Cars List: Every Vehicle by Class"
-description: "Every regular car in GTA 6 by class, with maker and model: 157 cars in 9 classes plus service vehicles, where each class spawns, and how the 277 count works."
+title: "GTA 6 Cars List: The 157 Regular Cars by Class"
+seoTitle: "GTA 6 Cars List: 157 Regular Cars by Class"
+description: "GTA 6's regular cars by class, with maker and model: 157 cars in 9 classes plus service vehicles, where each class spawns, and how the 277 count works."
 answer: "GTA 6 has **277 base model vehicles**, and you need to scan or drive **200** of them for **100%**. **157** of those are cars, split into **9 classes** (PowerPyx and games.gg): **29 sedans**, **26 muscle**, **23 SUVs**, **18 coupes**, **17 pickups**, **14 vans**, **13 sports**, **9 super** and **8 off-road**. The rest are bikes, boats, aircraft and **47 service vehicles**. **Standouts** (about 280 one-offs) are counted separately."
 category: vehicles
 status: published
@@ -9,6 +9,7 @@ publishedAt: '2026-12-11T23:41:00Z'
 confidence: mixed
 targetQuery: gta 6 all cars list
 publishDate: '2026-12-11'
+updated: '2026-12-15'
 lastVerified: '2026-12-11'
 related: [gta-6-fastest-cars, gta-6-standout-vehicles, gta-6-how-to-steal-cars]
 sources:
@@ -22,15 +23,15 @@ sources:
   - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
 faqs:
   - { q: "How many cars are in GTA 6?", a: "**157 regular cars** in 9 classes, PowerPyx and games.gg report. Counting bikes, boats, aircraft and service vehicles, there are **277 base models**, plus about **280 standouts**, for **557** entries in the vehicle database." }
-  - { q: "How many vehicles do you need for 100% in GTA 6?", a: "**200 of the 277 base models**, confirmed by several outlets. Standouts don't count, and you don't need every class." }
+  - { q: "How many vehicles do you need for 100% in GTA 6?", a: "**200 of the 277 base models**. Standouts don't count, and you don't need every class." }
   - { q: "How do you add a car to your vehicle list in GTA 6?", a: "**Scan it** with the WAiNK app or **drive it once**, PowerPyx reports. It then shows under Progress, in the vehicle database." }
   - { q: "Where do the best cars spawn in GTA 6?", a: "High-end sports and super cars turn up most in **rich areas** like **Ocean Beach** in Vice City, PowerPyx reports, while pickups, trucks and off-roaders are more common in the **countryside**." }
   - { q: "Are motorcycles on this list?", a: "No. This page covers cars and other road vehicles. There are **29 bikes** among the 277 base models, and we cover them in a separate guide." }
 ---
-**GTA 6 has 157 regular cars, and you only need to log a little over two-thirds of all its vehicles for 100%.** Here's every car by class, with maker and model, so you can tick them off as you scan them. No story spoilers.
+**GTA 6 has 157 regular cars, and you only need to log a little over two-thirds of all its vehicles for 100%.** Here are the cars by class, with maker and model, so you can tick them off as you scan them. No story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: GTA 6 has **277 base model vehicles**, and the 100% list needs **200 of 277** ([PowerPyx](https://www.powerpyx.com/gta-6-all-vehicles/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-vehicles-list/), [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [FinalBoss](https://finalboss.io/gta-6-100-percent-completion), [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist)). See our [100% checklist](article:gta-6-100-percent-completion).
+> GTA 6 has **277 base model vehicles**, and the 100% list needs **200 of 277**. See our [100% checklist](article:gta-6-100-percent-completion).
 
 > [!REPORTED]
 > The count for each class is from **PowerPyx** and **games.gg**, which give the same numbers. The **names** are from **GTABase's** vehicle database, sorted by class; we left out its standout versions and checked what remained against the class counts. In 8 of the 9 car classes, GTABase's names add up to exactly the in-game count.
@@ -52,7 +53,7 @@ faqs:
 | Boats and jet skis | 28 | PowerPyx, games.gg. See [boats](article:gta-6-boats-jet-skis) |
 | Planes and helicopters | 16 | PowerPyx, games.gg. See [planes and helicopters](article:gta-6-planes-helicopters) |
 | Service vehicles | 47 | PowerPyx, games.gg |
-| **Total base models** | **277** | Confirmed by several outlets |
+| **Total base models** | **277** | The in-game 100% list |
 | Standouts | 280 (25 sets) | PowerPyx, games.gg. GTABase says **281**; our own PS5's Progress → Stats page counts **267** |
 | **All database entries** | **557** | PowerPyx, games.gg. GTABase's database lists **599** |
 
@@ -119,7 +120,7 @@ PowerPyx's tips:
 | Vapid | Dominator ASP | |
 | Vapid | Dominator '65 | |
 | Vapid | Ganado '70 | Jason's pickup is a '70 Ganado |
-| Vapid | Stanier '55 | Comes with the **Vintage Vice City Pack** pre-order bonus, games.gg reports |
+| Vapid | Stanier '55 | Part of the **Vintage Vice City Pack** (the pre-order bonus), games.gg reports |
 | Vapid | Slamvan '56 | |
 | Declasse | Vigero ZX Convertible | |
 | Declasse | Picador '72 | |
@@ -407,6 +408,6 @@ GTABase lists buses, taxis and trains here. The game counts **6** transport vehi
 ## Tips
 
 - **Scan everything** at busy junctions: it's the fastest way to 200.
-- **Ultimate Edition** and **pre-order** vehicles are in the database too. If you don't own them, you'll still reach 200 easily.
+- **Ultimate Edition** and **pre-order bonus** vehicles are in the database too. If you don't own them, you'll still reach 200 easily.
 - Want to keep a car? Register it at a **Pay 'n' Spray**. See [garages and properties](article:gta-6-garages-properties) for space, and [customization](article:gta-6-car-customization) for mods.
 - Collecting one-offs instead? See [standout vehicles](article:gta-6-standout-vehicles) and [Wyman's cars](article:gta-6-wymans-cars).

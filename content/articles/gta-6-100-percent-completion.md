@@ -13,7 +13,7 @@ updated: '2026-12-09'
 lastVerified: '2026-12-08'
 updateLog:
   - { date: '2026-12-09', note: 'Race rows now link the new unique races guide.' }
-  - { date: '2026-12-08', note: 'Rebuilt the checklist with all 35 rows of the in-game 100% list and the exact target for each (added optional tasks, bank jobs, payday loans, vaults, the four fencing totals, Kenton sets, meditations, playlists, races, race challenge golds, video games, pool, drone trials, challenges, target decks and weapons). Most targets are now confirmed by several outlets. Settled the shooting range row (all 42 golds) and noted the race challenge disagreement. Each row links to our guide for it.' }
+  - { date: '2026-12-08', note: 'Rebuilt the checklist with all 35 rows of the in-game 100% list and the exact target for each (added optional tasks, bank jobs, payday loans, vaults, the four fencing totals, Kenton sets, meditations, playlists, races, race challenge golds, video games, pool, drone trials, challenges, target decks and weapons). Settled the shooting range row (all 42 golds) and noted the race challenge disagreement. Each row links to our guide for it.' }
   - { date: '2026-12-04', note: 'Added Styles (70 of 79, including luxury watches) to the checklist.' }
 related: [gta-6-how-long-to-beat, gta-6-collectibles, gta-6-trophy-list]
 sources:
@@ -27,15 +27,15 @@ sources:
 faqs:
   - { q: "How do you get 100% in GTA 6?", a: "Meet all **35 targets** on the in-game list: finish the story, then reach each target for robberies, fencing, collectibles, activities, stunts, challenges and discoveries. Many targets only need part of a category." }
   - { q: "When does the 100% checklist unlock in GTA 6?", a: "Once you **finish the main story**. Until then it shows as locked under Progress → Stats, but everything you do before that still counts." }
-  - { q: "Is anything missable for 100% in GTA 6?", a: "No, guides agree. Every requirement can still be done in free roam after the story." }
-  - { q: "Do you need gold or just bronze at the shooting ranges for 100%?", a: "**Gold.** The row is literally **42 of 42 Shooting Range Gold Medals**, confirmed by several outlets." }
+  - { q: "Is anything missable for 100% in GTA 6?", a: "No. Every requirement can still be done in free roam after the story." }
+  - { q: "Do you need gold or just bronze at the shooting ranges for 100%?", a: "**Gold.** The row is literally **42 of 42 Shooting Range Gold Medals**." }
   - { q: "How many race challenge golds do you need for 100% in GTA 6?", a: "**10 of the 13** race challenges, say GTABase, games.gg and FinalBoss. Push Square's list says 30, which doesn't fit with only 13 challenges." }
   - { q: "How long does 100% take in GTA 6?", a: "Reportedly around **200 hours**, story included." }
 ---
 **100% in GTA 6 is a big job: well over 100 hours of side content on top of the story.** Here's every row of the in-game list, with the exact target, and no story spoilers.
 
 > [!CONFIRMED]
-> **The 35 rows and their targets are confirmed by several outlets.** [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/), [FinalBoss](https://finalboss.io/gta-6-100-percent-completion) and [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist) all copy the same list from their own games, with the same number for every row except **Race Challenge gold medals** (see below). That the list opens only **after the story** also comes from all four.
+> The in-game list has **35 rows**, with the targets in the tables below. Only the **Race Challenge gold medals** target is in doubt (see below). The list opens only **after you finish the story**.
 
 > [!REPORTED]
 > How much each row is worth (the percentages) comes from GTABase alone. The tips are from players' guides. Where to track it is from our own PS5.

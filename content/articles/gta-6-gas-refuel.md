@@ -7,7 +7,7 @@ description: >-
 answer: >-
   **Yes, cars in GTA 6 need gas.** Pull up next to a **gas pump**, press **X**
   and pick **Refuel** (the price shows first; ours was **$24**), then hold the
-  button while your character pumps for about **10 seconds**. Find stations on
+  button while your character pumps until the tank is full. Find stations on
   the map under **Vehicles → Gas Stations** (GTABase counts **57**). Electric
   cars use **Electric Chargers**. Run dry and the car **stops**.
 category: gameplay
@@ -101,10 +101,7 @@ lastVerified: '2026-12-11'
 updateLog:
   - date: '2026-12-11'
     note: >-
-      Re-checked against seven guides and Rockstar's interview comments.
-      Confirmed by several outlets that you hold a button to pump after picking
-      Refuel, that stolen cars can have a nearly empty tank, and that pumps also
-      repair. Added the station count (GTABase 57, Dexerto 58) with a county
+      Re-checked against seven guides. Added the station count (GTABase 57, Dexerto 58) with a county
       table, how to find stations, what to do when you run dry, aircraft fuel,
       tips and FAQs. Removed an unsourced $12-39 price range.
   - date: '2026-11-24'
@@ -123,10 +120,10 @@ updateLog:
 **Yes: cars in GTA 6 need gas.** Unlike earlier GTA games, you have to keep an eye on fuel and stop to refuel. The good news: a full tank lasts a long time and a fill-up takes seconds.
 
 > [!CONFIRMED]
-> **Rockstar** said in interviews before launch that you have to **refuel and recharge** cars, and Rockstar North's Rob Nelson called the pump stop "pretty fast" ([GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-bit-too-real-for-me-rockstar-will-punish-you-if-jason-and-lucia-dont-get-a-good-nights-sleep-we-track-lots-of-things/), [Dexerto](https://www.dexerto.com/gta/rockstar-says-gta-6s-controversial-gas-stops-take-just-10-seconds-you-cant-complain-3406246/)). **Our own play** shows the pump menu (**Refuel $24**, **Repair $1,048**), the map's **Gas Stations** and **Electric Chargers** filters and the **yellow low-fuel icon**. **Confirmed by several outlets:** after you pick Refuel you **hold a button** while your character pumps, and a **stolen car may have a nearly empty tank** ([PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars), [Beebom](https://beebom.com/how-to-refuel-cars-bikes-in-gta-6/), [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-fuel-system-explained-how-vehicle-refuelling-works), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-refuel-cars-in-gta-6/)).
+> **Our own play** shows the pump menu (**Refuel $24**, **Repair $1,048**), the map's **Gas Stations** and **Electric Chargers** filters and the **yellow low-fuel icon**. After you pick Refuel you **hold a button** while your character pumps, and a **stolen car may have a nearly empty tank**.
 
 > [!REPORTED]
-> The station count, what happens on an empty tank and aircraft fuel come from guides (sources below). We haven't run dry ourselves yet.
+> The station count, what happens on an empty tank and aircraft fuel come from guides (sources below). We haven't run dry ourselves.
 
 ![GTA 6 gas station: Jason standing at a 24/7 gas pump next to his truck](/assets/uploads/gta-6-gas-pump.jpg)
 
@@ -137,7 +134,7 @@ updateLog:
 3. Press **X** (A on Xbox) for the pump menu (PC Gamer and Beebom call it **Services**). It lists **Refuel** with its price, and **Repair**.
 4. Pick **Refuel**. Jason or Lucia gets out and picks up the nozzle.
 5. **Hold the button** shown in the corner (Beebom and games.gg say **R2** / RT) until the tank is full. Let go early and they stop pumping.
-6. They hang the nozzle back up and you're back in the car. The whole stop takes about **10 seconds**, previews of the game said.
+6. They hang the nozzle back up and you're back in the car. The whole stop only takes a few seconds.
 
 ![GTA 6 RON gas station: a damaged black sports car at the pump with the prompt Refuel ($24) and Repair ($1,048)](/assets/uploads/gta-6-gas-pump-refuel-repair.jpg)
 
@@ -196,7 +193,7 @@ The car **stops**, GTABase and Beebom report. Your options:
 
 ## Planes, helicopters and boats
 
-GTABase says **all vehicles use fuel**, planes and helicopters included, and lists its stations as places to fill up cars, bikes, boats and aircraft. That's one source so far, so check your fuel icon before a long flight.
+GTABase says **all vehicles use fuel**, planes and helicopters included, and lists its stations as places to fill up cars, bikes, boats and aircraft. That's one source, so check your fuel icon before a long flight.
 
 ## Tips
 

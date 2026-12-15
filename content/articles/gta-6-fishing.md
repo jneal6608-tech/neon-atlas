@@ -12,7 +12,7 @@ publishDate: '2026-11-21'
 updated: '2026-12-12'
 lastVerified: '2026-12-12'
 updateLog:
-  - { date: '2026-12-12', note: 'Re-checked and expanded: full controls (now confirmed by several outlets), all 6 lures with prices, all 35 fish grouped by lure, the best spots, how to fish from a boat, Cal''s fishing dares and the Baited My Tackle trophy, the four fishing challenges and the Fisheye cheat.' }
+  - { date: '2026-12-12', note: 'Re-checked and expanded: full controls, all 6 lures with prices, all 35 fish grouped by lure, the best spots, how to fish from a boat, Cal''s fishing dares and the Baited My Tackle trophy, the four fishing challenges and the Fisheye cheat.' }
 related: [gta-6-activities-pool-basketball-gym, gta-6-gyms-strength-cardio-focus, gta-6-challenges-list]
 sources:
   - { type: reported, title: "How to Fish in GTA 6: Controls, Lures & All 35 Fish", url: "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6", publisher: "GTABase" }
@@ -33,7 +33,7 @@ faqs:
 **Fishing is GTA 6's most relaxing side activity, and you can start in the first hour.** Here's how it works, every lure and fish, where to go, and what it's good for, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** the controls below (hold **L2** to ready the rod, hold and release **R2** to cast, turn the **right stick** slowly for a bite, **R2** to hook, **left stick** against the fish, **right stick** to reel) ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-fishing), [FinalBoss](https://finalboss.io/gta-6-fishing-guide)). **Cal's first fishing dare** is a **Stoplight Parrotfish over 2 lb** in **Gambit Bay** with the **Small Saltwater Lure**, unlocked during Chapter 1, and it earns the **Baited My Tackle** trophy ([GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-fishing), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-catch-a-bigger-fish-cals-fishing-challenge/), [FinalBoss](https://finalboss.io/gta-6-fishing-guide)).
+> The controls are below: hold **L2** to ready the rod, hold and release **R2** to cast, turn the **right stick** slowly for a bite, **R2** to hook, **left stick** against the fish, **right stick** to reel. **Cal's first fishing dare** is a **Stoplight Parrotfish over 2 lb** in **Gambit Bay** with the **Small Saltwater Lure**, unlocked during Chapter 1, and it earns the **Baited My Tackle** trophy.
 
 > [!REPORTED]
 > Lure prices, the fish list and spots come from players' guides (sources below). GTABase and GTA Boss agree on every lure price; spots are less settled, and guides note some fish also bite away from their named spot.
@@ -136,7 +136,7 @@ In Chapter 1, **Cal** texts **Jason** a dare and marks a zone on the map. They s
 | **Atlantic Spadefish** over **6 lb** | **Leonida Straits**, south of Key Lento | Medium Saltwater |
 | **Channel Catfish** | Freshwater | Medium Freshwater |
 
-When you land the right fish, press **X** (A) at the prompt to photograph it and text Cal. A smaller fish or the wrong species doesn't count, so keep casting. The first dare earns **Baited My Tackle**. The later dares come from GTA Boss; other guides mention more of them (Permit and Cobia) that we haven't confirmed yet.
+When you land the right fish, press **X** (A) at the prompt to photograph it and text Cal. A smaller fish or the wrong species doesn't count, so keep casting. The first dare earns **Baited My Tackle**. The later dares come from GTA Boss; other guides mention more of them (Permit and Cobia) that we haven't confirmed.
 
 ## Fishing challenges
 

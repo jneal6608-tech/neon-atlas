@@ -12,7 +12,7 @@ publishDate: '2026-12-04'
 updated: '2026-12-13'
 lastVerified: '2026-12-13'
 updateLog:
-  - { date: '2026-12-13', note: 'Re-checked against five watch guides and added the full list of all 34 watches by area, with who wears each. Confirmed by several outlets: the 34 total, the 70-of-79 Styles rule, the Orca at Kingpin Bowling, the Casa Guardia watch, the Marbelle Hotel safe (955214) and the Domestobot watch. Fixed three spots: the yacht watch (code 731997) is on an overturned yacht at Belpoint, not a sunken yacht off Capri; you get the Domestobot watch by flipping the robot off (a rude gesture), not knocking it over; and the lost-and-found watch is at Vice City International Airport, not Hamlet. Removed an unsourced Hamlet kitchen watch.' }
+  - { date: '2026-12-13', note: 'Re-checked against five watch guides and added the full list of all 34 watches by area, with who wears each. Confirmed: the 34 total, the 70-of-79 Styles rule, the Orca at Kingpin Bowling, the Casa Guardia watch, the Marbelle Hotel safe (955214) and the Domestobot watch. Fixed three spots: the yacht watch (code 731997) is on an overturned yacht at Belpoint, not a sunken yacht off Capri; you get the Domestobot watch by flipping the robot off (a rude gesture), not knocking it over; and the lost-and-found watch is at Vice City International Airport, not Hamlet. Removed an unsourced Hamlet kitchen watch.' }
   - { date: '2026-12-08', note: 'Fixed the Crowex Octane Elite watch: it is at the Palmer Fishing Warehouse on Bobcat Key (west of Watson Bay), on the upstairs table next to the 1886 safe, not inside a Watson Bay safe.' }
 related: [gta-6-collectibles, gta-6-100-percent-completion, gta-6-illegal-operations-safe-codes, gta-6-clothes-outfits-haircuts]
 sources:
@@ -22,10 +22,11 @@ sources:
   - { type: reported, title: "GTA 6 Palmer Fishing Warehouse Safe Code and Location", url: "https://beebom.com/gta-6-palmer-fishing-warehouse-safe-code/", publisher: "Beebom" }
   - { type: reported, title: "All GTA 6 Luxury Watch Locations", url: "https://beebom.com/gta-6-luxury-watches-locations/", publisher: "Beebom" }
   - { type: reported, title: "GTA 6 All Luxury Watches Locations", url: "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/", publisher: "PowerPyx" }
+  - { type: reported, title: "GTA 6 Collectibles Guide", url: "https://www.gtaboss.gg/gta-6/collectibles", publisher: "GTA Boss" }
   - { type: reported, title: "All Illegal Operations Locations & Key Valuables In GTA 6", url: "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/", publisher: "Insider Gaming" }
   - { type: reported, title: "GTA 6 Guide: Palmer Fishing Warehouse Safe Code", url: "https://games.gg/grand-theft-auto-vi/guides/palmer-fishing-warehouse-safe-code-in-gta-6/", publisher: "games.gg" }
 faqs:
-  - { q: "How many luxury watches are in GTA 6?", a: "**34**, confirmed by several outlets. On Beebom's list, **18** go to Jason and **16** to Lucia." }
+  - { q: "How many luxury watches are in GTA 6?", a: "**34**. On Beebom's list, **18** go to Jason and **16** to Lucia." }
   - { q: "Can you sell luxury watches in GTA 6?", a: "No. The 34 collectible watches go into your wardrobe and can't be sold, games.gg reports. Watches you steal as loot on jobs are a different thing." }
   - { q: "Do you need all the watches for 100% in GTA 6?", a: "No. Watches are one of four **Style** groups, and 100% needs **70 of 79** Styles in total. If you get every other Style, you only need **25 watches**." }
   - { q: "Where are luxury watches usually found in GTA 6?", a: "In **bedrooms of big houses**, **safes**, **eight gang hideouts** during Illegal Operations, and a few **random events**, players report. Most are in Vice City and Capri." }
@@ -35,10 +36,9 @@ faqs:
 **Luxury watches are GTA 6's most valuable-looking collectible, and you don't need all of them.** Here's where every one of the 34 is, who wears it and how they count, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets:
-> - There are **34 luxury watches** ([GTABase](https://www.gtabase.com/gta-6/map/?feature=luxury-watch), [games.gg](https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/), [PowerPyx](https://www.powerpyx.com/gta-6-all-luxury-watches-locations/), [Beebom](https://beebom.com/gta-6-luxury-watches-locations/)), and they're one of four **Style** groups: 100% needs **70 of 79** Styles ([PowerPyx](https://www.powerpyx.com/gta-6-all-luxury-watches-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/), [GTA Boss](https://www.gtaboss.gg/gta-6/collectibles)).
-> - The **Crowex Octane 'Orca'** is in **Kingpin Bowling**, Port Gellhorn, and a **Crowex Ambassador** is in the **Casa Guardia** hideout in Little Cuba ([games.gg](https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/), [Beebom](https://beebom.com/gta-6-luxury-watches-locations/), [Insider Gaming](https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/)).
-> - The **Marbelle Hotel** safe in Crosstown uses code **955214** for the 'Breakfast' watch, and the **Domestobot** watch comes out when you **flip the robot off** ([games.gg](https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/), [Beebom](https://beebom.com/gta-6-luxury-watches-locations/), [PowerPyx](https://www.powerpyx.com/gta-6-all-luxury-watches-locations/)).
+> - There are **34 luxury watches**, and they're one of four **Style** groups: 100% needs **70 of 79** Styles.
+> - The **Crowex Octane 'Orca'** is in **Kingpin Bowling**, Port Gellhorn, and a **Crowex Ambassador** is in the **Casa Guardia** hideout in Little Cuba.
+> - The **Marbelle Hotel** safe in Crosstown uses code **955214** for the 'Breakfast' watch, and the **Domestobot** watch comes out when you **flip the robot off**.
 
 > [!REPORTED]
 > The full list below follows Beebom's 34-watch list, rewritten in our words and checked against games.gg, PowerPyx and GTABase. Where guides describe a spot differently, we say so.

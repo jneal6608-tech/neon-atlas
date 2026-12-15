@@ -8,7 +8,7 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 free gta+ redeem
 publishDate: 2026-11-15
-updated: 2026-11-15
+updated: '2026-12-15'
 lastVerified: 2026-11-15
 related: [gta-6-pre-order-bonus-vintage-vice-city-pack, gta-6-editions-standard-vs-ultimate]
 sources:
@@ -39,9 +39,9 @@ faqs:
 
 ## Things to know before you redeem
 
-- **The month starts when you redeem, not at launch.** Rockstar's steps say the free month "has started" once you join, so you may want to wait until you'll actually use it. That's our reading of the wording; Rockstar doesn't state it outright.
+- **The month starts when you redeem, not when you bought the game.** Rockstar's steps say the free month "has started" once you join, so you may want to wait until you'll actually use it. That's our reading of the wording; Rockstar doesn't state it outright.
 - **Use the right account.** The offer is tied to the account that made the pre-order.
-- **What GTA+ includes in GTA VI** hasn't been detailed on the official pages we checked. We'll add it when Rockstar publishes it.
+- **GTA+ in the game:** the settings menu has a **GTA+ Boosts** option under **Account** (it showed as locked on our copy). See our [settings guide](article:gta-6-best-settings).
 
 > [!NOTE]
 > GTA+ is a paid membership. When a free period ends, memberships like this usually renew at the normal price unless you cancel. Check the terms shown when you join, and cancel in your console's subscription settings if you don't want to continue.

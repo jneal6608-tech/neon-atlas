@@ -33,7 +33,7 @@ faqs:
 ![GTA 6 phone My Vehicles screen: the Growler, a '72 Tulip under Impounded Vehicles and an '84 Bobcat XL in the garage](/assets/uploads/gta-6-my-vehicles-app.jpg)
 
 > [!CONFIRMED]
-> **Impounding is real, and only hits registered cars.** Our own PS5 copy shows an **Impounded Vehicles** list on the phone's **My Vehicles** screen (above). That police impound your **registered** car when you're **Busted or Wasted** while using it is confirmed by several outlets: [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-impound-lot-how-to-get-your-car-out/), [Beebom](https://beebom.com/gta-6-get-car-back-from-impound/) and [Game Rant](https://gamerant.com/gta-6-how-get-cars-out-of-impound-scooter-bros/) all describe it the same way.
+> **Impounding is real, and only hits registered cars.** Our own PS5 copy shows an **Impounded Vehicles** list on the phone's **My Vehicles** screen (above). Police impound your **registered** car when you're **Busted or Wasted** while using it.
 
 > [!REPORTED]
 > Lot locations, fees and the Scooter Bros Premium details come from guides by people playing the game (sources below). Guides **don't agree on how many lots** there are, or on the exact Premium price.

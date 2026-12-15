@@ -13,8 +13,8 @@ updated: '2026-12-12'
 lastVerified: '2026-12-12'
 updateLog:
   - { date: '2026-12-05', note: 'Linked our new Target Decks and unique animals guide.' }
-  - { date: '2026-12-07', note: 'Added how to get pristine carcasses (the three quality grades, studying animals, the right rifle for each size), example sell prices, where and how to sell to Bret, and transport tips. The pristine rule and the big-game rifle are now confirmed by several outlets.' }
-  - { date: '2026-12-12', note: 'Re-checked the pristine guide and added a price table for common, rare and unique animals (Beebom''s pristine prices), the two secret hunts (the Golf Course Alligator and the giant crab), how big kills reach Bret (a photo, he collects them), and a best-money hunting route. The Chapter 2 unlock with Bret and his Pristine-or-Good rule are now confirmed by several outlets.' }
+  - { date: '2026-12-07', note: 'Added how to get pristine carcasses (the three quality grades, studying animals, the right rifle for each size), example sell prices, where and how to sell to Bret, and transport tips. The pristine rule and the big-game rifle are now confirmed.' }
+  - { date: '2026-12-12', note: 'Re-checked the pristine guide and added a price table for common, rare and unique animals (Beebom''s pristine prices), the two secret hunts (the Golf Course Alligator and the giant crab), how big kills reach Bret (a photo, he collects them), and a best-money hunting route. The Chapter 2 unlock with Bret and his Pristine-or-Good rule are now confirmed.' }
 related: [gta-6-bret-target-decks-unique-animals, gta-6-fishing, gta-6-how-to-make-money]
 sources:
   - { type: reported, title: "How to Get Pristine Animal Carcasses in GTA 6", url: "https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6", publisher: "GTABase" }
@@ -41,7 +41,7 @@ faqs:
 **GTA 6 has hunting, and clean kills are where the money is.** Here's how to unlock it, get pristine carcasses and sell them, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** a **pristine** carcass needs **one shot to the head or heart**, and the **SM-69** rifle is the one for **big game**. [GTABase](https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6), [Game Rant](https://gamerant.com/gta-6-best-hunting-weapons-animal-conditions/) and Dexerto ([head or heart](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-coyote/), [SM-69 for bears](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/american-black-bear/)) all played the game and agree. Hunting **unlocks in Chapter 2** with **Bret's** tutorial, where he hands you the rifle ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6), [Game Rant](https://gamerant.com/gta-6-hunting-unlock-guide/), [Dexerto](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-coyote/)), and you sell by taking the carcass **round the back** of his store and hanging it up ([Game Rant](https://gamerant.com/gta-6-hunting-unlock-guide/), [GTABase](https://www.gtabase.com/side-missions/gta-6/hunting), [Dexerto](https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-coyote/)).
+> A **pristine** carcass needs **one shot to the head or heart**, and the **SM-69** rifle is the one for **big game**. Hunting **unlocks in Chapter 2** with **Bret's** tutorial, where he hands you the rifle, and you sell by taking the carcass **round the back** of his store and hanging it up.
 
 > [!REPORTED]
 > Everything else comes from guides by people playing the game (sources below). Some older pages mixed in Red Dead Redemption 2 details, so we've only used guides written from GTA 6 itself. Prices for common and rare animals come mainly from **Beebom**; the unique animal prices also match our own [Target Decks guide](article:gta-6-bret-target-decks-unique-animals).

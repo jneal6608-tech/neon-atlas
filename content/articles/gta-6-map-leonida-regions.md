@@ -1,6 +1,6 @@
 ---
-title: "GTA 6 Map: Leonida's 6 Regions, 5 Counties and Every Town"
-seoTitle: "GTA 6 Map: All Regions, Counties and Towns"
+title: "GTA 6 Map: Leonida's 6 Regions, 5 Counties and Main Towns"
+seoTitle: "GTA 6 Map: All 6 Regions, 5 Counties and Towns"
 description: "GTA VI's map is the state of Leonida: six official regions, five counties, their towns, islands and landmarks, map icons, shop counts and how the map fog works."
 answer: "GTA VI is set in the fictional state of **Leonida**. Rockstar names six regions: **Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga**. The in-game map splits Leonida into **five counties**: **Vice-Dale, Mariana, Kelly, Leonard and Lummox**. The official map size isn't confirmed."
 category: locations
@@ -30,9 +30,9 @@ faqs:
   - { q: "How many regions are in GTA 6?", a: "Rockstar names **six**: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga. Leonard County is the only county without one of them." }
   - { q: "How big is the GTA 6 map?", a: "Rockstar hasn't published an official size. Guides' estimates differ: some say about twice GTA 5's map, GTABase says about 1.7 times." }
   - { q: "Is the whole GTA 6 map open from the start?", a: "Free roam opens early in Chapter 1, and no region is locked after that, guides report. The map starts covered in fog, which clears as you visit each area." }
-  - { q: "Is Liberty City in GTA 6?", a: "It's mentioned: Lucia's family history goes back to Liberty City. Rockstar hasn't said it's a place you can visit in GTA VI." }
+  - { q: "Is Liberty City in GTA 6?", a: "Not as a place you can visit: the map covers Leonida only. Liberty City is mentioned in Lucia's background." }
 ---
-**GTA VI takes place in Leonida, a fictional US state Rockstar calls "the sunniest place in America," centered on Vice City.** Rockstar has officially named six regions so far: **Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga.**
+**GTA VI takes place in Leonida, a fictional US state Rockstar calls "the sunniest place in America," centered on Vice City.** Rockstar officially names six regions: **Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga.**
 
 > [!CONFIRMED]
 > Region names come from Rockstar's official "Only in Leonida" page, checked November 15, 2026. Rockstar invites visitors to "tour a few of the must-see destinations across the sunshine state."
@@ -43,7 +43,7 @@ faqs:
 
 | Region | What Rockstar says about it (our summary) |
 | --- | --- |
-| **Vice City** | "The glamour, hustle, and greed of America captured in a single city." Neighborhoods named so far: **Ocean Beach** (pastel art deco hotels, white sand), **Little Cuba** (panaderías), the **Tisha-Wocka flea market**, and **VC Port**, called "the cruise ship capital of the world." |
+| **Vice City** | "The glamour, hustle, and greed of America captured in a single city." Neighborhoods Rockstar's page names: **Ocean Beach** (pastel art deco hotels, white sand), **Little Cuba** (panaderías), the **Tisha-Wocka flea market**, and **VC Port**, called "the cruise ship capital of the world." |
 | **Leonida Keys** | A "tropical archipelago" where life "isn't flashy but it's easy," next to "some of the most beautiful and dangerous waters in all of America." Jason lives and works here. |
 | **Grassrivers** | A "primordial expanse" of mangroves. Gators are the famous attraction, but Rockstar hints at "far deadlier predators and weirder discoveries." |
 | **Port Gellhorn** | A faded vacation town of cheap motels, shut-down attractions and empty strip malls, with "a new economy" fuelled by "malt liquor, painkillers, and truck stop energy drinks." |
@@ -52,10 +52,10 @@ faqs:
 
 ## The five counties
 
-The in-game map (pause menu → Map) divides **Leonida** into **five counties**. We've seen all five on our own PS5, and every current guide lists the same five.
+The in-game map (pause menu → Map) divides **Leonida** into **five counties**. We've seen all five on our own PS5, and guides list the same five.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: Leonida has **five counties** (Vice-Dale, Mariana, Kelly, Leonard and Lummox), and the six regions sit in them like this: **Vice City** in Vice-Dale; the **Leonida Keys** and **Grassrivers** in Mariana; **Port Gellhorn** and **Ambrosia** in Kelly; **Mount Kalaga** in Lummox ([games.gg](https://games.gg/grand-theft-auto-vi/guides/all-six-regions-and-key-pois-in-gta-6/), [Beebom](https://beebom.com/gta-6-map), [GTABase](https://www.gtabase.com/gta-6/map-locations/)). The county names are also on our own launch-day map screenshots.
+> Leonida has **five counties** (Vice-Dale, Mariana, Kelly, Leonard and Lummox), and the six regions sit in them like this: **Vice City** in Vice-Dale; the **Leonida Keys** and **Grassrivers** in Mariana; **Port Gellhorn** and **Ambrosia** in Kelly; **Mount Kalaga** in Lummox. The county names are also on our own launch-day map screenshots.
 
 | County | Where on the map | Official region(s) | Known for |
 | --- | --- | --- | --- |
@@ -170,4 +170,4 @@ Unexplored areas are covered by **map fog** that clears in chunks as you visit t
 - **Liberty City:** mentioned in Lucia's background (her mother's dream of a better life goes back to "their days in Liberty City"). That doesn't mean it's playable.
 
 > [!UNCONFIRMED]
-> Rockstar hasn't published an official map size. Guides' estimates differ: games.gg and Beebom say about **twice** GTA 5's map, GTABase about **1.7 times**. Maps made from leaks or trailers before launch aren't reliable; use the in-game map.
+> Rockstar hasn't published an official map size. Guides' estimates differ: games.gg and Beebom say about **twice** GTA 5's map, GTABase about **1.7 times**. For exact distances, use the in-game map.
