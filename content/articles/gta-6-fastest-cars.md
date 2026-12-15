@@ -11,6 +11,9 @@ targetQuery: gta 6 fastest car
 publishDate: '2026-12-07'
 related: [gta-6-how-to-steal-cars, gta-6-car-customization, gta-6-waxman-island-emerus]
 sources:
+  - { type: reported, title: "How to Remove Trackers From Cars in GTA 6", url: "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6", publisher: "GTABase" }
+  - { type: reported, title: "How to Disable Trackers in GTA 6", url: "https://www.gfinityesports.com/article/how-to-disable-trackers-in-gta-6", publisher: "Gfinity" }
+  - { type: reported, title: "GTA 6 Advanced Trackers Guide", url: "https://gamerant.com/gta-6-advanced-trackers-guide/", publisher: "Game Rant" }
   - { type: reported, title: "The Fastest Cars Worth Stealing in GTA 6", url: "https://www.gtabase.com/gta-6/articles/the-fastest-cars-worth-stealing-in-gta-6", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 Best Vehicles by Class: Stats Ranking", url: "https://www.gtabase.com/gta-6/vehicles/best-vehicles/", publisher: "GTABase" }
   - { type: reported, title: "Fastest Cars in GTA 6", url: "https://www.dexerto.com/wikis/gta-6/fastest-cars/", publisher: "Dexerto" }
@@ -29,19 +32,19 @@ updateLog:
   - { date: '2026-12-13', note: "Fixed the Standard Tracker line: those cars can be registered at a Pay 'n' Spray from Chapter 3 (not straight away). Advanced-tracker cars come in Chapter 4, after Randy's Mamba GT job. Re-checked the top speed ratings and register prices, and linked the new Randy's Wish List and vehicle tracker guides." }
   - { date: '2026-12-08', note: 'Andrew Node’s Thrax needs any 10 of the 15 No Flusher tags, not "all 10"; linked the new tag guide.' }
 faqs:
-  - { q: "What is the fastest car in GTA 6?", a: "**Andrew Node's Thrax**, a one-off version of the Truffade Thrax with a **9.2/10** Speed rating. Several outlets that played the game agree on that number. It sits in a mansion garage on **Starfish Island**, players report." }
+  - { q: "What is the fastest car in GTA 6?", a: "**Andrew Node's Thrax**, a one-off version of the Truffade Thrax with a **9.2/10** Speed rating. It sits in a mansion garage on **Starfish Island**, players report." }
   - { q: "What is the fastest normal car in GTA 6?", a: "The **Progen Emerus**, at **8.3/10**, just ahead of the **Pegassi Vitello** at **8.2**. Some guides rate the regular **Truffade Thrax** at **8.7**, but not every list includes it." }
   - { q: "What is the fastest motorcycle in GTA 6?", a: "Guides point to the **Principe Burnished Alvino** (**7.6**) as the fastest one-off bike and the **Nagasaki SFB 1000** (**7.1**) as the fastest regular bike. One list that leaves out the SFB 1000 puts the **Alvino V1** (**6.9**) first." }
-  - { q: "What is the top speed of the fastest car in GTA 6 in mph?", a: "Nobody we trust has published a measured top speed yet. The numbers guides use are the game's own **Speed ratings out of 10**, so treat any mph figure you see as unverified." }
+  - { q: "What is the top speed of the fastest car in GTA 6 in mph?", a: "No trusted outlet has published a measured top speed. The numbers guides use are the game's own **Speed ratings out of 10**, so treat any mph figure you see as unverified." }
   - { q: "Can you keep the fastest cars in GTA 6?", a: "Yes. Register them at a **Pay 'n' Spray**. Guides report **$29,900 to $70,000** for the fastest supercars, Cars with a **Standard Tracker** can be registered from **Chapter 3**, and ones with an **Advanced Tracker** only in **Chapter 4**." }
 ---
 **The fastest car in GTA 6 is a one-off Thrax in a Starfish Island mansion, and most of the top ten are free to take if you know where to look.** Here's the full list, the best pick in each class and where to find every one, with no story spoilers.
 
 > [!REPORTED]
-> From guides by people playing the game (sources below). The rankings use the **Speed** rating the game shows for each car (out of 10), as recorded by GTABase, Dexerto, PC Gamer, Insider Gaming and others. **They are not measured top speeds.** No outlet we trust has published a timed mph test yet, so we don't quote mph. Locations and prices are reported unless a box says otherwise.
+> From guides by people playing the game (sources below). The rankings use the **Speed** rating the game shows for each car (out of 10), as recorded by GTABase, Dexerto, PC Gamer, Insider Gaming and others. **They are not measured top speeds.** No outlet we trust has published a timed mph test, so we don't quote mph. Locations and prices are reported unless a box says otherwise.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: **Andrew Node's Thrax** has the highest Speed rating in the game, **9.2/10** ([GTABase](https://www.gtabase.com/gta-6/articles/the-fastest-cars-worth-stealing-in-gta-6), [Dexerto](https://www.dexerto.com/wikis/gta-6/fastest-standout-vehicles/), [PC Gamer](https://www.pcgamer.com/gta-6-cars-list), [Insider Gaming](https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/)). The **Black Widow Emerus** is rated **8.9** and sits in a shipping container at the Port Vice City docks that needs the **Chapter 3** cut-off tool ([GTABase](https://www.gtabase.com/gta-6/articles/the-fastest-cars-worth-stealing-in-gta-6), [PC Gamer](https://www.pcgamer.com/gta-6-cars-list), [Insider Gaming](https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/)). The fastest regular cars are the **Progen Emerus (8.3)** and **Pegassi Vitello (8.2)** ([Dexerto](https://www.dexerto.com/wikis/gta-6/fastest-cars/), [Insider Gaming](https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/), [FinalBoss](https://finalboss.io/gta-6-best-cars-by-class)).
+> **Andrew Node's Thrax** has the highest Speed rating in the game, **9.2/10**. The **Black Widow Emerus** is rated **8.9** and sits in a shipping container at the Port Vice City docks that needs the **Chapter 3** cut-off tool. The fastest regular cars are the **Progen Emerus (8.3)** and **Pegassi Vitello (8.2)**.
 
 ## How "fastest" is measured
 
@@ -169,9 +172,9 @@ The **Comet S2** is easy: Beebom reports you can pick one as a reward as you pro
 - Full rules and costs: [vehicle trackers](article:gta-6-vehicle-trackers).
 
 > [!CONFIRMED]
-> Confirmed by several outlets: cars with a **Standard Tracker** can be registered at any **Pay 'n' Spray** from **Chapter 3** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6), [Gfinity](https://www.gfinityesports.com/article/how-to-disable-trackers-in-gta-6), [Game Rant](https://gamerant.com/gta-6-advanced-trackers-guide/)).
+> Cars with a **Standard Tracker** can be registered at any **Pay 'n' Spray** from **Chapter 3**.
 - **Garage space is limited.** Once your slots are full you can't register more cars, so pick your favourites.
-- How to get into locked cars: [how to steal cars](article:gta-6-how-to-steal-cars). Every car Rockstar has named: [vehicle list](article:gta-6-vehicles-named-so-far).
+- How to get into locked cars: [how to steal cars](article:gta-6-how-to-steal-cars). Every regular car: [cars list](article:gta-6-all-cars-list).
 
 ## Tips
 

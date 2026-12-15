@@ -143,15 +143,13 @@ updateLog:
       cheat.
   - date: '2026-12-09'
     note: >-
-      Re-checked every button. Blocking (hold Cross / A), heavy attacks and the
-      grapple hold are now confirmed by several outlets. Fixed the dodge button,
+      Re-checked every button. Fixed the dodge button,
       which we had written as "X" (that's Cross on PS5, A on Xbox). Added a
       full melee controls table, wrestling moves and takedowns, stamina and
       Strength, lethal vs non-lethal fighting and melee weapons.
   - date: '2026-12-04'
     note: >-
-      Added Xbox buttons and the Classic scheme (confirmed by several outlets),
-      a how-to-punch section, why you can't punch, blocking and throws.
+      Added Xbox buttons and the Classic scheme, a how-to-punch section, why you can't punch, blocking and throws.
   - date: '2026-11-27'
     note: 'Moved slapping and body slams to the top of the guide.'
   - date: '2026-11-23'
@@ -182,10 +180,10 @@ Watch the moves in action above: tackling, grabbing, choking and hitting, from o
 **Can't punch?** You're probably still holding a weapon, so switch to Unarmed. If that's not it, check **Settings → Control Scheme**: the **Classic** scheme moves punch to **Circle on PS5 / B on Xbox**.
 
 > [!CONFIRMED]
-> PS5 buttons are from our own play. The Xbox fight button (**X**), grab (**RT**) and the Classic scheme's punch button (**Circle / B**) are confirmed by several outlets that agree (Shacknews, GameSpot, Game Rant, Dexerto and GTABase); we haven't played on Xbox ourselves yet.
+> PS5 buttons are from our own play. On Xbox the fight button is **X** and grab is **RT**, and the **Classic** scheme moves punch to **Circle / B**.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: **hold Cross / A to block**, **tap Cross / A** just before a hit to dodge, then **Square / X** to counter; **hold Square / X** for a heavy attack; and while grappling, **hold Square / X** to force your opponent into a weaker hold ([GTABase](https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide), [Dexerto](https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-block-dodge-and-use-lock/), [Gfinity](https://www.gfinityesports.com/article/gta-6-melee-combat-guide-how-to-attack-block)).
+> **Hold Cross / A to block**, **tap Cross / A** just before a hit to dodge, then **Square / X** to counter; **hold Square / X** for a heavy attack; and while grappling, **hold Square / X** to force your opponent into a weaker hold.
 
 ## How to slap someone
 
@@ -235,7 +233,7 @@ When someone is **on the ground**, holding Square makes him **kick** them instea
 These are the **Default** scheme. On **Classic**, the fight button moves to **Circle / B**, and GTABase says block and dodge move to **Square / X**. Check **Settings → Control Scheme** if your buttons don't match.
 
 > [!REPORTED]
-> **LB** for the weapon wheel and **clicking the left stick** to sprint on Xbox come from Dexerto and GTABase and sit in the same spot as the PS5 buttons we use, but we haven't checked them on an Xbox ourselves. **Lock-on** (hold L2 / LT) comes from GTABase and Dexerto; games.gg notes that how lock-on behaves depends on **Settings → Gameplay → Targeting**. The **throw** is only in Dexerto's list so far.
+> **LB** for the weapon wheel and **clicking the left stick** to sprint on Xbox come from Dexerto and GTABase and sit in the same spot as the PS5 buttons we use, but we haven't checked them on an Xbox ourselves. **Lock-on** (hold L2 / LT) comes from GTABase and Dexerto; games.gg notes that how lock-on behaves depends on **Settings → Gameplay → Targeting**. The **throw** is only in Dexerto's list.
 
 ## Get ready to fight
 
@@ -250,7 +248,7 @@ These are the **Default** scheme. On **Classic**, the fight button moves to **Ci
 
 Time it right: press it too early or too late and you take the hit. On Xbox, it's **A** to dodge and **X** to counter.
 
-**Blocking:** **hold** Cross / A to **block** punches instead of dodging them (confirmed by several outlets). Blocking is safer when you can't read the timing; dodging is what opens them up for a counter.
+**Blocking:** **hold** Cross / A to **block** punches instead of dodging them. Blocking is safer when you can't read the timing; dodging is what opens them up for a counter.
 
 ## Grab and choke
 

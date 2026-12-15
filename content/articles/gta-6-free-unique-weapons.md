@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 Free Weapons: Best Unique Guns and Where to Find Them"
 seoTitle: "GTA 6 Free Weapons: Best Unique Gun Locations"
-description: "Where to find every free unique weapon in GTA 6: an SMG, a rocket launcher, snipers, shotguns and more, with a checklist by area, and why you can't mod them."
+description: "Where to find free unique weapons in GTA 6: an SMG, a rocket launcher, snipers, shotguns and more, with a checklist by area, and why you can't mod them."
 answer: "GTA 6 has **127 unique weapon variants** (our own Progress page counts them), and dozens are free around Leonida. Good early ones: the **Conspiracist Type 9** SMG (an armory under a trailer by **Griffin Shooting Range**), the **Crabshack VF5** SMG and **Swamp Bait Akulus** revolver (**Pelican Valley**), the **Unpacked Comshot 12** shotgun (**Key Lento**) and the **Kingfishers W-22** silenced rifle (**Wetman Bay**). Once picked up, they stay unlocked for both characters, but you **can't mod** them."
 category: gameplay
 status: published
@@ -12,7 +12,7 @@ publishDate: '2026-12-03'
 updated: '2026-12-10'
 lastVerified: '2026-12-10'
 updateLog:
-  - { date: '2026-12-10', note: 'Re-checked every weapon. Seven spots are now confirmed by several outlets (Conspiracist Type 9, Crabshack VF5, Swamp Bait Akulus, Unpacked Comshot 12, Kingfishers W-22, Marabunta Grande Hobo, Drug Mule KZ-59) plus where the Turnt Nipper and Kingfishers Laird 350 are. Fixed the Griffin armory (a trailer park, not a junkyard), the Smuggler Gorse 425 (northernmost Permit Keys island, as on our silenced pistol page) and the Turnt Nipper (a crashed paraglider). Added a full checklist of free unique weapons by area, the Illegal Operations ones, rewards, missables and unique melee weapons.' }
+  - { date: '2026-12-10', note: 'Re-checked every weapon. Fixed the Griffin armory (a trailer park, not a junkyard), the Smuggler Gorse 425 (northernmost Permit Keys island, as on our silenced pistol page) and the Turnt Nipper (a crashed paraglider). Added a full checklist of free unique weapons by area, the Illegal Operations ones, rewards, missables and unique melee weapons.' }
   - { date: '2026-12-08', note: 'Linked the new full weapons list (50 of 66 standard weapons for 100%) and noted that guides count 130 unique variants.' }
   - { date: '2026-12-04', note: 'Exact count of unique weapons (127) from our own Progress page; linked our new random events guide.' }
 related: [gta-6-silenced-pistol-assassin-nipper, gta-6-weapons-list, gta-6-illegal-operations-safe-codes]
@@ -47,22 +47,22 @@ faqs:
 **Some of GTA 6's best guns cost nothing: they're hidden in shacks, bunkers, rooftops and shipwrecks around Leonida.** Here are the best ones to grab early, then a full checklist of every free unique weapon guides have found, by area. No story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets, which all give the same spot:
-> - **Conspiracist Type 9**: armory reached through a floor hatch in a trailer by **Griffin Shooting Range**, Balsero ([GTA Boom](https://www.gtaboom.com/10-best-free-early-game-weapons-in-gta-vi-e01f), [Beebom](https://beebom.com/gta-6-legendary-weapons/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/conspiracist-type-9)).
-> - **Crabshack VF5**: the boat shack at the abandoned research outpost in **Pelican Valley** ([GTA Boom](https://www.gtaboom.com/10-best-free-early-game-weapons-in-gta-vi-e01f), [Beebom](https://beebom.com/gta-6-legendary-weapons/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/crabshack-vf5)).
-> - **Swamp Bait Akulus**: on the floor of a ruined waterfront shack in the marsh **southwest of Hamlet** ([GTA Boom](https://www.gtaboom.com/10-best-free-early-game-weapons-in-gta-vi-e01f), [Beebom](https://beebom.com/gta-6-legendary-weapons/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/swamp-bait-akulus)).
-> - **Unpacked Comshot 12**: upstairs in a house on **Key Lento's northwest shore**, behind the back bedroom's bathroom door ([GTA Boom](https://www.gtaboom.com/10-best-free-early-game-weapons-in-gta-vi-e01f), [Beebom](https://beebom.com/gta-6-legendary-weapons/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/unpacked-comshot-12)).
-> - **Kingfishers W-22**: a weapon case in a shack at the **Fishing Shacks** Illegal Operation, **Wetman Bay** ([GTA Boom](https://www.gtaboom.com/gta-6-chapter-1-legendary-weapon-locations-2ea1), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/), [Beebom](https://beebom.com/gta-6-legendary-weapons/), [NoobFeed](https://www.noobfeed.com/articles/gta-6-early-game-guns), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/kingfishers-w-22)).
-> - **Kingfishers Laird 350**: the **Manatee Motel** in **Gullet Marsh**, south of Hamlet ([GTA Boom](https://www.gtaboom.com/10-best-free-early-game-weapons-in-gta-vi-e01f), [Beebom](https://beebom.com/gta-6-legendary-weapons/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/kingfishers-laird-350)).
-> - **Marabunta Grande Hobo**: a weapon case in a storage building **behind the Hamlet pawn shop**, south of Hamlet by the highway ([GTA Boom](https://www.gtaboom.com/10-best-free-early-game-weapons-in-gta-vi-e01f), [NoobFeed](https://www.noobfeed.com/articles/gta-6-early-game-guns), [Beebom](https://beebom.com/gta-6-legendary-weapons/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/marabunta-grande-hobo)).
-> - **Drug Mule KZ-59**: underwater off the **north coast of the Riquezas Keys**, at a sunken boat ([Beebom](https://beebom.com/gta-6-legendary-weapons/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/drug-mule-kz-59)).
-> - **Turnt Nipper .38**: a crashed paraglider caught in a tree at **Bobcat Bight** ([Beebom](https://beebom.com/gta-6-legendary-weapons/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/), [GTA Boss](https://www.gtaboss.gg/gta-6/weapons/turnt-nipper-38)).
+> Where to find the best-known free ones:
+> - **Conspiracist Type 9**: armory reached through a floor hatch in a trailer by **Griffin Shooting Range**, Balsero.
+> - **Crabshack VF5**: the boat shack at the abandoned research outpost in **Pelican Valley**.
+> - **Swamp Bait Akulus**: on the floor of a ruined waterfront shack in the marsh **southwest of Hamlet**.
+> - **Unpacked Comshot 12**: upstairs in a house on **Key Lento's northwest shore**, behind the back bedroom's bathroom door.
+> - **Kingfishers W-22**: a weapon case in a shack at the **Fishing Shacks** Illegal Operation, **Wetman Bay**.
+> - **Kingfishers Laird 350**: the **Manatee Motel** in **Gullet Marsh**, south of Hamlet.
+> - **Marabunta Grande Hobo**: a weapon case in a storage building **behind the Hamlet pawn shop**, south of Hamlet by the highway.
+> - **Drug Mule KZ-59**: underwater off the **north coast of the Riquezas Keys**, at a sunken boat.
+> - **Turnt Nipper .38**: a crashed paraglider caught in a tree at **Bobcat Bight**.
 > - **Assassin Nipper .38**: see our [silenced pistol guide](article:gta-6-silenced-pistol-assassin-nipper), where its spot is confirmed.
 >
-> Also confirmed: unique variants show a **yellow icon**, **can't be modified**, and stay **unlocked for both characters** once picked up ([games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/), [Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-find-unique-weapon-variants), [Beebom](https://beebom.com/gta-6-legendary-weapons/)).
+> Unique variants show a **yellow icon**, **can't be modified**, and stay **unlocked for both characters** once picked up.
 
 > [!REPORTED]
-> Everything else comes from guides by people playing the game (sources below). In the checklist, the **Checked by** column shows which guides give each spot. Many come from one list so far, so look around the area if a gun isn't exactly where we say.
+> Everything else comes from guides by people playing the game (sources below). In the checklist, the **Checked by** column shows which guides give each spot. Many come from one list, so look around the area if a gun isn't exactly where we say.
 
 ## How unique weapons work
 

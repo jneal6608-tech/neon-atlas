@@ -2,7 +2,7 @@
 title: "Does GTA 6 Have First-Person Mode? Every Way to Get It"
 seoTitle: "GTA 6 First-Person Mode: Is There One?"
 description: "GTA 6 has no full first-person mode, but you can still see in first person: look-around, scopes, binoculars and the phone while driving. Plus the glitch status."
-answer: "**GTA 6 has no full first-person mode**, as several outlets confirm, and no setting or cheat turns one on. You can still get a first-person view: hold **L2 + press R3** (LT + right stick on Xbox) to **look around** while standing still, aim down a **scope**, use **binoculars**, or raise your **phone** while driving (set **Settings → Camera → Phone Display** to **First Person**)."
+answer: "**GTA 6 has no full first-person mode**, and no setting or cheat turns one on. You can still get a first-person view: hold **L2 + press R3** (LT + right stick on Xbox) to **look around** while standing still, aim down a **scope**, use **binoculars**, or raise your **phone** while driving (set **Settings → Camera → Phone Display** to **First Person**)."
 category: gameplay
 status: published
 publishedAt: '2026-11-29T23:55:00Z'
@@ -12,7 +12,7 @@ publishDate: '2026-11-29'
 updated: '2026-12-10'
 lastVerified: '2026-12-10'
 updateLog:
-  - { date: '2026-12-10', note: 'Re-checked every method. No full first-person mode, first person through the phone while driving and through a scope are now confirmed by several outlets. Added what guides say about aircraft and boats, the new garage glitch one outlet tested after the November 30 fix, and how to get back to third person.' }
+  - { date: '2026-12-10', note: 'Re-checked every method. Added what guides say about aircraft and boats, the new garage glitch one outlet tested after the November 30 fix, and how to get back to third person.' }
   - { date: '2026-12-07', note: 'The first-person phone glitch was fixed by the November 30 update, so we removed the how-to and say so instead.' }
 related: [gta-6-best-settings, gta-6-controls-ps5-xbox, gta-6-study-animals-binoculars]
 sources:
@@ -31,19 +31,19 @@ faqs:
   - { q: "How do you look around in first person in GTA 6?", a: "Stand still, hold **L2** and press **R3** (Xbox: hold **LT**, click the right stick). You can look around but not walk." }
   - { q: "Can you drive in first person in GTA 6?", a: "Only sort of. Raise your phone (**D-pad Up**) while driving. Setting **Phone Display** to **First Person** helps, but the phone covers part of the screen." }
   - { q: "Is there first person in planes or boats in GTA 6?", a: "No guide we checked says so. The phone view is described in vehicles you drive, and none of them covers aircraft or boats separately." }
-  - { q: "Will GTA 6 get a first-person mode?", a: "Rockstar hasn't said. Before launch, Rockstar North's co-studio head said the game was built around a third-person camera, outlets report. GTA V added first person later, so many players hope for an update." }
+  - { q: "Will GTA 6 get a first-person mode?", a: "There's no word from Rockstar on adding one. GTA V added first person in a later release, so many players hope for an update." }
 ---
 **GTA 6 doesn't have a full first-person mode, but there are still ways to see the world through your character's eyes.** Here they are, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: GTA 6 has **no full first-person mode** and no setting that keeps the camera at eye level; you **do** get a first-person view when you **raise your phone while driving** and when you **aim down a scope**. [GTABase](https://www.gtabase.com/gta-6/articles/how-to-go-first-person-in-gta-6), [Game Rant](https://gamerant.com/gta-6-first-person-camera-guide/) and [GTA BOOM](https://www.gtaboom.com/how-to-play-gta-6-in-first-person-with-the-camera-glitch-976b) all say the same, and [Dexerto](https://www.dexerto.com/gta/gta-6-glitch-lets-players-access-first-person-mode-3430025/) and [games.gg](https://games.gg/news/gta-6-first-person-glitch-returns/) agree there's no first-person mode at launch.
+> GTA 6 has **no full first-person mode** and no setting that keeps the camera at eye level. You **do** get a first-person view when you **raise your phone while driving** and when you **aim down a scope**.
 
 > [!REPORTED]
-> The exact buttons for looking around, the Phone Display setting, the binoculars and the garage glitch come from one or two guides each, so they're reported. Rockstar hasn't said whether a full first-person mode is coming.
+> The exact buttons for looking around, the Phone Display setting, the binoculars and the garage glitch come from players' guides, so they're reported. There's no word from Rockstar on whether a full first-person mode is coming.
 
 ## Is there a first-person mode?
 
-**No.** Unlike GTA V and Red Dead Redemption 2, there's **no setting** that switches the whole game to first person, and **none of the 61 cheats** unlocks one either (see [cheats](article:gta-6-cheats)). Before launch, Rockstar North's co-studio head **Rob Nelson** told a YouTuber at a preview that the game is built around a **third-person camera**, as [Beebom](https://beebom.com/no-first-person-mode-in-gta-6-rockstar-confirms/) and Gfinity reported.
+**No.** Unlike GTA V and Red Dead Redemption 2, there's **no setting** that switches the whole game to first person, and **none of the 61 cheats** unlocks one either (see [cheats](article:gta-6-cheats)).
 
 | Where | First person? |
 | --- | --- |
@@ -71,7 +71,7 @@ Pick **Binoculars** from the loadout wheel (hold **L1** / **LB**; GTABase says t
 
 ## 4. Your phone while driving
 
-Press **D-pad Up** to raise your phone in a vehicle. The view switches to your character's eyes and you can keep driving, several outlets agree. To make it look more like first person: **Settings → Camera → Phone Display → First Person** (GTABase). The phone still covers part of the screen, and the view goes back to third person as soon as you put it away.
+Press **D-pad Up** to raise your phone in a vehicle. The view switches to your character's eyes and you can keep driving. To make it look more like first person: **Settings → Camera → Phone Display → First Person** (GTABase). The phone still covers part of the screen, and the view goes back to third person as soon as you put it away.
 
 ## The first-person glitches
 
