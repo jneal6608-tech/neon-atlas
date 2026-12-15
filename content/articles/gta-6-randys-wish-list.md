@@ -29,7 +29,7 @@ faqs:
 **Randy's Wish List is GTA 6's best early way to turn stolen supercars into cash.** Here's every car, where to find it, what it pays and what finishing the list gets you, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the list opens in **Chapter 3**, you track it on the pause map under **Robberies → Randy's Wish List**, and you deliver to **Randy** at **Leonida Auto World** in **Balsero** ([PowerPyx](https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list), [Push Square](https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations)). The **Pegassi Vitello** is in the right-hand garage of a villa in **Waning Sands**, the **Pegassi Infernus** is on the **7th floor** of the **Crosstown police station** car park, and the **Bravado Banshee** is in the **Sunrise Premium Autos** showroom in **Southside** ([PowerPyx](https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/), [Push Square](https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list), [VGC](https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/)).
+> The list opens in **Chapter 3**, you track it on the pause map under **Robberies → Randy's Wish List**, and you deliver to **Randy** at **Leonida Auto World** in **Balsero**. The **Pegassi Vitello** is in the right-hand garage of a villa in **Waning Sands**, the **Pegassi Infernus** is on the **7th floor** of the **Crosstown police station** car park, and the **Bravado Banshee** is in the **Sunrise Premium Autos** showroom in **Southside**.
 
 > [!REPORTED]
 > Payouts, free-roam spawn spots and the final rewards are from players' guides (sources below). Free-roam cars aren't guaranteed to be there every time. Where guides disagree, we say so.
@@ -89,7 +89,7 @@ Pay is the full-condition amount PowerPyx lists; the clean-car bonus comes on to
 
 **Crossed off already (optional):** **Übermacht Cypher** (outside the Übermacht dealership, Southside), **Grotti Carbonizzare** (next to Tech Point, Tequesta) and **Pfister Neon** (estates north of Belville or Peacock Estates), per VGC and Push Square.
 
-Guides disagree on a few spots: Beebom puts the Vitello, Furia, Windsor Drop and Baller on **Starfish Island** and the Paragon and Infernus in **northwest Capri**. Those may be free-roam copies; the tip spots above are the ones three or more guides agree on.
+Guides disagree on a few spots: Beebom puts the Vitello, Furia, Windsor Drop and Baller on **Starfish Island** and the Paragon and Infernus in **northwest Capri**. Those may be free-roam copies; the tip spots above are where most guides put them.
 
 > [!NOTE]
 > The **Thrax** Randy wants isn't the special "No Flusher" Thrax. That one's a separate reward you keep: see [No Flusher tags](article:gta-6-no-flusher-tags).

@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 Vehicle Menu: Lights, Engine, Trunk, Radio and Podcasts"
 seoTitle: "GTA 6 Radio, Headlights & Podcasts: The Vehicle Menu"
-description: "GTA 6's in-car menu: how to open it, every option (headlights, hazards, engine, windows, roof, trunk), all radio stations, On Demand podcasts and quick controls."
+description: "GTA 6's in-car menu: how to open it, every option (headlights, hazards, engine, windows, roof, trunk), the radio stations, On Demand podcasts and quick controls."
 answer: "In a car in GTA 6, **hold D-pad Left** to open the menu. It has three tabs: **Radio**, **On Demand** (podcast-style shows) and **Vehicle** (**headlights**, **hazard lights**, **engine**, **windows**, the **roof** on convertibles and the **trunk**). Push the **right stick** to change tab, **L1/R1** (LB/RB) to scroll and **X** (A) to select. **Circle** (B) flicks the headlights without the menu."
 category: gameplay
 status: published
@@ -24,14 +24,14 @@ faqs:
   - { q: "What radio stations are in GTA 6?", a: "About **20 music stations** and **2 talk stations** (The Wipe and WKTT), plus **2 secret playlists** you unlock by scanning posters. Scroll through them with **L1/R1** (LB/RB)." }
   - { q: "Does GTA 6 have podcasts?", a: "Yes. The **On Demand** tab has shows with episodes, such as **Drunk Kings**, **The Safe Trap**, **Final Act** and **Vice City True Stories**. Pick a show and press **Square** (X) to view its episodes." }
 updateLog:
-  - { date: '2026-12-14', note: 'Re-checked against three outlets: added how to open the menu (hold D-pad Left), the Windows and Roof options, headlight modes, quick controls (Circle/B lights, double-tap Triangle/Y, indicators, horn), bike and boat menus, the full radio station list and the On Demand shows. Confirmed the menu button and options by agreement.' }
+  - { date: '2026-12-14', note: 'Re-checked against three outlets: added how to open the menu (hold D-pad Left), the Windows and Roof options, headlight modes, quick controls (Circle/B lights, double-tap Triangle/Y, indicators, horn), bike and boat menus, the full radio station list and the On Demand shows. Confirmed the menu button and options.' }
 updated: '2026-12-14'
 lastVerified: '2026-12-14'
 ---
 **Every car in GTA 6 has a menu with three tabs: Radio, On Demand and Vehicle.** That's where you control your headlights, hazards, engine, windows, roof and trunk, pick a radio station, or play podcast-style shows.
 
 > [!CONFIRMED]
-> **Hold D-pad Left** in a vehicle to open the menu, and its **Vehicle** tab covers the **headlights, hazard lights, engine, windows and trunk** (plus the **roof** on cars that have one): confirmed by several outlets ([games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-car-controls-headlights-horn-indicators/), [GTA Boom](https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c), [Insider Gaming](https://insider-gaming.com/gta-6-car-bike-boat-systems/)). The tabs, the **L1/R1** scrolling, the **Automatic** headlight default and the On Demand buttons are from our own PS5. Rockstar says GTA 6 has **on-demand podcasts** and that radio works **on foot with headphones or earbuds**.
+> **Hold D-pad Left** in a vehicle to open the menu, and its **Vehicle** tab covers the **headlights, hazard lights, engine, windows and trunk** (plus the **roof** on cars that have one). The tabs, the **L1/R1** scrolling, the **Automatic** headlight default and the On Demand buttons are from our own PS5. Rockstar says GTA 6 has **on-demand podcasts** and that radio works **on foot with headphones or earbuds**.
 
 > [!REPORTED]
 > The quick controls (double-tap and hold tricks), bike and boat menus and headlight modes come from players' guides (sources below).
@@ -83,7 +83,7 @@ lastVerified: '2026-12-14'
 
 Tap D-pad Left for an indicator; **hold** it for the menu. More buttons: [controls](article:gta-6-controls-ps5-xbox), [nitrous](article:gta-6-nitrous-boost) and [fuel](article:gta-6-gas-refuel).
 
-## Radio tab: every station
+## Radio tab: the stations
 
 Highlight a station and press **X** (A) to **turn it on**, then scroll with **L1/R1**. The stations in the game's credits:
 

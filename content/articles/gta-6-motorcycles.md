@@ -25,20 +25,20 @@ sources:
   - { type: reported, title: "10 Best Standout Vehicles in GTA 6 You Must Get Now", url: "https://beebom.com/best-gta-6-standout-vehicles/", publisher: "Beebom" }
 faqs:
   - { q: "How many motorcycles are in GTA 6?", a: "The Progress menu's **Bikes** list has **29** entries, PowerPyx reports: **22 motorbikes** and **7 bicycles**. GTABase lists the same models, plus a **police** Sovereign 107 that isn't in the Progress list." }
-  - { q: "What is the fastest motorcycle in GTA 6?", a: "Stock, the **Principe Burnished Alvino** (**7.6** Speed), confirmed by several outlets. The fastest regular bike is the **Nagasaki SFB 1000** (**7.1**), and fully upgraded it reaches about **8.2**, the highest of any bike, GTA Boss reports." }
+  - { q: "What is the fastest motorcycle in GTA 6?", a: "Stock, the **Principe Burnished Alvino** (**7.6** Speed). The fastest regular bike is the **Nagasaki SFB 1000** (**7.1**), and fully upgraded it reaches about **8.2**, the highest of any bike, GTA Boss reports." }
   - { q: "How do you do a wheelie in GTA 6?", a: "While accelerating, pull **back** on the left stick; push it **forward** for a stoppie, GTABase's controls table shows. The **Wheelie** challenge asks for **0.25 miles**." }
   - { q: "Are there bicycles in GTA 6?", a: "Yes: the **BMX**, **Cruiser**, **Crusher**, **Erode**, **Scorcher**, **Aerobike** and the **LomBike** rental bike. Riding one counts as a **cardio** workout." }
   - { q: "Where do I upgrade a motorcycle in GTA 6?", a: "At the specialist mod shop: **Two Wheel Fury Motorsport** for sports bikes, **Dirt Merchants** for dirt bikes and **Ledford Motorcycle Workshop** for choppers." }
   - { q: "Can you keep a motorcycle in GTA 6?", a: "Yes. Register it at a **Pay 'n' Spray** like a car, and it becomes a personal vehicle you can call in with **Scooter Bros**." }
 updateLog:
-  - { date: '2026-12-14', note: 'Re-checked against games.gg, GTA Boss, Beebom and PowerPyx. The 29-bike count, the Burnished Alvino as the fastest stock bike (7.6) and Emilio''s Lectro (7.4, Rockridge) are now confirmed by several outlets. Fixed the Burnished Alvino spot (southeast side of Starfish Island), added KD''s SFB 1000, upgraded top speeds and register prices.' }
+  - { date: '2026-12-14', note: 'Re-checked against games.gg, GTA Boss, Beebom and PowerPyx. The 29-bike count, the Burnished Alvino as the fastest stock bike (7.6) and Emilio''s Lectro (7.4, Rockridge) are now confirmed. Fixed the Burnished Alvino spot (southeast side of Starfish Island), added KD''s SFB 1000, upgraded top speeds and register prices.' }
 updated: '2026-12-14'
 lastVerified: '2026-12-14'
 ---
 **GTA 6 has a proper garage's worth of two-wheelers: superbikes, choppers, dirt bikes, mobility scooters and pedal bikes.** Here's every one guides have listed, the fastest, the free one-offs and how to ride them, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the in-game Progress list has **29 bikes** ([PowerPyx](https://www.powerpyx.com/gta-6-all-bikes/), [GTABase](https://www.gtabase.com/gta-6/vehicles/best-motorcycles/), [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/)); the **Burnished Alvino** is the fastest bike at **7.6** stock Speed ([games.gg](https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/), [GTA Boss](https://www.gtaboss.gg/gta-6/fastest-motorcycles), [Beebom](https://beebom.com/best-gta-6-standout-vehicles/)); and **Emilio's Lectro** (**7.4**) is in the garage at **Emilio's Auto Center** in **Rockridge**, Vice City (same three outlets).
+> The in-game Progress list has **29 bikes**. The **Burnished Alvino** is the fastest bike at **7.6** stock Speed, and **Emilio's Lectro** (**7.4**) is in the garage at **Emilio's Auto Center** in **Rockridge**, Vice City.
 
 > [!REPORTED]
 > The bike list is from **PowerPyx** (who list it in the in-game Progress menu's order) and **GTABase**, which list the same 22 motorbikes and 7 bicycles. games.gg's list is shorter but doesn't contradict them, and GamesRadar+ also counts **29 types of bike**. Speed ratings are the game's own **Speed** stat out of 10, as reported by games.gg and GTA Boss; we haven't tested them ourselves.

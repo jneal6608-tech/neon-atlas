@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Permanent Stat Boosts: Every Way to Raise Health, Stamina and Focus"
+title: "GTA 6 Permanent Stat Boosts: How to Raise Health, Stamina and Focus"
 seoTitle: "GTA 6 Permanent Stat Boosts: Health, Stamina, Focus"
-description: "Every permanent boost to health, stamina and Focus in GTA 6: where each one starts, when it unlocks, what it gives, which are missable, and the truth about steroids."
+description: "Permanent health, stamina and Focus boosts in GTA 6: where each one starts, when it unlocks, what it gives, which are missable, and the truth about steroids."
 answer: "Guides list **about 10 permanent boosts**: **health** from the **Mill Station Radar Base** lab drug and a night-time **Port Gellhorn** side quest; **stamina** from **The Final Flush**, Kyle's **strawberry** and a **Lake Tallaloko** mushroom trip; **Focus** from **Shirley's rum** (Chapter 1 only), an **iguana shooting** bet, the **shooting ranges** and the **President Russo** bunker quest. The **UFO encounter** raises **all three**. **Steroids** only appear once, in a story mission, and can't be used in free roam."
 category: guides
 status: published
@@ -30,7 +30,7 @@ faqs:
 **GTA 6 has a handful of hidden ways to raise your max health, stamina and Focus for good.** Here's every one guides have found, where it starts and when, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: **The Final Flush** and the **mushroom trip** at Lake Tallaloko each give a permanent **stamina** boost, the night-time **metalhead quest** in Port Gellhorn gives **health**, the **President Russo** bunker quest gives **Focus**, and the **UFO encounter** raises **all three** ([Insider Gaming](https://insider-gaming.com/gta-6-permanent-stat-boost), [Push Square](https://www.pushsquare.com/guides/gta-6-permanent-stat-boosts), [VGC](https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/)).
+> **The Final Flush** and the **mushroom trip** at Lake Tallaloko each give a permanent **stamina** boost, the night-time **metalhead quest** in Port Gellhorn gives **health**, the **President Russo** bunker quest gives **Focus**, and the **UFO encounter** raises **all three**.
 
 > [!REPORTED]
 > The other boosts, start spots and chapter timings come from players' guides (sources below). Push Square notes there may be more hidden ones nobody has found yet.
@@ -42,7 +42,7 @@ faqs:
 - They're **separate from training**. Gym **Strength** (max health) and **Cardio** (max stamina) go up to level 4 but **drop if you miss workouts**; Dexerto says only Focus training is guaranteed to stick. See [Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
 - They're **one-offs**: you get each boost once.
 
-## Every permanent boost
+## The permanent boosts at a glance
 
 <!-- checklist -->
 | Boost | Stat | Where it starts | When | Missable? |

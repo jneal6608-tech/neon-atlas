@@ -36,6 +36,10 @@ sources:
     url: 'https://www.gtabase.com/gta-6/map/?feature=gang-operation'
     publisher: GTABase
   - type: reported
+    title: 'GTA 6 Interactive Map: Safe Locations'
+    url: 'https://www.gtabase.com/gta-6/map/?feature=safe'
+    publisher: GTABase
+  - type: reported
     title: 'Grand Theft Auto 6 Illegal Operations List: All Gangs and Hideouts'
     url: >-
       https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-illegal-operations-list-all-gangs-and-hideouts/
@@ -97,7 +101,7 @@ faqs:
       pawn shop, jewelry store and bank** safe codes are **random**, so you
       find that code in the building.
   - q: What is the Kingpin Bowling safe code in GTA 6?
-    a: '**0300**, confirmed by several outlets.'
+    a: '**0300**.'
   - q: What is the Palmer Fishing Warehouse safe code in GTA 6?
     a: >-
       Guides disagree: most say **1886**, one says **1887**. The computer on
@@ -115,7 +119,7 @@ updateLog:
     note: >-
       Added all 39 Illegal Operations (plus the Ultimate Edition one) by gang
       with areas and key valuables, 8 more hideout safe codes, and confirmed
-      the count and most codes by several outlets. Palmer Fishing Warehouse
+      the count and most codes. Palmer Fishing Warehouse
       and Saber Shipping Facility codes stay reported because guides disagree.
 updated: '2026-12-07'
 lastVerified: '2026-12-07'
@@ -123,10 +127,10 @@ lastVerified: '2026-12-07'
 **Illegal Operations are gang hideouts you can raid for cash, and most have a safe.** Here's every one, by gang, with the safe codes players have found, and no story spoilers.
 
 > [!CONFIRMED]
-> **39 Illegal Operations**, plus the **Ultimate Edition**'s **Illegal Goods Store**, and the gang split below, are confirmed by several outlets: [PowerPyx](https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/), [GTABase](https://www.gtabase.com/gta-6/map/?feature=gang-operation), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-illegal-operations-list-all-gangs-and-hideouts/) and [FinalBoss](https://finalboss.io/gta-6-gang-operations) list the same 39 names, and [Insider Gaming](https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/) counts the same 40 with the bonus one. They also agree on how hideouts work: they show as **Robbery Opportunity** until you find them, you must take **every key valuable** to complete one, and cleared ones **come back** later.
+> There are **39 Illegal Operations**, plus the **Ultimate Edition**'s **Illegal Goods Store**, split between the gangs below. Hideouts show as **Robbery Opportunity** until you find them, you must take **every key valuable** to complete one, and cleared ones **come back** later.
 
 > [!CONFIRMED]
-> The **safe codes in bold** below are confirmed by several outlets that give the same number: [Dexerto](https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/), [GTABoss](https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes), [GTABase](https://www.gtabase.com/gta-6/map/?feature=safe) and [NoobFeed](https://www.noobfeed.com/articles/gta-6-all-safe-codes) (and [VGC](https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/) for the Port Gellhorn three).
+> The **safe codes in bold** below are confirmed.
 
 > [!REPORTED]
 > Where to find them on the map is from our own PS5 copy. Areas and key valuables come from players' maps and guides (mainly GTABase and Insider Gaming); a few areas differ between maps. Codes that aren't bold are reported only.

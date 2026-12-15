@@ -30,7 +30,7 @@ faqs:
 **WAiNK isn't just for cars: point it at Leonida's landmarks, statues and oddities and you fill one of the biggest collections in GTA 6.** Here's every scan spot, set by set, with area and what to aim at, plus how many you need. No story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the set counters read **31 landmarks**, **35 curiosities** and **23 sculptures**, and **100 WAiNK Locations** are needed for 100% and the You WAiNKer! trophy ([GTA Boss](https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks), [Gfinity](https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags), [FinalBoss](https://finalboss.io/gta-6-waink-scan-locations), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-waink-scan-locations-all-known-spots/)).
+> The set counters read **31 landmarks**, **35 curiosities** and **23 sculptures**, and **100 WAiNK Locations** are needed for 100% and the You WAiNKer! trophy.
 
 > [!REPORTED]
 > The lists and directions come from players' maps (sources above). Guides agree on the **108** total, except one games.gg page that lists 23 No Flusher tags instead of 15. Two items swap sets between guides (see the note under the landmarks), and a few area names differ, so look for the object itself.

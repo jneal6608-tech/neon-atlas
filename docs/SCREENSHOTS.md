@@ -242,7 +242,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Scooter Bros Retrieve screen:** phone → Scooter Bros → Impounded Vehicles, with the Retrieve fee on screen. Reference: https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6. Article: `gta-6-impound-lot`
 - [ ] **Pay 'n' Spray list:** map → Vehicles → Pay 'n' Sprays opened, with the shop names and the x / 19 counter at bottom left. Reference: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/. Article: `gta-6-pay-n-spray-mod-shops`
 - [ ] **Mod Shops list:** map → Vehicles → Mod Shops opened, with every shop name and its counter. Reference: https://www.powerpyx.com/gta-6-all-mod-shops-locations/. Article: `gta-6-pay-n-spray-mod-shops`
-- [ ] **Burnished Alvino:** Starfish Island, the middle south-side property, small garage left of the courtyard, with the bike in view. Reference: https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/. Article: `gta-6-motorcycles`
+- [ ] **Burnished Alvino:** Starfish Island, the mansion on the southeast side, open garage bay left of the courtyard, with the bike in view. Reference: https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/. Article: `gta-6-motorcycles`
 - [ ] **Bikes progress list:** pause → Progress → Vehicles → Bikes, with the x / 29 counter. Reference: https://www.powerpyx.com/gta-6-all-bikes/. Article: `gta-6-motorcycles`
 - [ ] **Cheats list:** Pause > Progress > Cheats, with the list open showing a few cheats with their unlock tasks. Reference: https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes. Article: `gta-6-cheats`
 - [ ] **Cheat warning:** just after entering a cheat on the phone, the on-screen notice that saving and trophies are off. Reference: https://www.gtaboom.com/gta-6-cheats-9nd6. Article: `gta-6-cheats`
@@ -364,3 +364,25 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Burnished Alvino:** the open garage bay left of the courtyard of the southeast Starfish Island mansion. Reference: https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/. Article: `gta-6-motorcycles`
 - [ ] **Vehicle menu, Windows option:** hold D-pad Left, Vehicle tab, Windows (or Roof in a convertible) highlighted. Reference: https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c. Article: `gta-6-vehicle-menu-radio-podcasts`
 - [ ] **Southwind seaplanes:** the Sherwin Boatworks hangar with the Mammoth Dodos and the Maverick on the dock. Reference: https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/. Article: `gta-6-planes-helicopters`
+
+## Strangers & Freaks start points (2026-12-15)
+
+- [ ] **Dr. Merle poster:** inside the men's restroom at the north tip of Corsair Key, framing the "Stop! Don't Flush" QR poster. Reference: https://www.gtabase.com/gta-6/strangers/the-final-flush. Article: `gta-6-strangers-and-freaks`
+- [ ] **Frank's Waffles:** outside Frank's Waffles in Tequesta at night, with the mission marker. Reference: https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Freddie's compound:** east side of the green-fenced compound north of Lake Leonida, with the loader and orange container. Reference: https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses. Article: `gta-6-strangers-and-freaks`
+- [ ] **Scarlet Sun's stand:** Grayson parking lot by the main road, with her purple sign and rainbow umbrella. Reference: https://www.gtabase.com/gta-6/strangers/scarlet-sun. Article: `gta-6-strangers-and-freaks`
+- [ ] **Dodos Rising protest:** protesters by the freeway south of VCIA, or outside the Vice City Oceanarium on Catalan Key. Reference: https://www.gtabase.com/gta-6/strangers/bring-out-the-chimp. Article: `gta-6-strangers-and-freaks`
+- [ ] **Shirley:** Jason at the gate of Shirley's house next to his in Key Lento (Chapter 1 only). Reference: https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Kenton's shop:** front of Kenton's dive shop in Key Lento, with the KR map icon. Reference: https://www.gtabase.com/gta-6/strangers/search-the-dive-sites. Article: `gta-6-strangers-and-freaks`
+- [ ] **Cal's fishing spot:** the Gambit Bay contest marker from a boat. Reference: https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Kyle's flyer:** the "Pilot Wanted" flyer outside the Starlet Motel reception, Port Gellhorn. Reference: https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Moses' shop:** Moses' auto shop in Port Gellhorn, with the small side garage. Reference: https://www.powerpyx.com/gta-6-collect-moses-gift-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Bret's cabin:** Killtelligence Provisions cabin in north Lummox County, with the mission marker. Reference: https://www.gtabase.com/gta-6/strangers/veteran-hunted. Article: `gta-6-strangers-and-freaks`
+- [ ] **Thrillbilly Mud Club:** entrance and track, Kelly County. Reference: https://www.gtabase.com/gta-6/missions/thrillbillies. Article: `gta-6-strangers-and-freaks`
+- [ ] **Yago street race:** the Salton race start. Reference: https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Andy's house:** Andy's house in Belville as Lucia, with the mission marker. Reference: https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain. Article: `gta-6-strangers-and-freaks`
+- [ ] **Yasmani's shop:** front of the Vape & Smoke Shop in Little Cuba. Reference: https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Randy's garage:** Leonida Auto World in Balsero. Reference: https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Dunk's trailer:** Dunk's trailer in Kelly County, with the sell menu. Reference: https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips. Article: `gta-6-strangers-and-freaks`
+- [ ] **AudaCity poster:** the stunt-show poster in the Bayside Apartment lobby. Reference: https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Sundown Private Airfield:** the hangar at Sundown Private Airfield, Leonard County, as Jason. Reference: https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch. Article: `gta-6-strangers-and-freaks`

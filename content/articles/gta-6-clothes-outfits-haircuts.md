@@ -2,7 +2,7 @@
 title: 'GTA 6 Clothes, Haircuts and Tattoos: How to Change Your Look'
 seoTitle: 'GTA 6 Clothes: Stores, Outfits, Haircuts and Styles'
 description: >-
-  GTA 6 clothes guide: all 67 clothing stores by type, 17 shoe stores, 18 salons,
+  GTA 6 clothes guide: 67 clothing stores by type, 17 shoe stores, 18 salons,
   wardrobe and trunk outfits, free outfits, Ultimate Edition shops and 100%.
 answer: >-
   Change clothes at your **home wardrobe**, in a **clothing store** fitting
@@ -88,9 +88,8 @@ faqs:
       separate type.
   - q: How do you get a haircut in GTA 6?
     a: >-
-      Visit one of the **18 hair and beauty salons** (confirmed by several
-      outlets). At home you can only cut your hair shorter or shave, players
-      report. Style magazines unlock extra
+      Visit one of the **18 hair and beauty salons**. At home you can only cut
+      your hair shorter or shave, players report. Style magazines unlock extra
       looks to use at a salon.
   - q: How do you get the free Peewees outfit in GTA 6?
     a: >-
@@ -108,7 +107,7 @@ faqs:
       Tattoo** needs the **Ultimate Edition**. The other 10 are in every
       edition.
 updateLog:
-  - { date: '2026-12-14', note: 'Re-checked against PowerPyx, games.gg, GTABase, Dexerto, GTA Boss and Rockstar. The 18 salons and their areas are now confirmed by several outlets, and the Ultimate Edition shop, salon and tattoo parlor are confirmed by Rockstar. Fixed the Styles section: PowerPyx lists all 79 (13 Jason and 15 Lucia magazine styles, 17 magazine tattoos, 34 watches), so bought clothes do not count. Noted Dexerto counts 84 clothes sellers by including shoe stores and other shops. Added a masks link where you shop.' }
+  - { date: '2026-12-14', note: 'Re-checked against PowerPyx, games.gg, GTABase, Dexerto, GTA Boss and Rockstar. The Ultimate Edition shop, salon and tattoo parlor are on Rockstar''s edition list. Fixed the Styles section: PowerPyx lists all 79 (13 Jason and 15 Lucia magazine styles, 17 magazine tattoos, 34 watches), so bought clothes do not count. Noted Dexerto counts 84 clothes sellers by including shoe stores and other shops. Added a masks link where you shop.' }
   - { date: '2026-12-12', note: "Linked the new masks guide." }
   - date: '2026-12-09'
     note: >-
@@ -130,7 +129,7 @@ lastVerified: '2026-12-14'
 **You can change your clothes, hair and tattoos in GTA 6,** and a new look can even help you lose the cops. Here's where to shop, how outfits work, the free outfits worth getting, and how styles count for 100%, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** there are **18 hair and beauty salons**, with the names and areas in our table below ([PowerPyx](https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/all-hair-and-beauty-salon-locations-in-gta-6/) and [Dexerto](https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/)). **Rockstar** lists the **Stock 305** clothing store, **Sara's Unisex Salon** and the **Electric Fang** tattoo parlor as **Ultimate Edition** extras ([Rockstar Games](https://www.rockstargames.com/VI/editions)).
+> There are **18 hair and beauty salons**, with the names and areas in our table below. **Rockstar** lists the **Stock 305** clothing store, **Sara's Unisex Salon** and the **Electric Fang** tattoo parlor as **Ultimate Edition** extras ([Rockstar Games](https://www.rockstargames.com/VI/editions)).
 
 > [!REPORTED]
 > From guides by people playing the game (sources below). Store counts are PowerPyx's, and games.gg gives the same numbers; map sites count differently. Guides disagree on how many outfits you can save, so we give both numbers. The store screen and prices are from our own PS5 copy.
@@ -162,7 +161,7 @@ Stores show up on the map as an **orange T-shirt icon** once you uncover the are
 | **Thrift** | 5 | Nifty Threads Island Wear, Hamlet Thrift, Aline's Thrift Store, Dr Froogal, Bargain World |
 | **Total** | **67** | GameLeap and KeenGamer also count 67; one map site lists 68, and Dexerto's map pins **84** places that sell clothes because it adds shoe stores and other shops |
 
-### Every clothing store
+### The 67 clothing stores
 
 Areas are given where guides name them; the rest you'll find under **Map → Style**.
 

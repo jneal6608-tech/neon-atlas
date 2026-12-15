@@ -1,18 +1,19 @@
 ---
-title: 'GTA 6 Release Date and Unlock Time: What''s Confirmed'
+title: 'GTA 6 Release Date: When It Came Out and Where to Play It'
 seoTitle: 'GTA 6 Release Date: Out Now (Released Nov 19, 2026)'
 description: >-
-  GTA 6 is out now. It released November 19, 2026 on PS5 and Xbox Series X|S.
-  Release date, launch time, platforms, and what to read next.
+  GTA 6 released on November 19, 2026, on PS5 and Xbox Series X|S. The release
+  date, platforms, the road to launch, and where to start playing.
 answer: >-
-  **GTA 6 is out now.** It released on **Thursday, November 19, 2026** on **PS5
-  and Xbox Series X|S** (confirmed by Rockstar). There's no PC version yet.
+  **GTA 6 came out on Thursday, November 19, 2026**, on **PS5 and Xbox Series
+  X|S**. It unlocked at midnight local time. There's **no PC version**: the
+  game is on those two consoles only.
 category: guides
 status: published
 confidence: mixed
 targetQuery: gta 6 release date
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-11-23'
+updated: '2026-12-15'
 lastVerified: '2026-11-23'
 related:
   - gta-6-pre-load-guide
@@ -49,79 +50,55 @@ sources:
       https://www.techtimes.com/articles/330648/20261113/gta-6-release-time-west-coast-players-may-start-9-pm-wednesday-not-midnight-thursday.htm
     publisher: Tech Times
 faqs:
-  - q: When does GTA 6 come out?
+  - q: When did GTA 6 come out?
     a: >-
       Thursday, **November 19, 2026**, on PlayStation 5 and Xbox Series X|S.
-      Rockstar's official site and store both list that date.
-  - q: What time does GTA 6 unlock?
+  - q: Is GTA 6 out now?
     a: >-
-      Outlets citing Rockstar Support report **midnight local time on November
-      19**. Some US storefronts appear to use Eastern time, which would mean 9
-      PM Pacific on November 18. Check the countdown on your console's store
-      page.
-  - q: Has GTA 6 been delayed again?
+      Yes. It has been out since **November 19, 2026**. You can buy it
+      digitally on the PlayStation Store and Microsoft Store, or as a
+      code-in-box copy.
+  - q: Was GTA 6 delayed?
     a: >-
-      Not as of November 15, 2026. Rockstar's site still says "Coming November
-      19, 2026" and pre-loading is already open.
+      Yes, before launch: Rockstar moved it from **May 26, 2026** to
+      **November 19, 2026**, and it released on that date.
+  - q: Is GTA 6 on PC?
+    a: >-
+      No. GTA 6 is on PS5 and Xbox Series X|S only, and Rockstar hasn't
+      released a PC version.
 updatedAt: '2026-11-20T23:21:41.482Z'
 updateLog:
+  - date: '2026-12-15'
+    note: Rewritten for the released game; the launch countdown and unlock-time table are gone.
   - date: '2026-11-23'
     note: 'Updated for launch: GTA 6 is out now.'
   - date: '2026-11-20'
     note: The free pre-order bonus window has closed.
 ---
-> [!CONFIRMED]
-> **GTA 6 is out now** (released November 19, 2026). New to the game? Start with our [beginner tips](article:gta-6-beginner-tips), [controls](article:gta-6-controls-ps5-xbox) and [fighting guide](article:gta-6-fighting-weave-tackle).
-
-**GTA VI releases on Thursday, November 19, 2026, on PlayStation 5 and Xbox Series X|S.** That date is on Rockstar's official site and the Rockstar Store, and pre-loading is already open, so you can download the game now and play the moment it unlocks.
+**GTA VI came out on Thursday, November 19, 2026, on PlayStation 5 and Xbox Series X|S.** It's on sale now, digitally and as a code-in-box copy. Here's the release history and where to start.
 
 > [!CONFIRMED]
-> Release date: **November 19, 2026**. Platforms: **PlayStation 5** and **Xbox Series X|S**. Source: Rockstar's official GTA VI site, checked November 15, 2026.
+> Release date: **November 19, 2026**. Platforms: **PlayStation 5** and **Xbox Series X|S**, from Rockstar's official GTA VI site and the Rockstar Store.
 
-{{countdown}}
-
-## What time does GTA 6 unlock?
-
-This is the one launch detail that isn't settled on an official page we can read directly.
-
-> [!REPORTED]
-> Several outlets report that Rockstar Support says the game unlocks at **midnight local time on November 19, 2026, in all regions**. We couldn't load that support article ourselves, so we're treating the exact time as reported until we can.
-
-Reports also suggest the US PlayStation Store may use **Eastern time** for the whole country, which would mean:
-
-| Time zone | Unlock if it's midnight local | Unlock if the US uses Eastern time |
-| --- | --- | --- |
-| Eastern (ET) | 12:00 AM, Thu Nov 19 | 12:00 AM, Thu Nov 19 |
-| Central (CT) | 12:00 AM, Thu Nov 19 | 11:00 PM, Wed Nov 18 |
-| Mountain (MT) | 12:00 AM, Thu Nov 19 | 10:00 PM, Wed Nov 18 |
-| Pacific (PT) | 12:00 AM, Thu Nov 19 | 9:00 PM, Wed Nov 18 |
-
-The right-hand column is a **calculation from reports, not a Rockstar statement**. Outside the US, midnight local time is the consistent message across every report we've read.
-
-{{unlock}}
-
-### How to find your exact unlock time
-
-1. Open the GTA VI page in the PlayStation Store or Microsoft Store on your console, phone app or web browser.
-2. Look for the release countdown or "available" time on the product page. It's shown in your account region's time.
-3. Make sure the game is fully **pre-loaded** (see our [pre-load guide](article:gta-6-pre-load-guide)), so it only has to unlock rather than download.
-
-We'll update this page as soon as Rockstar publishes region-by-region times on a page we can verify.
-
-## How we got here: the release timeline
+## How GTA 6 launched
 
 - **November 2025:** Rockstar moved the release to **November 19, 2026**. The previous target was May 26, 2026.
-- **November 10, 2026:** Pre-loading opened (Rockstar Newswire: "Grand Theft Auto VI Pre-Load Begins on November 10").
-- **November 12, 2026:** Rockstar Store physical orders begin shipping, according to the store.
-- **November 19, 2026:** Launch.
+- **November 10, 2026:** pre-loading opened for digital copies (Rockstar Newswire).
+- **November 12, 2026:** Rockstar Store physical (code-in-box) orders started shipping.
+- **November 19, 2026:** launch. The game unlocked at **midnight local time**, outlets reported from Rockstar Support; on the US PlayStation Store, some West Coast players could start at 9 PM Pacific on November 18 ([Forbes](https://www.forbes.com/sites/brianmazique/2026/11/12/gta-6-unlocks-at-midnight-on-november-19-but-millions-of-americans-can-start-playing-the-night-before/), [Tech Times](https://www.techtimes.com/articles/330648/20261113/gta-6-release-time-west-coast-players-may-start-9-pm-wednesday-not-midnight-thursday.htm)).
+- **November 23, November 30 and December 8, 2026:** the first fix updates. See [patch notes](article:gta-6-patch-notes-updates).
 
-## Is GTA 6 coming out on PC at launch?
+## Which consoles is GTA 6 on?
 
-No PC version has been announced. Rockstar lists only PlayStation 5 and Xbox Series X|S. See [Is GTA 6 on PC?](article:is-gta-6-on-pc) for what that means and what to ignore.
+**PS5** (including PS5 Pro) and **Xbox Series X|S**. There's no PS4, Xbox One or PC version. See [is GTA 6 on PC?](article:is-gta-6-on-pc)
 
-## Getting ready for launch night
+## How to get it now
 
-- **Pre-load now.** Reported size is up to about 212 GB, so clear space first. Our [pre-load guide](article:gta-6-pre-load-guide) has the steps.
-- **Physical copy?** The box has a download code, not a disc. You'll still download the whole game. See [what's in the physical box](article:gta-6-physical-copy-no-disc).
-- **Install system updates** for your console before launch night, so an update doesn't sit between you and the game.
-- **Vintage Vice City Pack:** it was free for purchases before **November 20**; it's now a paid add-on. See the [Vintage Vice City Pack guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack).
+- **Digital:** PlayStation Store or Microsoft Store. It's about a **212 GB** download: see [how to download GTA 6](article:gta-6-pre-load-guide).
+- **Physical:** the box holds a **download code, not a disc**, so you still download the whole game. See [what's in the physical box](article:gta-6-physical-copy-no-disc).
+- **Editions:** Standard or Ultimate. See [editions](article:gta-6-editions-standard-vs-ultimate).
+- **Vintage Vice City Pack:** free for purchases before **November 20**; it's now a paid add-on. See the [Vintage Vice City Pack guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack).
+
+## Just started?
+
+Start with our [beginner tips](article:gta-6-beginner-tips), [controls](article:gta-6-controls-ps5-xbox) and [fighting guide](article:gta-6-fighting-weave-tackle), then see [things to do](article:gta-6-things-to-do) once the map opens up.

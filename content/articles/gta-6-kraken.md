@@ -12,7 +12,7 @@ publishDate: '2026-11-22'
 updated: '2026-12-11'
 lastVerified: '2026-12-11'
 updateLog:
-  - { date: '2026-12-11', note: 'Re-checked against five guides. The kraken is confirmed by several outlets as a static sculpture around a sunken ship that cannot attack you and gives no cash or item. The two location reports are the same area (Gloriana Key sits on Catalan Bay). Added step-by-step directions, where to get scuba gear, a location table, the Underwater Discovery and 100% link, the separate Leviathan skeleton find and FAQs. Removed an unsourced line about a GTA V kraken myth and two sources we could no longer check.' }
+  - { date: '2026-12-11', note: 'Re-checked against five guides. The kraken is confirmed as a static sculpture around a sunken ship that cannot attack you and gives no cash or item. The two location reports are the same area (Gloriana Key sits on Catalan Bay). Added step-by-step directions, where to get scuba gear, a location table, the Underwater Discovery and 100% link, the separate Leviathan skeleton find and FAQs. Removed an unsourced line about a GTA V kraken myth and two sources we could no longer check.' }
 related: [gta-6-underwater-discoveries, gta-6-scuba-gear-diving, gta-6-easter-eggs]
 sources:
   - { type: reported, title: "GTA 6: How to Find the Kraken", url: "https://www.dualshockers.com/gta-6-how-to-find-the-kraken/", publisher: "DualShockers" }
@@ -32,7 +32,7 @@ faqs:
 **Yes, there's a kraken in GTA 6, and you can swim right through it.** It's a huge sculpture on the sea floor, not a monster that fights you. Here's where to dive and what you get, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** a giant **kraken wrapped around a sunken ship** sits on the sea floor off Vice City's south coast. It's a **static structure** that **can't attack you**, you need **scuba gear** to reach it, and it gives **no cash, weapon or item**. Agreeing sources: [DualShockers](https://www.dualshockers.com/gta-6-how-to-find-the-kraken/), [Dexerto](https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/) and [NoobFeed](https://www.noobfeed.com/articles/gta-6-kraken-easter-egg).
+> A giant **kraken wrapped around a sunken ship** sits on the sea floor off Vice City's south coast. It's a **static structure** that **can't attack you**, you need **scuba gear** to reach it, and it gives **no cash, weapon or item**.
 
 > [!REPORTED]
 > The **exact dive spot** and the **Underwater Discovery** link are reported (sources below). Guides describe the spot slightly differently (south or southeast of Gloriana Key), and we haven't dived there ourselves yet.
@@ -68,7 +68,7 @@ The two kraken location reports that looked different are really the same area: 
 
 ## The other sea monster: the Leviathan
 
-Gfinity reports a second, separate find: the **skeleton of a giant sea monster** it calls the **Leviathan**, off **Bobcat Key, northwest of Watson Bay** in Mariana County. You can swim through its ribcage. It's hard to see without daylight or a **flashlight**, and it gives **no cash or item**. Gfinity says it counts as an Underwater Discovery; only that one guide reports it so far, so treat it as unconfirmed.
+Gfinity reports a second, separate find: the **skeleton of a giant sea monster** it calls the **Leviathan**, off **Bobcat Key, northwest of Watson Bay** in Mariana County. You can swim through its ribcage. It's hard to see without daylight or a **flashlight**, and it gives **no cash or item**. Gfinity says it counts as an Underwater Discovery; only that one guide reports it, so treat it as unconfirmed.
 
 ## Tips
 

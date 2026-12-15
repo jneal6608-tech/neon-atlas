@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Port Gellhorn Collectibles: Every Card, Flamingo, Hoop and Secret"
+title: "GTA 6 Port Gellhorn Collectibles: Cards, Flamingos, Hoops and Secrets"
 seoTitle: "GTA 6 Port Gellhorn Collectibles & Secrets Guide"
-description: "Every collectible in GTA 6's Port Gellhorn by street: 25 cards, flamingos, 6 hoops, magazines, the bowling alley watch, safe codes, stunt jumps and secrets."
+description: "GTA 6's Port Gellhorn collectibles by street: 25 cards, flamingos, 6 hoops, magazines, the bowling alley watch, safe codes, stunt jumps and secrets."
 answer: "Port Gellhorn holds about **25 collectible cards** (3 at the **Starlet Motel**, grab them before **Chapter 2** ends), **10 Cocaine Flamingos**, **6 basketball hoops**, **2 style magazines**, a few reads, the **Crowex Octane 'Orca'** watch at **Kingpin Bowling** (safe **0300**), **1 WAiNK landmark** and **3 stunt jumps**, players report."
 category: locations
 status: published
@@ -151,7 +151,7 @@ GTABase pins **20** safe spots in Port Gellhorn, more than any other area. The o
 | **Ship, top deck** | - | Climb the side ladder, hop the railings, red door |
 | **Cash box** on a ladder | - | Black cash box at the top |
 
-The three Kolt hideout codes (**0300**, **6823**, **6969**) are confirmed by several outlets in our [safe guide](article:gta-6-safe-locations). Also free in town: the **Couch Potato Mustang .357** (shoot down the couch hanging from a tree on Tanglewood Ln, then sit on it). More in [free unique weapons](article:gta-6-free-unique-weapons).
+The three Kolt hideout codes (**0300**, **6823**, **6969**) are confirmed; see our [safe guide](article:gta-6-safe-locations). Also free in town: the **Couch Potato Mustang .357** (shoot down the couch hanging from a tree on Tanglewood Ln, then sit on it). More in [free unique weapons](article:gta-6-free-unique-weapons).
 
 ## Stunt jumps (3)
 

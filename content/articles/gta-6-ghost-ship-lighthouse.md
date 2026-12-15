@@ -26,7 +26,7 @@ faqs:
 **One of Leonida's strangest secrets plays out at an old lighthouse in the far northeast, and finishing it gets you a unique knife.** Here's every step, with no story spoilers: we skip what the photo and journal say and only give you the clues you need.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** the secret starts at the lighthouse on **Little Hardin Island** (northeast corner of the map) at **night**; the **Cursed Knife** lies on a **small sunken boat just east of the lighthouse**, found with **scuba gear** and a **metal detector**; and you see the **Ghost Ship** from the **top of the lighthouse** afterwards, with **binoculars**. The knife is the only reward. Agreeing sources: [Push Square](https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough-and-where-to-find-the-ghost-lighthouse), [VGC](https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/), [Gfinity](https://www.gfinityesports.com/article/gta-6-how-to-find-the-ghost-ship-unlock-the-cursed-knife), [FinalBoss](https://finalboss.io/gta-6-cursed-knife-location) and [GTA BOOM](https://www.gtaboom.com/gta-6-ghost-lighthouse-cursed-knife-ghost-ship-guide-6682).
+> The secret starts at the lighthouse on **Little Hardin Island** (northeast corner of the map) at **night**. The **Cursed Knife** lies on a **small sunken boat just east of the lighthouse**, found with **scuba gear** and a **metal detector**, and you see the **Ghost Ship** from the **top of the lighthouse** afterwards, with **binoculars**. The knife is the only reward.
 
 > [!REPORTED]
 > The exact start time, where to get scuba gear on the island and whether you should go solo are reported, and guides differ on them (details below).

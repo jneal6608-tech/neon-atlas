@@ -24,7 +24,7 @@ faqs:
   - { q: "What is the No Flusher hideout code in GTA 6?", a: "**8554013**. It's also written on the back of a note taped beside the keypad, so flip the note if you forget it." }
   - { q: "Do No Flusher tags count for 100% in GTA 6?", a: "Yes. They're one of the **WAiNK Locations** sets, and 100% (and the You WAiNKer! trophy) needs **100 WAiNK Locations** in total, from any sets." }
   - { q: "Where do I see my No Flusher tag progress?", a: "Pause menu, then **Progress, Collections, WAiNK Locations, No Flusher Tags**. The set reportedly stays locked until you scan your first tag." }
-  - { q: "Does Andrew Node's Thrax have a tracker?", a: "No. Several outlets agree it has **no tracker** and needs no key cloner. Registering it at a Pay 'n' Spray costs **$70,000**." }
+  - { q: "Does Andrew Node's Thrax have a tracker?", a: "No. It has **no tracker** and needs no key cloner. Registering it at a Pay 'n' Spray costs **$70,000**." }
 ---
 **No Flusher tags are tiny toilet symbols painted on Vice Beach sidewalks, and scanning ten of them gets you the fastest car in GTA 6 for free.** Here's every tag, the route, the reward and how they count for 100%, with no story spoilers.
 
@@ -32,7 +32,7 @@ faqs:
 > From tag maps and guides by people playing the game (sources below). Three guides list the same **15 tags**; games.gg's WAiNK guide lists 23, which looks like a slip. Street names differ a little between guides, so look for the landmark.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: you need **10 tags** to unlock the hideout, and its keypad code is **8554013** ([GTABase](https://www.gtabase.com/gta-6/articles/the-fastest-cars-worth-stealing-in-gta-6), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags), [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/); [Insider Gaming](https://insider-gaming.com/how-to-get-the-truffage-andrew-nodes-thrax-no-flusher-locations/) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-get-truffade-andrew-nodes-thrax-legit-gta-6/) also say 10). The Thrax has **no tracker** and costs **$70,000** to register ([GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags), [Insider Gaming](https://insider-gaming.com/how-to-get-the-truffage-andrew-nodes-thrax-no-flusher-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-get-truffade-andrew-nodes-thrax-legit-gta-6/); PC Gamer also gives $70,000).
+> You need **10 tags** to unlock the hideout, and its keypad code is **8554013**. The Thrax has **no tracker** and costs **$70,000** to register.
 
 ## Quick facts
 

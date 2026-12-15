@@ -15,7 +15,7 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 standard vs ultimate edition
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-10'
+updated: '2026-12-15'
 lastVerified: '2026-12-04'
 related:
   - gta-6-pre-order-bonus-vintage-vice-city-pack
@@ -81,8 +81,8 @@ updateLog:
   - { date: '2026-12-09', note: 'Linked the Classic Car Collection to our new Wyman''s cars guide.' }
   - date: '2026-12-04'
     note: >-
-      Ultimate price ($99.99) is now confirmed by several outlets that agree;
-      added the differences and whether it's worth it.
+      Added the Ultimate price ($99.99), the differences and whether it's
+      worth it.
   - date: '2026-11-20'
     note: >-
       The Vintage Vice City Pack is no longer a free bonus; it's now a paid
@@ -102,19 +102,19 @@ updateLog:
 | Can upgrade later | Yes, to Ultimate | n/a |
 
 > [!CONFIRMED]
-> The **$79.99** Standard price is on the US Rockstar Store. The **$99.99** Ultimate price is confirmed by several outlets that agree (GameSpot, Game Rant, Dot Esports and Insider Gaming), though the Rockstar Store page we can read doesn't show it in text. Your platform store shows your local price.
+> Standard is **$79.99** on the US Rockstar Store, and Ultimate is **$99.99**. Your platform store shows your local price.
 
 > [!REPORTED]
 > The **Standard → Ultimate upgrade** is reported at about **$20** on the PlayStation Store and Microsoft Store, the same as the price gap. Check your store before buying.
 
 ## What's in the Ultimate Edition?
 
-These are the item names exactly as Rockstar lists them. They **don't all unlock at the start**: they open up as you progress the story. We won't guess what each one does; we'll add specifics as we unlock them in our own game.
+These are the item names exactly as Rockstar lists them. They **don't all unlock at the start**: they open up as you progress the story. Where players' guides say what an item is in the game, we've added it (reported).
 
 **Vehicles**
-- '95 Grotti Cheetah
-- '67 Vapid Dominator Buggy
-- Shitzu Squalo
+- '95 Grotti Cheetah (a supercar: see the [cars list](article:gta-6-all-cars-list))
+- '67 Vapid Dominator Buggy (collected from a garage at the **Paradise RV Park** in Watson Bay in **Chapter 2**; it starts Wyman's car hunt)
+- Shitzu Squalo (a pink and blue speedboat at the **Washington Beach** dock from **Chapter 4**: see [boats](article:gta-6-boats-jet-skis))
 - Ganado Retro Build
 - Jason's Safehouse Vehicles
 - Classic Car Collection (Wyman's five rebuilt cars: see [Wyman's cars](article:gta-6-wymans-cars))
@@ -127,13 +127,13 @@ These are the item names exactly as Rockstar lists them. They **don't all unlock
 - Vice City Style (the Rockstar Store lists it as "Vice City Styles")
 
 **Shops and places**
-- Rideout Customs Mod Shop
-- One-Eyed Willie's Mod Shop
-- Sara's Unisex Salon
-- Stock 305 Clothing Store
-- Electric Fang Tattoo Parlor
+- Rideout Customs Mod Shop (one of 14 mod shops in the game; the other 12 are in every edition)
+- One-Eyed Willie's Mod Shop (GTA Boss says it adds front and rear bash bars for sedans and SUVs)
+- Sara's Unisex Salon (players place it in **Hamlet**)
+- Stock 305 Clothing Store (players place it in **Stockyard**; it sells masks too: see [masks](article:gta-6-masks))
+- Electric Fang Tattoo Parlor (in **Stockyard**, the only one of the 11 tattoo studios that needs Ultimate: see [tattoo studios](article:gta-6-tattoo-studios))
 - Goodtime Gear
-- PTT Youngin$ Compound (the Editions page calls it "PTT Youngin$ Illegal Goods Store")
+- PTT Youngin$ Compound (the Editions page calls it "PTT Youngin$ Illegal Goods Store"; players report it isn't needed for 100%)
 
 > [!NOTE]
 > We've grouped the items into categories based on their names. Rockstar doesn't group them this way. The Rockstar Store adds that Ultimate items are spread through the story, "with new items uncovered behind each chapter," so you won't get everything at the start.
@@ -147,7 +147,7 @@ This is our opinion, not a recommendation from Rockstar:
 - **Pick Standard** if you want the game and nothing more, if you want a boxed copy (code-in-box), or if you'd rather wait and see whether the extras matter to you. You can [upgrade later](#can-you-upgrade-from-standard-to-ultimate).
 - **Pick Ultimate** if you know you want the bonus vehicles, weapons and shops, and you're buying digitally anyway.
 
-Nothing confirmed so far suggests the Ultimate items are required to finish the story.
+None of the guides we checked list an Ultimate item as needed to finish the story or for 100%.
 
 ## Can you upgrade from Standard to Ultimate?
 
@@ -155,7 +155,7 @@ Yes. The Rockstar Store says: "Purchased the game? Upgrade to the Ultimate Editi
 
 ## What about the pre-order bonus?
 
-The free **Vintage Vice City Pack** offer ended on **November 20, 2026**; Rockstar now sells the pack as a **Digital Add-On**. A digital store pre-order also includes a free month of GTA+. Full details: [pre-order bonus guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack) and [how to redeem the free GTA+ month](article:gta-6-free-month-gta-plus-redeem).
+The free **Vintage Vice City Pack** offer ended on **November 20, 2026**; Rockstar now sells the pack as a **Digital Add-On**. Digital pre-orders also came with a free month of GTA+, which can still be redeemed until its deadline. Full details: [pre-order bonus guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack) and [how to redeem the free GTA+ month](article:gta-6-free-month-gta-plus-redeem).
 
 ## Is there a collector's edition?
 

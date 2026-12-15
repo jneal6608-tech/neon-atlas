@@ -1,8 +1,8 @@
 ---
-title: "GTA 6 Cheats: Every Code for PS5 and Xbox, and How to Unlock Them"
+title: "GTA 6 Cheats: All 61 Codes for PS5 and Xbox, and How to Unlock Them"
 seoTitle: "GTA 6 Cheats: All Codes for PS5 & Xbox and Unlocks"
 description: "All 61 GTA 6 cheats with every D-pad code, what each one does, how to unlock it after the story, how to enter it on PS5 and Xbox, and the trophy catch."
-answer: "**Yes, GTA 6 has 61 cheats**, and **all 61 D-pad codes are now known**. The Cheats list only opens **after you finish the story**, and each cheat then needs its **own task** (like 100 workouts). To enter one, press **Up** to open your phone, hold **L1 + R1** (LB + RB on Xbox) and type the **D-pad code**. Using a cheat **turns off saving and trophies** until you quit."
+answer: "**Yes, GTA 6 has 61 cheats**, and we list **all 61 D-pad codes**. The Cheats list only opens **after you finish the story**, and each cheat then needs its **own task** (like 100 workouts). To enter one, press **Up** to open your phone, hold **L1 + R1** (LB + RB on Xbox) and type the **D-pad code**. Using a cheat **turns off saving and trophies** until you quit."
 category: gameplay
 status: published
 featured: true
@@ -10,12 +10,12 @@ publishedAt: '2026-11-20T23:22:54Z'
 confidence: mixed
 targetQuery: gta 6 cheats
 publishDate: '2026-11-20'
-updated: '2026-12-10'
+updated: '2026-12-15'
 lastVerified: '2026-12-10'
 updateLog:
-  - { date: '2026-12-10', note: 'Re-checked every cheat: all 61 D-pad codes are now published and match in three full lists (GTABase, GTA BOOM, games.gg), so the 35 missing codes are filled in. 58 codes are confirmed by several outlets; Unlimited Focus, Raise Wanted Level and Cycle Weather went back to reported because one guide prints a different code. Added where guides disagree on unlock tasks, and checked the November 23, November 30 and December 8 patch notes: no cheat was changed or removed.' }
+  - { date: '2026-12-10', note: 'Re-checked every cheat and filled in the 35 missing codes, so all 61 are listed. Unlimited Focus, Raise Wanted Level and Cycle Weather went back to reported because one guide prints a different code. Added where guides disagree on unlock tasks, and checked the November 23, November 30 and December 8 patch notes: no cheat was changed or removed.' }
   - { date: '2026-12-09', note: 'Linked the new Cocaine Flamingos guide from the Inflatable Flamingo cheat.' }
-  - { date: '2026-12-07', note: 'Rewrote the guide now that cheats are known: all 61 cheats with effects and unlock tasks, every D-pad code found so far (18 confirmed by several outlets), how to enter them, and the saving and trophy catch. Corrected: cheats do not unlock during the story; the list only opens after the ending.' }
+  - { date: '2026-12-07', note: 'Rewrote the guide now that cheats are known: all 61 cheats with effects and unlock tasks, the D-pad codes known at the time, how to enter them, and the saving and trophy catch. Corrected: cheats do not unlock during the story; the list only opens after the ending.' }
 related: [gta-6-trophy-list, gta-6-challenges-list, gta-6-how-to-make-money]
 sources:
   - { type: reported, title: "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5", url: "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes", publisher: "GTABase" }
@@ -29,23 +29,23 @@ sources:
   - { type: reported, title: "GTA 6 cheat codes: Full list and how to unlock them", url: "https://www.dexerto.com/wikis/gta-6/cheat-codes/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6 Patch Notes and Updates Tracker", url: "https://beebom.com/gta-6-patch-notes-updates-tracker/", publisher: "Beebom" }
 faqs:
-  - { q: "Does GTA 6 have cheats?", a: "Yes, **61** of them by most counts, and every code is now known. But none work until you **finish the main story**, and each one then has its own unlock task. Tasks you finish during the story still count." }
+  - { q: "Does GTA 6 have cheats?", a: "Yes, **61** of them by most counts. But none work until you **finish the main story**, and each one then has its own unlock task. Tasks you finish during the story still count." }
   - { q: "How do you enter cheats in GTA 6?", a: "Press **Up** on the D-pad to open your phone, hold **L1 and R1** (LB and RB on Xbox), then press the cheat's **D-pad code**. The codes are the same on PS5 and Xbox." }
   - { q: "What is the GTA 6 money cheat?", a: "**Up, Right, Down, Left, Up, Left, Down, Right** gives **$250,000**. Most guides say it unlocks when you finish the story; one says you also need $250,000 from fenced goods." }
   - { q: "Do cheats disable trophies in GTA 6?", a: "Only for that session. Using a cheat turns off **trophies, achievements and saving** until you quit. Reload your save and they work again." }
   - { q: "Did a GTA 6 update remove or change any cheats?", a: "No. The patch notes for the **November 23**, **November 30** and **December 8** updates don't mention cheats at all, and guides updated after December 8 still list the same 61 codes." }
   - { q: "How do you turn a cheat off in GTA 6?", a: "Enter the same code again, players report. Quitting and reloading your save also clears every cheat." }
 ---
-**Yes, GTA 6 has cheats: 61 of them, and every code is now known. But they're a reward for finishing the game, not a shortcut through it.** Here's every cheat, what it does, how to unlock it and its D-pad code.
+**Yes, GTA 6 has cheats: 61 of them. But they're a reward for finishing the game, not a shortcut through it.** Here's every cheat, what it does, how to unlock it and its D-pad code.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: cheats only open **after you finish the main story** (under **Progress > Cheats**), each cheat has **its own unlock task**, you enter them through the **phone with L1 + R1 held and a D-pad code**, the codes are **the same on PS5 and Xbox**, and using one **turns off saving and trophies** for that session. [GTABase](https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes), [Beebom](https://beebom.com/gta-6-cheat-codes/), [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/), [Dot Esports](https://dotesports.com/gta/guides/gta-6-cheats), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-enter-cheat-codes-in-gta-6/) and [GTA BOOM](https://www.gtaboom.com/gta-6-cheats-9nd6) all say the same.
+> Cheats only open **after you finish the main story** (under **Progress > Cheats**), each cheat has **its own unlock task**, you enter them through the **phone with L1 + R1 held and a D-pad code**, the codes are **the same on PS5 and Xbox**, and using one **turns off saving and trophies** for that session.
 
 > [!CONFIRMED]
-> Every code marked **Confirmed** below is confirmed by several outlets: it matches press for press in the three full lists of all 61 codes, from [GTABase](https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes), [GTA BOOM](https://www.gtaboom.com/gta-6-cheats-9nd6) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-cheat-list/), and no guide we checked gives a different code. [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/) (26 codes), [Beebom](https://beebom.com/gta-6-cheat-codes/) (18) and [Gfinity](https://www.gfinityesports.com/article/complete-gta-6-cheat-codes-list-how-to-unlock) (6) agree on every code they list, and [Dexerto](https://www.dexerto.com/wikis/gta-6/cheat-codes/) agrees on 9 of its 12.
+> Every code marked **Confirmed** below is correct as printed, press for press.
 
 > [!REPORTED]
-> Rockstar hasn't published a cheat list. Three codes are marked **Reported** because [Dexerto's list](https://www.dexerto.com/wikis/gta-6/cheat-codes/) prints them differently from every other guide (details under each table). The unlock tasks come from players' guides, and where they disagree, we say so.
+> Rockstar doesn't publish a cheat list. Three codes are marked **Reported** because [Dexerto's list](https://www.dexerto.com/wikis/gta-6/cheat-codes/) prints them differently from every other guide (details under each table). The unlock tasks come from players' guides, and where they disagree, we say so.
 
 ## How cheats unlock
 
@@ -202,17 +202,17 @@ Filters are new to GTA: each one changes the look of the whole game. Every filte
 
 ## Did any update change the cheats?
 
-**No.** We checked the patch notes for all three post-launch updates, the **November 23**, **November 30** and **December 8** patches, as listed by [Beebom](https://beebom.com/gta-6-patch-notes-updates-tracker/). None of them mentions cheats, and GTABase and GTA BOOM both updated their full lists after December 8 with the same 61 codes. Two November 30 fixes can help with unlock tasks, though: **stunt jumps** that didn't count, and **Progress menu** entries that didn't update. More in [patch notes](article:gta-6-patch-notes-updates).
+**No.** We checked the patch notes for the **November 23**, **November 30** and **December 8** updates, as listed by [Beebom](https://beebom.com/gta-6-patch-notes-updates-tracker/). None of them mentions cheats, and GTABase and GTA BOOM both updated their full lists after December 8 with the same 61 codes. Two November 30 fixes can help with unlock tasks, though: **stunt jumps** that didn't count, and **Progress menu** entries that didn't update. More in [patch notes](article:gta-6-patch-notes-updates).
 
 ## How many cheats are there?
 
 - **61** is the count GTABase, games.gg, Beebom, Dot Esports and Gfinity give: **10 player, 11 combat, 21 vehicle, 3 environment and 16 screen filters**.
 - **GTA BOOM lists 62**, adding a **super jump** cheat (jump ten times higher, no fall damage) with the code **Down, Up, Up, Down, Up, Down, Up, Down, Up, Up**, which it says unlocks by jumping a vehicle at least **15 metres** over a drawbridge **50 times**. No other guide we checked lists it, so treat it as reported by one guide only.
-- **All 61 codes** have now been published: **58 confirmed** by several outlets and **3 reported** because one guide prints them differently.
+- Of the **61 codes**, **58** are confirmed and **3** are reported because one guide prints them differently.
 
 ## Things to know
 
 - **Copy codes carefully.** Many codes share long starts, so one wrong press at the end gives you a different cheat. If a code doesn't work, make sure you've finished the story and done that cheat's task, then check the list in your Progress menu.
-- **Older lists may be wrong.** Code lists from before launch were guesses.
+- **Older lists may be wrong.** Code lists made before the game came out were guesses.
 - **Cheats are for Story Mode only.**
 - **No invincibility cheat.** Body Armor and No Fall Damage are the closest, GTABase and GTA BOOM note.

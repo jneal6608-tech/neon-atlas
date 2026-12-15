@@ -29,7 +29,7 @@ faqs:
   - { q: "How do you split up and meet up with your partner in GTA 6?", a: "Hold **right on the D-pad** and press **Triangle** (PS5) or **Y** (Xbox) to split up or ask your partner to meet you. In a car the menu also offers **Split Up & Take**, so they drive off with it." }
 updateLog:
   - date: '2026-12-10'
-    note: "Rebuilt as a full guide: the switch button and Chapter 2 unlock are now confirmed (our own PS5 plus several outlets), and we added when switching is blocked, the whole partner menu, splitting up and meeting up, what each character keeps separately, and FAQs."
+    note: "Rebuilt as a full guide: the switch button and Chapter 2 unlock are now confirmed, and we added when switching is blocked, the whole partner menu, splitting up and meeting up, what each character keeps separately, and FAQs."
   - date: '2026-11-22'
     note: "Corrected the partner menu button: hold Right on the D-pad."
   - date: '2026-11-22'
@@ -40,7 +40,7 @@ lastVerified: '2026-12-10'
 **To switch between Jason and Lucia, hold right on the D-pad and press R1 (PS5) or RB (Xbox).** You get a short transition, then you're playing as the other one. Here's when it unlocks, why it's sometimes greyed out, everything in the partner menu, and what each character keeps for themselves. No story spoilers.
 
 > [!CONFIRMED]
-> The button and the unlock are confirmed by our own PS5 and by several outlets. On our copy, holding right on the D-pad brings up the partner menu with an **R1** prompt next to the other character's portrait, and free switching opened **partway through Chapter 2**. [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/), [Gfinity](https://www.gfinityesports.com/article/how-to-switch-between-jason-lucia-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-switch-characters-between-jason-and-lucia/), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-character-switching) and [Beebom](https://beebom.com/gta-6-dual-protagonists-switching-system-guide/) all give the same input (hold D-pad right, then R1/RB) and put the unlock in Chapter 2.
+> On our copy, holding right on the D-pad brings up the partner menu with an **R1** prompt (RB on Xbox) next to the other character's portrait, and free switching opened **partway through Chapter 2**.
 
 > [!REPORTED]
 > When switching is blocked, the partner menu options we haven't seen ourselves, and how money and weapons are split come from players' guides (sources below). Where they disagree, we say so.
@@ -82,7 +82,7 @@ Your partner's portrait goes **dark or grey** when you can't switch to them. Gui
 ## Switching in cars, fights and chases
 
 - **In a car together:** you can switch whether it's moving or parked, GTA Boss says.
-- **In a police chase:** if you're driving with your partner beside you, switch to take over the passenger and shoot back, GamesRadar+ says. GTA Boss says it's not yet clear whether every wanted level allows it.
+- **In a police chase:** if you're driving with your partner beside you, switch to take over the passenger and shoot back, GamesRadar+ says. GTA Boss doesn't say whether it works at every wanted level.
 - **In a fight together:** switching hands you the other character's **Focus** bar, and the one you leave reloads, GTA Boss says.
 - **When you're apart:** the switch drops you wherever the other character is, and they may be in the middle of something everyday (driving, shopping, sleeping, at the gym), Gfinity says.
 

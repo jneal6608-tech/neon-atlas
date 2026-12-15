@@ -39,10 +39,10 @@ faqs:
 **GTA 6 has a real bank this time: the BuckMe app.** It keeps your money safe when you die or get busted, and it gets better as you play. Here's how it works, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: you **lose the cash you're carrying** when you're Wasted or Busted ([GTABase](https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide), [Gfinity](https://www.gfinityesports.com/article/gta-6-10-essential-beginner-tips-things-to-know-before-playing), [VGC](https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/), [OutputLag](https://outputlag.com/guides/gta-6-beginner-tips/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-die-or-get-arrested-in-gta-6/)); BuckMe's **Checking limit starts at $15,000** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/when-do-buckme-limits-increase-gta-6/), [Insider Gaming](https://insider-gaming.com/gta-6-buckme-limits-when-increase/), [GTA BOOM](https://www.gtaboom.com/gta-6-buckme-guide-how-the-family-savings-milestones-work-2990)) and rises to **$100,000 in Chapter 2** as you progress the story ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/when-do-buckme-limits-increase-gta-6/), [Insider Gaming](https://insider-gaming.com/gta-6-buckme-limits-when-increase/)) and to **$2,000,000 at the start of Chapter 4** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/when-do-buckme-limits-increase-gta-6/), [GTA BOOM](https://www.gtaboom.com/gta-6-buckme-guide-how-the-family-savings-milestones-work-2990)); the tier perks are **20% off RydeMe**, **20% off garages** and **10% off liveries**, and **Family Savings can't be withdrawn** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-family-savings-work-in-gta-6/), [GTA BOOM](https://www.gtaboom.com/gta-6-buckme-guide-how-the-family-savings-milestones-work-2990)); and BuckMe's **ATM Finder** marks the nearest ATM ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-find-and-use-atms-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-find-atm-locations-gta-6/), [Beebom](https://beebom.com/gta-6-atm-locations/)). [Rockstar's support site](https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi) also says the limits rise as you progress the main story.
+> You **lose the cash you're carrying** when you're Wasted or Busted. BuckMe's **Checking limit starts at $15,000** and, as you progress the story, rises to **$100,000 in Chapter 2** and **$2,000,000 at the start of Chapter 4**. The tier perks are **20% off RydeMe**, **20% off garages** and **10% off liveries**, and **Family Savings can't be withdrawn**. BuckMe's **ATM Finder** marks the nearest ATM. [Rockstar's support site](https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi) also says the limits rise as you progress the main story.
 
 > [!REPORTED]
-> The rest comes from guides by people playing the game (sources below), where fewer than three outlets give the same detail. The BuckMe screen below is from our own PS5 copy.
+> The rest comes from guides by people playing the game (sources below). The BuckMe screen below is from our own PS5 copy.
 
 ## When banking unlocks
 
@@ -114,7 +114,7 @@ Your account goes up a tier **as you progress the story**. You don't buy a tier,
 
 ## What you lose when Wasted or Busted
 
-- **All your pocket cash.** This is confirmed by several outlets, so bank it often.
+- **All your pocket cash**, so bank it often.
 - **A small BuckMe maintenance fee** from your account, GTABase and games.gg report. No guide gives the exact amount.
 - **Stash bags** of loot you're carrying, and guns you haven't bought. Owned guns are kept.
 - **Your bank balance and Family Savings stay safe.** See [wanted levels](article:gta-6-wanted-level) for more on getting busted.
@@ -132,7 +132,7 @@ Your account goes up a tier **as you progress the story**. You don't buy a tier,
 
 ## ATM locations
 
-There are **hundreds of ATMs**. Dexerto's map pins **226** so far, but no guide has a finished written list, so we don't print one. The easy ways to find one:
+There are **hundreds of ATMs**. Dexerto's map pins **226**, but we haven't found a finished written list, so we don't print one. The easy ways to find one:
 
 - **ATM Finder** in BuckMe (nearest machine).
 - **The map:** open it, choose the **Personal** category, then **Cash Deposits** to pick an ATM yourself (games.gg). Zoomed in, ATMs show as a **grey hand holding a card**.

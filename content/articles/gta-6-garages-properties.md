@@ -1,8 +1,8 @@
 ---
-title: 'GTA 6 Garages and Properties: Every Garage, Price and Safehouse'
-seoTitle: 'GTA 6 Garages: All Locations, Prices and Safehouses'
+title: 'GTA 6 Garages and Properties: Prices, Locations and Safehouses'
+seoTitle: 'GTA 6 Garages: Locations, Prices and Safehouses'
 description: >-
-  Every garage you can own in GTA 6 with area, landmark, price and spaces: the 8
+  The garages you can own in GTA 6 with area, landmark, price and spaces: the 8
   you buy, story and secret garages, edition extras, safehouses and businesses.
 answer: >-
   GTA 6 has **8 garages you buy** through the **Vice City Real Estate** app
@@ -73,8 +73,8 @@ sources:
 faqs:
   - q: Can you buy businesses in GTA 6?
     a: >-
-      Not in story mode so far. Garages are the only property you can buy, and
-      nobody has found a business that earns money while you're away.
+      No. Garages are the only property you can buy, and guides haven't found a
+      business that earns money while you're away.
   - q: Can you buy a house or safehouse in GTA 6?
     a: >-
       No. Safehouses come with the story as you progress; you can't buy them.
@@ -109,27 +109,26 @@ updateLog:
     note: >-
       Re-checked everything. Fixed garage prices: $5,000 to $50,000 is the full
       price ($200,000 for all 8); the $4,000 to $40,000 figures some guides give
-      are the BuckMe Gold prices, 20% off. Prices, capacity, Little Boxes and the
-      story garages are now confirmed by several outlets. Added every garage as a
+      are the BuckMe Gold prices, 20% off. Added every garage as a
       checklist with area and landmark, the secret garages (Southside Storage,
       Domestic Timbers, Del Rio Boulevard), the edition and GTA+ garages, the
       safehouses, the Washington Beach Marina disagreement and tips.
   - date: '2026-11-29'
     note: Added GameRant's garage prices (they differ from other guides), one car per garage, and the Little Boxes trophy.
   - date: '2026-11-24'
-    note: Answered whether you can buy businesses (not so far; garages only).
+    note: Answered whether you can buy businesses (no; garages only).
   - date: '2026-11-24'
     note: Added our own map screenshot of a garage.
-updated: '2026-12-13'
+updated: '2026-12-15'
 lastVerified: '2026-12-09'
 ---
-**In GTA 6 you can own garages for your cars, but no houses or businesses.** Here's every garage you can buy or be given, where it is, what it costs and how many cars it holds, plus the safehouses you get along the way. No story spoilers.
+**In GTA 6 you can own garages for your cars, but no houses or businesses.** Here are the garages you can buy or be given, where it is, what it costs and how many cars it holds, plus the safehouses you get along the way. No story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets ([GTABase](https://www.gtabase.com/gta-6/properties/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/), [GameRant](https://gamerant.com/gta-6-store-cars-garage-little-boxes/)): there are **8 garages to buy** through the **Vice City Real Estate** app, which arrives in **Chapter 2**; they cost **$5,000 (Mitchell Auto Center) to $50,000 (Atlantic Court)**, **$200,000** for all 8, and **BuckMe Gold** takes **20% off** (**$160,000**); each holds **one car**; and buying all 8 unlocks the **Little Boxes** trophy. The four **story garages** and their spaces (**1, 2, 2 and 3**) are confirmed by [GTABase](https://www.gtabase.com/gta-6/properties/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/), [FinalBoss](https://finalboss.io/gta-6-safehouses-garages) and [Beebom](https://beebom.com/gta-6-garage-locations/).
+> There are **8 garages to buy** through the **Vice City Real Estate** app, which arrives in **Chapter 2**. They cost **$5,000 (Mitchell Auto Center) to $50,000 (Atlantic Court)**, **$200,000** for all 8, and **BuckMe Gold** takes **20% off** (**$160,000**). Each holds **one car**, and buying all 8 unlocks the **Little Boxes** trophy. The four **story garages** hold **1, 2, 2 and 3** cars.
 
 > [!REPORTED]
-> Landmarks, the secret and edition garages, safehouses and the boat marina come from fewer outlets (sources below). Port Gellhorn Station Garage is from our own map.
+> Landmarks, the secret and edition garages, safehouses and the boat marina come from players' guides (sources below). Port Gellhorn Station Garage is from our own map.
 
 ## How garages work
 
@@ -224,7 +223,7 @@ You start in the Keys; the rest **unlock as you progress the story**. Safehouses
 
 ## Can you buy businesses?
 
-- **No, not in story mode so far.** Guides agree **garages are the only property you can buy**, and nobody has found a business that earns money while you're away.
+- **No.** **Garages are the only property you can buy**, and guides haven't found a business that earns money while you're away.
 - Bars, clubs and shops around Leonida are places to **spend** money, not buy.
 - All your money comes from **playing**: robberies, selling cars and side jobs. See [how to make money](article:gta-6-how-to-make-money).
 

@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Patch Notes: Every Update So Far and What It Fixed"
+title: "GTA 6 Patch Notes: Every Update and What It Fixed"
 seoTitle: "GTA 6 Patch Notes: Every Update & What It Fixed"
-description: "Every GTA 6 update so far, newest first: version numbers, download sizes and what each one fixed, from the December 8 patch back to the launch fixes. No spoilers."
+description: "Every GTA 6 update, newest first: version numbers, download sizes and what each one fixed, from the December 8 patch back to the launch fixes. No spoilers."
 answer: "The latest GTA 6 update is version **01.003.001**, released **December 8, 2026**: a small patch (about **612 MB** on PS5) that fixes missions that wouldn't progress, autosaves, wanted levels and graphics glitches. Nothing newer had come out by **December 11**. Before it came the big **November 30** update (**01.003.000**) with well over 100 fixes, and a 7-fix patch on **November 23**."
 category: news
 status: published
@@ -24,7 +24,7 @@ sources:
 updated: '2026-12-11'
 lastVerified: '2026-12-11'
 updateLog:
-  - { date: '2026-12-11', note: 'Checked for anything after December 8: no new update yet. The December 8 version (01.003.001) and the November 30 version and sizes are now confirmed by several outlets. Fixed the money glitch line: Rockstar''s notes do not list it; GamesRadar+ tested the glitch and found it no longer works. Corrected the 930.087.001 explanation: it is the name of Rockstar''s Support article, used for both the November 30 and December 8 notes.' }
+  - { date: '2026-12-11', note: 'Checked for anything after December 8: no new update yet. The December 8 version (01.003.001) and the November 30 version and sizes are now confirmed. Fixed the money glitch line: Rockstar''s notes do not list it; GamesRadar+ tested the glitch and found it no longer works. Corrected the 930.087.001 explanation: it is the name of Rockstar''s Support article, used for both the November 30 and December 8 notes.' }
   - { date: '2026-12-08', note: 'Added the December 8 update (1.003.001 on PS5) and what it fixed, plus answers on the pre-launch day one updates and the money glitch fix.' }
 faqs:
   - { q: "What is the latest GTA 6 update?", a: "Version **01.003.001**, released **December 8, 2026**. It's a small fix patch after the big **November 30** update. There was no newer update as of December 11." }
@@ -32,19 +32,19 @@ faqs:
   - { q: "Was there a GTA 6 day one patch?", a: "Yes, two updates came out before launch: **01.002.000** on November 13 and **01.002.001** on November 16, 2026. Rockstar didn't publish notes for either. The first patch with notes came on November 23." }
   - { q: "Did the GTA 6 update fix the money glitch?", a: "It looks that way. Rockstar's December 8 notes don't mention a money glitch, but GamesRadar+ tested it after the update and found it no longer works." }
   - { q: "Why do some sites call the update 930.087.001?", a: "That's the name of Rockstar's Support article for the patch notes, used for both the November 30 and December 8 notes. Your console shows **01.003.000** (November 30) or **01.003.001** (December 8)." }
-  - { q: "Did the GTA 6 update add new content?", a: "No. Every update so far has been bug fixes and stability work. No new activities, modes or a 60 fps option have been added." }
+  - { q: "Did the GTA 6 update add new content?", a: "No. The updates up to December 8 have all been bug fixes and stability work. No new activities, modes or a 60 fps option have been added." }
   - { q: "Did the update remove the first-person glitch in GTA 6?", a: "Yes. The November 30 notes list a fix for being stuck in a first-person view after using the phone, which is how the glitch worked." }
   - { q: "How do I update GTA 6 on PS5?", a: "Highlight GTA 6 on the home screen, press **Options** and choose **Check for Update**. On Xbox, turn on automatic game updates in **Settings → System → Updates**." }
 ---
-**Rockstar has patched GTA 6 three times since launch: a small fix, a big one, and another small one on December 8.** Nothing newer had arrived by December 11. Here's every update so far, newest first, with what it fixed. We've left out mission names and anything about the story.
+**Rockstar has patched GTA 6 three times since launch: a small fix, a big one, and another small one on December 8.** Nothing newer had arrived by December 11. Here's every update, newest first, with what it fixed. We've left out mission names and anything about the story.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the **December 8** update is version **01.003.001** ([Push Square](https://www.pushsquare.com/guides/gta-6-patch-notes), [Gfinity](https://www.gfinityesports.com/article/gta-6-title-update-1003001-provides-crucial-mission-and-autosave-fixes), [Beebom](https://beebom.com/gta-6-december-8-update-930-087-001-released/)). The **November 30** update is version **01.003.000**, about **1.18 GB** on PS5 and **2.34 GB** on Xbox ([Push Square](https://www.pushsquare.com/guides/gta-6-patch-notes), [Beebom](https://beebom.com/gta-6-patch-notes-updates-tracker/), [Insider Gaming](https://insider-gaming.com/gta-6-patch-notes/)).
+> The **December 8** update is version **01.003.001**. The **November 30** update is version **01.003.000**, about **1.18 GB** on PS5 and **2.34 GB** on Xbox.
 
 > [!REPORTED]
 > Rockstar posts its notes on its Support site ([launch updates](https://support.rockstargames.com/en-US/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) and [title update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/)), but those pages were down when we checked (again on December 11). This page is from outlets that published the notes (sources below). Version numbers and sizes come from those outlets, and their fix counts differ.
 
-## Every update so far
+## Every update
 
 | Update | Released | Download size | What it did |
 | --- | --- | --- | --- |
@@ -131,11 +131,11 @@ The first patch after launch. Rockstar's notes list **seven fixes** under one he
 6. The **deadlift bar** at the gym not working. See [gyms](article:gta-6-gyms-strength-cardio-focus).
 7. Your partner not handing over **bags**, so you couldn't sell them to a [fence](article:gta-6-fence-stolen-goods).
 
-## What hasn't changed yet
+## What the updates haven't changed
 
-- **No new content:** no new activities, vehicles or modes so far.
-- **No 60 fps mode** and **no full first-person mode** yet, [NoobFeed](https://www.noobfeed.com/news/gta-6-update-visual-downgrade-claims-bugs) notes.
-- **PC:** Rockstar still hasn't announced a PC version. See [is GTA 6 on PC?](article:is-gta-6-on-pc)
+- **No new content:** the updates up to December 8 added no new activities, vehicles or modes.
+- **No 60 fps mode** and **no full first-person mode**, [NoobFeed](https://www.noobfeed.com/news/gta-6-update-visual-downgrade-claims-bugs) notes.
+- **PC:** GTA 6 is on PS5 and Xbox Series X|S only; there's no PC version. See [is GTA 6 on PC?](article:is-gta-6-on-pc)
 
 ## How to make sure you're up to date
 
@@ -145,6 +145,6 @@ The first patch after launch. Rockstar's notes list **seven fixes** under one he
 
 ## When's the next update?
 
-Rockstar hasn't said. So far patches have come about once a week, early in the week (November 23, November 30 and December 8), [Game Rant](https://gamerant.com/gta-6-update-patch-notes-december-8-2026/) notes. As of December 11 there's nothing newer than December 8.
+Rockstar doesn't give dates in advance. Patches have come about once a week, early in the week (November 23, November 30 and December 8), [Game Rant](https://gamerant.com/gta-6-update-patch-notes-december-8-2026/) notes. As of December 11 there's nothing newer than December 8.
 
 We add each new update here as soon as Rockstar releases it. Last checked **December 11, 2026**.

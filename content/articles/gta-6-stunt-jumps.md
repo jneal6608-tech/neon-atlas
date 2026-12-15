@@ -12,7 +12,7 @@ publishDate: '2026-11-26'
 updated: '2026-12-13'
 lastVerified: '2026-12-13'
 updateLog:
-  - { date: '2026-12-13', note: "Re-checked the count (130, confirmed by several outlets) and the 300-of-397 stunts 100% rule. Added the Cunning Stunts trophy, the nitrous cheat, both guides' region counts, a checklist of the best-known jumps with landmarks, how to tell a jump is done, and the November 30 fix for jumps not counting." }
+  - { date: '2026-12-13', note: "Re-checked the count (130, confirmed) and the 300-of-397 stunts 100% rule. Added the Cunning Stunts trophy, the nitrous cheat, both guides' region counts, a checklist of the best-known jumps with landmarks, how to tell a jump is done, and the November 30 fix for jumps not counting." }
 related: [gta-6-parachute-base-jumps, gta-6-100-percent-completion, gta-6-motorcycles]
 sources:
   - { type: reported, title: "All GTA 6 Stunt Jump Locations (130) | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=stunt-jumps", publisher: "GTABase" }
@@ -20,7 +20,7 @@ sources:
   - { type: reported, title: "GTA 6 All Stunt Jump Locations", url: "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Stunt Jumps: All 130 Locations and Challenges", url: "https://metaforge.app/gta-6/gta-6-stunt-jumps-locations", publisher: "Metaforge" }
 faqs:
-  - { q: "How many stunt jumps are in GTA 6?", a: "**130**, confirmed by several outlets. They're one of four stunt types, with **397 stunts** in all." }
+  - { q: "How many stunt jumps are in GTA 6?", a: "**130**. They're one of four stunt types, with **397 stunts** in all." }
   - { q: "Do you need all stunt jumps for 100% in GTA 6?", a: "No. 100% needs **any 300 of the 397 stunts**: stunt jumps, Under the Bridge flights, Knife Flights and BASE jumps all count, in any mix." }
   - { q: "Do you have to do the stunt jump challenges?", a: "No. Each jump's map card shows an extra trick (a flip, a certain car, a radio station). Guides agree that **just landing the jump** counts it; the trick is optional." }
   - { q: "How do you know a stunt jump is done in GTA 6?", a: "Its map icon turns **white** once it's complete, FinalBoss says; a purple one still needs doing. Your totals are under **Progress → Activities → Stunts**." }
@@ -29,7 +29,7 @@ faqs:
 **GTA 6 has 130 stunt jumps scattered around Leonida, and you don't need all of them.** Here's how they count, where the best-known ones are and how to land them, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: there are **130 stunt jumps**, stunts total **397**, and **100% needs any 300** of them ([GTABase](https://www.gtabase.com/gta-6/map/?feature=stunt-jumps), [FinalBoss](https://finalboss.io/gta-6-stunt-jump-locations), [PowerPyx](https://www.powerpyx.com/gta-6-all-stunt-jump-locations/)). PowerPyx breaks the 397 down as **130** stunt jumps, **202** Under the Bridge, **40** Knife Flights and **25** BASE jumps. See also our [100% checklist](article:gta-6-100-percent-completion).
+> There are **130 stunt jumps**, stunts total **397**, and **100% needs any 300** of them. PowerPyx breaks the 397 down as **130** stunt jumps, **202** Under the Bridge, **40** Knife Flights and **25** BASE jumps. See also our [100% checklist](article:gta-6-100-percent-completion).
 
 > [!REPORTED]
 > Region counts, the trophy number and the jump spots are from players' guides (sources below). GTABase and FinalBoss split the regions slightly differently, so their counts don't match exactly.

@@ -2,7 +2,7 @@
 title: "GTA 6 Random Events: The Best Ones for Cash, Guns and Loot"
 seoTitle: "GTA 6 Random Events: Best Rewards & Locations"
 description: "How random events work in GTA 6, and the best ones to look out for: armored trucks with $15,000, broken-down cars with cash and guns, free rifles and the jet ski dog."
-answer: "GTA 6 is packed with **random events**: players have mapped about **560 spots** where something can happen as you travel. The best ones pay well, players report: **armored truck** jobs in Vice City drop bags of about **$10,800–15,000**, **broken-down cars** hide **cash and guns** in the trunk, saving a stranger can earn a free **shotgun**, and the **jet ski dog** leads you to about **$1,200**."
+answer: "GTA 6 is packed with **random events**: GTABase has mapped **555 spots** where one can happen as you travel (spots, not 555 different events). The best ones pay well, players report: **armored truck** jobs in Vice City drop bags of about **$10,800–15,000**, **broken-down cars** hide **cash and guns** in the trunk, saving a stranger can earn a free **shotgun**, and the **jet ski dog** leads you to about **$1,200**."
 category: gameplay
 status: published
 publishedAt: '2026-12-04T23:59:00Z'
@@ -16,7 +16,7 @@ sources:
   - { type: reported, title: "How to Find Lucky Dog in GTA 6 - Secret Jet Ski Dog Location", url: "https://insider-gaming.com/how-to-find-lucky-dog-in-gta-6-secret-jet-ski-dog-location/", publisher: "Insider Gaming" }
   - { type: reported, title: "Luxury Watch Locations in Grand Theft Auto 6: Known Finds", url: "https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/", publisher: "games.gg" }
 faqs:
-  - { q: "How many random events are in GTA 6?", a: "Players have mapped about **560** random event spots so far, and more keep turning up." }
+  - { q: "How many random events are in GTA 6?", a: "GTABase has mapped **555** spots where random events happen (as of December 14, 2026). That counts places, not different events: the same kind of event can show up in many spots." }
   - { q: "What is the best random event for money in GTA 6?", a: "The **armored truck** events in Vice City, players report: the cash bags are worth about **$10,800** and **$15,000**." }
   - { q: "Do random events repeat in GTA 6?", a: "Some do, players report, and some only happen at night or after you've progressed further. If you miss one, come back later." }
   - { q: "Do random events count toward 100% in GTA 6?", a: "Guides don't list them as a 100% requirement, but some give watches and guns that help with other goals." }
@@ -29,7 +29,7 @@ faqs:
 ## How random events work
 
 - They **start on their own** as you drive or walk past: a crash on the roadside, a robbery in progress, someone waving you down.
-- Players have mapped about **560 spots** so far, all over the map.
+- GTABase has mapped **555 spots** (December 14, 2026), all over the map.
 - Some only happen **at night**, and some only **after you've progressed further** in the game.
 - Most are quick: help someone, stop a crime, or take what's left behind.
 - **Drugs and marked bills** you pick up go to a [fence](article:gta-6-fence-stolen-goods).
