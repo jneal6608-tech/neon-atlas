@@ -1,8 +1,8 @@
 ---
-title: "GTA 6 Vehicles: Every One Rockstar Has Named So Far"
-seoTitle: "GTA 6 Cars: Every Vehicle Rockstar Has Named"
-description: "GTA VI cars Rockstar named in its edition listings: Grotti Cheetah, Vapid Dominator Buggy, Vapid Stanier and more, and where each one comes from."
-answer: "Before launch, Rockstar has named the **'95 Grotti Cheetah, '67 Vapid Dominator Buggy, '55 Vapid Stanier Sedan, Shitzu Squalo and Ganado Retro Build**, plus a Classic Car Collection and Jason's Safehouse Vehicles."
+title: "GTA 6 Named Vehicles: The Official Edition Cars and How to Get Them"
+seoTitle: "GTA 6 Official Cars: Edition Vehicles & Story Cars"
+description: "The GTA VI vehicles Rockstar names in its edition listings (Grotti Cheetah, Dominator Buggy, Stanier, Squalo and more), how you get each one, and two story cars."
+answer: "Rockstar's edition listings name the **'95 Grotti Cheetah, '67 Vapid Dominator Buggy, Shitzu Squalo, Ganado Retro Build, Jason's Safehouse Vehicles and the Classic Car Collection** (Ultimate Edition) and the **'55 Vapid Stanier** (Vintage Vice City Pack). For every car in the game, see our full cars list."
 category: vehicles
 status: published
 confidence: confirmed
@@ -19,33 +19,32 @@ updateLog:
     note: "Added Lucia's Growler from our own screenshot."
   - { date: 2026-11-19, note: "Added Jason's '70 Vapid Ganado pickup, seen in the game." }
 faqs:
-  - { q: "What cars are confirmed in GTA 6?", a: "Rockstar has named the **'95 Grotti Cheetah**, **'67 Vapid Dominator Buggy** and **'55 Vapid Stanier Sedan**, plus items called **Shitzu Squalo**, **Ganado Retro Build**, **Jason's Safehouse Vehicles** and a **Classic Car Collection**." }
-updated: '2026-12-09'
+  - { q: "Which GTA 6 cars does Rockstar name officially?", a: "Its edition listings name the **'95 Grotti Cheetah**, **'67 Vapid Dominator Buggy**, **Shitzu Squalo**, **Ganado Retro Build**, **Jason's Safehouse Vehicles** and a **Classic Car Collection** (all Ultimate Edition), plus the **'55 Vapid Stanier Sedan** in the Vintage Vice City Pack." }
+  - { q: "Where is the full list of GTA 6 cars?", a: "This page covers only the vehicles Rockstar names in its edition listings. Our **all cars list** covers every car guides have found in the game, by brand." }
+  - { q: "What is the Shitzu Squalo in GTA 6?", a: "A **speedboat** that comes with the Ultimate Edition. Guides report you find it at a dock in **Washington Beach** from **Chapter 4**." }
+updated: '2026-12-15'
 lastVerified: '2026-11-22'
 ---
-**Before launch, Rockstar named a handful of GTA VI vehicles, all in its edition and pre-order bonus listings.** For cars we've found in the game itself, see [standout vehicles](article:gta-6-standout-vehicles) and [car customization](article:gta-6-car-customization).
+**Rockstar names a handful of GTA VI vehicles in its edition and add-on listings. Here they are, with how you get each one in the game.** This isn't the full garage: for every car guides have found, see the [all cars list](article:gta-6-all-cars-list). For other cars worth chasing, see [standout vehicles](article:gta-6-standout-vehicles).
 
 > [!CONFIRMED]
-> Every name below appears on Rockstar's official Editions page or the Rockstar Store, checked November 15, 2026.
+> Every name below appears on Rockstar's official Editions page or the Rockstar Store.
 
-## Officially named vehicles
+## The official edition vehicles
 
-| Name (as Rockstar lists it) | Where it comes from |
-| --- | --- |
-| '95 Grotti Cheetah | Ultimate Edition |
-| '67 Vapid Dominator Buggy | Ultimate Edition |
-| Shitzu Squalo | Ultimate Edition |
-| Ganado Retro Build | Ultimate Edition |
-| Jason's Safehouse Vehicles | Ultimate Edition |
-| Classic Car Collection | Ultimate Edition: Wyman's five rebuilt classics, see [Wyman's cars](article:gta-6-wymans-cars) |
-| '55 Vapid Stanier Sedan (and Garage) | Vintage Vice City Pack, the pre-order bonus |
+| Name (as Rockstar lists it) | Comes with | How you get it |
+| --- | --- | --- |
+| '95 Grotti Cheetah | Ultimate Edition | A sports car. Every player can also win a '95 Cheetah in a special livery from the [1010 murals](article:gta-6-1010-murals) |
+| '67 Vapid Dominator Buggy | Ultimate Edition | Listed in the [all cars list](article:gta-6-all-cars-list) |
+| Shitzu Squalo | Ultimate Edition | A speedboat at a **Washington Beach** dock from **Chapter 4**, guides report. See [boats and jet skis](article:gta-6-boats-jet-skis) |
+| Ganado Retro Build | Ultimate Edition | See the note on Jason's Ganado below |
+| Jason's Safehouse Vehicles | Ultimate Edition | Rockstar doesn't list the individual vehicles |
+| Classic Car Collection | Ultimate Edition | Wyman's five rebuilt classics, a side job: see [Wyman's cars](article:gta-6-wymans-cars) |
+| '55 Vapid Stanier Sedan (and Garage) | Vintage Vice City Pack | Now a paid add-on: see [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack) |
 
-The year prefixes ('95, '67, '55) are part of Rockstar's names.
+The year prefixes ('95, '67, '55) are part of Rockstar's names. What each edition includes beyond vehicles is in the [editions guide](article:gta-6-editions-standard-vs-ultimate).
 
-> [!NOTE]
-> Rockstar hasn't said what type of vehicle the Shitzu Squalo or Ganado Retro Build is, or which cars are in "Jason's Safehouse Vehicles" and the "Classic Car Collection." In earlier Rockstar games, Shitzu made boats and the Squalo was a speedboat, but **we're not assuming that carries over**. We'll confirm each one in the game.
-
-## Seen in the game
+## Story cars we've driven
 
 | Name (as the game shows it) | What it is |
 | --- | --- |
@@ -55,7 +54,7 @@ The year prefixes ('95, '67, '55) are part of Rockstar's names.
 ![Jason's '70 Vapid Ganado pickup truck driving at night in GTA 6, with the in-game vehicle name shown in the corner](/assets/uploads/gta-6-vapid-70-ganado.jpg)
 
 > [!NOTE]
-> Seen in our own PS5 copy on launch day. The in-game name reads "Jason's '70 Ganado" from Vapid. Rockstar's Ultimate Edition lists a "Ganado Retro Build"; we haven't confirmed whether that's the same truck or an upgraded version.
+> Seen in our own PS5 copy. The in-game name reads "Jason's '70 Ganado" from Vapid. The Ultimate Edition lists a "Ganado Retro Build"; we haven't checked whether that's the same truck or an upgraded version.
 
 ![Lucia getting out of her pink Pfister Growler sports car in a Vice City parking lot in GTA 6, with the name Lucia's Growler shown in the corner](/assets/uploads/gta-6-pfister-lucias-growler.jpg)
 
@@ -63,12 +62,12 @@ The year prefixes ('95, '67, '55) are part of Rockstar's names.
 
 **How we got it:** there's a **laptop in the apartment** you stay in. Find its **password** around the apartment and log in: a message there says someone **left a car** for the people who used to live there. Go to the marked spot and the car is yours.
 
-## Vehicle-related shops
+## Edition mod shops
 
-The Ultimate Edition also lists two mod shops, **Rideout Customs Mod Shop** and **One-Eyed Willie's Mod Shop**. What they offer hasn't been detailed yet. See the [editions guide](article:gta-6-editions-standard-vs-ultimate).
+The Ultimate Edition also adds two mod shops, **Rideout Customs** and **One-Eyed Willie's**. Where they are and what they specialise in: [Pay 'n' Spray and mod shop locations](article:gta-6-pay-n-spray-mod-shops).
 
-## Coming after launch
+## More vehicle guides
 
-- A full vehicle list with categories and where to find each one.
-- Rare and hidden vehicles, with locations and spawn conditions verified in the game.
-- Customization and mod shop guides.
+- [All cars list](article:gta-6-all-cars-list): every car by brand.
+- [Fastest cars](article:gta-6-fastest-cars) and [car customization](article:gta-6-car-customization).
+- [Vehicle trackers](article:gta-6-vehicle-trackers): why you can't keep every car you take.

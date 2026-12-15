@@ -120,13 +120,13 @@ faqs:
       and the **December 8** update fixed wanted levels not being applied
       correctly, outlets report. Update your game.
 updatedAt: '2026-11-19T21:04:33.917Z'
-updated: '2026-12-10'
+updated: '2026-12-15'
 lastVerified: '2026-12-10'
 updateLog:
   - date: '2026-12-10'
     note: >-
       Re-checked every claim against four guides by people playing the game.
-      Upgraded to confirmed by several outlets: the six heat icons and how to
+      Confirmed: the six heat icons and how to
       clear each one, flashing stars, hot areas, police not on the minimap, K9
       dogs, spare outfits in the trunk, and losing your pocket cash when
       Wasted or Busted. Added what Busted costs (impound, where you're
@@ -147,10 +147,10 @@ updateLog:
 > From our own PS5 copy: the **six star slots**, **red stars** after you get away, the red compass bar, and the **outfit, appearance and weapon** icons under the stars (screenshots below).
 
 > [!CONFIRMED]
-> Confirmed by several outlets: there are **six heat icons** (outfit, appearance, vehicle, weapon, partner and CCTV) and each has a fix (**change outfit**, **change your look** with a hat, glasses, mask or haircut, **swap or respray the car**, **holster the gun**, **split Jason and Lucia up**, **destroy the local CCTV footage**); **flashing stars** mean they've lost sight of you; going back into a **hot area** while you still match the description **restarts the chase**; police **don't show on the minimap**, so use **Focus**; and you can keep a **spare outfit in your car's trunk**. [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-wanted-levels-how-to-lose-the-police/), [GTA BOOM](https://www.gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9) and [Dexerto](https://www.dexerto.com/wikis/gta-6/how-to-lose-the-police/) all describe it the same way (Dexerto covers the icons, fixes and hot areas). The same guides agree that **killing cops makes things worse** and that **K9 dogs** track you on foot at higher levels.
+> There are **six heat icons** (outfit, appearance, vehicle, weapon, partner and CCTV) and each has a fix (**change outfit**, **change your look** with a hat, glasses, mask or haircut, **swap or respray the car**, **holster the gun**, **split Jason and Lucia up**, **destroy the local CCTV footage**); **flashing stars** mean they've lost sight of you; going back into a **hot area** while you still match the description **restarts the chase**; police **don't show on the minimap**, so use **Focus**; and you can keep a **spare outfit in your car's trunk**. **Killing cops makes things worse**, and **K9 dogs** track you on foot at higher levels.
 
 > [!REPORTED]
-> What each star level brings, the hollow and grey star states, the 6-star tricks and the finer details of being Busted come from one or two guides each, or from previews before launch, so they're reported.
+> What each star level brings, the hollow and grey star states, the 6-star tricks and the finer details of being Busted come from one or two guides each, so they're reported.
 
 ![GTA 6 HUD while wanted: two red wanted stars and three icons in the top-right corner, and a red search bar across the top of the screen](/assets/uploads/gta-6-hud-wanted.jpg)
 
@@ -160,7 +160,7 @@ updateLog:
 - Even **pointing a gun** at someone can get you reported without a shot fired, games.gg notes.
 - The more serious the crime, the higher you go. GamesRadar notes the first star doesn't bring the police in guns blazing.
 - **Killing or attacking police** raises the response further, guides agree. GTABase adds that it pushes your [criminal profile](article:gta-6-criminal-profile) toward Violent.
-- **Bugs fixed:** all three updates so far touched the wanted system, Rockstar's notes show (as listed by [Beebom](https://beebom.com/gta-6-patch-notes-updates-tracker/)). **November 23:** you couldn't lose a wanted level. **November 30:** wanted levels showing up with **no witnesses**, or going up or down when they shouldn't. **December 8:** wanted levels not being applied correctly. See [patch notes](article:gta-6-patch-notes-updates).
+- **Bugs fixed:** each update up to December 8 touched the wanted system, Rockstar's notes show (as listed by [Beebom](https://beebom.com/gta-6-patch-notes-updates-tracker/)). **November 23:** you couldn't lose a wanted level. **November 30:** wanted levels showing up with **no witnesses**, or going up or down when they shouldn't. **December 8:** wanted levels not being applied correctly. See [patch notes](article:gta-6-patch-notes-updates).
 
 ## White stars vs red stars
 
@@ -182,7 +182,7 @@ Guides describe a few more states than the two we've seen. GTABase, games.gg and
 | **Hollow** | Suspect unknown | A crime was reported and police are on the way, but they **don't know who you are**. | Reported (GTABase, games.gg) |
 | **Grey** | Searching | Police are looking for you **without seeing you**, using the description in the icons below. | Reported (games.gg, GamesRadar) |
 | **White** | In pursuit | Police **see you** and are chasing you. | Confirmed (our play) |
-| **Flashing white** | Visual lost | You broke line of sight; they're searching your **last known position**. | Confirmed by several outlets |
+| **Flashing white** | Visual lost | You broke line of sight; they're searching your **last known position**. | Confirmed |
 | **Red** | Heat | You escaped, but the area is still **hot** and police remember the details shown in the icons. | Confirmed (our play) |
 
 - While police are **chasing** you, games.gg says the bar at the top and the minimap turn **blue**, and flashing lights at the screen edges show where officers are coming from.
@@ -191,13 +191,13 @@ Guides describe a few more states than the two we've seen. GTABase, games.gg and
 
 ## How high it goes: what each level brings (reported)
 
-No guide we checked lists exactly which units arrive at each single star, and Rockstar hasn't said. So here's what's reported, by stage:
+No guide we checked lists exactly which units arrive at each single star, so here's what's reported, by stage:
 
 | Level | What guides report |
 | --- | --- |
 | **Hollow stars** | Police drive to the scene to investigate. If you've left, they look around without targeting you. |
-| **1 to 2 stars** | A local police response, not guns blazing from the first star, GamesRadar says. Pointing a gun without firing kept the level low in a preview Beebom describes. |
-| **3 to 5 stars** | A bigger, faster response as you keep fighting. **K9 dogs** track you on foot (several outlets agree), plus **helicopters** and **spike strips** on the road (GTA BOOM). At **3 stars or more in the city** a normal car struggles to get away; a hypercar, a fast bike or going on foot works better, games.gg reports. GTABase says **five stars is fairly easy** to reach. |
+| **1 to 2 stars** | A local police response, not guns blazing from the first star, GamesRadar says. |
+| **3 to 5 stars** | A bigger, faster response as you keep fighting. **K9 dogs** track you on foot, plus **helicopters** and **spike strips** on the road (GTA BOOM). At **3 stars or more in the city** a normal car struggles to get away; a hypercar, a fast bike or going on foot works better, games.gg reports. GTABase says **five stars is fairly easy** to reach. |
 | **6 stars** | Needs a long fight: killing lots of police or rampaging in a **tank**, GTABase reports. Brings the **military** and **air support**, and the chase **doesn't calm down**. games.gg says the hot area covers the **whole map**. |
 
 GTA 6 is the first GTA since Chinatown Wars to have six stars; GTA 5 stopped at five.
@@ -206,7 +206,7 @@ GTA 6 is the first GTA since Chinatown Wars to have six stars; GTA 5 stopped at 
 
 Under the stars are icons for what the police **remember** about you. The first three are from our own screenshots:
 
-| Icon | What they remember | How to clear it (confirmed by several outlets) |
+| Icon | What they remember | How to clear it |
 | --- | --- | --- |
 | Clothes hanger | Your **outfit** | **Change clothes**: at a clothes store, or from a **spare outfit** you saved to your car's trunk. GTA BOOM says a hat or jacket alone doesn't count; it wants a **full outfit change**. |
 | Head | Your **appearance** | Put on or take off a **hat, glasses or mask**, or get a **haircut**. Best of all, wear a **mask** during the crime. |
@@ -251,7 +251,7 @@ Only one guide we could read reports these two tricks, so treat them as unconfir
 ## Busted or Wasted: what it costs
 
 > [!CONFIRMED]
-> Confirmed by several outlets: you lose **all the cash you're carrying** when you're Busted or Wasted. Money in the bank is safe. [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide), [games.gg](https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-die-or-get-arrested-in-gta-6/), [Gfinity](https://www.gfinityesports.com/article/gta-6-10-essential-beginner-tips-things-to-know-before-playing), [VGC](https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/) and [OutputLag](https://outputlag.com/guides/gta-6-beginner-tips/) all say so.
+> You lose **all the cash you're carrying** when you're Busted or Wasted. Money in the bank is safe.
 
 The rest is reported by [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-die-or-get-arrested-in-gta-6/):
 

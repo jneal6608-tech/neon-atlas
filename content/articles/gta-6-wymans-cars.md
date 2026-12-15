@@ -27,7 +27,7 @@ faqs:
 **Wyman's cars are an Ultimate Edition side job: scan rusty wrecks around Leonida, and a Port Gellhorn car nut rebuilds five classic cars for you.** Here's every wreck by area and landmark, what it costs and how to keep the cars, with no story spoilers.
 
 > [!CONFIRMED]
-> Rockstar lists a **Classic Car Collection** among the Ultimate Edition's vehicles ([Rockstar Games](https://www.rockstargames.com/VI/editions)). Confirmed by several outlets: this is **Wyman's** collection, it's **Ultimate Edition only**, it has **5 cars**, and you rebuild them by **scanning wrecks with WAiNK** ([Push Square](https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations), [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-wymans-cars/), [GTABase](https://www.gtabase.com/side-missions/gta-6/wyman-s-classic-car-collection)). There are **15 wrecks**: **3** Transgressors, **3** Riatas, **4** Mamba GTs and **5** Kit Cars, and the three maps put them in the same places ([Push Square](https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations), [GTABase](https://www.gtabase.com/side-missions/gta-6/wyman-s-classic-car-collection), [GTA Boss](https://www.gtaboss.gg/gta-6/collectibles/wymans-cars)).
+> Rockstar lists a **Classic Car Collection** among the Ultimate Edition's vehicles ([Rockstar Games](https://www.rockstargames.com/VI/editions)). This is **Wyman's** collection, it's **Ultimate Edition only**, it has **5 cars**, and you rebuild them by **scanning wrecks with WAiNK**. There are **15 wrecks**: **3** Transgressors, **3** Riatas, **4** Mamba GTs and **5** Kit Cars.
 
 > [!REPORTED]
 > Fees, rewards for each scan and the registration cost come from players' guides (sources below). Guides disagree on the Deviant's price.
