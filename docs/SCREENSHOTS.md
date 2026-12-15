@@ -317,3 +317,24 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Pristine study card:** the binoculars Study card on an animal in Mount Kalaga showing the recommended weapon and value range. Reference: https://www.gtabase.com/gta-6/articles/how-to-get-pristine-animal-carcasses-in-gta-6. Article: `gta-6-hunting`
 - [ ] **Selling to Bret:** behind Bret's store, hanging a carcass with the payout on screen. Reference: https://gamerant.com/gta-6-hunting-unlock-guide/. Article: `gta-6-hunting`
 - [ ] **Bike kick:** on the Vice Beach sand on a bicycle, mid-kick at a pedestrian. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-unlock-ten-pin-achievement-in-gta-6/. Article: `gta-6-fighting-weave-tackle`
+
+## New guides (2026-12-14)
+
+- [ ] **Ghost lighthouse at night:** at the foot of the St. Lucia Lighthouse on Little Hardin Island after midnight, fog rolling in, tower and lit walkway in view. Reference: https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough-and-where-to-find-the-ghost-lighthouse. Article: `gta-6-ghost-ship-lighthouse`
+- [ ] **Cursed Knife pickup:** on the seabed east of the lighthouse, the small wooden wreck with the Cursed Knife prompt and the metal detector on screen. Reference: https://www.gtaboom.com/gta-6-ghost-lighthouse-cursed-knife-ghost-ship-guide-6682. Article: `gta-6-ghost-ship-lighthouse`
+- [ ] **Tenebrae Lux first board:** JoySystem at home, Tenebrae Lux's first sliding board with towers and flat pieces visible. Reference: https://games.gg/grand-theft-auto-vi/guides/gta-6-tenebrae-lux-minigame/. Article: `gta-6-tenebrae-lux` (would replace the portrait cover)
+- [ ] **Tenebrae Lux phone room:** the bunker phone room with the calendar and wall phone in view. Reference: https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions. Article: `gta-6-tenebrae-lux`
+- [ ] **UFO roadside car:** night, the dirt pull-off northwest of the Starlet Motel, the parked car with doors open and lights flashing. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-ufo-abduction. Article: `gta-6-ufo-aliens`
+- [ ] **Alien base gate:** the fenced compound and radio tower near Southpoint Airfield, south of Hamlet, by day. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-ufo-abduction. Article: `gta-6-ufo-aliens`
+- [ ] **Brainwashing TV room:** in the Big Pine bunker, the chair facing the TV with the sit prompt. Reference: https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/. Article: `gta-6-president-russo-conspiracy` (would replace the portrait cover)
+- [ ] **Hospital keypad:** the keypad right of reception in the brainwashing facility. Reference: https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing. Article: `gta-6-president-russo-conspiracy`
+- [ ] **Big Pine hatch:** the ground hatch with the keypad on the nearby tree, by day. Reference: https://www.gtabase.com/gta-6/strangers/president-russos-bunkers. Article: `gta-6-secret-bunker-tank`
+- [ ] **Styles progress:** Progress → Collections → Exploration → Discovered Styles counter (x of 79). Reference: https://www.powerpyx.com/gta-6-100-completion-checklist/. Article: `gta-6-clothes-outfits-haircuts`
+- [ ] **Strangers & Freaks flyer:** in Skeeter's bar in Hamlet, Kirk's Skunk Ape flyer on the wall. Reference: https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape. Article: `gta-6-strangers-and-freaks`
+- [ ] **Missing Persons poster:** inside the Starlet Motel office in Port Gellhorn, with the poster on screen. Reference: https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists. Article: `gta-6-strangers-and-freaks`
+- [ ] **Phone plugins:** the phone's Settings with the plugin list (cop scanner, Key Cloner). Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-phone-apps. Article: `gta-6-phone-apps`
+- [ ] **Scooter Bros app:** the car list with the delivery price and the Upgrade to Premium option. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-phone-apps. Article: `gta-6-phone-apps`
+- [ ] **Standout tab:** Progress → Vehicles → Standout tab with the style counts, plus Progress → Stats to re-check the 267 total. Reference: https://www.powerpyx.com/?p=380595. Article: `gta-6-standout-vehicles`
+- [ ] **Burnished Alvino:** the open garage bay left of the courtyard of the southeast Starfish Island mansion. Reference: https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/. Article: `gta-6-motorcycles`
+- [ ] **Vehicle menu, Windows option:** hold D-pad Left, Vehicle tab, Windows (or Roof in a convertible) highlighted. Reference: https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c. Article: `gta-6-vehicle-menu-radio-podcasts`
+- [ ] **Southwind seaplanes:** the Sherwin Boatworks hangar with the Mammoth Dodos and the Maverick on the dock. Reference: https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/. Article: `gta-6-planes-helicopters`
