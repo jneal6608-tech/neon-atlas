@@ -22,15 +22,23 @@ sources:
   - { type: reported, title: "13 Hidden & Secret GTA 6 Controls You Need to Know", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", publisher: "Gfinity" }
   - { type: reported, title: "GTA 6 Mod Shops: All 14 Locations and Specialties", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mod-shops-locations-specialties/", publisher: "games.gg" }
   - { type: reported, title: "Fastest Bikes in GTA 6", url: "https://www.dexerto.com/wikis/gta-6/fastest-bikes/", publisher: "Dexerto" }
+  - { type: reported, title: "10 Best Standout Vehicles in GTA 6 You Must Get Now", url: "https://beebom.com/best-gta-6-standout-vehicles/", publisher: "Beebom" }
 faqs:
   - { q: "How many motorcycles are in GTA 6?", a: "The Progress menu's **Bikes** list has **29** entries, PowerPyx reports: **22 motorbikes** and **7 bicycles**. GTABase lists the same models, plus a **police** Sovereign 107 that isn't in the Progress list." }
-  - { q: "What is the fastest motorcycle in GTA 6?", a: "The **Principe Burnished Alvino** (**7.6** Speed) is the fastest one-off bike, and the **Nagasaki SFB 1000** (**7.1**) the fastest regular one, games.gg and GTA Boss report." }
+  - { q: "What is the fastest motorcycle in GTA 6?", a: "Stock, the **Principe Burnished Alvino** (**7.6** Speed), confirmed by several outlets. The fastest regular bike is the **Nagasaki SFB 1000** (**7.1**), and fully upgraded it reaches about **8.2**, the highest of any bike, GTA Boss reports." }
   - { q: "How do you do a wheelie in GTA 6?", a: "While accelerating, pull **back** on the left stick; push it **forward** for a stoppie, GTABase's controls table shows. The **Wheelie** challenge asks for **0.25 miles**." }
   - { q: "Are there bicycles in GTA 6?", a: "Yes: the **BMX**, **Cruiser**, **Crusher**, **Erode**, **Scorcher**, **Aerobike** and the **LomBike** rental bike. Riding one counts as a **cardio** workout." }
   - { q: "Where do I upgrade a motorcycle in GTA 6?", a: "At the specialist mod shop: **Two Wheel Fury Motorsport** for sports bikes, **Dirt Merchants** for dirt bikes and **Ledford Motorcycle Workshop** for choppers." }
   - { q: "Can you keep a motorcycle in GTA 6?", a: "Yes. Register it at a **Pay 'n' Spray** like a car, and it becomes a personal vehicle you can call in with **Scooter Bros**." }
+updateLog:
+  - { date: '2026-12-14', note: 'Re-checked against games.gg, GTA Boss, Beebom and PowerPyx. The 29-bike count, the Burnished Alvino as the fastest stock bike (7.6) and Emilio''s Lectro (7.4, Rockridge) are now confirmed by several outlets. Fixed the Burnished Alvino spot (southeast side of Starfish Island), added KD''s SFB 1000, upgraded top speeds and register prices.' }
+updated: '2026-12-14'
+lastVerified: '2026-12-14'
 ---
 **GTA 6 has a proper garage's worth of two-wheelers: superbikes, choppers, dirt bikes, mobility scooters and pedal bikes.** Here's every one guides have listed, the fastest, the free one-offs and how to ride them, with no story spoilers.
+
+> [!CONFIRMED]
+> Confirmed by several outlets: the in-game Progress list has **29 bikes** ([PowerPyx](https://www.powerpyx.com/gta-6-all-bikes/), [GTABase](https://www.gtabase.com/gta-6/vehicles/best-motorcycles/), [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/)); the **Burnished Alvino** is the fastest bike at **7.6** stock Speed ([games.gg](https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/), [GTA Boss](https://www.gtaboss.gg/gta-6/fastest-motorcycles), [Beebom](https://beebom.com/best-gta-6-standout-vehicles/)); and **Emilio's Lectro** (**7.4**) is in the garage at **Emilio's Auto Center** in **Rockridge**, Vice City (same three outlets).
 
 > [!REPORTED]
 > The bike list is from **PowerPyx** (who list it in the in-game Progress menu's order) and **GTABase**, which list the same 22 motorbikes and 7 bicycles. games.gg's list is shorter but doesn't contradict them, and GamesRadar+ also counts **29 types of bike**. Speed ratings are the game's own **Speed** stat out of 10, as reported by games.gg and GTA Boss; we haven't tested them ourselves.
@@ -93,13 +101,15 @@ games.gg lists the first five plus the LomBike; GTABase and PowerPyx add the **C
 
 | Pick | Bike | Why |
 | --- | --- | --- |
-| **Fastest of all** | Principe **Burnished Alvino** | **7.6** Speed, free, **no tracker** (below) |
-| **Fastest regular bike** | Nagasaki **SFB 1000** | **7.1** Speed and no tracker, GTA Boss reports |
+| **Fastest of all (stock)** | Principe **Burnished Alvino** | **7.6** Speed, free, **no tracker** (below). About **8.0** fully upgraded, Beebom says |
+| **Fastest regular bike** | Nagasaki **SFB 1000** | **7.1** Speed, no tracker, **$10,500** to register. Fully upgraded it reaches about **8.2**, the top of any bike (GTA Boss). games.gg suggests mansion garages around **Capri** |
+| **Free SFB 1000** | Nagasaki **KD's SFB 1000** | Same **7.1** Speed; a **Chapter 4** reward as you progress the story, collected behind the **La Perle Pay 'n' Spray**, **$3,150** to register (games.gg, GTA Boss) |
 | **Easy early pick** | Principe **Alvino V1** | **6.9** Speed; can spawn outside **Chuck's Tackle and Bait** in north Key Lento at night |
 | **Off-road** | Western **Cliffhanger** | GTA Boss rates it the fastest dirt bike |
 
 - **Bikes are slower than cars on paper.** The fastest bike's Speed is well below the top supercars, but bikes slip through Vice City traffic much more easily. Full rankings: [fastest cars and bikes](article:gta-6-fastest-cars).
-- **Upgrades help a lot.** GTA Boss estimates a fully upgraded bike gains up to about **2 points** of Speed (its own estimate).
+- **Upgrades help a lot.** GTA Boss estimates a fully upgraded bike gains up to about **2 points** of Speed (its own estimate), and ranks the **SFB 1000** first once upgraded.
+- **Register prices** (GTA Boss): SFB 1000 **$10,500**, Cliffhanger **$9,400**, Alvino V1 **$9,150**, Carbon RS **$8,750**, Double-T **$6,250**, Sovereign 107 **$6,150**, Lectro **$5,400**, FCR 1000 **$4,450**, Esskey **$4,250**.
 - **Guides disagree on the top regular bike.** Dexerto's bike stats don't include the SFB 1000, so it ranks the **Alvino V1** first.
 
 ## Standout bikes worth grabbing (reported)
@@ -109,10 +119,10 @@ games.gg lists the first five plus the LomBike; GTABase and PowerPyx add the **C
 <!-- checklist -->
 | Standout bike | Speed | Where | What you need |
 | --- | --- | --- | --- |
-| Principe **Burnished Alvino** | 7.6 | **Starfish Island**: middle property on the south side, through the courtyard, small garage on the left (games.gg) | Nothing: **no tracker**, no Key Cloner |
-| Principe **Emilio's Lectro** | 7.4 | **Emilio's Auto Center**, Vice City, west of the big freeway junction: the **left** garage | Break in; trespassing can get you wanted |
+| Principe **Burnished Alvino** | 7.6 | **Starfish Island**: the mansion on the **southeast** side, in the open garage bay on the **left of the courtyard** (games.gg, Beebom). Two guards patrol, Beebom says | **No tracker**, no Key Cloner, but it's **alarmed**; **$9,150** to register |
+| Principe **Emilio's Lectro** | 7.4 | **Emilio's Auto Center**, **Rockridge**, Vice City, west of the big freeway junction: inside the **left** garage | Break in through the garage door; trespassing can get you wanted |
 | Nagasaki **Smokescreen Carbon RS** | 7.0 | Inside a **SCOOP** container at a construction site: push the concrete block away with a vehicle, then cut the lock | The **cut-off tool** |
-| Nagasaki **Hung Carbon RS** | 6.7 | North of **Belville**, **hanging from a tree** | A gun: shoot the two rope points |
+| Nagasaki **Hung Carbon RS** | 7.0 (ties the Smokescreen, games.gg and GTA Boss) | Just north of **Belville**, near the railway, **hanging from a tree** | A gun: shoot the two rope points. No tracker |
 | Western **Searing Zombie Bobber** | | **Farm Fix Meth Lab**, north of Belville: at the foot of the office stairs (GTA Boss) | Get past the armed bikers guarding it; no tracker |
 
 More on these spots: [fastest cars and bikes](article:gta-6-fastest-cars). If one isn't there, change the time of day or leave the area and come back.
