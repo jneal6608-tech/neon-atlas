@@ -40,6 +40,20 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 8. **Editions:** "standard vs ultimate" and "$79.99 vs $99.99" rank 14–29: the editions page needs a sharper answer and comparison table.
 9. **Striking distance (positions 8–35):** garages-properties (34), editions (23), criminal-profile (14.5), planes (12.7), golf (11.9), can-you-buy-cars (11.8).
 
+### Accuracy to re-check (found in the 2026-12-15 cleanup; nightly re-checks these first)
+- UFO quest start: permanent-stat-boosts says "Bump" (stargazing) starts it; ufo-aliens and port-gellhorn-collectibles say "Bud" is a separate encounter.
+- ufo-aliens puts Capri in Kelly County and Ambrosia in Lummox County; other pages say Mariana and Kelly.
+- Jet Ski Dog: random-events says Gambit Bay, pets-dogs says off Key Lento.
+- No Flusher tags: we say 15, one games.gg page lists 23.
+- Pay 'n' Sprays: we say 19, Dexerto says 20.
+- all-cars-list off-road class lists 9 names but the in-game count is 8.
+- meditation-spots lists 10 spots but says the counter reaches 18.
+- Standout vehicles: our stats page showed 267, guides say 281 (waiting on the user's screenshot).
+- editions: Ultimate item notes come from guides missing from its sources; launch-week names Engadget without a source.
+- gta-6-online-what-we-know (unpublished) is a pre-release draft: rewrite from research or retire.
+- Kenton's treasures: our own game lists a wreck "Nuestra Señora del Ocio" (Key Lento, 10 doubloons) that guides' 7-set list doesn't have; reconcile names, sets and counts.
+- Standout styles: our game shows 17 Ultra-Luxe (PowerPyx 19); re-check the other style counts against the user's screenshots.
+
 ## Approved
 
 - **Picture-first top of page on the AI-cited pages** (user yes, 2026-12-15): our screenshot or a location picture

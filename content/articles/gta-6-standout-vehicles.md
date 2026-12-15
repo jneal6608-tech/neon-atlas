@@ -28,9 +28,10 @@ faqs:
   - { q: "How do you find standout vehicles in GTA 6?", a: "Check mansions, garages, shops and parking lots, and **scan cars with WAiNK**: a standout shows its own name, like Gold Rope Infernus. Many sit at **fixed spots**; some only appear later in the story or as rewards." }
   - { q: "Can you keep standout vehicles in GTA 6?", a: "Yes. Steal it, take it to a **Pay 'n' Spray** and **register** it. High-end ones often need the **Key Cloner** (Chapter 3) and cost **$8,000–70,000** to register." }
 updateLog:
+  - { date: '2026-12-15', note: 'Our own game shows 25 styles in the Standout tab and 17 Ultra-Luxe standouts (PowerPyx lists 19). New cover from our own play.' }
   - { date: '2026-12-14', note: 'Rewrote and deepened the guide: the 25 standout styles with counts, why guides say 281 while our stats page showed 267, the best standouts with locations and register prices, how to steal and keep them, and 100%/trophy relevance.' }
-updated: '2026-12-14'
-lastVerified: '2026-12-14'
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 ---
 **Standout vehicles are GTA 6's rare cars:** customized one-offs of normal models, often faster and always better looking. Here's how many there are, the best ones and where they're parked, with no story spoilers.
 
@@ -61,14 +62,14 @@ When you scan one with **WAiNK**, it shows the standout's own name instead of th
 
 ## The 25 standout styles
 
-These are the groups guides list in the **Standout** tab (PowerPyx's counts):
+These are the groups guides list in the **Standout** tab (PowerPyx's counts). Our own game shows **25 styles** in the tab, and **17** in **Ultra-Luxe** ("rare, high-end rides"), not the 19 PowerPyx lists:
 
 <!-- checklist -->
 | Style | Count | Style | Count |
 | --- | --- | --- | --- |
 | **Leonida Man** | 30 | **Girlypop** | 16 |
 | **Retro** | 20 | **Blinged Up** | 15 |
-| **Ultra-Luxe** | 19 | **Ripped & Shredded** | 13 |
+| **Ultra-Luxe** | 17 (our game; PowerPyx lists 19) | **Ripped & Shredded** | 13 |
 | **Street Racer** | 17 | **Patriot** | 12 |
 | **All-Terrain** | 17 | **Race Bikes** | 11 |
 | **Fine Art** | 17 | **Hot Rods** | 10 |
