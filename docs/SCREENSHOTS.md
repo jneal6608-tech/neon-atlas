@@ -28,7 +28,7 @@ gameplay, or fills a gap an article says we haven't captured yet.
 - [ ] **After a "Failed" screen:** the retry or checkpoint options. Article: `gta-6-mission-failed`
 - [x] **Low or empty gas tank** (the fuel gauge). Article: `gta-6-gas-refuel`
 - [x] **A garage or property:** one you own, or one for sale. Article: `gta-6-garages-properties`
-- [ ] **Picking up a collectible,** or Progress → Collections. Article: `gta-6-collectibles`
+- [x] **Picking up a collectible,** or Progress → Collections. Article: `gta-6-collectibles`
 - [x] **A side job paying out** (the money on screen). Article: `gta-6-how-to-make-money`
 - [x] **Progress → Stats** with the completion percentage (not Story Recap). Article: `gta-6-how-long-to-beat`
 - [x] **A few different cars** with their names showing. Article: `gta-6-vehicles-named-so-far`
@@ -102,7 +102,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 ## New guides (2026-11-29)
 
 - [ ] **Studying an animal through binoculars** (the Study icon lit up). Article: `gta-6-study-animals-binoculars`
-- [ ] **Progress → Animals** (the animal log page). Article: `gta-6-study-animals-binoculars`
+- [x] **Progress → Animals** (the animal log page). Article: `gta-6-study-animals-binoculars`
 - [ ] **First-person look-around** (hold L2, press R3 while standing still). Article: `gta-6-first-person-mode`
 - [ ] **Settings → Camera → Phone Display** option. Article: `gta-6-first-person-mode`
 - [ ] **Pay 'n' Spray → Services → Register** on a stolen car. Article: `gta-6-can-you-buy-cars`
@@ -140,7 +140,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **Picking up a luxury watch** (the watch name on screen). Article: `gta-6-luxury-watches`
 - [ ] **Progress → Styles** (or wherever the game lists watches and magazine styles). Article: `gta-6-luxury-watches`
-- [ ] **A random event happening** (a roadside crash, a robbery or someone waving you down). Article: `gta-6-random-events`
+- [x] **A random event happening** (a roadside crash, a robbery or someone waving you down). Article: `gta-6-random-events`
 - [ ] **Looting a trunk at a random event** (cash or a gun inside). Article: `gta-6-random-events`
 
 ## New guides (2026-12-05)
@@ -182,7 +182,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **No Flusher collection page:** pause menu → Progress → Collections → WAiNK Locations → No Flusher Tags showing the counter. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags. Article: `gta-6-no-flusher-tags`
 - [ ] **WAiNK landmark scan:** at the end of the Downtown pier with WAiNK open on the Dock Ring Ferris wheel and the "WAiNK it" prompt showing. Reference: https://finalboss.io/gta-6-waink-scan-locations. Article: `gta-6-waink-scan-locations`
 - [ ] **Peewees billboard:** on the ground at the US-10/US-35 interchange in Balsero, facing the west side of the pink Mr Enigma billboard, with WAiNK open. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-peewees-billboards. Article: `gta-6-waink-scan-locations`
-- [ ] **Collections tabs:** pause menu → Progress → Collections showing the Kenton's Treasures, Collectible Cards, WAiNK Locations and Exploration tabs with counters. Reference: https://www.gtaboss.gg/gta-6/collectibles. Article: `gta-6-collectibles`
+- [x] **Collections tabs:** pause menu → Progress → Collections showing the Kenton's Treasures, Collectible Cards, WAiNK Locations and Exploration tabs with counters. Reference: https://www.gtaboss.gg/gta-6/collectibles. Article: `gta-6-collectibles`
 - [ ] **Progress weapons page:** pause menu → Progress → Weapons with the Standard Issue Weapons counter (x of 66) visible. Reference: https://www.powerpyx.com/gta-6-100-completion-checklist/. Article: `gta-6-weapons-list`
 - [ ] **Launcher at an Expanded store:** at the Big Shots (Hamlet) counter, the buy menu on the Hauners H-AT showing $16,000 and its stats. Reference: https://www.dexerto.com/wikis/gta-6/weapons/launchers/hauners-h-at/. Article: `gta-6-weapons-list`
 - [ ] **Stock type on map:** Map → Ammu-Nations, hovering an Expanded store icon so its stock label and feature icons show. Reference: https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/. Article: `gta-6-ammu-nation-weapons`
@@ -269,7 +269,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **Starlet Motel kitchen card:** in the Starlet Motel kitchen in Port Gellhorn during Chapter 2, with the Victor Maravilla card visible on the fridge. Reference: https://games.gg/grand-theft-auto-vi/guides/all-chapter-2-missables-in-gta-6/. Article: `gta-6-missables`
 - [ ] **Del Rio Boulevard Garage door:** at the garage beside Auntie's Place in La Perle, with the keypad and the bow drawn by the door on screen. Reference: https://games.gg/grand-theft-auto-vi/guides/all-chapter-3-missables-in-gta-6/. Article: `gta-6-missables`
-- [ ] **Vehicle database:** Progress → the vehicle database page, showing the class list with base-model counts. Reference: https://www.powerpyx.com/gta-6-all-vehicles/. Article: `gta-6-all-cars-list`
+- [x] **Vehicle database:** Progress → the vehicle database page, showing the class list with base-model counts. Reference: https://www.powerpyx.com/gta-6-all-vehicles/. Article: `gta-6-all-cars-list`
 - [ ] **Busy-road scan:** a WAiNK scan of a passing supercar on an Ocean Beach street, with the scan panel showing the car's name. Reference: https://www.gtabase.com/gta-6/vehicles/best-vehicles/?class=super. Article: `gta-6-all-cars-list`
 - [ ] **Emerus in its container:** inside the Chatfield Storage & Logistics yard on Waxman Island (next to the Pay 'n' Spray), the purple Emerus in its open shipping container. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-waxman-island-safe-code-purple-drank-emerus/. Article: `gta-6-waxman-island-emerus`
 - [ ] **Emerus Waink scan:** the Waink scan card for the Purple Drank Emerus, showing Access, Security, Tracker, Sell Value and Cost to Register (settles the tracker disagreement). Reference: https://insider-gaming.com/progen-purple-drank-emerus-gta-6/. Article: `gta-6-waxman-island-emerus`
@@ -307,7 +307,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **WAiNK tracker scan:** a parked supercar in Vice Beach or Capri with the WAiNK scan card showing the tracker type and cost to register. Reference: https://beebom.com/gta-6-vehicle-trackers/. Article: `gta-6-vehicle-trackers`
 - [ ] **FF-50 in store:** at an Expanded gun store, the Fairview FF-50 menu with its price and stat bars. Reference: https://beebom.com/gta-6-best-weapons/. Article: `gta-6-best-guns`
 - [ ] **Weapon wheel loadout:** the weapon wheel with a pistol, SMG, rifle and sniper rifle equipped. Reference: https://www.gtabase.com/gta-6/articles/best-guns-to-buy-in-gta-6. Article: `gta-6-best-guns`
-- [ ] **Map Activities filter:** the pause map with the Activities filter open, showing racing, drone and sports icons. Reference: https://www.gtabase.com/gta-6/articles/best-things-to-do-in-gta-6-outside-main-story. Article: `gta-6-things-to-do`
+- [x] **Map Activities filter:** the pause map with the Activities filter open, showing racing, drone and sports icons. Reference: https://www.gtabase.com/gta-6/articles/best-things-to-do-in-gta-6-outside-main-story. Article: `gta-6-things-to-do`
 - [ ] **Scuba kit on Kenton's boat:** at the Key Lento dive shop, the Scuba Gear prompt at the back of the boat by the yellow tanks. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-find-scuba-gear-in-gta-6/. Article: `gta-6-scuba-gear-diving`
 - [ ] **Vice City scuba kit:** at the marina by the Rialto Islands bridge, the kit behind the white cooler. Reference: https://insider-gaming.com/gta-6-scuba-gear-location/. Article: `gta-6-scuba-gear-diving`
 - [ ] **Photo Studio save:** inside Photo Studio with the Save Photo prompt on screen. Reference: https://games.gg/grand-theft-auto-vi/guides/where-photo-studio-pictures-are-saved-grand-theft-auto-6/. Article: `gta-6-photo-studio`
@@ -398,3 +398,13 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [x] **Progress → Vehicles, Standout tab.** Used to fix the Ultra-Luxe count (17).
 - [x] **Collectible card in hand (Right Wing).** Used: `gta-6-collectible-cards` cover.
 - Not used: the nightclub loading screen (not a fit for an ad-supported page).
+
+## Received 2026-12-15, second batch (used)
+
+- [x] **Progress → Collections, Collectible Cards tab** (1 / 18). Used: `gta-6-collectibles` cover and inline on `gta-6-collectible-cards`.
+- [x] **Progress → Weapons, Guns tab** (1 / 52). Used: `gta-6-weapons-list` cover and inline. The Standard Issue Weapons "x of 66" counter is still needed.
+- [x] **Progress → Vehicles, Cars tab** (9 classes, Coupes 10 / 18). Used: inline on `gta-6-all-cars-list`.
+- [x] **Progress → Stats, General tab** (100% Completion locked). Used: `gta-6-pause-menu-stats-progress` cover and inline on `gta-6-100-percent-completion`.
+- [x] **Progress → Stats, Lucia tab, Time & Money.** Used: inline on `gta-6-pause-menu-stats-progress`.
+- [x] **Map → Activities list** (14 entries). Used: `gta-6-things-to-do` cover (money display cropped out).
+- [x] **A Lucia random event** (police stop by a mural wall, Vice City). Used: `gta-6-random-events` cover and inline (subtitles cropped out).

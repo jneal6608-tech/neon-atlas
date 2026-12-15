@@ -45,6 +45,7 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 - ufo-aliens puts Capri in Kelly County and Ambrosia in Lummox County; other pages say Mariana and Kelly.
 - Jet Ski Dog: random-events says Gambit Bay, pets-dogs says off Key Lento.
 - No Flusher tags: we say 15, one games.gg page lists 23.
+- Weapons: our Progress → Weapons → Guns tab lists 52 entries; PowerPyx and FinalBoss count 53 guns (66 total). Recount the Melee and Explosives tabs, and find which gun the guides count that our tab does not.
 - Pay 'n' Sprays: we say 19, Dexerto says 20.
 - all-cars-list off-road class lists 9 names but the in-game count is 8.
 - meditation-spots lists 10 spots but says the counter reaches 18.

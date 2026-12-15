@@ -10,7 +10,7 @@ confidence: mixed
 targetQuery: gta 6 all cars list
 publishDate: '2026-12-11'
 updated: '2026-12-15'
-lastVerified: '2026-12-11'
+lastVerified: '2026-12-15'
 related: [gta-6-fastest-cars, gta-6-standout-vehicles, gta-6-how-to-steal-cars]
 sources:
   - { type: reported, title: "GTA 6 All Vehicles (Cars)", url: "https://www.powerpyx.com/gta-6-all-vehicles/", publisher: "PowerPyx" }
@@ -27,6 +27,8 @@ faqs:
   - { q: "How do you add a car to your vehicle list in GTA 6?", a: "**Scan it** with the WAiNK app or **drive it once**, PowerPyx reports. It then shows under Progress, in the vehicle database." }
   - { q: "Where do the best cars spawn in GTA 6?", a: "High-end sports and super cars turn up most in **rich areas** like **Ocean Beach** in Vice City, PowerPyx reports, while pickups, trucks and off-roaders are more common in the **countryside**." }
   - { q: "Are motorcycles on this list?", a: "No. This page covers cars and other road vehicles. There are **29 bikes** among the 277 base models, and we cover them in a separate guide." }
+updateLog:
+  - { date: "2026-12-15", note: "Added our own Progress → Vehicles screenshot: 9 car classes, and the Coupes tile counts 18." }
 ---
 **GTA 6 has 157 regular cars, and you only need to log a little over two-thirds of all its vehicles for 100%.** Here are the cars by class, with maker and model, so you can tick them off as you scan them. No story spoilers.
 
@@ -38,7 +40,10 @@ faqs:
 
 ## How the vehicle list works
 
-- Open the **Map**, then **Progress**, and find the vehicle database. Some groups only appear once you've logged the first vehicle in them.
+- Open the pause menu, then **Progress → Vehicles**. Its tabs are **Cars, Bikes, Watercraft, Aircraft, Service** and **Standout**. On our copy the **Cars** tab has **9** class tiles, and **Coupes** showed **10 / 18** discovered, matching the 18 coupes below.
+
+![GTA 6 Progress Vehicles page on the Cars tab: nine class tiles, with Coupes selected and 10 of 18 discovered](/assets/uploads/gta-6-progress-vehicles-cars-classes.jpg)
+
 - A vehicle is added when you **scan it** with the [WAiNK app](article:gta-6-waink-app-car-scanner) or **drive it once**, PowerPyx reports.
 - **Base models** are the regular versions you see in traffic. Only these count for 100%.
 - **Standouts** are one-off versions with their own names and looks (like a gold or custom-painted car). They don't count for 100% or any trophy. See [standout vehicles](article:gta-6-standout-vehicles).
