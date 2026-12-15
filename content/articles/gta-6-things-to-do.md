@@ -9,7 +9,7 @@ publishedAt: '2026-12-12T23:55:00Z'
 confidence: mixed
 targetQuery: things to do in gta 6
 publishDate: '2026-12-12'
-lastVerified: '2026-12-12'
+lastVerified: '2026-12-15'
 related: [gta-6-100-percent-completion, gta-6-collectibles, gta-6-how-to-make-money]
 sources:
   - { type: reported, title: "Best Things to Do in GTA 6 Outside the Main Story", url: "https://www.gtabase.com/gta-6/articles/best-things-to-do-in-gta-6-outside-main-story", publisher: "GTABase" }
@@ -22,6 +22,9 @@ faqs:
   - { q: "Does GTA 6 have golf, darts or bowling?", a: "**Golf** and **mini golf**, yes: two full courses and three mini golf courses. **Darts and bowling** aren't playable, players report." }
   - { q: "Is there anything to do after you finish GTA 6's story?", a: "Yes. The **cheats** list opens after the story, and every activity, robbery and collectible on this page stays available, so you can keep going for **100%**." }
   - { q: "Can you buy businesses or play the stock market in GTA 6?", a: "Not as far as players have found. Your money goes on **guns, clothes, tattoos, garages, car registration** and **upgrades** instead." }
+updateLog:
+  - { date: "2026-12-15", note: "Added the Map → Activities list from our own screenshot." }
+updated: '2026-12-15'
 ---
 **GTA 6's story is long, but Leonida has even more to do around it.** Here's the best of it in one place: every activity, race, robbery, side job and collectible we cover, how each one starts, what it pays and where our full guide is, with no story spoilers.
 
@@ -29,6 +32,8 @@ faqs:
 > Counts, prices and unlock chapters come from our own guides, each built from several players' guides (sources on each page). Where an activity unlocks through the story we give the chapter or say "as you progress the story". Nothing here describes what happens in a mission.
 
 ## Quick picks
+
+The fastest way to find activities is the map: pause, open the **Map**, and pick the **Activities** filter. Ours listed **14** entries, grouped under headings such as **Racing** (Hit 'n' Run VC, Animal Crackers, Thrillbilly Mud Club, Raceways), **Shooting Ranges** (Rodgers Ranch and Griffin Shooting Range), **Drones** (Top Fun Drones) and **Fitness**. Pick one and press **X** to set it as your destination.
 
 - **Best for money:** [bank jobs](article:gta-6-bank-vaults-armored-trucks) (Chapter 3 on) and [Randy's car list](article:gta-6-fence-stolen-goods).
 - **Best for chilling:** [fishing](article:gta-6-fishing), [golf](article:gta-6-golf) and [meditation](article:gta-6-meditation-spots).

@@ -19,6 +19,10 @@ faqs:
   - { q: "How many card sets do you need for 100% in GTA 6?", a: "**15 of 18** sets, players report. The **Don't Touch My Deck** trophy needs any **3**." }
   - { q: "Does selling cards remove them from your sets in GTA 6?", a: "No. Players report a sold card still counts toward its set, so you can sell them for cash." }
   - { q: "Are any collectible cards missable in GTA 6?", a: "Yes, a couple. Players report one **Delights Dancers** card (Vicki) can't be found after **Chapter 2**, so pick it up early." }
+updateLog:
+  - { date: "2026-12-15", note: "Added our own Progress → Collections screenshot: the Collectible Cards tab has 18 entries, matching the 18 sets." }
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 ---
 **Cards are GTA 6's biggest collectible: 480 of them, tucked into homes, safes and toolboxes all over Leonida.** Here's how they work, with no story spoilers.
 
@@ -29,6 +33,10 @@ faqs:
 > The rest (prices, 100% rules, missable cards) is from players' guides. Card prices vary between guides.
 
 ## All 18 sets
+
+![GTA 6 Progress Collections page on the Collectible Cards tab: one Liberty City Penetrators card found, the rest locked, with the counter at 1 of 18](/assets/uploads/gta-6-progress-collections-cards.jpg)
+
+Our own **Progress → Collections → Collectible Cards** tab has **18** entries, one per set, and sets you haven't started show as locked tiles. The other tabs there are **Kenton's Treasures, WAiNK Locations** and **Exploration**.
 
 <!-- checklist -->
 | Set | Cards | Type |

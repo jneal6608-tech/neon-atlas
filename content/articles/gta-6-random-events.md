@@ -20,6 +20,9 @@ faqs:
   - { q: "What is the best random event for money in GTA 6?", a: "The **armored truck** events in Vice City, players report: the cash bags are worth about **$10,800** and **$15,000**." }
   - { q: "Do random events repeat in GTA 6?", a: "Some do, players report, and some only happen at night or after you've progressed further. If you miss one, come back later." }
   - { q: "Do random events count toward 100% in GTA 6?", a: "Guides don't list them as a 100% requirement, but some give watches and guns that help with other goals." }
+updateLog:
+  - { date: "2026-12-15", note: "Added a random event from our own play (Lucia, a police stop in Vice City) as the cover and an inline picture." }
+updated: '2026-12-15'
 ---
 **Drive around Leonida long enough and the game throws things at you: crashes, robberies, people asking for help.** Some are worth stopping for. Here's how random events work and the best ones, with no story spoilers. For everything else to do between missions, see [things to do in GTA 6](article:gta-6-things-to-do).
 
@@ -28,10 +31,13 @@ faqs:
 
 ## How random events work
 
+![A GTA 6 random event as Lucia: Vice City Police officers detaining a man against a mural wall in a parking lot](/assets/uploads/gta-6-random-event-lucia-police.jpg)
+
 - They **start on their own** as you drive or walk past: a crash on the roadside, a robbery in progress, someone waving you down.
 - GTABase has mapped **555 spots** (December 14, 2026), all over the map.
 - Some only happen **at night**, and some only **after you've progressed further** in the game.
 - Most are quick: help someone, stop a crime, or take what's left behind.
+- **Some are character-specific.** Ours above happened as **Lucia** in Vice City: officers had a man up against a mural wall beside their patrol car.
 - **Drugs and marked bills** you pick up go to a [fence](article:gta-6-fence-stolen-goods).
 
 ## Best random events for cash (reported)

@@ -9,8 +9,9 @@ publishedAt: '2026-12-07T23:57:00Z'
 confidence: mixed
 targetQuery: gta 6 radio stations list
 publishDate: '2026-12-07'
-updated: '2026-12-11'
+updated: '2026-12-15'
 updateLog:
+  - { date: "2026-12-15", note: "Added the on-foot radio wheel from our own play (cover)." }
   - { date: '2026-12-11', note: 'Original Score by Justice is out now (Rockstar Newswire, December 11).' }
 related: [gta-6-vehicle-menu-radio-podcasts, gta-6-waink-app-car-scanner, gta-6-100-percent-completion]
 sources:
@@ -36,6 +37,7 @@ faqs:
   - { q: "What are the secret radio stations in GTA 6?", a: "**The Vault Radio** (scan one poster inside The Vault nightclub in Vice City) and **The Sniper of La Perle** (scan four posters in La Perle and Crosstown). The Sniper of La Perle plays from **On Demand**, not the Radio tab." }
   - { q: "Does GTA 6 have podcasts?", a: "Yes, for the first time in the series, Rockstar says. The **On Demand** tab has shows like **Drunk Kings**, **The Safe Trap**, **Final Act** and **Vice City True Stories**, each with episodes." }
   - { q: "When does the GTA 6 score by Justice come out?", a: "It's **out now**: Rockstar released it on **December 11, 2026**, on streaming, CD and vinyl. It has **30 tracks** plus digital bonus tracks." }
+lastVerified: '2026-12-15'
 ---
 **GTA 6 has the biggest radio line-up in the series: around 20 music stations, two talk stations, podcasts and two secret playlists.** Here's each station with its genre, hosts and a few artists you'll hear, how to change station anywhere, and every official soundtrack album.
 
@@ -121,6 +123,7 @@ GTA 6 is the **first GTA with on-demand podcasts**, Rockstar says. They sit in t
 
 - Rockstar says radio and podcasts work **on foot through headphones and earbuds** connected to Jason's and Lucia's phones.
 - Players report you buy them at **Simply Sound** in Vice City, wear them, then open the radio with **D-pad Left** just like in a car.
+- **What it looks like (our game):** a strip of station logos across the top with **Radio** and **On Demand** to switch between, **L1 / R1** to scroll and **X** to turn it off. The name of the station, song and artist shows underneath (ours: **AfroBank FM**, "Giza" by Burna Boy ft. Seyi Vibez).
 - Radios in **safehouses** and some other buildings use the same controls, Beebom says.
 
 > [!TIP]

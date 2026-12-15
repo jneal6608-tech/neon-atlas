@@ -9,9 +9,10 @@ publishedAt: '2026-11-28T23:46:39Z'
 confidence: mixed
 targetQuery: gta 6 100% completion
 publishDate: '2026-11-28'
-updated: '2026-12-09'
+updated: '2026-12-15'
 lastVerified: '2026-12-08'
 updateLog:
+  - { date: "2026-12-15", note: "Added our own screenshot of the locked 100% Completion row and its exact in-game message." }
   - { date: '2026-12-09', note: 'Race rows now link the new unique races guide.' }
   - { date: '2026-12-08', note: 'Rebuilt the checklist with all 35 rows of the in-game 100% list and the exact target for each (added optional tasks, bank jobs, payday loans, vaults, the four fencing totals, Kenton sets, meditations, playlists, races, race challenge golds, video games, pool, drone trials, challenges, target decks and weapons). Settled the shooting range row (all 42 golds) and noted the race challenge disagreement. Each row links to our guide for it.' }
   - { date: '2026-12-04', note: 'Added Styles (70 of 79, including luxury watches) to the checklist.' }
@@ -44,7 +45,11 @@ faqs:
 
 ![GTA 6 Progress Stats page with a locked 100% Completion option at the top of the list](/assets/uploads/gta-6-progress-stats-partner.jpg)
 
-Pause menu → **Progress → Stats → 100% Completion**. On our copy it was still **locked**: it opens once you **finish the main story**. Everything you do before then already counts, and **nothing is missable**, so you can mop up in free roam afterwards. A few optional extras can be missed: see [missables](article:gta-6-missables). Most rows also have their own counter elsewhere under **Progress** (Collections, Activities, Challenges).
+Pause menu → **Progress → Stats → 100% Completion**. On our copy it was still **locked**, with the message **"Finish Jason and Lucia's story to unlock 100% completion."**
+
+![GTA 6 Progress Stats page on the General tab: 100% Completion locked, with the message Finish Jason and Lucia's story to unlock 100% completion](/assets/uploads/gta-6-progress-stats-100-locked.jpg)
+
+So it opens once you **finish the main story**. Everything you do before then already counts, and **nothing is missable**, so you can mop up in free roam afterwards. A few optional extras can be missed: see [missables](article:gta-6-missables). Most rows also have their own counter elsewhere under **Progress** (Collections, Activities, Challenges).
 
 ## Story & Tasks (12 rows)
 
