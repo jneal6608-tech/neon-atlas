@@ -29,7 +29,7 @@ faqs:
   - { q: "How do you check your Criminal Profile in GTA 6?", a: "**Hold Right** on the D-pad for a quick look at both characters, or press the **touch pad** (View on Xbox) and open the **Jason & Lucia** tab." }
   - { q: "Does robbing stores affect your Criminal Profile in GTA 6?", a: "Not by itself, players report. Threatening a clerk doesn't count; **killing** people does." }
   - { q: "Do Jason and Lucia share a Criminal Profile?", a: "No. Each has their **own profile**, so one can be Professional while the other is Violent. Guides say their actions can still rub off on each other when they're together." }
-  - { q: "Is there an 'Aggressive' Criminal Profile in GTA 6?", a: "Not in the released game. Previews before launch called the second level **Aggressive**; in the game it's **Hardened**, which is what our own copy shows." }
+  - { q: "Is there an 'Aggressive' Criminal Profile in GTA 6?", a: "No. Some older guides call the second level **Aggressive**, but in the game it's **Hardened**, which is what our own copy shows." }
 ---
 **Your Criminal Profile is GTA 6's record of how you commit crimes: cleanly, or with a trail of bodies.** Here's how it works, with no story spoilers.
 
@@ -111,7 +111,7 @@ Before it locks in, your **Psycho icon cracks**. Beebom reports time slows down 
 
 ## "Aggressive" or "Hardened"?
 
-Previews from before launch (reported by [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6s-criminal-profile-system-sounds-pretty-interesting-isnt-a-direct-copy-of-red-deads-honor-system/) and others) named the second level **Aggressive** and described a fifth "shattered" state. In the released game the second level is **Hardened** (our own copy shows it) and the fifth is **Irredeemable**. If a guide still says "Aggressive", it was written from the previews.
+Some older guides call the second level **Aggressive** and mention a "shattered" fifth state. In the game the second level is **Hardened** (our own copy shows it) and the fifth is **Irredeemable**.
 
 ## The trophy
 

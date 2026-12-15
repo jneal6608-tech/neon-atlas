@@ -74,11 +74,6 @@ faqs:
     a: >-
       Yes. Free roam carries on after the credits, and the 100% checklist only
       opens once the story is done. Guides say nothing on it is missable.
-  - q: Did Rockstar say GTA 6 takes 80 hours?
-    a: >-
-      Not as an official length. Rockstar North's Rob Nelson told The New York
-      Times that **his own playthrough** took about **80 hours**, including some
-      optional content, on a build from months before launch.
 updateLog:
   - date: '2026-12-11'
     note: >-
@@ -122,10 +117,6 @@ lastVerified: '2026-12-11'
 | [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series) trophy roadmap (Dec 9, 2026) | Not given | Not given | About **200 h** to the Platinum |
 | [FinalBoss](https://finalboss.io/gta-6-how-long-to-beat) (updated Dec 11, 2026) | **60–80 h**, including some optional jobs | Not given | Not given |
 | Our own copy (Nov 24, 2026) | About **45 h** at our pace (49.5% after 22 h) | | |
-
-## Rockstar's "80 hours"
-
-Before launch, Rockstar North's **Rob Nelson** told The New York Times that **his own playthrough** took about **80 hours**. That run included the main story plus some optional goals that tie into it, and it was played months before release ([Pure Xbox](https://www.purexbox.com/news/2026/08/gta-6-dev-hints-at-lengthy-80-hour-runtime-but-with-a-potential-catch-or-two), [Insider Gaming](https://insider-gaming.com/gta-6-playthrough-80-hours-rockstar/)). It's one developer's run, not an official story length, and it sits close to what reviewers report for story plus some side content.
 
 ## Our own pace
 

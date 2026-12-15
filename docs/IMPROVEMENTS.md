@@ -12,6 +12,18 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 
 ## Proposed
 
+### Accuracy to re-check (found in the 2026-12-15 cleanup; nightly re-checks these first)
+- UFO quest start: permanent-stat-boosts says "Bump" (stargazing) starts it; ufo-aliens and port-gellhorn-collectibles say "Bud" is a separate encounter.
+- ufo-aliens puts Capri in Kelly County and Ambrosia in Lummox County; other pages say Mariana and Kelly.
+- Jet Ski Dog: random-events says Gambit Bay, pets-dogs says off Key Lento.
+- No Flusher tags: we say 15, one games.gg page lists 23.
+- Pay 'n' Sprays: we say 19, Dexerto says 20.
+- all-cars-list off-road class lists 9 names but the in-game count is 8.
+- meditation-spots lists 10 spots but says the counter reaches 18.
+- Standout vehicles: our stats page showed 267, guides say 281 (waiting on the user's screenshot).
+- editions: Ultimate item notes come from guides missing from its sources; launch-week names Engadget without a source.
+- gta-6-online-what-we-know (unpublished) is a pre-release draft: rewrite from research or retire.
+
 ## Approved
 
 ## Done
