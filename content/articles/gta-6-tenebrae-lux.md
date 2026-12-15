@@ -20,6 +20,9 @@ faqs:
   - { q: "How many notes are in Tenebrae Lux?", a: "**11**. Nine spawn in **17 possible spots** each run; notes 10 and 11 come from two extra phone puzzles once you have the first nine, players report." }
   - { q: "How do you get the Tenebrae Lux secret ending?", a: "Collect all **11 notes**, dial the final code, go through the newly opened door on the **dock**, then beat a fresh run of the whole game on a timer. Guides disagree on the limit: **20 minutes** or **22:18**." }
   - { q: "Does Tenebrae Lux count for 100% or a trophy in GTA 6?", a: "Starting it once counts toward 100%. Finishing every level of any one console or arcade game earns the **Stick Fiddler** trophy." }
+updateLog:
+  - { date: "2026-12-15", note: "Added our own picture of the first sliding board as the cover." }
+updated: '2026-12-15'
 ---
 **Tenebrae Lux is the black-and-white puzzle game on your home console, and it's far deeper than it looks.** Here's how every puzzle works and how to reach its secret ending, with no GTA story spoilers. Most solutions are **random each run**, so we explain the method rather than one fixed answer.
 
@@ -52,6 +55,8 @@ There's **no cash or item** for beating it. The pause menu has a **Notes** page 
 ## 1. The sliding boards
 
 You wake on a beach. The first board is in the **shack on your left**, on the crates opposite the door; another is to the **right of the same door**. More are behind the **second shack**, by a **shipping container** a long walk along the coast, and behind the **shack on the raised ground**.
+
+Our first board, in black and white like the rest of Tenebrae Lux: a wooden grid on a crate table between candles, with **flat tiles**, **tall towers** and **pyramid pieces** (our cover picture).
 
 **The rules (GTA BOOM):**
 

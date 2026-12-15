@@ -9,9 +9,10 @@ publishedAt: '2026-11-24T23:47:12Z'
 confidence: mixed
 targetQuery: gta 6 gym
 publishDate: '2026-11-24'
-updated: '2026-12-13'
-lastVerified: '2026-12-10'
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 updateLog:
+  - { date: "2026-12-15", note: "Added our own gym pictures: the treadmill score screen (cover), the phone Fitness app, the Workout Complete notice, and Venus Fitness's $600 membership at the desk." }
   - { date: '2026-12-10', note: 'Re-checked every claim. Added all 9 gyms as a checklist with area and membership price, workout windows, recovery, the fitness challenges and trophy. Removed two claims we could not source again: that Focus rises mainly by using it, and that Focus never drops.' }
 related: [gta-6-eat-sleep-fitness, gta-6-activities-pool-basketball-gym, gta-6-fighting-weave-tackle]
 sources:
@@ -54,6 +55,10 @@ faqs:
 - **4 levels each**, and **each character has their own**. Our Jason started at Strength 3 and Lucia at 1 (see the [pause menu](article:gta-6-pause-menu-stats-progress)).
 - **Check progress** in the **Fitness app** on your phone, or pause → **Jason & Lucia** → pick a character and scroll down.
 
+![GTA 6 phone Fitness app: Strength Workout level 1 of 4, Cardio Workout level 2 of 4 with "Workout complete. Rest and recover.", Focus level 1 of 4, and Body & Nutrition showing Average, Muscle Low, Body Fat Medium](/assets/uploads/gta-6-phone-fitness-app.jpg)
+
+Our Lucia's Fitness app: each stat shows its **level out of 4** with a ring that fills as you train, and after a session it says **"Workout complete. Rest and recover."** The **Body & Nutrition** card underneath shows body shape, muscle and body fat.
+
 ## How to raise Strength
 
 ![GTA 6 bench press: Jason lifting a barbell, choosing between 185 lbs, 225 lbs (current) and a locked 315 lbs](/assets/uploads/gta-6-weights.jpg)
@@ -69,6 +74,10 @@ faqs:
 - **Free punching bag:** get the **heavy bag** from the shed at Jason's house and hang it under the house (games.gg, Beebom).
 - **Fastest:** gym **treadmills** and **exercise bikes**. Machines marked with a **lightning bolt** train Cardio, Beebom says.
 - Cardio also uses **workout windows**, so finish the session.
+- **What a treadmill session looks like:** on our gym treadmill the corner showed a **Score** out of **100**, a **Program** percentage, and an **X** button prompt beside Lucia as she ran.
+- **When it counts:** a **Workout Complete** notice pops up bottom right with your new level (ours: **Reached level 2/4**).
+
+![GTA 6 Lucia walking down a Vice City street after a cardio session, with the Workout Complete, Reached level 2/4 notice bottom right](/assets/uploads/gta-6-workout-complete-cardio.jpg)
 
 ## How to raise Focus
 
@@ -88,13 +97,15 @@ Focus doesn't use the gym. Do activities that need a steady hand:
 All **9 gyms** are in **Vice City** and **Vice Beach**. They show on the map as a **blue dumbbell** once you've uncovered the area: Map → **Activities** → **Fitness** → **Gyms** lists them by name (PowerPyx). Pay once at reception and train as often as you like. games.gg says Jason and Lucia **share** a membership.
 
 <!-- checklist -->
+![GTA 6 Venus Fitness front desk: protein tubs and Venus Fitness shirts behind the counter, with the Buy Membership ($600) prompt](/assets/uploads/gta-6-venus-fitness-membership.jpg)
+
 | Gym | Area | Where | Membership |
 | --- | --- | --- | --- |
 | **Muscle Sands** | Ocean Beach, Vice Beach | Outdoor equipment on the sand | **Free** |
 | **Grand Majestic Gym** | Tequesta, Vice City | Map: Fitness → Gyms | **$250** |
 | **Vice Seven Condominiums Gym** | Tequesta, Vice City | Map: Fitness → Gyms | **$450** |
 | **Dynamix Fitness** | Bayside, Vice City | Map: Fitness → Gyms | **$600** |
-| **Venus Fitness** | Ocean Beach, Vice Beach | Southeast Vice Beach; treadmills and bikes for Cardio | **$600** |
+| **Venus Fitness** | Ocean Beach, Vice Beach | Southeast Vice Beach; treadmills and bikes for Cardio. **$600** at the front desk in our game | **$600** |
 | **Zenith** | Downtown, Vice City | Map: Fitness → Gyms | **$750** |
 | **Aichi Condominiums Outdoor Gym** | Washington Beach, Vice Beach | Outdoor gym | **$950** |
 | **Y Hotel Fitness Club** | Washington Beach, Vice Beach | Second floor of the **Y Hotel** | **$1,200** |

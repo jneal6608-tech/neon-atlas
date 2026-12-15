@@ -9,7 +9,7 @@ publishedAt: '2026-12-12T23:54:00Z'
 confidence: mixed
 targetQuery: gta 6 best guns
 publishDate: '2026-12-12'
-lastVerified: '2026-12-12'
+lastVerified: '2026-12-15'
 related: [gta-6-ammu-nation-weapons, gta-6-weapons-list, gta-6-free-unique-weapons]
 sources:
   - { type: reported, title: "GTA 6 Best Guns to Buy: 5 Weapons Worth the Money", url: "https://www.gtabase.com/gta-6/articles/best-guns-to-buy-in-gta-6", publisher: "GTABase" }
@@ -25,6 +25,9 @@ faqs:
   - { q: "Is the rocket launcher worth buying in GTA 6?", a: "Not early. The **Hauners H-AT** costs **$16,000**, but you can pick one up **free** in an armory near Griffin Shooting Range in **Chapter 1**. A free grenade launcher is hidden in a motel garage in Tequesta too." }
   - { q: "Why can't I buy the FF-50 or other guns in GTA 6?", a: "Gun stores unlock more stock as you **buy guns**, and the big weapons are only sold at the **6 Expanded** stores. Beebom reports the FF-50 appears after you've bought about **13** other guns." }
   - { q: "What is the best shotgun in GTA 6?", a: "GTABase picks the fully automatic **Kozlov KVGA-12** ($3,650). On a budget, the double-barrel **Shrewsbury Drifter** ($1,150) hits just as hard per shot but only holds two shells." }
+updateLog:
+  - { date: "2026-12-15", note: "Added our own Ammu-Nation screenshot of the Fairview FF-50: list price $3,975 (a reduced $3,577 showed on our copy)." }
+updated: '2026-12-15'
 ---
 **You don't need every gun in GTA 6, just one good one per job.** Here's the best weapon to buy in each class, what it costs, where and when you can get it, and the free versions that save you the money, with no story spoilers.
 
@@ -81,7 +84,9 @@ faqs:
 
 ## Sniper rifles
 
-**Pick: Fairview FF-50 ($3,975).** GTABase calls its damage **best in class**; Beebom lists **8.5** damage and a **5-round** magazine. Beebom reports it unlocks in the store after you've bought about **13** other guns, and only Expanded stores sell it.
+![GTA 6 Ammu-Nation menu, Longarms → Sniper Rifles: the Fairview FF-50 heavy sniper rifle at $3,577 with $3,975 struck through, sniper 4 of 5, with damage, accuracy, handling and range bars](/assets/uploads/gta-6-ammu-nation-ff-50-price.jpg)
+
+**Pick: Fairview FF-50 ($3,975).** In our game the store lists it as a **heavy sniper rifle**, 4th of **5** in Longarms → Sniper Rifles, at **$3,975** with a reduced **$3,577** shown beside it. GTABase calls its damage **best in class**; Beebom lists **8.5** damage and a **5-round** magazine. Beebom reports it unlocks in the store after you've bought about **13** other guns, and only Expanded stores sell it.
 
 - **Budget:** the **Fortune & Son Laird 350** ($950) is sold everywhere from the start, and **Dexerto ranks it first of all guns** when you add up the four stat bars.
 - **All-rounder:** Beebom's overall favourite is the **Fairview FF-SR** ($2,950), with **9** accuracy; it reports the store unlocks it after about **8** purchases.

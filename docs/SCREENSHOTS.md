@@ -68,7 +68,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 ## New guides (2026-11-24)
 
 - [x] **A gym** (inside, or the membership prompt). Article: `gta-6-gyms-strength-cardio-focus`
-- [ ] **Running on a treadmill or riding a bike** for Cardio. Article: `gta-6-gyms-strength-cardio-focus`
+- [x] **Running on a treadmill or riding a bike** for Cardio. Article: `gta-6-gyms-strength-cardio-focus`
 - [x] **A standout vehicle** (a rare car, or its Waink scan). Article: `gta-6-standout-vehicles`
 - [x] **Progress → Vehicles → Standout** list. Article: `gta-6-standout-vehicles`
 
@@ -92,7 +92,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 ## New guides (2026-11-27)
 
 - [ ] **Putting on body armor** (the Items tab, or the blue armor bar). Article: `gta-6-healing-body-armor`
-- [ ] **A street race** (the start line, or the race menu). Article: `gta-6-street-races`
+- [x] **A street race** (the start line, or the race menu). Article: `gta-6-street-races`
 
 ## New guides (2026-11-28)
 
@@ -157,7 +157,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Robbery Opportunity icon:** map with Robberies → Illegal Operations filter, hovering an unvisited "Robbery Opportunity" showing the key valuables count. Reference: https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/. Article: `gta-6-illegal-operations-safe-codes`
 - [ ] **Smash 'n' Grab map card:** map Robberies → Smash 'n' Grabs, a jewelry store selected showing security level and take value. Reference: https://www.gtabase.com/gta-6/map/?feature=smash-n-grab. Article: `gta-6-smash-n-grab`
 - [ ] **Jewelry back-room safe:** back room of any jewelry store with the safe keypad and the "Safe Code?" or Plant Explosive prompt on screen. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/. Article: `gta-6-smash-n-grab`
-- [ ] **Radio wheel on foot:** anywhere in Vice City wearing headphones, hold D-pad Left, with the Radio tab and a station highlighted. Reference: https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-turn-on-the-radio/. Article: `gta-6-radio-stations`
+- [x] **Radio wheel on foot:** anywhere in Vice City wearing headphones, hold D-pad Left, with the Radio tab and a station highlighted. Reference: https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-turn-on-the-radio/. Article: `gta-6-radio-stations`
 - [ ] **The Vault poster:** inside The Vault nightclub, downtown Vice City, the red Vault poster by the entrance or ticket window with the WAiNK scan prompt showing. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-secret-radio-stations. Article: `gta-6-radio-stations`
 - [ ] **Cheats list:** Progress menu → Cheats after the story, showing the list with unlock tasks (no story content visible). Reference: https://beebom.com/gta-6-cheat-codes/. Article: `gta-6-cheats`
 - [ ] **Money cheat entered:** phone out with L1+R1 held, the $250,000 message and the "saving and trophies disabled" warning on screen. Reference: https://www.gtaboom.com/gta-6-cheats-9nd6. Article: `gta-6-cheats`
@@ -254,8 +254,8 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Mission panel:** the pause menu during a mission with the right-hand mission panel open (crop out the mission name). Reference: https://beebom.com/gta-6-cancel-or-restart-mission/. Article: `gta-6-mission-failed`
 - [ ] **ATM menu:** at the ATM outside Chuck's Tackle & Shot in Key Lento, with the Deposit / Withdraw / Transactions menu on screen. Reference: https://beebom.com/gta-6-atm-locations/. Article: `gta-6-buckme-bank`
 - [ ] **BuckMe tiers:** BuckMe app scrolled to the account-limit / Perks screen showing your tier (Silver, Gold or Premium) and its discount. Reference: https://games.gg/grand-theft-auto-vi/guides/when-do-buckme-limits-increase-gta-6/. Article: `gta-6-buckme-bank`
-- [ ] **Gym reception:** at Grand Majestic Gym in Tequesta, the $250 membership prompt at the front desk, or a treadmill workout in progress. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gym-locations-membership-prices/. Article: `gta-6-gyms-strength-cardio-focus`
-- [ ] **Fitness app:** the phone's Fitness app showing Strength, Cardio and Focus levels and the workout window. Reference: https://beebom.com/how-to-increase-stats-in-gta-6/. Article: `gta-6-gyms-strength-cardio-focus`
+- [x] **Gym reception:** at Grand Majestic Gym in Tequesta, the $250 membership prompt at the front desk, or a treadmill workout in progress. Reference: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gym-locations-membership-prices/. Article: `gta-6-gyms-strength-cardio-focus`
+- [x] **Fitness app:** the phone's Fitness app showing Strength, Cardio and Focus levels and the workout window. Reference: https://beebom.com/how-to-increase-stats-in-gta-6/. Article: `gta-6-gyms-strength-cardio-focus`
 - [ ] **Switch prompt on foot:** free roam with your partner nearby, hold D-pad right so the partner menu and both portraits with the R1 prompt are on screen. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-character-switching. Article: `gta-6-how-to-switch-characters`
 - [ ] **Greyed-out partner:** hold D-pad right when the partner's portrait is dark or grey (partner busy). Reference: https://beebom.com/gta-6-dual-protagonists-switching-system-guide/. Article: `gta-6-how-to-switch-characters`
 - [ ] **Phone Display setting:** Pause → Settings → Camera, scroll to Comfort with Phone Display highlighted (Default / First Person). Reference: https://www.gtabase.com/gta-6/articles/gta-6-phone-guide-every-app-explained. Article: `gta-6-phone-while-driving`
@@ -305,7 +305,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Gun store hold-up:** aiming at a gun store clerk with the Cash prompt showing. Reference: https://www.gtabase.com/articles/gta-6/gta-6-will-let-you-rob-almost-any-store. Article: `gta-6-rob-stores-stick-ups`
 - [ ] **Tracker icon:** driving a stolen car with a red Advanced tracker, the tracker icon above the mini-map. Reference: https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6. Article: `gta-6-vehicle-trackers`
 - [ ] **WAiNK tracker scan:** a parked supercar in Vice Beach or Capri with the WAiNK scan card showing the tracker type and cost to register. Reference: https://beebom.com/gta-6-vehicle-trackers/. Article: `gta-6-vehicle-trackers`
-- [ ] **FF-50 in store:** at an Expanded gun store, the Fairview FF-50 menu with its price and stat bars. Reference: https://beebom.com/gta-6-best-weapons/. Article: `gta-6-best-guns`
+- [x] **FF-50 in store:** at an Expanded gun store, the Fairview FF-50 menu with its price and stat bars. Reference: https://beebom.com/gta-6-best-weapons/. Article: `gta-6-best-guns`
 - [ ] **Weapon wheel loadout:** the weapon wheel with a pistol, SMG, rifle and sniper rifle equipped. Reference: https://www.gtabase.com/gta-6/articles/best-guns-to-buy-in-gta-6. Article: `gta-6-best-guns`
 - [x] **Map Activities filter:** the pause map with the Activities filter open, showing racing, drone and sports icons. Reference: https://www.gtabase.com/gta-6/articles/best-things-to-do-in-gta-6-outside-main-story. Article: `gta-6-things-to-do`
 - [ ] **Scuba kit on Kenton's boat:** at the Key Lento dive shop, the Scuba Gear prompt at the back of the boat by the yellow tanks. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-find-scuba-gear-in-gta-6/. Article: `gta-6-scuba-gear-diving`
@@ -348,7 +348,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **Ghost lighthouse at night:** at the foot of the St. Lucia Lighthouse on Little Hardin Island after midnight, fog rolling in, tower and lit walkway in view. Reference: https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough-and-where-to-find-the-ghost-lighthouse. Article: `gta-6-ghost-ship-lighthouse`
 - [ ] **Cursed Knife pickup:** on the seabed east of the lighthouse, the small wooden wreck with the Cursed Knife prompt and the metal detector on screen. Reference: https://www.gtaboom.com/gta-6-ghost-lighthouse-cursed-knife-ghost-ship-guide-6682. Article: `gta-6-ghost-ship-lighthouse`
-- [ ] **Tenebrae Lux first board:** JoySystem at home, Tenebrae Lux's first sliding board with towers and flat pieces visible. Reference: https://games.gg/grand-theft-auto-vi/guides/gta-6-tenebrae-lux-minigame/. Article: `gta-6-tenebrae-lux` (would replace the portrait cover)
+- [x] **Tenebrae Lux first board:** JoySystem at home, Tenebrae Lux's first sliding board with towers and flat pieces visible. Reference: https://games.gg/grand-theft-auto-vi/guides/gta-6-tenebrae-lux-minigame/. Article: `gta-6-tenebrae-lux` (would replace the portrait cover)
 - [ ] **Tenebrae Lux phone room:** the bunker phone room with the calendar and wall phone in view. Reference: https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions. Article: `gta-6-tenebrae-lux`
 - [ ] **UFO roadside car:** night, the dirt pull-off northwest of the Starlet Motel, the parked car with doors open and lights flashing. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-ufo-abduction. Article: `gta-6-ufo-aliens`
 - [ ] **Alien base gate:** the fenced compound and radio tower near Southpoint Airfield, south of Hamlet, by day. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-ufo-abduction. Article: `gta-6-ufo-aliens`
@@ -408,3 +408,15 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [x] **Progress → Stats, Lucia tab, Time & Money.** Used: inline on `gta-6-pause-menu-stats-progress`.
 - [x] **Map → Activities list** (14 entries). Used: `gta-6-things-to-do` cover (money display cropped out).
 - [x] **A Lucia random event** (police stop by a mural wall, Vice City). Used: `gta-6-random-events` cover and inline (subtitles cropped out).
+
+## Received 2026-12-15, third batch (used)
+
+- [x] **Treadmill at the gym** (Score 3 / 100, Program 8%). Used: `gta-6-gyms-strength-cardio-focus` cover.
+- [x] **Venus Fitness front desk** (Buy Membership $600). Used: inline on the gyms page (cash display cropped out).
+- [x] **Phone Fitness app** (Strength 1/4, Cardio 2/4, Focus 1/4). Used: inline on the gyms page.
+- [x] **Workout Complete, Reached level 2/4** notice on the street. Used: inline on the gyms page.
+- [x] **Fairview FF-50 in the store** ($3,975, reduced $3,577). Used: inline on `gta-6-best-guns`.
+- [x] **Tenebrae Lux first board.** Used: `gta-6-tenebrae-lux` cover (narration subtitle cropped out).
+- [x] **Street race start (GO!)**. Used: `gta-6-street-races` cover (subtitle cropped out).
+- [x] **Rialto Run results** (Hit 'N Run VC). Used: `gta-6-unique-races` cover and inline (cash display cropped out).
+- [x] **Radio wheel on foot** (AfroBank FM). Used: `gta-6-radio-stations` cover.
