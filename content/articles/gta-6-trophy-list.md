@@ -67,7 +67,7 @@ faqs:
 | **Top Fun** | Bronze | Win a **drone race** at every location. See [drone races](article:gta-6-drone-races-top-fun) |
 | **Baited My Tackle** | Bronze | Beat Cal in a fishing challenge. See [fishing](article:gta-6-fishing) |
 | **Stick Fiddler** | Bronze | Reach the end of any **arcade game**. See [video games](article:gta-6-arcade-video-games) |
-| **Strangers & Freaks** | Silver | Finish **8** Strangers & Freaks side-mission strands |
+| **Strangers & Freaks** | Silver | Finish **8** Strangers & Freaks side-mission strands ([which ones count](article:gta-6-strangers-and-freaks)) |
 | **Positive Mental Attitude** | Bronze | Meditate at every **meditation spot** until the counter hits 18 (both characters count). See [meditation spots](article:gta-6-meditation-spots) |
 | **Fair Game** (hidden) | Bronze | Hunt a special animal from Bret's hunting target decks. See [Target Decks and unique animals](article:gta-6-bret-target-decks-unique-animals) |
 | **One Last Thing** | Bronze | Complete **50 of the 80 Challenges**. See [all 80 challenges](article:gta-6-challenges-list) |

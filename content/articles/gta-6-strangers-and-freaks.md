@@ -74,6 +74,8 @@ What each one is, in one line:
 - **Pilot Pete:** fly a plane and drop packages on marked spots against the clock.
 - **Dodos Rising:** sneak-in protest jobs at a lab, an oceanarium and an industrial site.
 
+GTABase also files two hidden quests under Strangers & Freaks: the [President Russo bunkers](article:gta-6-secret-bunker-tank) (a free tank) and their second half, the [brainwashing quest](article:gta-6-president-russo-conspiracy) (a permanent Focus boost).
+
 ## Tips for the counting strands
 
 - **Kirk:** if it's daytime, sleep in your safehouse bed and pick **night**. Guides disagree on the last part: GTABase says either character can play it; FinalBoss says it needs **Lucia** in **Chapter 2 or later**.
