@@ -27,7 +27,7 @@ faqs:
   - { q: "What is inside safes in GTA 6?", a: "Mostly **cash**, from under **$100** in small home safes to several thousand in hideouts. Some also hold **jewelry**, **drugs**, a **collectible card**, a **luxury watch** or a **unique weapon**." }
   - { q: "Does blowing open a safe hurt the loot in GTA 6?", a: "Players warn that it can: an explosion may damage what's inside, such as a collectible card. It's also loud, so the police come faster. Use the code when you can." }
 ---
-**Safes are everywhere in GTA 6: in back offices, gang hideouts, motels, boats and ordinary homes.** Here's how they work, how many there are, and the fullest list we could build of where they are, with no story spoilers.
+**Safes are everywhere in GTA 6: in back offices, gang hideouts, motels, boats and ordinary homes.** Here's how they work, how many there are, and the fullest list we could build of where they are, with no story spoilers. For loose cash boxes and stashes that aren't safes, see [hidden packages](article:gta-6-hidden-packages).
 
 > [!CONFIRMED]
 > **How safes work** is confirmed by several outlets: hideout and hidden safes keep a **fixed code**, store and bank safes get a **new code every robbery**, you can aim at an employee and pick **Safe Code?**, and **Focus (L3 + R3)** highlights code clues. [GTABase](https://www.gtabase.com/gta-6/map/?feature=safe), [Dexerto](https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/), [GTABoss](https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/) and [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/) all say the same.

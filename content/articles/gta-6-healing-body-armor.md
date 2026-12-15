@@ -1,56 +1,90 @@
 ---
 title: "How to Heal in GTA 6: Health Items, Adrenaline and Body Armor"
 seoTitle: "How to Heal in GTA 6 (and Get Body Armor)"
-description: "How to heal in GTA 6: health pills, adrenaline, food, and body armor. Where to get them, how to use them quickly in a fight, and what each one does."
-answer: "Hold **L1** (weapon wheel) and use the quick-use items: **health pills** on **Square** and **adrenaline** on **Triangle** (we had 2 of each). Players report health only **partly** refills on its own; **food** and **sleep** help too. **Body armor** is a separate blue bar: buy vests at gun stores and equip them from the **Items** tab (R1)."
+description: "How to heal in GTA 6: Zombix pills, adrenaline, first aid kits, food and sleep, how far health regenerates, and where to buy and how to equip $250 body armor."
+answer: "Hold **L1** and press **Square** to take a **Zombix** health pill, or **Triangle** for **adrenaline** (**LB** + **X** / **Y** on Xbox). Health only regenerates up to a **white line** on its own, so top up with Zombix, food or sleep. **Body armor** costs **$250** at any **Ammu-Nation** (or free from police car trunks): equip it from the **Items** tab of the same wheel, and it shows as a **blue bar** that healing can't refill."
 category: gameplay
 status: published
 publishedAt: '2026-11-27T23:47:54Z'
 confidence: mixed
 targetQuery: how to heal in gta 6
 publishDate: '2026-11-27'
-related: [gta-6-fighting-weave-tackle, gta-6-ammu-nation-weapons, gta-6-eat-sleep-fitness]
+updated: '2026-12-13'
+lastVerified: '2026-12-13'
+updateLog:
+  - { date: '2026-12-13', note: "Re-checked against more guides. Body armor's price ($250), where to buy it, how to equip it and police-car armor are now confirmed by several outlets. Added Zombix, first aid kits, the white-line regeneration limit, pill tolerance, pink and orange food hearts, armor in your trunk and the parachute slot, and links to permanent stat boosts." }
+related: [gta-6-fighting-weave-tackle, gta-6-ammu-nation-weapons, gta-6-permanent-stat-boosts]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI weapon wheel quick-use items on our PS5 (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-healing-body-armor/", publisher: "Neon Atlas", accessed: 2026-11-27 }
   - { type: reported, title: "How to Heal in GTA 6: Health, Zombix, Adrenaline & Body Armor", url: "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6", publisher: "GTABase" }
   - { type: reported, title: "How to Buy and Equip Armor in GTA 6", url: "https://beebom.com/gta-6-body-armor/", publisher: "Beebom" }
   - { type: reported, title: "GTA 6 Health: How to Heal, Eat, Raise Max Health", url: "https://outputlag.com/guides/gta-6-how-to-heal/", publisher: "OutputLag" }
+  - { type: reported, title: "How to Heal in GTA 6: Use Zombix, First Aid Kits and Food", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-heal/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Body Armor: How to Take It Off, Equip and Buy It", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-get-and-equip-body-armor-in-gta-6/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Body Armor: Price & Where to Buy", url: "https://www.dexerto.com/wikis/gta-6/equipment/body-armor/", publisher: "Dexerto" }
+  - { type: reported, title: "Looking for free guns and body armor in GTA 6? Try the trunks of cop cars", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/", publisher: "PC Gamer" }
 faqs:
-  - { q: "How do you heal in GTA 6?", a: "Hold **L1** and press **Square** to use a health pill. Food, sleep and adrenaline help too; health only partly refills on its own, players report." }
-  - { q: "How do you put on body armor in GTA 6?", a: "Hold **L1**, press **R1** for the **Items** tab, and select the vest. A blue bar above your health shows it's on, players report." }
-  - { q: "Does health regenerate in GTA 6?", a: "Only **partly**, players report. Use health items, eat, or sleep to get it back up." }
+  - { q: "How do you heal in GTA 6?", a: "Hold **L1** and press **Square** to take a **Zombix** pill (**LB** + **X** on Xbox). First aid kits, food, drink and sleep help too; health only partly refills on its own." }
+  - { q: "How do you put on body armor in GTA 6?", a: "Hold **L1**, press **R1** for the **Items** tab, highlight the armor slot (bottom left) and press **X** (**A** on Xbox). A **blue bar** above your health shows it's on, confirmed by several outlets. If a parachute is in that slot, tap **R2** to switch." }
+  - { q: "Does health regenerate in GTA 6?", a: "Only **partly**: it creeps back up to a **white line** on the bar if you avoid damage. To go above it, use Zombix, food or drink, or sleep." }
+  - { q: "How much is body armor in GTA 6?", a: "**$250** for the standard vest at any **Ammu-Nation**, confirmed by several outlets; other colors and designs cost more. Police car trunks sometimes have one for free." }
+  - { q: "Can you refill body armor in GTA 6?", a: "No. Zombix, adrenaline and snacks only heal health, players report. When the blue bar is gone, put on a new vest." }
+  - { q: "How do you raise your max health in GTA 6?", a: "Train **Strength** at a gym, and get the permanent health boosts from the Mill Station Radar Base, a Port Gellhorn side quest and the UFO encounter." }
 ---
-**Health doesn't fully come back on its own in GTA 6, so you need to carry healing items.** Here's how they work, with no story spoilers.
+**Health doesn't fully come back on its own in GTA 6, so you need to carry healing items.** Here's every way to heal, how armor works, and how to raise your max health, with no story spoilers.
+
+> [!CONFIRMED]
+> From our own PS5 copy: the weapon wheel has two **quick-use** slots, a health pill on **Square** and adrenaline on **Triangle**. Confirmed by several outlets: **body armor** is sold at **Ammu-Nation** for **$250**, you equip it from the wheel's **Items** tab (**L1**, then **R1**, then **X**), it shows as a **blue bar** above your health, and **police car trunks** can hold a free vest ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6), [Beebom](https://beebom.com/gta-6-body-armor/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-get-and-equip-body-armor-in-gta-6/), [Dexerto](https://www.dexerto.com/wikis/gta-6/equipment/body-armor/), [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/)).
 
 > [!REPORTED]
-> The quick-use items on the weapon wheel are from our own PS5 copy. What each item does and the armor steps come from players' guides (sources below).
+> How much each item heals, the regeneration limit and pill tolerance come from players' guides (sources below).
 
 ## Quick-use healing items
 
 ![GTA 6 weapon wheel showing Weapons and Items tabs, with two quick-use items in the bottom-left corner](/assets/uploads/gta-6-weapon-wheel-suppressed-pistol.jpg)
 
-Hold **L1** to open the weapon wheel. In the bottom-left corner are two quick-use slots:
+Hold **L1** (**LB** on Xbox) to open the weapon wheel. In the bottom-left corner are two quick-use slots:
 
 ![Close-up of GTA 6 quick-use items: a health pill bottle (2) on Square and an adrenaline shot (2) on Triangle](/assets/uploads/gta-6-healing-items-quick-use.jpg)
 
-| Item | Button | What it does (reported) |
-| --- | --- | --- |
-| **Health pills** | **Square** | Restores health |
-| **Adrenaline** | **Triangle** | A short boost to health, stamina and Focus |
+| Item | PS5 | Xbox | What it does (reported) |
+| --- | --- | --- | --- |
+| **Zombix** (health pills) | Hold **L1**, press **Square** | Hold **LB**, press **X** | Restores health straight away; repeated doses heal **less** (games.gg) |
+| **Adrenaline** | Hold **L1**, press **Triangle** | Hold **LB**, press **Y** | A short, strong boost: fills your health, pushes it **above** the normal max and cuts the damage you take (GTABase, games.gg). Save it for emergencies |
+| **First aid kit** | Used as soon as you pick it up | Same | Heals on the spot; you can't carry it. Often on the **walls inside buildings** (games.gg) |
 
-Ours had **2 of each**. Players say you buy more at grocery stores or find them around Leonida.
+Ours had **2 of each**. **Zombix** is sold at **grocery and convenience stores**: ask the clerk if it isn't on the shelves (GTABase, games.gg). You also find it, adrenaline and trauma kits lying around, including in [police car trunks](article:gta-6-police-emergency-vehicles) and [hidden stashes](article:gta-6-hidden-packages).
 
-## Other ways to heal (reported)
+## How health works
 
-- **Health partly refills** if you stay out of trouble for a bit, but not all the way.
-- **Food:** some food restores health, and some gives a little **extra** for a while. See [eating and sleeping](article:gta-6-eat-sleep-fitness).
-- **Sleep** at a safehouse reportedly refills health fully.
-- **Strength** raises your max health: see [gyms and stats](article:gta-6-gyms-strength-cardio-focus).
+- **Partial regeneration:** stay out of trouble and health slowly comes back, but only up to a **solid white line** on the bar (games.gg; GTABase says it "partially" recovers). Above that, you need an item, food or sleep.
+- **Pill tolerance:** popping Zombix again and again heals less each time, games.gg says. In a long fight, **get behind cover** first.
+- **Food and drink:** check the heart icon. A **pink heart** restores health up to your max; an **orange heart** pushes it **above** your max for a while (games.gg). You can eat while moving or driving. See [eating and sleeping](article:gta-6-eat-sleep-fitness).
+- **Sleep** in a safehouse bed refills health (and Focus) for free.
+- **Wasted** means losing your pocket cash, unowned weapons and stash bags, and pay a BuckMe fee, and your buffs end (GTABase). See [wanted levels](article:gta-6-wanted-level).
 
-## Body armor (reported)
+## Body armor
 
-- Vests are sold at **gun stores**: see [Ammu-Nation](article:gta-6-ammu-nation-weapons). You can also find them in police cars, players say.
-- **Equip it:** hold **L1**, press **R1** for the **Items** tab, and select the vest. A **blue bar** shows above your health.
-- Healing items **don't** refill armor. When it's gone, you need a new vest.
+| What | Details |
+| --- | --- |
+| **Where to buy** | Every **Ammu-Nation** (gun store icon on the map). See [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
+| **Price** | **$250** for the standard vest; other colors and designs cost more |
+| **Free** | Sometimes in **police cruiser trunks** (Beebom, games.gg, PC Gamer) |
+| **Equip** | Hold **L1** → **R1** (Items) → highlight the armor slot (bottom left) → **X**. Press **X** again to take it off |
+| **Parachute** | Armor **shares a slot** with the parachute: tap **R2** to switch between them (Beebom, games.gg) |
+| **Spares** | Pick **Buy and Send to Trunk** to keep vests in your car; take one from the trunk through the loadout (games.gg) |
+| **How it works** | A **blue bar** above your health soaks up damage until it's empty |
+| **Refilling** | It **can't** be refilled: Zombix, adrenaline and snacks only heal health. Put on a fresh vest |
 
-More on staying alive in a scrap: [fighting](article:gta-6-fighting-weave-tackle).
+## Raise your max health
+
+- **Strength training** at a gym raises your health bar, but it drops if you skip workouts. See [gyms and stats](article:gta-6-gyms-strength-cardio-focus).
+- **Permanent boosts:** the **Mill Station Radar Base** lab drug, a night-time **Port Gellhorn** side quest and the **UFO** encounter each raise max health for good. See [permanent stat boosts](article:gta-6-permanent-stat-boosts).
+
+## Tips
+
+- **Fill both slots before a job:** a few Zombix and one adrenaline, plus a vest on.
+- **Cover first, pills second.** Healing in the open just burns pills.
+- **Eat an orange-heart snack** before a big shootout for extra health.
+- **Keep a spare vest in the trunk** of your personal car.
+- More on staying alive in a scrap: [fighting](article:gta-6-fighting-weave-tackle).

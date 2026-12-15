@@ -103,10 +103,10 @@ updateLog:
     note: >-
       Confirmed counts from our Progress → Stats page: 267 standout vehicles and
       127 unique weapon variants.
-updated: '2026-12-09'
+updated: '2026-12-13'
 lastVerified: '2026-12-08'
 ---
-**GTA 6 has more than a dozen collectible lists, and 100% needs most of them but rarely every item.** Here's every type in one place: how many there are, how many count, where to track them and our full guide for each. No story spoilers.
+**GTA 6 has more than a dozen collectible lists, and 100% needs most of them but rarely every item.** Here's every type in one place: how many there are, how many count, where to track them and our full guide for each. No story spoilers. Exploring one area at a time? See the [Key Lento](article:gta-6-key-lento-collectibles) and [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) walkthroughs, and the one-off stashes in [hidden packages](article:gta-6-hidden-packages).
 
 > [!CONFIRMED]
 > Confirmed by several outlets: the 100% targets for collectibles are **15 of 18** card sets, **100** WAiNK locations, all **33** underwater discoveries, **30** magazines, books and comics, **15** meditations, **100** Cocaine Flamingos, **70** Styles, **5** Kenton sets and **2** secret playlists ([GTA Boss](https://www.gtaboss.gg/gta-6/collectibles), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/), [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist)).

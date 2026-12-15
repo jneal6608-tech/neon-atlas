@@ -118,10 +118,10 @@ updateLog:
       Linked the gyms guide.
   - date: '2026-11-24'
     note: Added our own screenshot of eating at a diner.
-updated: '2026-12-11'
+updated: '2026-12-13'
 lastVerified: '2026-12-11'
 ---
-**You don't have to eat or sleep in GTA 6, but both help, and both change how Jason and Lucia look.** Here's how food, sleep and fitness work, with no story spoilers.
+**You don't have to eat or sleep in GTA 6, but both help, and both change how Jason and Lucia look.** Here's how food, sleep and fitness work, with no story spoilers. Some side activities raise your stats for good: see [permanent stat boosts](article:gta-6-permanent-stat-boosts).
 
 > [!CONFIRMED]
 > **Confirmed by several outlets:** food and drinks with a **heart icon** heal you; Jason's house has **free protein shakes** in the fridge; **sleeping in a safehouse bed** restores health; a **protein shake or bar after a workout** speeds up recovery; and eating into a **Calorie Surplus**, then sleeping, **adds body fat**. Agreeing sources: [OutputLag](https://outputlag.com/guides/gta-6-how-to-heal/), [Gfinity](https://www.gfinityesports.com/article/how-to-eat-and-drink-in-gta-6-complete-diet-guide), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-heal/), [Push Square](https://www.pushsquare.com/guides/gta-6-workouts-explained-and-why-to-do-them) and [PowerPyx](https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/). Rockstar North's Rob Nelson also said in an interview ([via GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-bit-too-real-for-me-rockstar-will-punish-you-if-jason-and-lucia-dont-get-a-good-nights-sleep-we-track-lots-of-things/)) that the game tracks whether you're **well rested**, that eating **quite a bit** makes them gain weight, and that muscle fades if you **stop maintaining it**.
