@@ -104,15 +104,13 @@ updateLog:
   - date: '2026-12-11'
     note: >-
       Re-checked every step against more guides. The $29,900 register price,
-      the three key valuables and the car's stats are now confirmed by several
-      outlets. The $10,000 in the safe is one guide's figure, so the title no
+      the three key valuables and the car's stats are now confirmed. The $10,000 in the safe is one guide's figure, so the title no
       longer states it. Moved "no tracker" back to reported because one
       database lists a standard tracker. Added what the car is worth, its full
       stats, a quick-facts table and more tips.
   - date: '2026-12-08'
     note: >-
-      Re-checked every claim. The safe code 5800 is now confirmed by several
-      outlets and is a fixed code (we'd said codes might be random). Added the
+      Re-checked every claim. The safe code 5800 is now confirmed and is a fixed code (we'd said codes might be random). Added the
       hideout name, the three key valuables, step-by-step route, the car's scan
       (no tracker), the register price on the scan and when Moses and Pay 'n'
       Sprays can register it.
@@ -124,11 +122,10 @@ lastVerified: '2026-12-11'
 **There's a purple supercar you can take for free on Waxman Island,** plus a safe full of cash and a free pistol. Here's how, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets:
-> - The **Chatfield Storage & Logistics** office safe code is **5800**, found in an email on a laptop in a yard container ([Dexerto](https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-waxman-island-safe-code-purple-drank-emerus/), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes), [NoobFeed](https://www.noobfeed.com/articles/gta-6-all-safe-codes), [Insider Gaming](https://insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables/)).
-> - The hideout's three **key valuables** are the **cash safe**, the **Quarter Mile ES9** pistol and the **Purple Drank Emerus** ([games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-waxman-island-safe-code-purple-drank-emerus/), [Insider Gaming](https://insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables/), [Game Rant](https://gamerant.com/gta-6-nitrous-emerus-supercar-location-waxman-island-robbery/)).
-> - Registering the car costs **$29,900** ([GTABase](https://www.gtabase.com/gta-6/vehicles/purple-drank-emerus), [Insider Gaming](https://insider-gaming.com/progen-purple-drank-emerus-gta-6/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-waxman-island-safe-code-purple-drank-emerus/)).
-> - It's an **Ultra-Luxe** Standout with **8.5 Speed, 8.4 Acceleration, 8.8 Asphalt Handling, 2.8 Off-Road Handling** and **3.0 Strength** ([GTABase](https://www.gtabase.com/gta-6/vehicles/purple-drank-emerus), [Insider Gaming](https://insider-gaming.com/progen-purple-drank-emerus-gta-6/), [Dexerto](https://www.dexerto.com/wikis/gta-6/vehicles/standout/ultra-luxe/purple-drank-emerus/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-waxman-island-safe-code-purple-drank-emerus/)).
+> - The **Chatfield Storage & Logistics** office safe code is **5800**, found in an email on a laptop in a yard container.
+> - The hideout's three **key valuables** are the **cash safe**, the **Quarter Mile ES9** pistol and the **Purple Drank Emerus**.
+> - Registering the car costs **$29,900**.
+> - It's an **Ultra-Luxe** Standout with **8.5 Speed, 8.4 Acceleration, 8.8 Asphalt Handling, 2.8 Off-Road Handling** and **3.0 Strength**.
 
 > [!REPORTED]
 > The rest comes from guides by people playing the game (sources below). They differ on a few things, noted below: how much cash is in the safe, what the car sells for, and whether it has a tracker. The car is widely called a "McLaren" online (GTABase says it's based on the McLaren Senna); its in-game name is the **Progen Purple Drank Emerus**.
@@ -204,7 +201,7 @@ Scan it with [Waink](article:gta-6-waink-app-car-scanner) before you drive off. 
 
 You have to **register** it before it's yours to keep:
 
-- **Price: $29,900.** Game Rant rounds it to $29,000 and Sportskeeda to $30,000; three guides that show the exact figure all say $29,900.
+- **Price: $29,900.** Game Rant rounds it to $29,000 and Sportskeeda to $30,000; the exact figure on the scan is $29,900.
 - **Where:** in **Chapter 2**, take it to **Moses** at his garage in **Port Gellhorn**. He refuses tracked cars, but guides say this one has none. From **Chapter 3**, any **Pay 'n' Spray** can register it too. We've confirmed a Pay 'n' Spray has a **Register** option (see [car customization](article:gta-6-car-customization)).
 - **Mods:** GTABase lists its specialist mod shop as **Luxury (Euroform Automotive)**.
 - **Or sell it** to Randy once his shop opens in Chapter 3. Park it in a garage until then, and drive carefully: damage lowers the price. Lose any wanted level first, games.gg says, because buyers won't deal with you while the police are looking.

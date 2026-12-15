@@ -20,6 +20,7 @@ sources:
   - { type: reported, title: "List of All Standout Vehicles", url: "https://game8.co/games/GTA-6/archives/638607", publisher: "Game8" }
   - { type: reported, title: "GTA 6 Standout Vehicles: All Locations, Prices and Stats", url: "https://metaforge.app/gta-6/gta-6-standout-vehicles-locations", publisher: "Metaforge" }
   - { type: reported, title: "GTA 6: What Standout Vehicles Are", url: "https://howtovideogame.com/gta-6-standout-vehicles/", publisher: "How To Video Game" }
+  - { type: reported, title: "How to Get Truffade Andrew Node's Thrax in GTA 6", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-get-truffade-andrew-nodes-thrax-legit-gta-6/", publisher: "games.gg" }
 faqs:
   - { q: "How many standout vehicles are in GTA 6?", a: "Guides count about **281** (PowerPyx and Beebom; GTA Boss lists 282). Our own **Progress → Stats** page showed **267**, so the total on your screen may differ. See the section on counts for why." }
   - { q: "Do you need standout vehicles for 100% in GTA 6?", a: "No, guides say. The 100% list asks for **200 of 277 base-model vehicles**, and no trophy needs standouts." }
@@ -34,7 +35,7 @@ lastVerified: '2026-12-14'
 **Standout vehicles are GTA 6's rare cars:** customized one-offs of normal models, often faster and always better looking. Here's how many there are, the best ones and where they're parked, with no story spoilers.
 
 > [!CONFIRMED]
-> **Andrew Node's Thrax** sits in a mansion garage on **Starfish Island**, unlocked through the No Flusher side quest, and costs **$70,000** to register: confirmed by several outlets ([GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags), [Beebom](https://beebom.com/best-gta-6-standout-vehicles/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-get-truffade-andrew-nodes-thrax-legit-gta-6/)).
+> **Andrew Node's Thrax** sits in a mansion garage on **Starfish Island**, unlocked through the No Flusher side quest, and costs **$70,000** to register.
 
 > [!REPORTED]
 > The **267** is from our own PS5 stats page. The other totals, styles, stats and spots come from players' guides (sources below), which don't all agree on the total.
@@ -98,7 +99,7 @@ Stats are GTA Boss's and Beebom's ratings out of 10; register prices are what a 
 | **Purple Drank Emerus** | Progen Emerus | 8.8 | A hideout on **Waxman Island** | See the [Waxman Island Emerus](article:gta-6-waxman-island-emerus) |
 | **Atlantic Volatus** (helicopter) | Buckingham Volatus | – | A hangar at **Vice City International Airport** | See [planes and helicopters](article:gta-6-planes-helicopters) |
 
-Other standouts guides rate highly: **Bareback Cypher**, **Big Cat Furia**, **Class Act Comet**, **Driveshaft Banshee**, **Valiant Tempesta**, **Lipgloss Vitello** and **Truth & Justice Caracara** (Dexerto). Beebom warns: if you also want the **Devil's Rope Gauntlet**, finish [Randy's car requests](article:gta-6-strangers-and-freaks) first, because handing it over for a request loses it.
+Other standouts guides rate highly: **Bareback Cypher**, **Big Cat Furia**, **Class Act Comet**, **Driveshaft Banshee**, **Valiant Tempesta**, **Lipgloss Vitello** and **Truth & Justice Caracara** (Dexerto). Beebom warns: if you also want the **Devil's Rope Gauntlet**, finish [Randy's car requests](article:gta-6-randys-wish-list) first, because handing it over for a request loses it.
 
 Some side characters give standouts as rewards (for example **Yago's Elegy** and **Freddie's Dubsta**): see [Strangers & Freaks](article:gta-6-strangers-and-freaks). Ultimate Edition owners also get **Wyman's** rebuilt classics: see [Wyman's cars](article:gta-6-wymans-cars).
 

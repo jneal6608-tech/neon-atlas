@@ -1,7 +1,7 @@
 ---
 title: About Neon Atlas
 description: Neon Atlas is an independent, unofficial GTA VI guide that labels every claim as confirmed, reported or unconfirmed and links to its source.
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 {{siteName}} is an **independent, unofficial guide to Grand Theft Auto VI**. We are fans, not Rockstar Games, and we have no connection to Rockstar Games or Take-Two Interactive.
 
@@ -10,12 +10,12 @@ updated: 2026-11-15
 Big game launches drown in noise: rumours repeated as fact, old leaks presented as news, and pages that never say where their information came from. We wanted a guide that does three things consistently:
 
 1. **Answers the question first.** The answer is at the top of the page, before any background.
-2. **Shows its work.** Every page lists its sources, and every important claim is labeled *confirmed* (official), *reported* (another outlet, not yet confirmed by Rockstar), *unconfirmed* or *prediction*.
+2. **Shows its work.** Every page lists its sources, and every important claim is labeled *confirmed* (stated by Rockstar, seen in our own play, or reported the same way by several trusted outlets that played the game), *reported* (from other outlets, not yet confirmed), *unconfirmed* or *prediction*.
 3. **Stays current.** Every page shows when it was last updated and when its facts were last checked. When something changes, we update the page and note what changed.
 
 ## What we will and won't publish
 
-Before release, we only publish what can be verified from official material: Rockstar's website, the Rockstar Store, Rockstar Support, and the platform holders. Mission info, controls and gameplay mechanics go up **only after we have verified them in the game**. We don't write guides for things we haven't seen.
+We publish what we can check: Rockstar's own website, Store and Support pages, the platform holders, our own play, and guides by other outlets that played the game, always linked and labeled. Anything we haven't confirmed is labeled *reported*. We don't publish story spoilers in our guides, and we never invent details.
 
 Community discoveries are welcome and credited to the people who found them, once we've been able to check them.
 

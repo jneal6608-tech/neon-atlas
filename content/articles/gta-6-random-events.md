@@ -16,7 +16,7 @@ sources:
   - { type: reported, title: "How to Find Lucky Dog in GTA 6 - Secret Jet Ski Dog Location", url: "https://insider-gaming.com/how-to-find-lucky-dog-in-gta-6-secret-jet-ski-dog-location/", publisher: "Insider Gaming" }
   - { type: reported, title: "Luxury Watch Locations in Grand Theft Auto 6: Known Finds", url: "https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/", publisher: "games.gg" }
 faqs:
-  - { q: "How many random events are in GTA 6?", a: "Players have mapped about **560** random event spots so far, and more keep turning up." }
+  - { q: "How many random events are in GTA 6?", a: "Players have mapped about **560** random event spots, and more keep turning up." }
   - { q: "What is the best random event for money in GTA 6?", a: "The **armored truck** events in Vice City, players report: the cash bags are worth about **$10,800** and **$15,000**." }
   - { q: "Do random events repeat in GTA 6?", a: "Some do, players report, and some only happen at night or after you've progressed further. If you miss one, come back later." }
   - { q: "Do random events count toward 100% in GTA 6?", a: "Guides don't list them as a 100% requirement, but some give watches and guns that help with other goals." }
@@ -29,7 +29,7 @@ faqs:
 ## How random events work
 
 - They **start on their own** as you drive or walk past: a crash on the roadside, a robbery in progress, someone waving you down.
-- Players have mapped about **560 spots** so far, all over the map.
+- Players have mapped about **560 spots**, all over the map.
 - Some only happen **at night**, and some only **after you've progressed further** in the game.
 - Most are quick: help someone, stop a crime, or take what's left behind.
 - **Drugs and marked bills** you pick up go to a [fence](article:gta-6-fence-stolen-goods).

@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Public Transport: Every Train Station, Bus and Ferry"
-seoTitle: "GTA 6 Trains, Buses and Ferries: All Stations"
-description: "How GTA 6 public transport works: riding buses, trains and the ferry, fares and skip costs, all 25 train stations, both ferry terminals and the Rail Tour."
+title: "GTA 6 Public Transport: Train Stations, Buses and Ferries"
+seoTitle: "GTA 6 Trains, Buses and Ferries: Stations & Fares"
+description: "How GTA 6 public transport works: riding buses, trains and the ferry, fares and skip costs, the 25 train stations, both ferry terminals and the Rail Tour."
 answer: "Yes, you can ride GTA 6's **buses, trains and ferry** as a passenger. Wait at a stop, board, **sit down** to pay, then ride or **skip the journey** for a small fee. Guides list **25 train stations** on **4 lines** and **2 ferry terminals** (Waxman Island and Dalton Island, **$50** a crossing). You can't call them like a taxi."
 category: gameplay
 status: published
@@ -30,14 +30,14 @@ faqs:
   - { q: "Can you drive a train in GTA 6?", a: "Not that anyone has shown. Guides say you can only ride trains as a passenger. You can steal and drive a city bus, but you can't register it." }
   - { q: "Does riding a train count for the Rail Tour challenge if you skip?", a: "No. Guides say skipping the journey doesn't count, so ride at least a mile in each county for real, all in one in-game day." }
 ---
-**GTA 6 has working buses, trains and a ferry that run to a timetable, and you can ride all of them.** Here's how public transport works, what it costs, every train station and ferry terminal, and the Rail Tour challenge, with no story spoilers. For taxis and the RydeMe app, see [fast travel](article:gta-6-fast-travel).
+**GTA 6 has working buses, trains and a ferry that run to a timetable, and you can ride all of them.** Here's how public transport works, what it costs, the train stations and ferry terminals, and the Rail Tour challenge, with no story spoilers. For taxis and the RydeMe app, see [fast travel](article:gta-6-fast-travel).
 
 > [!REPORTED]
 > The map's **Bus Stops**, **Train Stations** and **Ferry Terminals** filters are from our own PS5 copy. Fares, skip prices, the station list and the routes come from guides by people playing the game (sources below). Guides disagree on some prices, and we say where.
 
 ## How public transport works
 
-- **Rockstar built it to work.** Rockstar North's head of development, Phil Hooker, told Edge magazine the game has a full **train system** and **bus routes**, and that he memorised the routes and made sure the buses always turn up, PC Gamer reports.
+- **It runs on routes.** Buses and trains follow fixed lines and stop at set stops and stations.
 - **You can't call it.** Unlike a taxi, you go to a stop, wait, and board when it arrives.
 - **Find a stop:** open the map's **Vehicles** tab (the car icon). It lists **Bus Stops**, **Train Stations** and **Ferry Terminals** (we've seen this on our copy). Guides add that **holding D-pad down** shows nearby stops on the minimap.
 
@@ -64,18 +64,18 @@ Either way, a bus is far cheaper than a taxi or RydeMe skip (about $100 on top o
 
 **Bus troubles:** GameRant warns buses can run late, sometimes for good. If yours doesn't show after the time on the board, wait a minute, then try another stop.
 
-**Bus stop list:** no guide we trust lists every bus stop yet. The in-game list on the Vehicles tab is the best checklist: it names each stop and its line.
+**Bus stop list:** no guide we trust lists every bus stop. The in-game list on the Vehicles tab is the best checklist: it names each stop and its line.
 
 ## Trains
 
 - Guides list **25 train stations** on **four lines**: the **Amloco Railway**, **Mule City Line**, **Mule Airport Line** and **Central Line**.
 - Wait on the platform for the train, get on when it stops, and **sit down** to pay, GameRant reports.
 - You can only get off at **stations on that line**.
-- **Skipping:** guides say you can skip by choosing a station on the line and holding **Triangle / Y**. Gfinity puts a long train trip at **$30**; Sportskeeda says the fee depends on where you're going. GTA Boss hasn't confirmed train skips yet.
+- **Skipping:** guides say you can skip by choosing a station on the line and holding **Triangle / Y**. Gfinity puts a long train trip at **$30**; Sportskeeda says the fee depends on where you're going. GTA Boss doesn't mention train skips.
 - **The Amloco Railway** is the long-distance line: GameRant reports it's the **only line that runs through all five counties**, and a full loop takes about **30 to 40 minutes** of real time.
 - The other three lines stay in and around **Vice City**, guides report.
 
-### Every train station (PowerPyx's list)
+### The 25 train stations (PowerPyx's list)
 
 This is PowerPyx's list of all 25, by county, as the names show in the game's station list. A few stations are listed under their **line name** (like "Mule City Line 2") rather than a place. The line column comes from FinalBoss and GameRant where they place a station.
 
@@ -147,9 +147,6 @@ GTABase also lists a **Metrotrain**, a **Rental Bus** and a **Sea Cab** in the s
 - **A train: no.** Sportskeeda reports there's no known way to drive one; you ride trains as a passenger. GTABase lists trains as vehicles you can't register.
 - Sportskeeda also reports a train **slows down and stops** if you stand on the tracks far enough ahead of it. Stand too close and it hits you.
 
-## Losing the police on a bus
-
-Hooker told Edge that if the police **don't see you get on** a bus or train and you leave the wanted area, they have no reason to search it. So board out of sight and ride out of the red zone. It won't help if they're watching. More on escaping: [wanted level](article:gta-6-wanted-level).
 
 ## Challenges that use trains
 

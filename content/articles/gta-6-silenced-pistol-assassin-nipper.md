@@ -81,8 +81,8 @@ updateLog:
   - date: '2026-12-09'
     note: >-
       Re-checked the location, unlock and what the gun does. The wreck's name
-      (Derelict Spy Vessel), its spot and Chapter 1 access are now confirmed by
-      several outlets, so we dropped the "check nearby islands" note. Added
+      (Derelict Spy Vessel), its spot and Chapter 1 access are now confirmed,
+      so we dropped the "check nearby islands" note. Added
       stats, what makes it unique, how to get it back if you lose it, and moved
       the Smuggler Gorse shotgun to the northernmost Permit Keys island.
   - date: '2026-11-24'
@@ -95,7 +95,7 @@ lastVerified: '2026-12-09'
 **GTA 6's legendary silenced pistol is free if you know where to look, and you can grab it in Chapter 1.** Here's where it is, what makes it different and how to keep it, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: the **Assassin Nipper .38** is free in the **Derelict Spy Vessel**, a beached wooden boat at the **southern tip of a long island in the Permit Keys**, inside a **compartment in its deck**. You can get it from **Chapter 1**, and once you have it, it **stays unlocked** and you can get it back from a weapon locker ([GTA Boom](https://www.gtaboom.com/gta-6-chapter-1-legendary-weapon-locations-2ea1), [Beebom](https://beebom.com/gta-6-secret-silenced-pistol-location/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-assassin-pistol-smuggler-shotgun-locations/), [Game Rant](https://gamerant.com/gta-6-how-get-silenced-pistol-assassin-nipper-38-unique-legendary-weapon/)).
+> The **Assassin Nipper .38** is free in the **Derelict Spy Vessel**, a beached wooden boat at the **southern tip of a long island in the Permit Keys**, inside a **compartment in its deck**. You can get it from **Chapter 1**, and once you have it, it **stays unlocked** and you can get it back from a weapon locker.
 
 > [!REPORTED]
 > The stats, the button to open the hatch and the note inside come from two guides each (sources below). We haven't picked it up in our own game yet.

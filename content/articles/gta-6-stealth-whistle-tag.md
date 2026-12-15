@@ -32,7 +32,7 @@ faqs:
 > From stealth guides by people playing the game (sources below), plus our own PS5 settings and gun store screens. The **whistle** and **tag** buttons come from one detailed guide (GTABase), so check the on-screen prompt if yours differ.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: **crouch** is **Circle** on PS5 and **B** on Xbox with the Default controls ([GTABase](https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide), [Beebom](https://beebom.com/gta-6-crouch-control/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-crouch-in-gta-6/)). A **stealth takedown** is: sneak up behind, **hold R2 / RT**, then **press Square / X repeatedly** ([GTABase](https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide), [NoobFeed](https://www.noobfeed.com/articles/gta-6-stealth-takedowns), [Dexerto](https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/)). On our own PS5, the Default scheme puts **Focus** on **L3 + R3** and **cover** on **R1**.
+> **Crouch** is **Circle** on PS5 and **B** on Xbox with the Default controls. A **stealth takedown** is: sneak up behind, **hold R2 / RT**, then **press Square / X repeatedly**. On our own PS5, the Default scheme puts **Focus** on **L3 + R3** and **cover** on **R1**.
 
 ## Stealth controls (Default scheme)
 

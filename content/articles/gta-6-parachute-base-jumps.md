@@ -30,7 +30,7 @@ faqs:
 **Parachutes are back in GTA 6, along with 25 base jumps from the tallest roofs and peaks in Leonida.** Here's how to get a parachute, the controls, every base jump and how they count for 100%.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: you **buy a parachute at Ammu-Nation** or get **free ones at base jumps** (and on top of **Mount Kalaga**); it **shares the item wheel slot with body armor**; you open it with **X** (PS5) or **A** (Xbox) while falling; you only **buy it once** and pick it up again from the rack; and there are **25 base jumps**. [GTABase](https://www.gtabase.com/gta-6/articles/how-to-use-a-parachute-in-gta-6-and-all-base-jump-locations-rewards), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-get-a-parachute/), [Beebom](https://beebom.com/gta-6-parachute-guide/), [PowerPyx](https://www.powerpyx.com/gta-6-all-base-jump-locations/) and [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/) agree on these.
+> You **buy a parachute at Ammu-Nation** or get **free ones at base jumps** (and on top of **Mount Kalaga**). It **shares the item wheel slot with body armor**, you open it with **X** (PS5) or **A** (Xbox) while falling, and you only **buy it once**, then pick it up again from the rack. There are **25 base jumps**.
 
 > [!REPORTED]
 > Prices, the other buttons, par times and the base jump list come from players' guides (sources below). Where they disagree, we say so.
@@ -64,7 +64,7 @@ faqs:
 | Drop the parachute just above the ground | **Triangle** | **Y** |
 | Restart a base jump | Hold **Square** | Hold **X** |
 
-- Only the **open** button is confirmed by several outlets; the rest are from one or two guides (games.gg and Beebom).
+- The buttons other than **open** come from games.gg and Beebom.
 - The control scheme (Default or Classic) doesn't change the parachute buttons, GTABase says.
 - You can hide the pack on your back. It still works when it's hidden, as long as it's switched on.
 
@@ -114,7 +114,7 @@ Names and counties from GTABase and PowerPyx, which list the same 25 jumps (Powe
 | 25 | **Providence Canyon Antenna Mast** | Kelly County | Antenna mast **northwest of the Thrillbilly club** |
 
 - **Where they are:** GTABase says jumps 1 to 19 sit on the **western side** of Vice-Dale County. Most are city rooftops, so you can do several in one trip.
-- **Par times** above are from games.gg; other guides haven't published the rest yet.
+- **Par times** above are from games.gg, which only lists those three.
 
 ## Rewards, 100% and the trophy
 

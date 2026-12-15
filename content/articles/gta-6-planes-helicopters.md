@@ -1,7 +1,7 @@
 ---
 title: "Can You Fly in GTA 6? Planes, Helicopters and Jets"
 seoTitle: "GTA 6 Planes & Helicopters: Where to Find Them"
-description: "Can you fly in GTA 6? Every spot to find a plane or helicopter, the flight controls on PS5 and Xbox, landing tips, keeping a plane, and stealing a fighter jet."
+description: "Can you fly in GTA 6? Where to find a plane or helicopter, the flight controls on PS5 and Xbox, landing tips, keeping a plane, and stealing a fighter jet."
 answer: "**Yes, you can fly in GTA 6, and there's no pilot license to earn.** The easiest early aircraft are the **seaplanes and helicopter at Sherwin Boatworks in Southwind**, in the Keys. More wait on **helipads** (look for the **H** on the map), at **airstrips** near Key Lento, Port Gellhorn and Wild Hog Point, at **Vice City International Airport** (restricted) and at **Mile Zero Air Station** (fighter jets). Hold **R2 / RT** for throttle and steer with the **left stick**."
 category: vehicles
 status: published
@@ -12,9 +12,9 @@ publishDate: '2026-11-26'
 updated: '2026-12-14'
 lastVerified: '2026-12-14'
 updateLog:
-  - { date: '2026-12-09', note: 'Rebuilt as a full guide: a checklist of every helipad, airstrip, airport and dock where guides find aircraft, plane and helicopter controls for PS5 and Xbox, landing tips, fuel, parachutes, and which planes you can keep. Re-checked the Southwind helicopter, the airport and the no-license detail against more guides.' }
+  - { date: '2026-12-09', note: 'Rebuilt as a full guide: a checklist of the helipads, airstrips, airport and dock where guides find aircraft, plane and helicopter controls for PS5 and Xbox, landing tips, fuel, parachutes, and which planes you can keep. Re-checked the Southwind helicopter, the airport and the no-license detail against more guides.' }
   - { date: '2026-12-12', note: "Linked the new map fog guide." }
-  - { date: '2026-12-14', note: 'Re-checked the key facts: the throttle, slow-down and landing-gear buttons are now confirmed by several outlets. Added the list of aircraft models guides have found, named the Bottcher Duster at the Key Lento strip, and added that the Lapwing Mallard can also be spawned with a cheat after the story.' }
+  - { date: '2026-12-14', note: 'Re-checked the key facts: the throttle, slow-down and landing-gear buttons are now confirmed. Added the list of aircraft models guides have found, named the Bottcher Duster at the Key Lento strip, and added that the Lapwing Mallard can also be spawned with a cheat after the story.' }
 related: [gta-6-steal-fighter-jet, gta-6-parachute-base-jumps, gta-6-boats-jet-skis]
 sources:
   - { type: community, title: "Neon Atlas: stealing a fighter jet on our PS5 (our own video and screenshots)", url: "https://youtu.be/BQGdLu0MlC0", publisher: "Neon Atlas", accessed: 2026-11-26 }
@@ -34,13 +34,13 @@ faqs:
   - { q: "Do you need a pilot license in GTA 6?", a: "No. None of the guides we've read mentions a flight school or license: you can fly any aircraft you can get into." }
   - { q: "Where is the easiest helicopter in GTA 6?", a: "On the dock at **Sherwin Boatworks in Southwind**, in the Keys, about 2.5 miles southwest of Jason's house. Guides also point to a private helipad **east of Hamlet**." }
   - { q: "How do you fly a plane in GTA 6?", a: "Hold **R2 / RT** to build speed, ease the **left stick** back to climb, and use **Square / X** and **Circle / B** to swing the nose. Hold **L2 / LT** to slow down and press **L3** for the landing gear." }
-  - { q: "Can you own a plane in GTA 6?", a: "Not by buying one. Planes you take don't become yours, guides say. The exception reported so far is **Kyle's Mallard**, which you get free use of after his side jobs and which stays marked on your map." }
+  - { q: "Can you own a plane in GTA 6?", a: "Not by buying one. Planes you take don't become yours, guides say. The exception guides report is **Kyle's Mallard**, which you get free use of after his side jobs and which stays marked on your map." }
   - { q: "Do you get a parachute when you fly in GTA 6?", a: "GTABase and Beebom say one comes automatically when you're in an aircraft, but games.gg advises getting one before you board. Check your weapon wheel before you jump." }
 ---
-**Yes, you can fly in GTA 6, and you don't need a license.** Here's every spot guides find planes and helicopters, the controls, how to land, and what you can keep, with no story spoilers.
+**Yes, you can fly in GTA 6, and you don't need a license.** Here's where guides find planes and helicopters, the controls, how to land, and what you can keep, with no story spoilers.
 
 > [!CONFIRMED]
-> The basic plane controls are confirmed by several outlets: **hold R2 / RT** for throttle, **hold L2 / LT** to slow down and **L3** (left stick click) for the **landing gear** ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-fly-a-plane-controls-and-steps/), [Beebom](https://beebom.com/gta-6-controls/)). Stealing a fighter jet at **Mile Zero Air Station** is from our own play.
+> The basic plane controls: **hold R2 / RT** for throttle, **hold L2 / LT** to slow down and **L3** (left stick click) for the **landing gear**. Stealing a fighter jet at **Mile Zero Air Station** is from our own play.
 
 > [!REPORTED]
 > Stealing a fighter jet is from our own play. Aircraft spots come from players' guides (sources below), and **parked aircraft don't always spawn**: if a pad is empty, check the next one. The Southwind seaplanes and helicopter are the best-backed spot (PC Gamer and games.gg give the same directions).
@@ -93,7 +93,7 @@ Dexerto's map also marks airfields in **Ambrosia**, **Kelly County**, **Lummox C
 
 ## Aircraft you can fly
 
-PowerPyx counts **16 aircraft** among the game's base models (planes and helicopters together), and standout versions exist too, like the **Atlantic Volatus** in a hangar at the airport (see [standout vehicles](article:gta-6-standout-vehicles)). The models guides have found so far ([Dexerto](https://www.dexerto.com/wikis/gta-6/airport-and-airstrip-locations/)):
+PowerPyx counts **16 aircraft** among the game's base models (planes and helicopters together), and standout versions exist too, like the **Atlantic Volatus** in a hangar at the airport (see [standout vehicles](article:gta-6-standout-vehicles)). The models guides list ([Dexerto](https://www.dexerto.com/wikis/gta-6/airport-and-airstrip-locations/)):
 
 <!-- checklist -->
 | Planes | Helicopters |

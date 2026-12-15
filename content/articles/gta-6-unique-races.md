@@ -33,10 +33,10 @@ faqs:
 **GTA 6 has 40 unique races, and you only need to win 30 of them for 100%.** Here's every racing group, where to find it and how it unlocks, with no story spoilers.
 
 > [!CONFIRMED]
-> **There are 40 unique races, and 100% needs 30 wins.** This is confirmed by several outlets: the "30 of 40 Unique Races Won" row appears on the in-game 100% list as reported by [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/), [FinalBoss](https://finalboss.io/gta-6-all-race-locations) and [Push Square](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist).
+> **There are 40 unique races, and 100% needs 30 wins**: the in-game 100% list has a "30 of 40 Unique Races Won" row.
 
 > [!CONFIRMED]
-> **The Hit 'N Run VC street races unlock in Chapter 3, starting in Salton.** Confirmed by several outlets: [PowerPyx](https://www.powerpyx.com/gta-6-all-unique-race-locations/), [GTABase](https://www.gtabase.com/gta-6/articles/how-to-participate-in-street-races-in-gta-6) and [Push Square](https://www.pushsquare.com/guides/gta-6-join-a-street-race-yago-walkthrough).
+> **The Hit 'N Run VC street races unlock in Chapter 3, starting in Salton.**
 
 > [!REPORTED]
 > Everything else comes from guides by people playing the game (sources below). The group sizes match across PowerPyx, GTABase and FinalBoss. Race names come from GTABase's race map. Which meet each street race starts from, and which Animal Crackers race is at which ranch, comes from fan race maps, so treat those columns as a guide.

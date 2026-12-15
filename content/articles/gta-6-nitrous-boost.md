@@ -26,7 +26,7 @@ faqs:
 **Nitrous in GTA 6 is a $5,000 mod shop upgrade that you fire with the left stick.** Here's how to fit it, how to use it on PS5 and Xbox, and how to stop it honking the horn instead.
 
 > [!REPORTED]
-> The **Boost** option in the mod shop's Performance tab and the **hold or press** setting for Nitrous are from our own PS5 copy. The price, the button and how it refills come from guides by people playing the game (sources below); only two outlets we could read give them, so they stay reported.
+> The **Boost** option in the mod shop's Performance tab and the **hold or press** setting for Nitrous are from our own PS5 copy. The price, the button and how it refills come from guides by people playing the game (sources below).
 
 ## How to install nitrous
 

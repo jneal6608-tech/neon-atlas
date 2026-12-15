@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Missables: Everything You Can Miss (No Spoilers)"
-seoTitle: "GTA 6 Missables: Full Checklist by Chapter"
-description: "Every GTA 6 missable guides report, chapter by chapter: unique weapons, cars, garages, cards, magazines and timed jobs, plus what's safe to leave until later."
+title: "GTA 6 Missables: What You Can Miss (No Spoilers)"
+seoTitle: "GTA 6 Missables: Checklist by Chapter"
+description: "The GTA 6 missables guides report, chapter by chapter: unique weapons, cars, garages, cards, magazines and timed jobs, plus what's safe to leave until later."
 answer: "Nothing on GTA 6's **100% list** and **no trophy** is truly missable, guides agree. What you can lose for good is **extras**: unique weapons like **Donnie's H&L .38** (Chapter 1), the **Del Rio Boulevard** and **Southside Storage** garages (Chapter 3), a few **cards and magazines**, and **timed jobs** marked with an **hourglass**. There's **no mission replay**, so **save manually before each chapter ends**."
 category: guides
 status: published
@@ -23,16 +23,16 @@ sources:
   - { type: reported, title: "GTA 6 100% Completion Guide & Interactive Checklist", url: "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 100% Completion Checklist and Requirements", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/", publisher: "games.gg" }
 faqs:
-  - { q: "Is anything missable for 100% in GTA 6?", a: "No. GTABase, PowerPyx, games.gg and FinalBoss all say every 100% requirement can still be done in free roam after the story, and everything you do before then counts." }
+  - { q: "Is anything missable for 100% in GTA 6?", a: "No. Every 100% requirement can still be done in free roam after the story, and everything you do before then counts." }
   - { q: "Are there missable trophies in GTA 6?", a: "PowerPyx lists **0 missable trophies**. The only worry players raise is the early meditation spot in Chapter 1, and PowerPyx and FinalBoss say the meditation trophy doesn't need it. Keep a Chapter 1 save until that trophy pops if you want to be safe." }
   - { q: "Can you replay missions in GTA 6?", a: "No. There's no mission replay and no chapter select, so a manual save from before a mission or chapter end is the only way back to something you missed." }
   - { q: "What does the hourglass icon mean in GTA 6?", a: "It marks a **timed optional job**. If you leave it too long, it can expire for good, guides report, so do hourglass jobs as soon as they appear." }
   - { q: "What's the most important missable in GTA 6?", a: "Guides most often flag the free **Del Rio Boulevard Garage** and its pink **Pfister Growler** (Chapter 3), **Donnie's H&L .38** revolver (Chapter 1) and **Monty's 1992 Pistol** (Chapter 3). None of them counts for 100%." }
 ---
-**GTA 6 won't lock you out of 100% or the Platinum, but it can lock you out of some nice extras.** Here's every missable guides report, chapter by chapter, with no story: just what to grab and by when.
+**GTA 6 won't lock you out of 100% or the Platinum, but it can lock you out of some nice extras.** Here are the missables guides report, chapter by chapter, with no story: just what to grab and by when.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: **nothing on the 100% Completion list is missable**. Every requirement can still be done in free roam after the story, and progress made during the story counts ([GTABase](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/), [FinalBoss](https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5)). There's also **no mission replay**, as our [beginner tips](article:gta-6-beginner-tips) set out.
+> **Nothing on the 100% Completion list is missable.** Every requirement can still be done in free roam after the story, and progress made during the story counts. There's also **no mission replay**, as our [beginner tips](article:gta-6-beginner-tips) set out.
 
 > [!REPORTED]
 > The individual missables below come from players' chapter guides (sources at the bottom). Most items appear in two or more guides; where only one guide mentions something, we say so.
@@ -49,7 +49,7 @@ A few more habits:
 
 ## What is NOT missable
 
-Good news first. These stay open in free roam after the story, guides agree:
+Good news first. These stay open in free roam after the story:
 
 - **Everything on the 100% list**: robberies, fencing totals, collectibles, activities, stunts and discoveries. See the [100% checklist](article:gta-6-100-percent-completion).
 - **Every trophy.** PowerPyx lists **0 missable trophies**. The full list is in our [trophy guide](article:gta-6-trophy-list).
