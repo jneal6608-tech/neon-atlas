@@ -12,6 +12,7 @@ publishDate: '2026-12-15'
 related: [gta-6-how-to-steal-cars, gta-6-fence-stolen-goods, gta-6-vehicle-trackers]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI on PS5, Lucia's Progress > Stats > Time & Money screen and the La Perle Pay 'n' Spray Stored Vehicles sell screen (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-pause-menu-stats-progress/", publisher: "Neon Atlas" }
+  - { type: official, title: "Grand Theft Auto VI: GTA+ benefits", url: "https://www.rockstargames.com/VI/gta-plus", publisher: "Rockstar Games" }
   - { type: reported, title: "How to Sell Cars in GTA 6: Car Buyers, Trackers and Prices", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-sell-cars-in-grand-theft-auto-6/", publisher: "games.gg" }
   - { type: reported, title: "How to Sell Cars and Other Vehicles in GTA 6", url: "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6", publisher: "GTABase" }
   - { type: reported, title: "How to Steal Cars in GTA 6: Locks, Trackers and WAiNK", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-car-stealing", publisher: "GTA Boss" }
@@ -85,7 +86,7 @@ Scan the car with the **WAiNK** app before you take it (**D-pad Up**, aim, hold 
 
 Registered cars and cars in your garages are sold at a **Pay 'n' Spray**. On our PS5 copy, the La Perle Pay 'n' Spray menu has a second tab: press **R1** to switch from **Services** to **Stored Vehicles**, pick a car and press **X (Sell)**. Our **Lucia's Growler** showed **+$13,650** next to the **BuckMe** icon, and the menu marks which car is the character's **current personal vehicle**. The car is gone for good and its garage space frees up, games.gg reports.
 
-That's handy when your garages are full: sell an old car from the list instead of driving it in. More garage space: [garages and properties](article:gta-6-garages-properties).
+That's handy when your garages are full: sell an old car from the list instead of driving it in. **GTA+** members get **10% more** for cars they own, Rockstar says: see [GTA+ benefits](article:gta-6-free-month-gta-plus-redeem). More garage space: [garages and properties](article:gta-6-garages-properties).
 
 ## What you can't sell
 
