@@ -27,7 +27,7 @@ faqs:
 **The 1010 murals are a small photo hunt in Vice City: snap five rooftop and street paintings with your phone and you win a one-off Grotti Cheetah and a free garage.** Here's where to stand for each one, how to start it and what you get. No story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: there are **5** murals (the same five names in every guide), you photograph them with the **phone's Camera app** rather than WAiNK, they **don't count** toward the 100 WAiNK scans or 100%, and the prize garage opens with code **1010** and holds a **'95 Grotti Cheetah** ([PowerPyx](https://www.powerpyx.com/?p=375679), [GamesRadar+](https://www.gamesradar.com/uk/games/grand-theft-auto/gta-6-1010-murals/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mural-locations-1010-street-art/), [FinalBoss](https://finalboss.io/gta-6-ahol-street-art-murals), [GTA Boss](https://www.gtaboss.gg/gta-6/collectibles/1010-murals)).
+> There are **5** murals. You photograph them with the **phone's Camera app** rather than WAiNK, they **don't count** toward the 100 WAiNK scans or 100%, and the prize garage opens with code **1010** and holds a **'95 Grotti Cheetah**.
 
 > [!REPORTED]
 > Exact photo spots, when the Snapmatic post appears and how registering the car works come from players' guides (sources below). Guides disagree on two small things, explained further down.

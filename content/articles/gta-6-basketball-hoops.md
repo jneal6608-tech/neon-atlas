@@ -20,7 +20,7 @@ sources:
   - { type: reported, title: "GTA 6 Golf, Pool and Arcade Locations for 100% Completion", url: "https://finalboss.io/gta-6-golf-mini-golf-locations", publisher: "FinalBoss" }
   - { type: reported, title: "GTA 6 All Challenges Guide", url: "https://www.powerpyx.com/gta-6-all-challenges-guide/", publisher: "PowerPyx" }
 faqs:
-  - { q: "How many basketball hoops are in GTA 6?", a: "**100**, spread over all five counties. That number is confirmed by several outlets." }
+  - { q: "How many basketball hoops are in GTA 6?", a: "**100**, spread over all five counties." }
   - { q: "How many basketball hoops do you need for 100% in GTA 6?", a: "**90 of 100.** Each hoop counts once, so scoring again at a hoop you've already done adds nothing." }
   - { q: "Do you have to make the shot for a hoop to count?", a: "**Yes.** A hoop only ticks off when the ball goes in. Guides say distance doesn't matter, so a layup right under the rim counts the same as a long shot." }
   - { q: "How do you shoot a basketball in GTA 6?", a: "Pick up the ball with **L1**, hold **L2** to aim and press **R2** to shoot, timing it so the shrinking circle lines up with the target ring. Or run at the hoop and press **R2** for a layup." }
@@ -32,12 +32,12 @@ faqs:
 ![GTA 6 basketball hoop under a green stilt house in the Keys, with Jason walking up to it](/assets/ours/art/gta-6-basketball-hoops.jpg)
 
 > [!CONFIRMED]
-> **100 hoops, and you must score a basket for one to count**, is confirmed by several outlets: [PowerPyx](https://www.powerpyx.com/gta-6-all-basketball-hoop-locations), [Push Square](https://www.pushsquare.com/guides/guides/gta-6-basketball-hoop-locations) and [GTABase](https://www.gtabase.com/side-missions/gta-6/basketball) all say so from their own games. The **90 of 100** target for 100% is the same in [GTABase's](https://www.gtabase.com/side-missions/gta-6/basketball), [PowerPyx's](https://www.powerpyx.com/gta-6-all-basketball-hoop-locations), [games.gg's](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/) and [FinalBoss's](https://finalboss.io/gta-6-100-percent-completion) checklists.
+> There are **100 hoops**, and you must **score a basket** for one to count. You need **90 of 100** for 100%.
 >
-> **The controls (L2 / LT to aim, R2 / RT to shoot)** and **the map filter (Exploration → Basketball Hoops)** are also confirmed by several outlets: [Push Square](https://www.pushsquare.com/guides/guides/gta-6-basketball-hoop-locations), [GTABase](https://www.gtabase.com/side-missions/gta-6/basketball) and [FinalBoss](https://finalboss.io/gta-6-golf-mini-golf-locations) give the same buttons, and Push Square, PowerPyx and FinalBoss the same map filter.
+> Hold **L2 / LT** to aim and press **R2 / RT** to shoot. The hoops show on the map under **Exploration → Basketball Hoops**.
 
 > [!REPORTED]
-> **The hoop list is PowerPyx's map of all 100, in our own words**, with extra street names from Push Square where they clearly match. PowerPyx is the only readable source that lists all 100 (Push Square's page covers 11 so far), so the county split (18, 49, 14, 14, 5) is PowerPyx's count. Hoops don't have names in the game, so use the map filter to match each one. The pick-up button (L1 / LB) comes from Push Square and FinalBoss, the timing ring and layups from GTABase; the basketball icon on screen is from our own play.
+> **The hoop list is PowerPyx's map of all 100, in our own words**, with extra street names from Push Square where they clearly match. PowerPyx is the only readable source that lists all 100 (Push Square's page covers 11), so the county split (18, 49, 14, 14, 5) is PowerPyx's count. Hoops don't have names in the game, so use the map filter to match each one. The pick-up button (L1 / LB) comes from Push Square and FinalBoss, the timing ring and layups from GTABase; the basketball icon on screen is from our own play.
 
 ## How basketball works
 

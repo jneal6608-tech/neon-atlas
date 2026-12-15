@@ -95,8 +95,7 @@ faqs:
 updateLog:
   - date: '2026-12-09'
     note: >-
-      Re-checked all 13 tips. Losing pocket cash, no mission replay and the
-      carry limit are now confirmed by several outlets. Replaced the unsourced
+      Re-checked all 13 tips. Replaced the unsourced
       "follow random sounds" tip with using your car's trunk as a locker; added
       the floorboard cash stash, alarmed doors in Focus, what the Nov 23, Nov
       30 and Dec 8 patches changed (autosaves, wanted levels, a money glitch),
@@ -112,10 +111,10 @@ lastVerified: '2026-12-09'
 **New to GTA 6? These 13 tips will save you money and frustration.** No story spoilers, just how the game works. Re-checked on **December 9, 2026**, after the November 23, November 30 and December 8 patches.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: you **lose the cash you're carrying** when you're Wasted or Busted ([GTABase](https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide), [Gfinity](https://www.gfinityesports.com/article/gta-6-10-essential-beginner-tips-things-to-know-before-playing), [VGC](https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/), [OutputLag](https://outputlag.com/guides/gta-6-beginner-tips/)); there's **no mission replay**, so manual saves are the only way back ([PowerPyx](https://www.powerpyx.com/gta-6-is-there-mission-replay), [games.gg](https://games.gg/grand-theft-auto-vi/guides/can-you-replay-missions-in-gta-6/), [Gfinity](https://www.gfinityesports.com/article/gta-6-10-essential-beginner-tips-things-to-know-before-playing), [OutputLag](https://outputlag.com/guides/gta-6-beginner-tips/)); and you carry **two sidearms, two longarms and one melee weapon** at a time, as our [weapons list](article:gta-6-weapons-list) sets out.
+> You **lose the cash you're carrying** when you're Wasted or Busted; there's **no mission replay**, so manual saves are the only way back; and you carry **two sidearms, two longarms and one melee weapon** at a time, as our [weapons list](article:gta-6-weapons-list) sets out.
 
 > [!REPORTED]
-> The other tips come from experienced players and gaming sites (sources below), where fewer than three outlets give the same detail. The settings, controls, save slots and healing items are from our own PS5 copy.
+> The other tips come from experienced players and gaming sites (sources below). The settings, controls, save slots and healing items are from our own PS5 copy.
 
 ## Money and saving
 
@@ -123,12 +122,12 @@ lastVerified: '2026-12-09'
 2. **Stash it, then bank it.** You can't bank at first: **BuckMe** unlocks as you progress the story, early on. Until then, players report a **loose floorboard in Jason's bedroom** holds cash (stand by the bed until the Stash prompt shows). Once BuckMe unlocks, put your cash in the bank at an **ATM** (how it all works: [the BuckMe bank](article:gta-6-buckme-bank)). The app shows your checking account and a **Family Savings** goal, and the November 30 patch fixed **interest** not being paid.
 
 ![GTA 6 BuckMe bank app showing a checking account, a Family Savings goal and Perks](/assets/uploads/gta-6-buckme-bank-app.jpg)
-3. **Save by hand, in a fresh slot.** There's **no mission replay** and no chapter select, so a manual save from before a mission is the only way back. Pause, then **Game → Save Game**: you get **15 slots**. The autosave uses **one slot that keeps overwriting itself**, and all three patches so far (November 23, November 30 and December 8) fixed autosaves not working properly, so don't rely on it alone. PowerPyx suggests a save at the **start and end of each chapter**. See [how to save](article:gta-6-how-to-save).
+3. **Save by hand, in a fresh slot.** There's **no mission replay** and no chapter select, so a manual save from before a mission is the only way back. Pause, then **Game → Save Game**: you get **15 slots**. The autosave uses **one slot that keeps overwriting itself**, and the November 23, November 30 and December 8 patches each fixed autosaves not working properly, so don't rely on it alone. PowerPyx suggests a save at the **start and end of each chapter**. See [how to save](article:gta-6-how-to-save).
 4. **Make money the normal way.** A well-known **money glitch** no longer works after the December 8 patch, GamesRadar+ found (Rockstar's notes don't mention it), so skip the glitch videos. Robberies, [safes](article:gta-6-safe-locations), [selling to fences](article:gta-6-fence-stolen-goods) and [stealing cars](article:gta-6-how-to-steal-cars) pay well: see [how to make money fast](article:gta-6-how-to-make-money).
 
 ## Getting around and exploring
 
-5. **Use Focus (L3 + R3) a lot.** It highlights enemies, useful notes and more, and it's how you spot **safe code clues** (confirmed by several outlets, see our [safe codes guide](article:gta-6-safe-locations)). Players also report doors glow **white** if they're safe to open and **red** if they're alarmed. The world dims and what matters lights up:
+5. **Use Focus (L3 + R3) a lot.** It highlights enemies, useful notes and more, and it's how you spot **safe code clues** (see our [safe codes guide](article:gta-6-safe-locations)). Players also report doors glow **white** if they're safe to open and **red** if they're alarmed. The world dims and what matters lights up:
 
 ![GTA 6 Focus view: the street dims to blue-grey while a person ahead is highlighted in red](/assets/uploads/gta-6-focus-view-person.jpg)
 6. **Dark buildings on the map can be entered.** Players report **darker blue** buildings on the map have an interior and **light blue** ones don't. Up close, the **minimap** marks the door you can use and shows hidden back rooms and stairs (VGC).
@@ -148,4 +147,4 @@ lastVerified: '2026-12-09'
 
 ## Going for 100%?
 
-Nothing on the 100% list is missable, guides agree, and everything you do before the end of the story counts. You don't need to hunt collectibles on day one: see the [collectibles guide](article:gta-6-collectibles) and the full [100% checklist](article:gta-6-100-percent-completion) when you're ready.
+Nothing on the 100% list is missable, and everything you do before the end of the story counts. You don't need to hunt collectibles on day one: see the [collectibles guide](article:gta-6-collectibles) and the full [100% checklist](article:gta-6-100-percent-completion) when you're ready.

@@ -1,6 +1,6 @@
 ---
 title: 'GTA 6 Car Customization: How to Upgrade and Mod Your Cars'
-seoTitle: "GTA 6 Car Customization: Every Mod Shop Upgrade"
+seoTitle: "GTA 6 Car Customization: Every Mod Shop Tab"
 description: "Every GTA 6 mod shop tab from our PS5: Pro Builds, Cosmetics, Bodywork, Performance, Wheels and Interior, plus Pay 'n' Spray, registering and selling."
 answer: >-
   Take your car to a **mod shop** (we used **Euroform Automotive**). It has 6
@@ -122,9 +122,9 @@ On our PS5, a **Pay 'n' Spray** has two tabs:
 
 ## Ultimate Edition shops
 
-Rockstar's Ultimate Edition lists two extra mod shops, **Rideout Customs** and **One-Eyed Willie's**. Standard Edition players can still use the regular mod shops. See [editions](article:gta-6-editions-standard-vs-ultimate).
+The Ultimate Edition adds two extra mod shops, **Rideout Customs** and **One-Eyed Willie's**. Standard Edition players can still use the regular mod shops. See [editions](article:gta-6-editions-standard-vs-ultimate).
 
 ## Related
 
 - Where to keep your cars: [garages and properties](article:gta-6-garages-properties).
-- Cars found so far: [vehicles guide](article:gta-6-vehicles-named-so-far).
+- Standout named cars: [vehicles guide](article:gta-6-vehicles-named-so-far), or the [full cars list](article:gta-6-all-cars-list).

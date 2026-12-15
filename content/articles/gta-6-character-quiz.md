@@ -8,7 +8,7 @@ status: published
 confidence: confirmed
 targetQuery: which gta 6 character are you
 publishDate: 2026-11-15
-updated: 2026-11-15
+updated: '2026-12-15'
 lastVerified: 2026-11-15
 related: [gta-6-characters, gta-6-story-what-we-know, gta-6-trailers]
 sources:
@@ -22,7 +22,7 @@ sources:
 
 {{characters}}
 
-Want the real profiles? Read [every official GTA 6 character](article:gta-6-characters) and [the story setup](article:gta-6-story-what-we-know).
+Want the real profiles? Read our guide to [the GTA 6 characters](article:gta-6-characters).
 
 > [!NOTE]
-> This quiz is just for fun. It isn't made by Rockstar, and it doesn't predict anything about the game.
+> This quiz is just for fun. It isn't made by Rockstar, and it says nothing about the story.
