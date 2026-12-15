@@ -22,7 +22,7 @@ sources:
   - { type: reported, title: "GTA 6 Randy's Wish List Pegassi Vitello Location and Payout", url: "https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-vitello-location-and-payout-4c81", publisher: "GTA BOOM" }
   - { type: reported, title: "GTA 6 All Cocaine Flamingo Locations", url: "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
-updated: '2026-12-12'
+updated: '2026-12-13'
 lastVerified: '2026-12-09'
 updateLog:
   - { date: '2026-12-12', note: "Linked the new vehicle trackers guide." }
@@ -38,7 +38,7 @@ faqs:
   - { q: "Can you sell cocaine flamingo packages in GTA 6?", a: "Yes. Players report you can sell the packages to a fence for cash. Selling isn't needed for the flamingo collectible, which counts as soon as you shoot the flamingo." }
   - { q: "Where do you sell stolen cars in GTA 6?", a: "**Moses** (Port Gellhorn) buys lower-end cars without trackers; **Randy** (Balsero) pays for higher-end cars on his wish list, players report." }
 ---
-**Robbed a store and got a bag full of loot? You need a fence to turn it into cash.** Here are all seven fences, where to find each one, who pays most for what, and how fencing counts toward 100%, with no story spoilers.
+**Robbed a store and got a bag full of loot? You need a fence to turn it into cash.** Here are all seven fences, where to find each one, who pays most for what, and how fencing counts toward 100%, with no story spoilers. For every car Randy wants and where to find it, see [Randy's wish list](article:gta-6-randys-wish-list).
 
 > [!CONFIRMED]
 > Confirmed by several outlets: there are **7 fences** (five for goods, two for cars); **Brian** and **Donnie** are in **Key Lento** from **Chapter 1**, **Dunk** and **Moses** in **Port Gellhorn** from **Chapter 2**, and **Tyrone** (**La Perle**), **Yasmani** (**Little Cuba**) and **Randy** (**Balsero**) in **Vice City** from **Chapter 3**. **Tyrone** pays best for **narcotics** and **Yasmani** for **jewelry and marked bills**. Sources: [PowerPyx](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/), [GTABase](https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy), [Beebom](https://beebom.com/gta-6-fence-locations/) and [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/) (PC Gamer gives the places and chapters, not the pay).
