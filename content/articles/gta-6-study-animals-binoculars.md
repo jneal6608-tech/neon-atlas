@@ -18,7 +18,7 @@ sources:
 faqs:
   - { q: "How do you study animals in GTA 6?", a: "Use **Binoculars** from the loadout wheel, zoom in until the **Study** icon lights up, then **hold R1** (RB). Up close, hold **L2** to focus and hold R1 at the Study prompt." }
   - { q: "Where is the animal log in GTA 6?", a: "Pause menu → **Progress → Animals**." }
-  - { q: "How many animals are in GTA 6?", a: "Players report **255 species** in the log, in seven groups including birds, fish, and cats and dogs. Rockstar has said there are **62 bird species**." }
+  - { q: "How many animals are in GTA 6?", a: "Players report **255 species** in the log, in seven groups including birds, fish, and cats and dogs." }
   - { q: "How many animals do you need for 100% in GTA 6?", a: "Reportedly **100 of the 255**." }
   - { q: "Do you have to kill animals to study them in GTA 6?", a: "No. Players report you study them alive, from a distance or up close. Hunting isn't needed." }
 ---
@@ -58,7 +58,6 @@ The log reportedly sorts animals into **seven groups**: Hunting, Fishing, Mammal
 | --- | --- |
 | **All species** | **255** |
 | **Needed for 100%** | **100** |
-| **Birds** | **62**, Rockstar told press before launch |
 
 Each **dog and cat breed** counts separately, players report. See the full [100% checklist](article:gta-6-100-percent-completion).
 

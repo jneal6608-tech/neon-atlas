@@ -54,8 +54,7 @@ sources:
 faqs:
   - q: How many Smash 'n' Grabs are in GTA 6?
     a: >-
-      **35**: **15 pawn shops** and **20 jewelry stores**, confirmed by several
-      outlets.
+      **35**: **15 pawn shops** and **20 jewelry stores**.
   - q: Why doesn't my Smash 'n' Grab count as complete?
     a: >-
       You need to loot the **back-room safe** too, not just the display
@@ -83,15 +82,15 @@ updateLog:
   - date: '2026-12-07'
     note: >-
       Added the full list of all 35 stores with areas, counties and map take
-      values, confirmed the count, county split, unlock points and safe rule
-      by several outlets, and added safe-code and Sneakthief trophy tips.
+      values, confirmed the count, county split, unlock points and safe rule,
+      and added safe-code and Sneakthief trophy tips.
 updated: '2026-12-07'
 lastVerified: '2026-12-07'
 ---
 **Smash 'n' Grabs are quick store robberies where you smash the display cases, empty the safe and run,** and there are 35 of them. Here's every one, with no story spoilers.
 
 > [!CONFIRMED]
-> **35 Smash 'n' Grabs (15 pawn shops, 20 jewelry stores)**, the county split below, pawn shops opening in **Chapter 2** and jewelry stores in **Chapter 3**, and the need to loot the **back-room safe** are confirmed by several outlets: [GTABase](https://www.gtabase.com/gta-6/map/?feature=smash-n-grab), [PowerPyx](https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/) and [FinalBoss](https://finalboss.io/gta-6-smash-n-grab-locations) list the same 35 stores.
+> There are **35 Smash 'n' Grabs (15 pawn shops, 20 jewelry stores)**, split by county as below. Pawn shops open in **Chapter 2** and jewelry stores in **Chapter 3**, and you must loot the **back-room safe** for a store to count.
 
 > [!REPORTED]
 > The map listing and the two screenshots are from our own PS5 copy. Areas and take values come from players' maps (GTABase and PowerPyx agree on every store's take; games.gg differs on three). **34 of 35 for 100%** is reported by GTABase and PowerPyx.

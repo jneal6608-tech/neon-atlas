@@ -13,7 +13,7 @@ updated: '2026-12-08'
 lastVerified: '2026-12-07'
 updateLog:
   - { date: '2026-12-08', note: '100% needs all 42 golds (settled; one GTABase page had said bronze was enough). Linked the full weapons list.' }
-  - { date: '2026-12-07', note: 'Added all 12 courses and 42 gold medals as checklists, with the weapon for each tier, tips for every course, rewards, the ammo cheats and the 100% disagreement. The $5 waiver and the 42 golds are now confirmed by several outlets.' }
+  - { date: '2026-12-07', note: 'Added all 12 courses and 42 gold medals as checklists, with the weapon for each tier, tips for every course, rewards, the ammo cheats and the 100% disagreement. The $5 waiver and the 42 golds are now confirmed.' }
 related: [gta-6-ammu-nation-weapons, gta-6-cheats, gta-6-trophy-list]
 sources:
   - { type: reported, title: "GTA 6 All Shooting Range Gold Medal Challenges", url: "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges", publisher: "PowerPyx" }
@@ -35,7 +35,7 @@ faqs:
 **GTA 6's shooting ranges are their own places this time, and all 42 gold medals are a trophy and part of 100%.** Here's every course and tier, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** each range needs a **$5 Waiver Pass** from its clerk, and there are **42 gold medals** across **12 courses** (6 per range). [PowerPyx](https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges), [Insider Gaming](https://insider-gaming.com/gold-medals-gta-6-shooting-challenges/) and [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-shooting-ranges) all played the courses and agree.
+> Each range needs a **$5 Waiver Pass** from its clerk, and there are **42 gold medals** across **12 courses** (6 per range).
 
 > [!REPORTED]
 > The weapons, tips and rewards below come from guides by people playing the game (sources below). The guides mostly agree. Where they don't, we say so. None of them publishes the exact gold score or time for every one of the 42 tiers yet, so we list the weapon and the trick for each instead.
@@ -138,5 +138,5 @@ Keep cheats **off** while you chase The Shootist: guides say using one turns tro
 ## 100% completion and The Shootist
 
 - **The Shootist** (silver trophy) needs **gold on all 42 tiers**. See the [trophy list](article:gta-6-trophy-list).
-- **100%:** you need **all 42 golds**. The in-game checklist row is "42 of 42 Shooting Range Gold Medals", confirmed by several outlets (GTABase's 100% checklist, games.gg, FinalBoss, Push Square, GTA Boss). See the [100% checklist](article:gta-6-100-percent-completion).
+- **100%:** you need **all 42 golds**. The in-game checklist row is "42 of 42 Shooting Range Gold Medals". See the [100% checklist](article:gta-6-100-percent-completion).
 - Nothing here is **missable**. You can come back any time, even after the story. See [how long it takes to 100%](article:gta-6-how-long-to-beat).

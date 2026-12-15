@@ -107,7 +107,7 @@ lastVerified: '2026-12-09'
 {{ourvideo:BQGdLu0MlC0|Stealing a Fighter Jet in GTA 6 (PS5)}}
 
 > [!CONFIRMED]
-> The base location, the parked jets and their weapons are from our own play (video above). **The southeast fence jump** and **jets parked on the runway in the northern half of the base** are also confirmed by several outlets: [PowerPyx](https://www.powerpyx.com/?p=373595), [FinalBoss](https://finalboss.io/gta-6-helicopter-plane-locations) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-military-base-location-how-to-get-inside/) all describe the same way in, and PowerPyx, FinalBoss and [games.gg's jet guide](https://games.gg/grand-theft-auto-vi/guides/gta-6-fighter-jet-location/) put the jets on the runway.
+> The base location, the parked jets and their weapons are from our own play (video above). The easiest way in is **the southeast fence jump**, and the **jets park on the runway in the northern half of the base**.
 
 > [!REPORTED]
 > The wanted level, when you can first go, and the jet's controls come from players' guides (sources below). Guides **disagree on the stars**: see below.
@@ -179,4 +179,4 @@ The **November 30** and **December 8** patches both fixed wanted levels that wen
 - A **tank** waits at the same base: FinalBoss says taking one gives **3 stars** and the **Challenging Tank** trophy. There's also a [hidden bunker tank](article:gta-6-secret-bunker-tank).
 - Cars you can take: [how to steal cars](article:gta-6-how-to-steal-cars).
 - A free purple supercar: [Waxman Island Emerus](article:gta-6-waxman-island-emerus).
-- Everything we've driven so far: [vehicles guide](article:gta-6-vehicles-named-so-far).
+- The game's signature named vehicles: [vehicles guide](article:gta-6-vehicles-named-so-far).
