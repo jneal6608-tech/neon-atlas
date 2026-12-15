@@ -23,15 +23,15 @@ faqs:
   - { q: "How much does golf cost in GTA 6?", a: "Nothing, but you can't pay to get in either. Both full-size courses are **private clubs**, so you sneak in and borrow clubs and a ball from a golf cart." }
   - { q: "Why are security guards attacking me on the golf course?", a: "The clubs are private, so guards treat you as a trespasser. Avoid holes where they stand, run, or talk them down." }
   - { q: "How do you swing in GTA 6 golf?", a: "Hold **L2 / LT** to aim, then **hold R2 / RT** to charge the swing and let go to hit. Switch clubs with **left and right on the D-pad**." }
-  - { q: "Does golf count for 100% in GTA 6?", a: "No. Guides agree only **mini golf** counts: play 2 of the 3 mini golf courses. The full-size courses are optional." }
+  - { q: "Does golf count for 100% in GTA 6?", a: "No. Only **mini golf** counts: play 2 of the 3 mini golf courses. The full-size courses are optional." }
 ---
 **GTA 6 has real golf this time, but the country clubs don't want you there.** Here's where to play, how to get on the course and every control, with no story spoilers.
 
 > [!CONFIRMED]
-> **Confirmed by several outlets:** GTA 6 has **two full-size golf courses**, **Leaf Links** and **Mount Hailes Country Club**, separate from the three mini golf courses, and both are **private clubs with security guards**. [GTABase](https://www.gtabase.com/gta-6/articles/how-to-play-golf-in-gta-6-tips-locations-and-mini-golf), [TheGamer](https://www.thegamer.com/grand-theft-auto-6-complete-golfing-guide/), [PowerPyx](https://www.powerpyx.com/gta-6-all-golf-course-locations) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-golf-course-locations-and-mini-golf/) all played the game and agree.
+> GTA 6 has **two full-size golf courses**, **Leaf Links** and **Mount Hailes Country Club**, separate from the three mini golf courses, and both are **private clubs with security guards**.
 
 > [!REPORTED]
-> The controls and tips come from guides by people playing the game (sources below). We've played [mini golf](article:gta-6-mini-golf) ourselves but not a round of full golf yet. Guides don't agree on how many holes each course has, so we leave the hole counts out for now.
+> The controls and tips come from guides by people playing the game (sources below). We've played [mini golf](article:gta-6-mini-golf) ourselves but not a round of full golf. Guides don't agree on how many holes each course has, so we leave the hole counts out.
 
 ## The two golf courses
 
@@ -108,7 +108,7 @@ Your rounds show under **Progress → Activities → Sports**, with a separate e
 
 ## 100% completion and trophies
 
-- **Full golf doesn't count for 100%.** Every guide we checked says only **mini golf** counts: play **2 of the 3** courses. See [mini golf](article:gta-6-mini-golf) and the [100% checklist](article:gta-6-100-percent-completion).
+- **Full golf doesn't count for 100%.** Only **mini golf** counts: play **2 of the 3** courses. See [mini golf](article:gta-6-mini-golf) and the [100% checklist](article:gta-6-100-percent-completion).
 - The mini golf **challenges** (like Golf Rookie and Golf Pro) only count at **King Gator** and **Frontier**, not the full courses. See [challenges](article:gta-6-challenges-list).
 - The **Master of None** trophy asks you to try golf among nine activities. Guides don't say whether mini golf is enough, so a hole at a full course is the safe bet. See the [trophy list](article:gta-6-trophy-list).
 
