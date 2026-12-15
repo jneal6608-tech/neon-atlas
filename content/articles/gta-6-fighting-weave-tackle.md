@@ -1,6 +1,6 @@
 ---
 title: 'How to Fight in GTA 6: Slap, Punch, Body Slam, Choke and Tackle'
-seoTitle: "How to Slap, Punch & Body Slam in GTA 6 (PS5/Xbox)"
+seoTitle: "GTA 6 Slap Button: Slap vs Punch, Body Slam & Fight Controls"
 description: >-
   Every GTA 6 fighting control on PS5 and Xbox: slap, punch, body slam, dodge,
   counter, grab, choke and tackle, plus why you can't punch. With our video.
@@ -86,6 +86,12 @@ faqs:
       you're talking and things heat up) and press **Square**. Both **Jason and
       Lucia** can slap. It's a smaller, non-lethal hit that often starts the
       fight, but it's not guaranteed to come out as a slap.
+  - q: What's the difference between a slap and a punch in GTA 6?
+    a: >-
+      Same button (**Square / X**), different situation. Press it on someone
+      you're **not fighting yet** and it's usually a **slap**: a smaller,
+      **non-lethal** hit that tends to start the fight. Once you're squared up,
+      the same button **punches**, which does real damage.
   - q: How do you tackle someone in GTA 6?
     a: >-
       **Sprint** toward them and press the **melee** button (Square on PS5 by
@@ -194,6 +200,8 @@ Both **Jason and Lucia** can slap people:
 3. Out of combat, that's usually a **slap**: a smaller, **non-lethal** hit that tends to **start the fight**.
 
 It's **not guaranteed**: sometimes it comes out as a punch instead. Once they're squared up against you, Square will almost always **punch**.
+
+**Slap vs punch:** it's the same button. A **slap** is what you get out of combat: small and non-lethal, it mostly starts a fight. A **punch** is what you get once the fight is on, and it does real damage.
 
 ## How to body slam
 
