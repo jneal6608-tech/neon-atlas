@@ -40,25 +40,19 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 8. **Editions:** "standard vs ultimate" and "$79.99 vs $99.99" rank 14–29: the editions page needs a sharper answer and comparison table.
 9. **Striking distance (positions 8–35):** garages-properties (34), editions (23), criminal-profile (14.5), planes (12.7), golf (11.9), can-you-buy-cars (11.8).
 
-### Proposals for the user's yes (from the export)
-- **Picture-first top of page on the AI-cited pages:** a screenshot or location picture plus a "jump to map/checklist"
-  button right under the quick answer, so people sent from AI answers get what the AI couldn't show them.
-- **Translations** of the top cited pages into Spanish, French, Italian, German and Portuguese (search demand shows up
-  in those languages).
-
-### Accuracy to re-check (found in the 2026-12-15 cleanup; nightly re-checks these first)
-- UFO quest start: permanent-stat-boosts says "Bump" (stargazing) starts it; ufo-aliens and port-gellhorn-collectibles say "Bud" is a separate encounter.
-- ufo-aliens puts Capri in Kelly County and Ambrosia in Lummox County; other pages say Mariana and Kelly.
-- Jet Ski Dog: random-events says Gambit Bay, pets-dogs says off Key Lento.
-- No Flusher tags: we say 15, one games.gg page lists 23.
-- Pay 'n' Sprays: we say 19, Dexerto says 20.
-- all-cars-list off-road class lists 9 names but the in-game count is 8.
-- meditation-spots lists 10 spots but says the counter reaches 18.
-- Standout vehicles: our stats page showed 267, guides say 281 (waiting on the user's screenshot).
-- editions: Ultimate item notes come from guides missing from its sources; launch-week names Engadget without a source.
-- gta-6-online-what-we-know (unpublished) is a pre-release draft: rewrite from research or retire.
-
 ## Approved
+
+- **Picture-first top of page on the AI-cited pages** (user yes, 2026-12-15): our screenshot or a location picture
+  plus a "jump to map/checklist" button right under the quick answer, starting with WAiNK car scanner, wanted level,
+  healing & body armor, how to save, gas, 100% completion, phone while driving, map, fence. Use the user's screenshots
+  when they arrive; official Rockstar art until then. Build it as a template feature (one change in src/build.mjs plus
+  front-matter), then roll it out page by page.
+- **Translations** (user yes, 2026-12-15): Spanish, French, Italian, German and Portuguese versions of the top cited
+  pages. Plan it before building: URL scheme (/es/, /fr/ ...), hreflang tags, sitemap entries, a language switcher,
+  translated titles/descriptions/answers, and a rule that a translation is redone whenever the English page changes.
+  Write the plan into this file first, then build the plumbing, then translate 2-3 top pages a night. Translations are
+  ours (written by Claude from our own English page), never machine-copied from other sites, and keep every
+  confirmed/reported label and the no-spoiler rule.
 
 ## Done
 
