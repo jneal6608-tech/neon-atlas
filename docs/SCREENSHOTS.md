@@ -70,7 +70,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [x] **A gym** (inside, or the membership prompt). Article: `gta-6-gyms-strength-cardio-focus`
 - [ ] **Running on a treadmill or riding a bike** for Cardio. Article: `gta-6-gyms-strength-cardio-focus`
 - [x] **A standout vehicle** (a rare car, or its Waink scan). Article: `gta-6-standout-vehicles`
-- [ ] **Progress → Vehicles → Standout** list. Article: `gta-6-standout-vehicles`
+- [x] **Progress → Vehicles → Standout** list. Article: `gta-6-standout-vehicles`
 
 ## Still needed for covers (2026-11-25)
 
@@ -118,7 +118,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **The JoySystem console menu at home** (the list of video games). Article: `gta-6-arcade-video-games`
 - [ ] **A Bang For Your Buck arcade machine.** Article: `gta-6-arcade-video-games`
-- [ ] **Progress → Challenges** (the challenge list with ticks). Article: `gta-6-challenges-list`
+- [x] **Progress → Challenges** (the challenge list with ticks). Article: `gta-6-challenges-list`
 - [ ] **Inside a Payday Loans store** (the counter, alarm panel or back-room safe). Article: `gta-6-payday-loans-robbery`
 
 ## New guides (2026-12-02)
@@ -147,7 +147,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 
 - [ ] **Map → Activities → Target Deck** (Bret's hunting list). Article: `gta-6-bret-target-decks-unique-animals`
 - [ ] **A unique animal** in your scope or binoculars (or its name after you pick it up). Article: `gta-6-bret-target-decks-unique-animals`
-- [ ] **Picking up a collectible card** (the set counter at the top right). Article: `gta-6-collectible-cards`
+- [x] **Picking up a collectible card** (the set counter at the top right). Article: `gta-6-collectible-cards`
 - [ ] **Scanning a style magazine with WAiNK.** Article: `gta-6-magazines-styles`
 
 ## New guides (2026-12-07)
@@ -360,7 +360,7 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Missing Persons poster:** inside the Starlet Motel office in Port Gellhorn, with the poster on screen. Reference: https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists. Article: `gta-6-strangers-and-freaks`
 - [ ] **Phone plugins:** the phone's Settings with the plugin list (cop scanner, Key Cloner). Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-phone-apps. Article: `gta-6-phone-apps`
 - [ ] **Scooter Bros app:** the car list with the delivery price and the Upgrade to Premium option. Reference: https://www.gtaboss.gg/gta-6/guides/gta-6-phone-apps. Article: `gta-6-phone-apps`
-- [ ] **Standout tab:** Progress → Vehicles → Standout tab with the style counts, plus Progress → Stats to re-check the 267 total. Reference: https://www.powerpyx.com/?p=380595. Article: `gta-6-standout-vehicles`
+- [ ] **Progress → Stats (standout total):** the Stats page showing standout vehicles found "x of ..." to settle 267 vs 281 (the Standout tab itself is done, 2026-12-15). Reference: https://www.powerpyx.com/?p=380595. Article: `gta-6-standout-vehicles`
 - [ ] **Burnished Alvino:** the open garage bay left of the courtyard of the southeast Starfish Island mansion. Reference: https://games.gg/grand-theft-auto-vi/guides/fastest-motorcycles-in-gta-6/. Article: `gta-6-motorcycles`
 - [ ] **Vehicle menu, Windows option:** hold D-pad Left, Vehicle tab, Windows (or Roof in a convertible) highlighted. Reference: https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c. Article: `gta-6-vehicle-menu-radio-podcasts`
 - [ ] **Southwind seaplanes:** the Sherwin Boatworks hangar with the Mammoth Dodos and the Maverick on the dock. Reference: https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/. Article: `gta-6-planes-helicopters`
@@ -386,3 +386,15 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Dunk's trailer:** Dunk's trailer in Kelly County, with the sell menu. Reference: https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips. Article: `gta-6-strangers-and-freaks`
 - [ ] **AudaCity poster:** the stunt-show poster in the Bayside Apartment lobby. Reference: https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/. Article: `gta-6-strangers-and-freaks`
 - [ ] **Sundown Private Airfield:** the hangar at Sundown Private Airfield, Leonard County, as Jason. Reference: https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch. Article: `gta-6-strangers-and-freaks`
+
+## Received 2026-12-15 (used)
+
+- [x] **Highway at night in a supercar** (VCI Airport / Kelly County signs). Used: `gta-6-all-cars-list` cover.
+- [x] **Yasmani's shop loading screen.** Used: `gta-6-payday-loans-robbery` cover.
+- [x] **Mall stairs in body armor with a rifle** (Sixth & Harper). Used: `gta-6-best-guns` cover.
+- [x] **Progress → Challenges, Combat tab.** Used: `gta-6-challenges-list` cover.
+- [x] **Progress → Animals, Cats & Dogs tab.** Used: `gta-6-pets-dogs` cover.
+- [x] **Progress → Collections, Kenton's Treasures.** Used: `gta-6-shipwreck-treasure-kenton` cover (and a new wreck noted on the page).
+- [x] **Progress → Vehicles, Standout tab.** Used to fix the Ultra-Luxe count (17).
+- [x] **Collectible card in hand (Right Wing).** Used: `gta-6-collectible-cards` cover.
+- Not used: the nightclub loading screen (not a fit for an ad-supported page).

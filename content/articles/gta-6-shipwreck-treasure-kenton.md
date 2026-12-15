@@ -7,6 +7,9 @@ category: gameplay
 status: published
 publishedAt: '2026-12-02T23:58:30Z'
 confidence: mixed
+updated: '2026-12-15'
+updateLog:
+  - { date: '2026-12-15', note: 'Added what our own game shows: a Nuestra Señora del Ocio wreck off Key Lento with 10 doubloons, missing from guides. New cover from our own play.' }
 targetQuery: gta 6 kenton treasures
 publishDate: '2026-12-02'
 related: [gta-6-scuba-gear-diving, gta-6-collectibles, gta-6-100-percent-completion]
@@ -54,6 +57,9 @@ faqs:
 | **Urca de Santa Sierra** | Key Lento | 6 |
 | **Bobcat Dive Site** | Watson Bay | 6 |
 | **Belpoint Strait** | Capri | 5 |
+
+> [!NOTE]
+> **From our own game:** Progress → Collections → **Kenton's Treasures** lists a wreck called **Nuestra Señora del Ocio** ("a wrecked Spanish cargo vessel off the coast of Key Lento") with **10 doubloons** to find. It isn't in the guides' list above, so the guides' names or counts may be out of date; we're checking it.
 
 That's about **41 items** across the 7 sets. The finds are old artifacts: doubloons, gold pendants, chalices and the like.
 
