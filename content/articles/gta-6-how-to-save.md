@@ -36,7 +36,7 @@ lastVerified: '2026-12-13'
 **To save in GTA 6, pause the game, go to Game, then Save Game, and pick a slot.** You don't need a bed or a safehouse. Here's everything about saving, loading and the autosave, with no story spoilers.
 
 > [!CONFIRMED]
-> Confirmed by several outlets: you save from **pause menu → Game → Save Game**, saving is **blocked during missions**, while **wanted** and in **combat**, and the game keeps an **autosave** made after missions ([GTABase](https://www.gtabase.com/gta-6/articles/how-to-save-your-game-in-gta-6), [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-how-to-save), [VGC](https://www.videogameschronicle.com/guide/gta-6-psa-heres-how-gta-6-autosave-works/), [Dexerto](https://www.dexerto.com/wikis/gta-6/how-to-save/)). Our own PS5 copy shows the **15-slot** save screen under Game.
+> You save from **pause menu → Game → Save Game**, saving is **blocked during missions**, while **wanted** and in **combat**, and the game keeps an **autosave** made after missions. Our own PS5 copy shows the **15-slot** save screen under Game.
 
 > [!REPORTED]
 > The rest is from guides by people playing the game (sources below). Where they differ, we say so.
@@ -71,7 +71,7 @@ Rockstar doesn't let you save mid-mission, VGC says, so you can't save just befo
 - There's **one autosave**, labelled "(Autosave)" on the **Load Game** screen. Each new one **replaces** the last.
 - It's made mostly **after story missions** and some **bigger side missions**. Dexerto says it can also save after certain open-world moments, like being **killed** or **arrested**. Small errands and activities usually don't trigger it.
 - **Guides disagree on slots:** GTABase, GTA Boss and Dexerto say the autosave is **separate** from your 15 manual slots; VGC says it **takes one of the 15**. Either way, you have plenty.
-- At launch, some players lost hours of progress because autosaves didn't fire. All three updates so far (**November 23**, **November 30** and **December 8**) fixed autosave problems (see [patch notes](article:gta-6-patch-notes-updates)), but it's still worth saving by hand.
+- In the first weeks after release, some players lost hours of progress because autosaves didn't fire. The updates on **November 23**, **November 30** and **December 8** each fixed autosave problems (see [patch notes](article:gta-6-patch-notes-updates)), but it's still worth saving by hand.
 
 ## Loading a save, and what you lose
 
@@ -85,7 +85,7 @@ Rockstar doesn't let you save mid-mission, VGC says, so you can't save just befo
 
 ## Cloud saves
 
-GTA 6 uses your console's own cloud: **Xbox Series X|S** syncs saves automatically, and on **PS5** cloud backups need **PlayStation Plus**, GTA Boss reports. There's no separate Rockstar cloud save for story mode reported so far.
+GTA 6 uses your console's own cloud: **Xbox Series X|S** syncs saves automatically, and on **PS5** cloud backups need **PlayStation Plus**, GTA Boss reports. Guides report no separate Rockstar cloud save for story mode.
 
 ## Beds and safehouses
 

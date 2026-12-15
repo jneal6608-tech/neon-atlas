@@ -85,8 +85,7 @@ updateLog:
       Re-checked every claim. Fixed which tool opens which car (the Slim Jim
       opens locked cars; the Key Cloner is for keyless cars), added the Slim Jim
       chapter, hotwiring, trackers and who buys or registers each kind of car.
-      Slim Jim, Key Cloner and Moses details are now confirmed by several
-      outlets.
+      Slim Jim, Key Cloner and Moses details are now confirmed.
   - date: '2026-11-29'
     note: Added a section on how to get the key cloner.
   - date: '2026-11-24'
@@ -99,7 +98,7 @@ lastVerified: '2026-12-08'
 **Taking cars in GTA 6 isn't one button any more:** you scan them, deal with locks, alarms and trackers, and unlock new tools as you play. Here's how it works, with no story spoilers.
 
 > [!CONFIRMED]
-> From our own playthrough: the **Slim Jim** and **Smash Window** prompts at a locked car, the **Key Cloner** arriving in **Chapter 3**, and car values in **Waink**. Confirmed by several outlets: the Slim Jim opens a locked car **quietly**, while smashing the window can set off the **alarm**; **keyless** cars can't be hotwired and need the **Key Cloner**; and **Moses** only buys or registers cars with **no tracker** ([GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-car-stealing), [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles), [Beebom](https://beebom.com/gta-6-steal-cars/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-steal-cars/)).
+> From our own playthrough: the **Slim Jim** and **Smash Window** prompts at a locked car, the **Key Cloner** arriving in **Chapter 3**, and car values in **Waink**. The Slim Jim opens a locked car **quietly**, while smashing the window can set off the **alarm**; **keyless** cars can't be hotwired and need the **Key Cloner**; and **Moses** only buys or registers cars with **no tracker**.
 
 > [!REPORTED]
 > Chapter timings for the Slim Jim and car buyers, and how trackers work, come from players' guides (sources below). Most agree; where they differ, we say so.
