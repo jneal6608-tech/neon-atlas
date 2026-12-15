@@ -1,8 +1,8 @@
 ---
-title: "Every Pay 'n' Spray and Mod Shop Location in GTA 6"
-seoTitle: "GTA 6 Pay 'n' Spray & Mod Shop Locations (All 33)"
-description: "All 19 Pay 'n' Sprays and 14 mod shops in GTA 6, with area, county and nearby landmarks, what each one does, which cars each mod shop suits, prices and unlocks."
-answer: "GTA 6 has **19 Pay 'n' Sprays** and **14 mod shops**, guides agree (**12** mod shops in every edition, **2** Ultimate Edition only). **Pay 'n' Sprays** repair, **respray** (to lose a car the police know), and from **Chapter 3** **register** and **buy** cars. **Mod shops** do upgrades, and each one **specializes** in a type of vehicle."
+title: "GTA 6 Pay 'n' Spray and Mod Shop Locations"
+seoTitle: "GTA 6 Pay 'n' Spray & Mod Shop Locations (19 + 14)"
+description: "GTA 6's 19 Pay 'n' Sprays and 14 mod shops, with area, county and nearby landmarks, what each one does, which cars each mod shop suits, prices and unlocks."
+answer: "GTA 6 has **14 mod shops** (**12** in every edition, **2** Ultimate Edition only), and guides list **19 Pay 'n' Sprays**. **Pay 'n' Sprays** repair, **respray** (to lose a car the police know), and from **Chapter 3** **register** and **buy** cars. **Mod shops** do upgrades, and each one **specializes** in a type of vehicle."
 category: vehicles
 status: published
 publishedAt: '2026-12-10T23:41:00Z'
@@ -31,10 +31,10 @@ faqs:
   - { q: "Why is Respray greyed out at the Pay 'n' Spray?", a: "GTA Boss reports **Respray** only works when the police **know your car** (vehicle heat) and the car has **no damage** left. Repair first. For a plain colour change, use **Respray** in a mod shop's **Cosmetics** tab." }
   - { q: "Which mod shop should I use?", a: "The one that **specializes** in your vehicle type. While you drive, its matching shop shows a **blue wrench** on the map, guides report, and that shop has the **full** list of parts for it." }
 ---
-**GTA 6 splits the old Los Santos Customs into two kinds of garage: 19 Pay 'n' Sprays for repairs and paint, and 14 specialist mod shops for upgrades.** Here's where every one is, with no story spoilers. How the menus work is in [car customization](article:gta-6-car-customization).
+**GTA 6 splits the old Los Santos Customs into two kinds of garage: 19 Pay 'n' Sprays for repairs and paint, and 14 specialist mod shops for upgrades.** Here's where they are, with no story spoilers. How the menus work is in [car customization](article:gta-6-car-customization).
 
 > [!CONFIRMED]
-> **14 mod shops**, with the same names and the same specialties, is confirmed by several outlets: [PowerPyx](https://www.powerpyx.com/gta-6-all-mod-shops-locations/), [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mod-shops-locations-specialties/), [FinalBoss](https://finalboss.io/gta-6-mod-shops-pay-n-spray) and [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-car-customization). Rockstar lists **Rideout Customs** and **One-Eyed Willie's** as [Ultimate Edition](https://www.rockstargames.com/VI/editions) shops.
+> There are **14 mod shops**, each with its own specialty (table below). Rockstar lists **Rideout Customs** and **One-Eyed Willie's** as [Ultimate Edition](https://www.rockstargames.com/VI/editions) shops.
 
 > [!REPORTED]
 > **19 Pay 'n' Sprays:** GTABase, PowerPyx and games.gg list the same 19 by name, but Dexerto's map pins **20**, so the count stays reported. The La Perle shop, the Euroform mod shop and the menus are from our own PS5 copy. Exact spots inside each area come from guides by people playing the game (sources below); some guides place a few mod shops in neighbouring districts.
@@ -58,7 +58,7 @@ Open the map and pick the **Vehicles** tab (the car icon), then **Mod Shops** or
 | **Sell** a car | Yes, from **Chapter 3** (daily limit) | No |
 | Upgrades, **nitrous**, wheels, liveries | No | Yes |
 
-## All 19 Pay 'n' Sprays (reported)
+## The 19 Pay 'n' Sprays (reported)
 
 All 19 do the same thing; pick the nearest. Landmarks are from our own play or our other guides, where we have one.
 

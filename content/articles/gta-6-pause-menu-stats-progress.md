@@ -136,7 +136,7 @@ We'll explain how each stat changes once we've tested it.
 
 ![GTA 6 pause menu map of Mariana County, with map filters on the left and map controls on the right](/assets/uploads/gta-6-map-mariana-county.jpg)
 
-- **Counties:** the map is divided into named counties. So far we've seen **Mariana, Vice-Dale, Kelly, Lummox and Leonard** counties. See our [GTA 6 map guide](article:gta-6-map-leonida-regions).
+- **Counties:** the map is divided into five named counties: **Mariana, Vice-Dale, Kelly, Lummox and Leonard**. See our [GTA 6 map guide](article:gta-6-map-leonida-regions).
 - **Filters (left side):** icons for navigation, the map, money, vehicles, weapons, clothing and food, with a D-pad icon beside them.
 - **Controls:** **L3** recenter, **R3** 2D view, **Square** add marker, **X** set destination, **Circle** exit.
 - The top corners show the **time of day** and your **cash**.

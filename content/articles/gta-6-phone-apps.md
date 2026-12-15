@@ -1,8 +1,8 @@
 ---
-title: 'GTA 6 Phone Apps: What Every App Does'
+title: 'GTA 6 Phone Apps: What Each App Does'
 seoTitle: 'GTA 6 Phone Apps: What Each App Does'
 description: >-
-  Every GTA 6 phone app, what it does and when it unlocks (by chapter): WAiNK,
+  The GTA 6 phone apps, what each does and when it unlocks (by chapter): WAiNK,
   BuckMe, RydeMe, Scooter Bros, Vice City Real Estate, Snapmatic and the plugins.
 answer: >-
   GTA 6's phone (an **iFruit**) has about **15 apps**. Most work from the
@@ -79,13 +79,13 @@ updateLog:
 updated: '2026-12-14'
 lastVerified: '2026-12-14'
 ---
-**Your phone does a lot in GTA 6:** banking, rides, car delivery, scanning cars and buying garages. Here's every app, what it does and when it unlocks, with no story spoilers.
+**Your phone does a lot in GTA 6:** banking, rides, car delivery, scanning cars and buying garages. Here's each app, what it does and when it unlocks, with no story spoilers.
 
 > [!CONFIRMED]
-> **BuckMe unlocks in Chapter 1, and Scooter Bros and Vice City Real Estate in Chapter 2**, confirmed by several outlets: [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-phone-apps), [GTA Boom](https://www.gtaboom.com/gta-6-phone-apps-fb38) and [Beebom](https://beebom.com/all-gta-6-phone-apps/) all give the same chapters. All three also say **Snapmatic is browse-only** (you can't post) and that **plugins** such as the police scanner live inside **Settings**, not on the home screen.
+> **BuckMe unlocks in Chapter 1, and Scooter Bros and Vice City Real Estate in Chapter 2.** **Snapmatic is browse-only** (you can't post), and **plugins** such as the police scanner live inside **Settings**, not on the home screen.
 
 > [!REPORTED]
-> The home screen, Gallery, BuckMe and My Vehicles pictures are from our own PS5 copy. Prices, fees and the other details come from players' guides (sources below). Rockstar hasn't published a full app list.
+> The home screen, Gallery, BuckMe and My Vehicles pictures are from our own PS5 copy. Prices, fees and the other details come from players' guides (sources below).
 
 ![GTA 6 in-game phone home screen with a Reminders widget and app icons](/assets/uploads/gta-6-phone-home-screen.jpg)
 
@@ -99,7 +99,7 @@ lastVerified: '2026-12-14'
 
 Red dots mark apps with something new. A **Reminders** banner above the icons tracks things like new Snapmatic posts and open job tips. You can use the phone on foot or in a car: see [phone while driving](article:gta-6-phone-while-driving).
 
-## Every app and when it unlocks
+## Each app and when it unlocks
 
 <!-- checklist -->
 | App | What it does | Unlocks (reported) | Our guide |

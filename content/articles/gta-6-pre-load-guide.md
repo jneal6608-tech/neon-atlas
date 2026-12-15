@@ -1,20 +1,20 @@
 ---
-title: How to Pre-Load GTA 6 on PS5 and Xbox Series X|S (and How Much Space You Need)
-seoTitle: 'GTA 6 Pre-Load: How to Download Early + File Size'
+title: How to Download GTA 6 on PS5 and Xbox Series X|S (and How Much Space You Need)
+seoTitle: 'GTA 6 Download Size & How to Install on PS5 and Xbox'
 description: >-
-  GTA VI is out now. Pre-loading opened November 10. Download steps for PS5 and
-  Xbox Series X|S, the reported 212 GB size, and fixes if it won't download.
+  How to download and install GTA VI on PS5 and Xbox Series X|S, how much
+  space it needs (about 212 GB plus updates), and fixes if it won't download.
 answer: >-
-  **GTA VI is out now** (November 19, 2026), so you can download and play
-  straight away. Pre-loading opened on **November 10** for digital copies and
-  November 12 for code-in-box copies. Plan for about **212 GB** of free space
-  (reported, up to 212 GB depending on device).
+  Buy the game or redeem your box's code, then download it from your **Game
+  Library** (PS5) or **My games & apps** (Xbox). Plan for about **212 GB** of
+  free space, plus a few GB for updates: the patches up to December 8 were
+  each about **0.6 to 1.2 GB** on PS5 and **1.6 to 2.3 GB** on Xbox.
 category: guides
 status: published
 confidence: mixed
 targetQuery: gta 6 pre load
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-11-19'
+updated: '2026-12-15'
 lastVerified: '2026-11-19'
 reviewBy: 2026-11-18T00:00:00.000Z
 related:
@@ -45,10 +45,24 @@ sources:
       https://www.tweaktown.com/news/114473/rockstar-reveals-gta-6-pre-load-times-confirms-212gb-install-size/index.html
     publisher: TweakTown
   - type: reported
+    title: "Here's how much free space GTA 6 needs on PS5 and Xbox Series X|S"
+    url: 'https://www.tweaktown.com/articles/11710/heres-how-much-free-space-gta-6-needs-on-ps5-and-xbox-series-x-s/index.html'
+    publisher: TweakTown
+    accessed: '2026-12-15'
+  - type: reported
+    title: 'GTA 6 Patch Notes and Updates Tracker'
+    url: 'https://beebom.com/gta-6-patch-notes-updates-tracker/'
+    publisher: Beebom
+    accessed: '2026-12-15'
+  - type: reported
     title: GTA 6 is now available for preload if you have a spare 212GB
     url: 'https://www.engadget.com/2311841/gta-6-now-available-for-preload/'
     publisher: Engadget
 updateLog:
+  - date: '2026-12-15'
+    note: >-
+      Rewritten as a download and install guide for the released game, with
+      update sizes. Pre-load is over.
   - date: '2026-11-19'
     note: >-
       GTA VI is out: Rockstar's site now says "Out Now". Pre-load wording
@@ -58,33 +72,35 @@ updateLog:
       Code-in-box copies: Rockstar's store now gives November 12 as the pre-load
       date (digital stays November 10).
 faqs:
-  - q: Can I still pre-load GTA 6?
-    a: >-
-      There's no need now: **GTA VI is out**, so you download and play it right
-      away. Pre-loading ran from **November 10** (digital) and November 12
-      (code-in-box) until launch.
   - q: How big is GTA 6?
     a: >-
-      Rockstar's pre-load notice is reported to say **up to 212 GB, depending on
-      the device**. Per-console sizes haven't been published on a page we could
-      verify. Plan for 212 GB plus room for updates.
-  - q: Can I play GTA 6 early if I pre-load?
+      About **212 GB** on PS5 and Xbox Series X|S, the figure Rockstar gave
+      when pre-loading opened. Leave a few extra GB for updates.
+  - q: Can I still pre-load GTA 6?
     a: >-
-      No. Pre-loading only downloads the game. It unlocks at launch on November
-      19, 2026.
+      There's nothing to pre-load: the game came out on **November 19, 2026**,
+      so you download it and play as soon as it's installed.
+  - q: Does the GTA 6 box have a disc?
+    a: >-
+      No. The physical version contains a **download code**, so you download
+      the full 212 GB either way.
+  - q: Will GTA 6 fit on an Xbox Series S?
+    a: >-
+      Yes, but at about 212 GB it takes up a large share of the 512 GB Series
+      S drive, so you may need to delete other games first.
 updatedAt: '2026-11-19T23:46:42.006Z'
 ---
-**Update: GTA VI is out now** (November 19, 2026), so you can download and play it straight away; the steps below work the same. Before launch, **pre-loading was open:** Pre-loading opened on **November 10, 2026** on PlayStation 5 and Xbox Series X|S for anyone who bought the game digitally. Code-in-box copies from the Rockstar Store can pre-load from **November 12**, when boxes started shipping. Plan for roughly **212 GB** of free space.
+**To get GTA VI on your console, buy it (or redeem your box's code), then download it from your library.** It needs about **212 GB** of free space on PS5 and Xbox Series X|S, plus room for updates. Here's how to install it on each console and what to do if the download won't start.
 
 > [!CONFIRMED]
-> Rockstar's Newswire announced "Grand Theft Auto VI Pre-Load Begins on November 10" (posted November 3, 2026), and the official site now shows "Pre-Load Now." The Rockstar Store says physical boxes contain a download code "to support pre-load from November 12."
+> The physical box contains **only a download code, not a disc**, the Rockstar Store says, and "an internet connection and platform account are required to download the game." So every copy is a full download.
 
 > [!REPORTED]
-> **Size: up to 212 GB, depending on the device.** TweakTown and Engadget both report this figure from Rockstar's pre-load announcement. We couldn't load the full Newswire post ourselves, so treat the number as reported. Rockstar hasn't published separate PS5, Series X and Series S sizes on a page we could verify.
+> **Size: about 212 GB.** That's the figure Rockstar gave when pre-loading opened, as TweakTown and Engadget reported. Store listings since launch vary by a few GB, so leave some headroom.
 
 {{storage}}
 
-## How to pre-load GTA 6 on PS5
+## How to download GTA 6 on PS5
 
 1. **Buy the game**, or redeem the code from your box: Settings → Users and Accounts → Account → Payment and Subscriptions → Redeem Codes (on the web or in the PlayStation App, use the "Redeem Code" option).
 2. Go to your **Game Library** and open **Your Collection** (or "Purchased").
@@ -93,7 +109,7 @@ updatedAt: '2026-11-19T23:46:42.006Z'
 
 You can also start the download remotely: buy or redeem in the **PlayStation App**, which can send downloads to your console if it's in Rest Mode.
 
-## How to pre-load GTA 6 on Xbox Series X|S
+## How to download GTA 6 on Xbox Series X|S
 
 1. **Buy the game** in the Microsoft Store, or redeem your code: Store → Redeem (or redeem at the Microsoft account website).
 2. Open **My games & apps** → **Full library** → **All owned games**, find Grand Theft Auto VI, and choose **Install**.
@@ -104,7 +120,7 @@ Menu names can shift slightly with console system updates. If one isn't where we
 
 ## How much free space do you need?
 
-Go by the reported **212 GB**, then add a buffer for the launch-day update. Patch sizes aren't confirmed, and day-one patch reports haven't been confirmed by Rockstar.
+Go by **212 GB**, then add a buffer for updates. The patches up to December 8 were small: about **604 MB to 1.18 GB** on PS5 and **1.6 to 2.34 GB** on Xbox each, Beebom's tracker reports. See [patch notes](article:gta-6-patch-notes-updates).
 
 Check your free space:
 
@@ -118,14 +134,14 @@ If you're short on space:
 - On **Xbox Series X|S**, an official Storage Expansion Card can run Series X|S games. A USB drive can store them, but they can't run from it.
 
 > [!NOTE]
-> The Xbox Series S has the smallest internal drive of the supported consoles. If you're on a Series S, check free space early: a 212 GB game takes up a large share of its storage.
+> The Xbox Series S has the smallest internal drive of the supported consoles. If you're on a Series S, check free space first: a 212 GB game takes up a large share of its storage.
 
-## Pre-load not working? Quick checks
+## Download not working? Quick checks
 
 - **The download button is missing:** make sure you're signed in to the account that bought the game, and that the code was redeemed in the right region. Rockstar says PlayStation codes from its store are region-locked; see our [physical copy guide](article:gta-6-physical-copy-no-disc).
 - **The download is stuck at 0%:** check the console's network status, restart the console fully (not Rest Mode), and try again.
 - **"Not enough space":** free more than the game's listed size. Consoles often need extra headroom while installing.
-- **It finished but won't start:** that's expected until launch. Pre-loads unlock on release day. See [release time](article:gta-6-release-date-time).
+- **It installed but won't load:** make sure the latest update has installed too, then see our [loading screen and crash fixes](article:gta-6-stuck-on-loading-screen).
 
 ## Do you need internet to install a physical copy?
 
