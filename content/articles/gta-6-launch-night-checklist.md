@@ -19,6 +19,7 @@ sources:
   - { type: community, title: "Neon Atlas: GTA VI on PS5, settings, save menu and map screens (our own copy)", url: "https://neonatlasguide.com/guides/gta-6-best-settings/", publisher: "Neon Atlas" }
   - { type: official, title: "Grand Theft Auto VI: GTA+ benefits", url: "https://www.rockstargames.com/VI/gta-plus", publisher: "Rockstar Games", accessed: 2026-12-15 }
   - { type: reported, title: "Rockstar reveals GTA 6 pre-load times, confirms 212GB install size", url: "https://www.tweaktown.com/news/114473/rockstar-reveals-gta-6-pre-load-times-confirms-212gb-install-size/index.html", publisher: "TweakTown" }
+  - { type: reported, title: "How to Keep Your Money Safe in GTA 6: BuckMe & Family Savings", url: "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 Moses Guide: Missions, Unlocks, Vehicle List & Sultan", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-moses", publisher: "GTA Boss" }
   - { type: reported, title: "How to Sell Cars and Other Vehicles in GTA 6", url: "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6", publisher: "GTABase" }
   - { type: reported, title: "How to Sell Cars in GTA 6: Car Buyers, Trackers and Prices", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-sell-cars-in-grand-theft-auto-6/", publisher: "games.gg" }
@@ -75,6 +76,7 @@ General advice (stealth, Focus, police, healing) is in our [beginner tips](artic
 | Keep pocket cash low until you can bank it | You lose it if you're Wasted or Busted |
 | Put your cash in **BuckMe** at an **ATM** | The bank app arrives early in Chapter 1 as you progress the story. See [BuckMe bank](article:gta-6-buckme-bank) |
 | Hold on to big loot hauls | The first fences, **Brian** and **Donnie** in **Key Lento**, pay the least. Small amounts are fine; save jewelry and marked bills for Chapter 3. See [fences](article:gta-6-fence-stolen-goods) |
+| Before the chapter's last missions, move spare money into **Family Savings** | GTABase reports pocket cash, BuckMe checking and Jason's floorboard stash don't carry over into Chapter 2; Family Savings does. Aim for **$5,000**. See [beginner tips](article:gta-6-beginner-tips) |
 | Make a **save at the end of the chapter** | A clean point to come back to |
 
 ## Chapter 2
