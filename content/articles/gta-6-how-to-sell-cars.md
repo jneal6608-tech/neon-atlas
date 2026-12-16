@@ -34,7 +34,7 @@ faqs:
 
 > [!CONFIRMED]
 > - **Moses** at **Watkins Auto Parts** in **Port Gellhorn** buys cars with **no tracker** from **Chapter 2**.
-> - Every **Pay 'n' Spray** buys untracked and **standard-tracker** cars from **Chapter 3**, with a **daily limit** on stolen-car sales.
+> - Any **Pay 'n' Spray** buys untracked and **standard-tracker** cars from **Chapter 3**, with a **daily limit** on stolen-car sales.
 > - **Randy** at **Leonida Auto World** in **Balsero** buys the cars on his **Wish List** from Chapter 3, **advanced trackers** included. After his late **'64 Declasse Mamba GT** job, Pay 'n' Sprays take advanced-tracker cars too.
 > - **Damage lowers the payout**, and sale money goes into your **BuckMe** account.
 > - The **Pegassi Vitello** has a sell value of **$17,150** in top condition.
@@ -121,7 +121,7 @@ Here's what fencing earned on **Lucia's** stats page in our own game, after **17
 | **Narcotics** | **$1,790** | 0.1% |
 | **All fencing** | **$1,945,135** | 100% |
 
-**Cars made under 2% of her fencing money.** One good bank or jewelry job paid more than every car she sold. Cars are still worth doing, for three reasons:
+**Cars made under 2% of her fencing money.** Her jewelry fencing alone brought in about **21 times** what her cars did. Cars are still worth doing, for three reasons:
 
 - **Early money.** In **Chapter 2**, before the Vice City fences and big robberies open, Moses is one of the few steady earners. See [how to make money](article:gta-6-how-to-make-money).
 - **Randy's list pays real money.** Wish List cars pay up to about **$21,250** each, plus a clean-car bonus, and finishing it pays **$25,000** more and unlocks advanced-tracker sales.

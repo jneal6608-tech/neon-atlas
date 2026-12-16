@@ -105,7 +105,7 @@ General advice (stealth, Focus, police, healing) is in our [beginner tips](artic
 
 - **Bank before risky jobs.** Only the cash in your pocket is lost when things go wrong.
 - **Clear your wanted level before you sell anything.** Buyers turn you away while the police are after you, and stash bags can be lost if you're caught. See [wanted level](article:gta-6-wanted-level).
-- **Check the map before you drive.** The **Robberies** tab lists every fence and car buyer you've unlocked, with what each pays.
+- **Check the map before you drive.** The **Robberies** tab lists the fences and car buyers you've unlocked, with what each pays.
 
 Stuck on a black screen before you even get here? See [stuck on loading screen](article:gta-6-stuck-on-loading-screen). For what to do with your money once it's coming in, see [how to make money](article:gta-6-how-to-make-money).
 
