@@ -1,71 +1,129 @@
 ---
 title: "GTA 6 Tattoos: All 11 Tattoo Studios and How They Work"
 seoTitle: "GTA 6 Tattoo Shops: All 11 Locations & Prices"
-description: "Where all 11 tattoo studios are in GTA 6, which one is Ultimate Edition only, what tattoos cost, piercings and removal, and tips before you buy."
-answer: "GTA 6 has **11 tattoo studios**, players report: **8** in **Vice-Dale County**, **2** in **Kelly County** and **1** in **Mariana County**. They open once **free roam starts in Chapter 1**. Only **Electric Fang Tattoo** (Stockyard) is **Ultimate Edition** only; the other 10 are open to everyone. Designs cost about **$270–13,500**, and studios also do **piercings** and **removal**."
+description: "Where all 11 GTA 6 tattoo studios are, which one is Ultimate Edition only, what tattoos cost, how the shop menu works, and Jason vs Lucia matching tattoos."
+answer: "GTA 6 has **11 tattoo studios**: **8** in **Vice-Dale County**, **2** in **Kelly County** and **1** in **Mariana County**. They open once **free roam starts in Chapter 1**. Only **Electric Fang Tattoo** (Stockyard) needs the **Ultimate Edition**. Prices run from about **$50** for a small design to about **$14,700** for a full back piece; removal costs **$250**."
 category: gameplay
 status: published
 publishedAt: '2026-12-02T23:58:00Z'
 confidence: mixed
 targetQuery: gta 6 tattoo shop locations
 publishDate: '2026-12-02'
-related: [gta-6-clothes-outfits-haircuts, gta-6-editions-standard-vs-ultimate, gta-6-map-leonida-regions]
+updated: '2026-12-16'
+lastVerified: '2026-12-16'
+updateLog:
+  - { date: '2026-12-16', note: 'Re-checked every studio. The 11 studios, their areas and the Ultimate-only Electric Fang are now confirmed. Fixed the price range: guides now list designs from about $50 (Anchor at The Inked Mermaid) to $14,700 (Sky Battle at Dominion Ink), not $270 to $13,500. Added landmarks for each studio, which shop suits Jason or Lucia, example prices, the exact shop menu steps (Tattoos & Piercings, Outline/Shaded/Colored), the $1,000 bank account rule, GTA+ discounts, matching tattoos, tattoo magazines and a checklist.' }
+related: [gta-6-clothes-outfits-haircuts, gta-6-editions-standard-vs-ultimate, gta-6-magazines-styles]
 sources:
-  - { type: reported, title: "GTA 6 Guide: Best Tattoo Shops and Their Locations", url: "https://games.gg/grand-theft-auto-vi/guides/best-tattoo-shops-in-gta-6/", publisher: "games.gg" }
-  - { type: reported, title: "GTA 6 All Tattoo Studios Locations", url: "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/", publisher: "PowerPyx" }
-  - { type: reported, title: "Electric Fang Tattoo", url: "https://www.gtaboss.gg/gta-6/map/tattoo-electric-fang-tattoo", publisher: "GTABoss" }
+  - { type: reported, title: "GTA 6 Best Tattoos and Tattoo Shops for Jason and Lucia", url: "https://games.gg/grand-theft-auto-vi/guides/best-tattoo-shops-in-gta-6/", publisher: "games.gg", accessed: 2026-12-16 }
+  - { type: reported, title: "GTA 6 All Tattoo Studios Locations", url: "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/", publisher: "PowerPyx", accessed: 2026-12-16 }
+  - { type: reported, title: "All Tattoo Parlor Locations in GTA 6 (Map)", url: "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/", publisher: "Dexerto", accessed: 2026-12-16 }
+  - { type: reported, title: "Electric Fang Tattoo Location", url: "https://www.gtaboss.gg/gta-6/map/tattoo-electric-fang-tattoo", publisher: "GTA Boss", accessed: 2026-12-16 }
+  - { type: reported, title: "Electric Fang Tattoo Parlor", url: "https://www.gtaboom.com/electric-fang-tattoo-parlor-33ff", publisher: "GTA BOOM", accessed: 2026-12-16 }
   - { type: official, title: "Grand Theft Auto VI: Editions", url: "https://www.rockstargames.com/VI/editions", publisher: "Rockstar Games" }
 faqs:
-  - { q: "How many tattoo shops are in GTA 6?", a: "**11**, players report: 8 in Vice-Dale County, 2 in Kelly County and 1 in Mariana County." }
+  - { q: "How many tattoo shops are in GTA 6?", a: "**11**: 8 in Vice-Dale County, 2 in Kelly County (Ambrosia and Port Gellhorn) and 1 in Mariana County (Key Lento). The map's Style → Tattoos filter counts the ones you've found." }
   - { q: "Do you need the Ultimate Edition for tattoos in GTA 6?", a: "No. Only **Electric Fang Tattoo** in Stockyard is Ultimate Edition only. The other **10 studios** are in every edition." }
-  - { q: "How much do tattoos cost in GTA 6?", a: "Players report about **$270** for the cheapest designs and up to about **$13,500** for the biggest." }
-  - { q: "Can you remove tattoos in GTA 6?", a: "Yes, at a studio. Players report removal costs **$250**, but the tattoos Jason and Lucia start with can't be removed." }
+  - { q: "How much do tattoos cost in GTA 6?", a: "From about **$50** for the smallest designs (the Anchor at The Inked Mermaid is $53) to about **$14,700** for the biggest back pieces, players report. The Outline, Shaded and Colored versions of a design each have their own price, and anything over $1,000 needs a bank account." }
+  - { q: "Can you remove tattoos in GTA 6?", a: "Yes, at any studio, for **$250**. Highlight the design you're wearing and hold the Remove Tattoo button. You don't get the original price back." }
+  - { q: "Can Jason and Lucia get matching tattoos?", a: "Yes. Some designs, such as Rose, Eastern Dragon, Love Me Nots and Together Forever, are on both characters' menus, so buy it once as each. Players also report a special hand tattoo scene when the relationship is at its highest level and you pass a studio together." }
+  - { q: "Where is the first tattoo shop in GTA 6?", a: "**The Inked Mermaid** in **north Key Lento**, Mariana County. It's the first studio you can reach once free roam opens, and it has the biggest menu." }
 ---
-**Tattoos aren't locked behind the Ultimate Edition: ten of GTA 6's eleven studios are open to everyone.** Here's where they are and how they work, with no story spoilers.
+**GTA 6 has 11 tattoo studios: 8 in Vice-Dale County, 2 in Kelly County and 1 in Mariana County, and only Electric Fang Tattoo in Stockyard needs the Ultimate Edition.** They open once free roam starts in Chapter 1. Below is where each one is, what it's best for, what tattoos cost and how the shop menu works, with no story spoilers.
+
+> [!CONFIRMED]
+> - There are **11 tattoo studios**, each with its own style and its own Signature designs.
+> - **Electric Fang Tattoo** in **Stockyard**, Vice City, is the only **Ultimate Edition** studio; the other 10 are in every edition.
+> - Studios: **The Inked Mermaid** (Key Lento), **Inkomplete Tattoo Co.** (Rockridge), **Hyper Ink** (Little Cuba), **Dominion Ink** (Downtown Vice City), **Twa Ponya Tattoo** (La Perle), **Cross My Heart Tattoos** (Crosstown), **Black Spot Tattoo** (Ocean Beach, Vice Beach), **Layin' Ink** (Hamlet), **Electric Fang Tattoo** (Stockyard), **Blood Sugar Tattoo** (Ambrosia) and **Freedom Tattoo** (Port Gellhorn).
 
 > [!REPORTED]
-> From guides by people playing the game (sources below). Shop names and areas match across guides, but prices are examples, not a full price list.
+> Prices, landmarks and the menu steps come from players' guides (sources below). Some guides print **GTA+ member prices** (10% off at some studios), so you may see slightly lower numbers elsewhere.
 
 ## When tattoo studios open
 
-Studios stay closed during the opening, then appear once **free roam starts in Chapter 1**. Each one shows on the map as you uncover that area. To list the ones you've found, open the **Map → Style → Tattoos**; a counter shows how many you've discovered.
+Studios stay closed during the opening, then open once **free roam starts in Chapter 1**. Each shows on the map as an **orange heart** icon once you uncover that area. To list the ones you've found, open **Map → Style (T-shirt icon) → Tattoos**: a counter in the bottom left shows how many of the 11 you've discovered.
 
-## All 11 tattoo studios (reported)
+## All 11 tattoo studios
 
 <!-- checklist -->
-| Studio | Area | Style it's known for |
-| --- | --- | --- |
-| **Inkomplete Tattoo Co.** | Rockridge, Vice-Dale County | Old school |
-| **Hyper Ink** | Little Cuba, Vice City | Illustrative |
-| **Dominion Ink** | Downtown Vice City | Anime |
-| **Twa Ponya Tattoo** | La Perle, Vice City | Neo-traditional |
-| **Cross My Heart Tattoos** | Vice City | New school |
-| **Black Spot Tattoo** | Vice Beach | Geometric and blackwork |
-| **Layin' Ink** | Hamlet, Vice-Dale County | Black and gray |
-| **Electric Fang Tattoo** | Stockyard, Vice City | New school (**Ultimate Edition only**) |
-| **Blood Sugar Tattoo** | Ambrosia, Kelly County | Lettering |
-| **Freedom Tattoo** | Port Gellhorn, Kelly County | Stick and poke |
-| **The Inked Mermaid** | Key Lento, Mariana County | American traditional |
+| Studio | Area + landmark | County | Style | Best for |
+| --- | --- | --- | --- | --- |
+| **The Inked Mermaid** | **North Key Lento** | Mariana | American traditional | The first shop you reach; the biggest menu and the cheapest designs |
+| **Inkomplete Tattoo Co.** | **Rockridge**, near the **I-97** | Vice-Dale | Old school | Jason's back and arm pieces |
+| **Hyper Ink** | **Little Cuba**, Vice City | Vice-Dale | Illustrative | Lucia's large painted pieces |
+| **Dominion Ink** | **Downtown Vice City** | Vice-Dale | Anime | Anime art and the priciest back pieces |
+| **Twa Ponya Tattoo** | **La Perle**, Vice City | Vice-Dale | Neo-traditional | Skulls and myth figures with a modern look |
+| **Cross My Heart Tattoos** | **Crosstown**, north of **Panos Plaza**, Vice City | Vice-Dale | New school | Colourful new school art without the Ultimate Edition |
+| **Black Spot Tattoo** | **Ocean Beach**, Vice Beach | Vice-Dale | Geometric and blackwork | Mandalas and line work |
+| **Layin' Ink** | **Hamlet** | Vice-Dale | Black and gray | Shaded black and gray pieces |
+| **Electric Fang Tattoo** | **Coral Avenue**, **Stockyard**, Vice City | Vice-Dale | New school (**Ultimate Edition only**) | 53 exclusive designs by the art collective FAILE |
+| **Blood Sugar Tattoo** | **Ambrosia** | Kelly | Lettering | Script and phrases |
+| **Freedom Tattoo** | **Port Gellhorn** | Kelly | Stick and poke | Cheap hand-inked designs |
 
-## Electric Fang (Ultimate Edition)
-
-Rockstar lists the **Electric Fang Tattoo Parlor** as part of the [Ultimate Edition](article:gta-6-editions-standard-vs-ultimate). Players report it has **50+ signature designs** for Jason and Lucia. If you have the Standard Edition, the other 10 studios still work; you just can't use this one.
+**How many we verified:** all 11 studios by name and area, matching across guides and the in-game map counter. Street-level landmarks are given where guides name one.
 
 ## How to get a tattoo
 
 1. **Pick the character first.** Designs are listed per character, so switch to Jason or Lucia before you walk in. See [switching characters](article:gta-6-how-to-switch-characters).
-2. **Talk to the receptionist** and choose a body part.
-3. Browse the **standard** designs and the studio's own **signature** designs (switch lists with the bumpers).
-4. Choose a **finish** for the design (D-pad up and down), then buy.
+2. **Talk to the staff** at the counter and choose **Tattoos & Piercings**.
+3. **Choose a body part** (head and neck, torso, back, arms, legs).
+4. Use **L1/R1** (LB/RB) to switch between the **Standard** designs every studio shares and that studio's own **Signature** designs.
+5. Press **D-pad Up/Down** to switch between the **Outline**, **Shaded** and **Colored** versions. **Each has its own price.**
+6. Buy. A new design on a body area that already has ink replaces it, players report.
 
-## Prices, piercings and removal (reported)
+**Paying:** pocket cash covers anything up to **$1,000**. Bigger pieces say **Requires a bank account**, so set up [BuckMe](article:gta-6-buckme-bank) before saving up for a back piece.
 
-- **Prices:** from about **$270** for small designs to about **$13,500** for the biggest. Each studio's signature designs are different, so prices vary by shop.
-- **Piercings:** studios also sell **facial jewelry**.
-- **Removal:** about **$250** for a tattoo you bought. The tattoos each character **starts with** can't be removed.
+## What tattoos cost
 
-## Tips
+Prices from games.gg's list (standard prices, not GTA+):
 
-- **Check your usual outfit.** Long sleeves and jackets can hide a big piece you paid for.
-- **Choose carefully.** Removal isn't free, so preview before you buy.
-- Tattoos are part of your look, along with [clothes and haircuts](article:gta-6-clothes-outfits-haircuts).
+| Design | Who | Body part | Studio | Price |
+| --- | --- | --- | --- | --- |
+| Anchor | Not listed | Not listed | The Inked Mermaid | **$53** (cheapest in the game) |
+| Vice Butterfly | Lucia | Right arm | Electric Fang | $270 |
+| No Risk, No Reward | Jason | Left arm | Blood Sugar | $775 |
+| Military Knife Pinup | Jason | Left arm | Inkomplete | $1,400 |
+| Death's Head | Lucia | Left arm | Twa Ponya | $2,340 |
+| Princess Robot Bubblegum | Jason | Right arm | Dominion Ink | $3,950 |
+| Winged Skeletons | Both | Back | Electric Fang | $4,580 |
+| Medusa | Jason | Back | Twa Ponya | $8,600 |
+| Fatalitas | Jason | Back | Inkomplete | $9,700 |
+| Three-Eyed Dog Witch | Lucia | Torso | Hyper Ink | $12,285 |
+| Bubblegum Power | Jason | Back | Dominion Ink | $13,500 |
+| Floral Mandala | Lucia | Right leg | Black Spot | $14,500 |
+| Sky Battle | Lucia | Back | Dominion Ink | **$14,700** (most expensive) |
+
+**Rule of thumb:** arm pieces cost **a few hundred to about $4,000**; big back, torso and leg pieces mostly cost **$4,000 to $14,700**. On Electric Fang's menu, **Happy Daze** is reported at **$45**.
+
+## Jason vs Lucia
+
+- **Separate menus.** Each studio has a different Signature list for Jason and for Lucia, and some designs are only on one menu.
+- **Best studios:** guides rate **Inkomplete Tattoo Co.** as the best for Jason and **Hyper Ink** as the best for Lucia. **Dominion Ink** has big pieces for both.
+- **Matching tattoos:** **Rose**, **Eastern Dragon**, **Love Me Nots** and **Together Forever** (plus **Winged Skeletons** with the Ultimate Edition) are on both menus. Buy the design once as each character.
+- **The hand tattoo scene:** players report that when Jason and Lucia's [relationship](article:gta-6-relationship-levels) is at **Hot Together**, walking or driving past a studio together can make one of them suggest going in. Accept, talk to the staff, and they tattoo each other's hands. Any studio works.
+
+## Piercings and removal
+
+- **Piercings:** every studio's **Tattoos & Piercings** menu also sells **facial jewelry**.
+- **Removal:** **$250** at any studio. Highlight the design you're wearing and hold the **Remove Tattoo** button. You don't get the original price back.
+
+## More designs from tattoo magazines
+
+Scanning **tattoo magazines** around Leonida with the WAiNK app unlocks extra designs, and the **17 magazine tattoos** count toward the **Discovered Styles** for 100% (70 of 79 needed). See [magazines and styles](article:gta-6-magazines-styles).
+
+## Electric Fang (Ultimate Edition)
+
+Rockstar lists the **Electric Fang Tattoo Parlor** as part of the [Ultimate Edition](article:gta-6-editions-standard-vs-ultimate). It's on Coral Avenue in Stockyard and opens in Chapter 1 for Ultimate owners. Standard Edition players can buy the **Ultimate Edition Upgrade** on the PlayStation Store or Microsoft Store to unlock it; otherwise the other 10 studios cover every style except FAILE's.
+
+## Before you buy: our checklist
+
+| Done? | Check |
+| --- | --- |
+| ☐ | Switched to the right character |
+| ☐ | Have a **BuckMe** account if the piece costs over $1,000 |
+| ☐ | Previewed Outline, Shaded **and** Colored (prices differ) |
+| ☐ | Your usual outfit actually shows that body part (jackets and long trousers hide big pieces) |
+| ☐ | Not covering a tattoo you want to keep (new ink replaces old on the same spot) |
+| ☐ | Remember removal costs $250 and gives nothing back |
+
+Tattoos are part of your look, along with [clothes and haircuts](article:gta-6-clothes-outfits-haircuts).
