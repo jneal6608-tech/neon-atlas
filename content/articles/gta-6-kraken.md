@@ -12,7 +12,7 @@ publishDate: '2026-11-22'
 updated: '2026-12-11'
 lastVerified: '2026-12-11'
 updateLog:
-  - { date: '2026-12-11', note: 'Re-checked against five guides. The kraken is confirmed as a static sculpture around a sunken ship that cannot attack you and gives no cash or item. The two location reports are the same area (Gloriana Key sits on Catalan Bay). Added step-by-step directions, where to get scuba gear, a location table, the Underwater Discovery and 100% link, the separate Leviathan skeleton find and FAQs. Removed an unsourced line about a GTA V kraken myth and two sources we could no longer check.' }
+  - { date: '2026-12-11', note: 'Re-checked against current guides. The kraken is confirmed as a static sculpture around a sunken ship that cannot attack you and gives no cash or item. The two location reports are the same area (Gloriana Key sits on Catalan Bay). Added step-by-step directions, where to get scuba gear, a location table, the Underwater Discovery and 100% link, the separate Leviathan skeleton find and FAQs. Removed an unsourced line about a GTA V kraken myth and two sources we could no longer check.' }
 related: [gta-6-underwater-discoveries, gta-6-scuba-gear-diving, gta-6-easter-eggs]
 sources:
   - { type: reported, title: "GTA 6: How to Find the Kraken", url: "https://www.dualshockers.com/gta-6-how-to-find-the-kraken/", publisher: "DualShockers" }

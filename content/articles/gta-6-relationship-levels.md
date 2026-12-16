@@ -131,10 +131,10 @@ When your partner is driving, a menu with their name pops up. Ours showed **Tria
 
 ## Quick checklist for Hot Together
 
-- [ ] Hold hands whenever you walk somewhere together
-- [ ] Answer every call and text from your partner
-- [ ] Do one sport or bar game as a pair each session
-- [ ] Rob stores together without killing anyone
-- [ ] Give affection as **both** characters (switch now and then)
-- [ ] Carve your initials into Old Goliath when the level slips
-- [ ] Don't drive off and leave your partner behind
+- Hold hands whenever you walk somewhere together
+- Answer every call and text from your partner
+- Do one sport or bar game as a pair each session
+- Rob stores together without killing anyone
+- Give affection as **both** characters (switch now and then)
+- Carve your initials into Old Goliath when the level slips
+- Don't drive off and leave your partner behind
