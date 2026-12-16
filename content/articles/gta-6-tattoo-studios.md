@@ -9,17 +9,17 @@ publishedAt: '2026-12-02T23:58:00Z'
 confidence: mixed
 targetQuery: gta 6 tattoo shop locations
 publishDate: '2026-12-02'
-updated: '2026-12-16'
-lastVerified: '2026-12-16'
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 updateLog:
-  - { date: '2026-12-16', note: 'Re-checked every studio. The 11 studios, their areas and the Ultimate-only Electric Fang are now confirmed. Fixed the price range: guides now list designs from about $50 (Anchor at The Inked Mermaid) to $14,700 (Sky Battle at Dominion Ink), not $270 to $13,500. Added landmarks for each studio, which shop suits Jason or Lucia, example prices, the exact shop menu steps (Tattoos & Piercings, Outline/Shaded/Colored), the $1,000 bank account rule, GTA+ discounts, matching tattoos, tattoo magazines and a checklist.' }
+  - { date: '2026-12-15', note: 'Re-checked every studio. The 11 studios, their areas and the Ultimate-only Electric Fang are now confirmed. Fixed the price range: guides now list designs from about $50 (Anchor at The Inked Mermaid) to $14,700 (Sky Battle at Dominion Ink), not $270 to $13,500. Added landmarks for each studio, which shop suits Jason or Lucia, example prices, the exact shop menu steps (Tattoos & Piercings, Outline/Shaded/Colored), the $1,000 bank account rule, GTA+ discounts, matching tattoos, tattoo magazines and a checklist.' }
 related: [gta-6-clothes-outfits-haircuts, gta-6-editions-standard-vs-ultimate, gta-6-magazines-styles]
 sources:
-  - { type: reported, title: "GTA 6 Best Tattoos and Tattoo Shops for Jason and Lucia", url: "https://games.gg/grand-theft-auto-vi/guides/best-tattoo-shops-in-gta-6/", publisher: "games.gg", accessed: 2026-12-16 }
-  - { type: reported, title: "GTA 6 All Tattoo Studios Locations", url: "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/", publisher: "PowerPyx", accessed: 2026-12-16 }
-  - { type: reported, title: "All Tattoo Parlor Locations in GTA 6 (Map)", url: "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/", publisher: "Dexerto", accessed: 2026-12-16 }
-  - { type: reported, title: "Electric Fang Tattoo Location", url: "https://www.gtaboss.gg/gta-6/map/tattoo-electric-fang-tattoo", publisher: "GTA Boss", accessed: 2026-12-16 }
-  - { type: reported, title: "Electric Fang Tattoo Parlor", url: "https://www.gtaboom.com/electric-fang-tattoo-parlor-33ff", publisher: "GTA BOOM", accessed: 2026-12-16 }
+  - { type: reported, title: "GTA 6 Best Tattoos and Tattoo Shops for Jason and Lucia", url: "https://games.gg/grand-theft-auto-vi/guides/best-tattoo-shops-in-gta-6/", publisher: "games.gg", accessed: 2026-12-15 }
+  - { type: reported, title: "GTA 6 All Tattoo Studios Locations", url: "https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/", publisher: "PowerPyx", accessed: 2026-12-15 }
+  - { type: reported, title: "All Tattoo Parlor Locations in GTA 6 (Map)", url: "https://www.dexerto.com/wikis/gta-6/tattoo-parlor-locations/", publisher: "Dexerto", accessed: 2026-12-15 }
+  - { type: reported, title: "Electric Fang Tattoo Location", url: "https://www.gtaboss.gg/gta-6/map/tattoo-electric-fang-tattoo", publisher: "GTA Boss", accessed: 2026-12-15 }
+  - { type: reported, title: "Electric Fang Tattoo Parlor", url: "https://www.gtaboom.com/electric-fang-tattoo-parlor-33ff", publisher: "GTA BOOM", accessed: 2026-12-15 }
   - { type: official, title: "Grand Theft Auto VI: Editions", url: "https://www.rockstargames.com/VI/editions", publisher: "Rockstar Games" }
 faqs:
   - { q: "How many tattoo shops are in GTA 6?", a: "**11**: 8 in Vice-Dale County, 2 in Kelly County (Ambrosia and Port Gellhorn) and 1 in Mariana County (Key Lento). The map's Style → Tattoos filter counts the ones you've found." }
