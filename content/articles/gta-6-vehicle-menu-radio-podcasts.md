@@ -24,7 +24,7 @@ faqs:
   - { q: "What radio stations are in GTA 6?", a: "About **20 music stations** and **2 talk stations** (The Wipe and WKTT), plus **2 secret playlists** you unlock by scanning posters. Scroll through them with **L1/R1** (LB/RB)." }
   - { q: "Does GTA 6 have podcasts?", a: "Yes. The **On Demand** tab has shows with episodes, such as **Drunk Kings**, **The Safe Trap**, **Final Act** and **Vice City True Stories**. Pick a show and press **Square** (X) to view its episodes." }
 updateLog:
-  - { date: '2026-12-14', note: 'Re-checked against three outlets: added how to open the menu (hold D-pad Left), the Windows and Roof options, headlight modes, quick controls (Circle/B lights, double-tap Triangle/Y, indicators, horn), bike and boat menus, the full radio station list and the On Demand shows. Confirmed the menu button and options.' }
+  - { date: '2026-12-14', note: 'Re-checked against current guides: added how to open the menu (hold D-pad Left), the Windows and Roof options, headlight modes, quick controls (Circle/B lights, double-tap Triangle/Y, indicators, horn), bike and boat menus, the full radio station list and the On Demand shows. Confirmed the menu button and options.' }
 updated: '2026-12-14'
 lastVerified: '2026-12-14'
 ---

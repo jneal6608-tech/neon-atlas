@@ -175,7 +175,7 @@ function renderMarkdown(md, fromUrl, ctxName) {
 }
 // ---------- layout ----------
 const NAV = [
-  ["Live", LIVE_URL], ...(THEORIES_PAUSED ? [] : [["Theories", THEORIES_URL]]), ["Guides", "/guides/"], ["Characters", "/characters/"], ["Locations", "/locations/"], ["Missions", "/missions/"],
+  ["Live", LIVE_URL], ...(THEORIES_PAUSED ? [] : [["Theories", THEORIES_URL]]), ["Guides", "/guides/"], ["Characters", "/characters/"], ["Locations", "/locations/"],
   ["Vehicles", "/vehicles/"], ["Gameplay", "/gameplay/"], ["News", "/news/"], ["FAQ", "/faq/"],
 ];
 const LOGO = `<svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 8.5 21.5 22h-3l-1.2-3.2h-2.6L13.5 22h-3zm0 5.2-.9 2.7h1.8z" fill="currentColor"/></svg>`;
@@ -518,15 +518,15 @@ ${upcoming}</div>`;
   const featured = byRank(LIVE.filter((a) => a.featured)).slice(0, 6);
   const latest = LIVE.slice(0, 6);
   const catCounts = CATS.map((c) => ({ ...c, n: LIVE.filter((a) => a.category === c.slug).length }));
-  const catArt = { guides: "gta-6-pre-load-guide-card", characters: "char-lucia-caminos", locations: "region-leonida-keys", missions: "region-grassrivers", vehicles: "gta-6-vehicles-named-so-far-card", gameplay: "region-port-gellhorn", news: "gta-6-launch-week-everything-confirmed-card" };
+  const catArt = { guides: "gta-6-pre-load-guide-card", characters: "char-lucia-caminos", locations: "region-leonida-keys", vehicles: "gta-6-vehicles-named-so-far-card", gameplay: "region-port-gellhorn", news: "gta-6-launch-week-everything-confirmed-card" };
   // fan theories mixed in between sections as you scroll (hottest first, debunked ones stay on /theories/)
   const tBreak = (i) => (THEORY_OPEN[i] ? theoryFeature(THEORY_OPEN[i], url) : "");
   const trailers = liveBy["gta-6-trailers"], quiz = liveBy["gta-6-character-quiz"], map = liveBy["gta-6-map-leonida-regions"], chars = liveBy["gta-6-characters"];
   const body = `<section class="hero">${ART("home-hero") ? `<img class="hero-art" src="${href(ART("home-hero"))}" alt="" width="2000" height="900" fetchpriority="high">${IS_OFFICIAL(ART("home-hero")) ? `<span class="hero-credit">Image: Rockstar Games</span>` : ""}` : ""}<div class="wrap hero-inner"><div class="hero-copy">
   <p class="hero-tags"><span class="eyebrow">Unofficial GTA 6 guide · Sourced &amp; verified</span><a class="fresh-pill" href="#fresh-h"><span class="live-dot" aria-hidden="true"></span> Updated daily</a></p>
   <h1>Every GTA 6 answer, <span class="grad">checked</span> before you read it.</h1>
-  <p class="dek">Unlock times, pre-load size, editions, characters and the map of Leonida. Every claim is labeled <strong>confirmed</strong>, <strong>reported</strong> or <strong>unconfirmed</strong>. New guides arrive as we play.</p>
-  <form class="hero-search" role="search" action="${href("/search/")}" method="get"><label class="sr" for="q-hero">Search</label><input id="q-hero" name="q" type="search" placeholder="Try “pre-load size”, “Ultimate Edition”, “Lucia”"><button type="submit">Search</button></form>
+  <p class="dek">Money, stealing and selling cars, the wanted level, collectibles and the map of Leonida. Every claim is labeled <strong>confirmed</strong>, <strong>reported</strong> or <strong>unconfirmed</strong>. New guides arrive as we play.</p>
+  <form class="hero-search" role="search" action="${href("/search/")}" method="get"><label class="sr" for="q-hero">Search</label><input id="q-hero" name="q" type="search" placeholder="Try “sell cars”, “wanted level”, “heal”"><button type="submit">Search</button></form>
   ${ourFreshHtml(url)}
 </div></div></section>
 <div class="wrap">
@@ -571,7 +571,7 @@ if (LIVEFEED.length) {
   const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Live · newest first</p><h1>GTA 6 launch: live updates</h1><p class="dek">Every confirmed GTA VI launch development as it happens: unlock times, patches, server status and new answers. Each entry is timestamped (US Eastern) and labeled.</p></header>
 ${countdownHtml()}
 <ol class="live-list">${LIVEFEED.map(entry).join("")}</ol></div>`;
-  const ld = [{ "@context": "https://schema.org", "@type": "LiveBlogPosting", headline: "GTA 6 launch: live updates", description: "Timestamped, sourced GTA VI launch updates.", url: abs(url), coverageStartTime: "2026-11-15T00:00:00-05:00", coverageEndTime: "2026-12-01T00:00:00-05:00", dateModified: String(LIVEFEED[0].time).length > 10 ? new Date(LIVEFEED[0].time).toISOString() : LIVEFEED[0].time, publisher: { "@type": "Organization", name: cfg.name, logo: { "@type": "ImageObject", url: abs("/assets/logo-512.png") } }, about: { "@type": "VideoGame", name: "Grand Theft Auto VI" }, liveBlogUpdate: LIVEFEED.slice(0, 30).map((e) => ({ "@type": "BlogPosting", headline: e.text.replace(/[*_`]/g, "").slice(0, 110), articleBody: e.text.replace(/[*_`]/g, ""), datePublished: String(e.time).length > 10 ? new Date(e.time).toISOString() : e.time })) }, crumbLD(items)];
+  const ld = [{ "@context": "https://schema.org", "@type": "LiveBlogPosting", headline: "GTA 6 launch: live updates", description: "Timestamped, sourced GTA VI launch updates.", url: abs(url), coverageStartTime: "2026-11-15T00:00:00-05:00", dateModified: String(LIVEFEED[0].time).length > 10 ? new Date(LIVEFEED[0].time).toISOString() : LIVEFEED[0].time, publisher: { "@type": "Organization", name: cfg.name, logo: { "@type": "ImageObject", url: abs("/assets/logo-512.png") } }, about: { "@type": "VideoGame", name: "Grand Theft Auto VI" }, liveBlogUpdate: LIVEFEED.slice(0, 30).map((e) => ({ "@type": "BlogPosting", headline: e.text.replace(/[*_`]/g, "").slice(0, 110), articleBody: e.text.replace(/[*_`]/g, ""), datePublished: String(e.time).length > 10 ? new Date(e.time).toISOString() : e.time })) }, crumbLD(items)];
   write(url, layout({ url, title: "GTA 6 Launch Live Updates", description: "Live, timestamped GTA VI launch updates: unlock times, pre-load, patches, server status and every new verified answer, newest first.", body, jsonld: ld, image: ART("gta-6-launch-week-everything-confirmed-share"), bodyClass: "page-live" }));
   searchIndex.push({ t: "GTA 6 launch: live updates", d: LIVEFEED[0].text.replace(/[*_`]/g, ""), u: url, c: "Live", k: "mixed", h: "", b: LIVEFEED.map((e) => e.text).join(" ").slice(0, 1800), q: "" });
 }
@@ -626,7 +626,7 @@ ${CATS.filter((c) => groups[c.slug]).map((c) => `<section aria-labelledby="fq-${
   const url = "/search/";
   const items = [["Home", "/"], ["Search", url]];
   const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><h1>Search</h1></header>
-<form class="search-page-form" role="search" action="" method="get"><label for="sq">Search the guide</label><div class="row"><input id="sq" name="q" type="search" autocomplete="off" placeholder="e.g. pre-load size"><button type="submit">Search</button></div></form>
+<form class="search-page-form" role="search" action="" method="get"><label for="sq">Search the guide</label><div class="row"><input id="sq" name="q" type="search" autocomplete="off" placeholder="e.g. wanted level"><button type="submit">Search</button></div></form>
 <p id="search-status" class="muted" role="status" aria-live="polite"></p><ol id="search-results" class="search-results"></ol>
 <noscript><p>Search needs JavaScript. Browse the <a href="${linker(url)("/guides/")}">guides</a> instead.</p></noscript></div>`;
   write(url, layout({ url, title: "Search", description: "Search the Neon Atlas GTA VI guide.", body, noindex: true, bodyClass: "page-search" }));
@@ -680,6 +680,8 @@ write("/404.html", layout({ url: "/404.html", title: "Page not found", descripti
   if (cfg.indexNowKey) fs.writeFileSync(path.join(DIST, `${cfg.indexNowKey}.txt`), cfg.indexNowKey);
   const feedItems = LIVE.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${abs(a.url)}</link><guid>${abs(a.url)}</guid><pubDate>${new Date(a.updatedAt || a.updated + "T12:00:00Z").toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join("");
   fs.writeFileSync(path.join(DIST, "feed.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(cfg.name)}</title><link>${abs("/")}</link><atom:link href="${abs("/feed.xml")}" rel="self" type="application/rss+xml"/><lastBuildDate>${NOW.toUTCString()}</lastBuildDate><description>${esc(cfg.tagline)}</description><language>${cfg.language}</language>${feedItems}</channel></rss>\n`);
+  // Redirects (Cloudflare static assets): the empty Missions section was removed on 2026-12-15.
+  fs.writeFileSync(path.join(DIST, "_redirects"), "/missions /guides/ 301\n/missions/ /guides/ 301\n");
   // Cloudflare Pages headers: security + caching
   fs.writeFileSync(path.join(DIST, "_headers"), `/*
   X-Content-Type-Options: nosniff

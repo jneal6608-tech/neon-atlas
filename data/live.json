@@ -162,7 +162,7 @@
   },
   {
    "time": "2026-12-12T23:56:00Z",
-   "text": "**GTA VI won Game of the Year at The Game Awards 2026** (December 10), and 8 awards in all, including Best Narrative, Best Score and Music and Best Performance for Manni L. Perez. Confirmed by several outlets' winner lists.",
+   "text": "**GTA VI won Game of the Year at The Game Awards 2026** (December 10), and 8 awards in all, including Best Narrative, Best Score and Music and Best Performance for Manni L. Perez.",
    "confidence": "confirmed",
    "link": "article:gta-6-game-awards-2026-game-of-the-year",
    "linkText": "Every award GTA 6 won"
@@ -170,6 +170,13 @@
   {
    "time": "2026-12-14T23:58:00Z",
    "text": "The physical (code-in-box) version of GTA VI is **back in stock** on the Rockstar Store at **$79.99** on PS5 and Xbox Series X, shipping in 1–7 days.",
+   "confidence": "confirmed",
+   "link": "article:gta-6-physical-copy-no-disc",
+   "linkText": "Physical copy explained →"
+  },
+  {
+   "time": "2026-12-15T23:55:00Z",
+   "text": "The physical (code-in-box) version of GTA VI is **sold out** again on the Rockstar Store; the store no longer shows a price or shipping estimate.",
    "confidence": "confirmed",
    "link": "article:gta-6-physical-copy-no-disc",
    "linkText": "Physical copy explained →"

@@ -8,7 +8,7 @@ description: >-
 answer: >-
   In GTA 6 you **scan a car with the Waink app** first to see if it's locked,
   alarmed, keyless or tracked. Open a **locked** car with the **Slim Jim**
-  (quiet, from **Chapter 2**, players report) or **smash the window** and
+  (quiet, from **Chapter 2**, when you meet Moses) or **smash the window** and
   hotwire it. **Keyless** cars need the **Key Cloner** from **Chapter 3**.
   **Trackers** decide who will buy or register the car.
 category: gameplay
@@ -22,7 +22,7 @@ publishDate: '2026-11-22'
 related:
   - gta-6-waink-app-car-scanner
   - gta-6-wanted-level
-  - gta-6-waxman-island-emerus
+  - gta-6-how-to-sell-cars
 sources:
   - type: community
     title: >-
@@ -53,6 +53,18 @@ sources:
     url: 'https://game-checklists.com/gta6/car-theft-missions-checklist/'
     publisher: Game Checklists
   - type: reported
+    title: 'How to Sell Cars in GTA 6: Car Buyers, Trackers and Prices'
+    url: 'https://games.gg/grand-theft-auto-vi/guides/how-to-sell-cars-in-grand-theft-auto-6/'
+    publisher: games.gg
+  - type: reported
+    title: 'GTA 6 Moses Guide: Missions, Unlocks, Vehicle List & Sultan'
+    url: 'https://www.gtaboss.gg/gta-6/guides/gta-6-moses'
+    publisher: GTA Boss
+  - type: reported
+    title: How to Sell Cars and Other Vehicles in GTA 6
+    url: 'https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6'
+    publisher: GTABase
+  - type: reported
     title: 'GTA 6: Vehicle Drop-Off Locations'
     url: 'https://www.pushsquare.com/guides/gta-6-moses-vehicle-drop-off-locations'
     publisher: Push Square
@@ -64,8 +76,8 @@ faqs:
       alarmed.
   - q: When do you get the Slim Jim in GTA 6?
     a: >-
-      In **Chapter 2**, as you progress the story, players report. Until then,
-      smash the window and hotwire the car.
+      In **Chapter 2**: **Moses** gives it to you at his garage in Port
+      Gellhorn. Until then, smash the window and hotwire the car.
   - q: How do you get the key cloner in GTA 6?
     a: >-
       It's given to you in **Chapter 3** as you progress the story. You need it
@@ -77,9 +89,18 @@ faqs:
   - q: Why won't anyone buy my stolen car in GTA 6?
     a: >-
       Check its **tracker**. Moses only takes cars with **no tracker**, Pay 'n'
-      Sprays add **standard tracker** cars from Chapter 3, and **advanced
-      tracker** cars have to wait until later in the story.
+      Sprays add **standard tracker** cars from Chapter 3 (with a daily limit),
+      and **advanced tracker** cars only sell to Randy, if they're on his Wish
+      List, until later in the story. Buyers also turn you away while you're
+      wanted.
 updateLog:
+  - date: '2026-12-15'
+    note: >-
+      Re-checked against current guides. The Slim Jim coming from Moses in
+      Chapter 2 and the Pay 'n' Spray daily limit are now confirmed; fixed what
+      a standard tracker does (it calls the police if the car sits still, not
+      just "can be followed"); added the sell-cars guide link and the buyer
+      rules for wanted cars.
   - date: '2026-12-08'
     note: >-
       Re-checked every claim. Fixed which tool opens which car (the Slim Jim
@@ -92,16 +113,16 @@ updateLog:
     note: Added our own screenshot of pulling a driver out of a car.
   - date: '2026-11-24'
     note: 'Added our own screenshots: the Slim Jim prompt and the My Vehicles screen.'
-updated: '2026-12-08'
-lastVerified: '2026-12-08'
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 ---
 **Taking cars in GTA 6 isn't one button any more:** you scan them, deal with locks, alarms and trackers, and unlock new tools as you play. Here's how it works, with no story spoilers.
 
 > [!CONFIRMED]
-> From our own playthrough: the **Slim Jim** and **Smash Window** prompts at a locked car, the **Key Cloner** arriving in **Chapter 3**, and car values in **Waink**. The Slim Jim opens a locked car **quietly**, while smashing the window can set off the **alarm**; **keyless** cars can't be hotwired and need the **Key Cloner**; and **Moses** only buys or registers cars with **no tracker**.
+> From our own playthrough: the **Slim Jim** and **Smash Window** prompts at a locked car, the **Key Cloner** arriving in **Chapter 3**, and car values in **Waink**. **Moses** gives you the Slim Jim in **Chapter 2**. The Slim Jim opens a locked car **quietly**, while smashing the window can set off the **alarm**; **keyless** cars can't be hotwired and need the **Key Cloner**; **Moses** only buys or registers cars with **no tracker**; and **Pay 'n' Sprays** have a **daily limit** on stolen-car sales.
 
 > [!REPORTED]
-> Chapter timings for the Slim Jim and car buyers, and how trackers work, come from players' guides (sources below). Most agree; where they differ, we say so.
+> When the car buyers open, the exact sales limits, and how trackers work come from players' guides (sources below). Most agree; where they differ, we say so.
 
 ## Step 1: Scan the car with Waink
 
@@ -119,7 +140,7 @@ Full details: [Waink app guide](article:gta-6-waink-app-car-scanner).
 | Scan says | What to do | When you can |
 | --- | --- | --- |
 | **Unlocked** | Just get in | From the start |
-| **Locked** | **Slim Jim** (quiet) or **Smash Window** (fast, loud), then hotwire if needed | Smash: from the start. Slim Jim: **Chapter 2**, players report |
+| **Locked** | **Slim Jim** (quiet) or **Smash Window** (fast, loud), then hotwire if needed | Smash: from the start. Slim Jim: **Chapter 2**, from Moses |
 | **Alarmed** | Use the **Slim Jim** so the alarm doesn't go off | Once you have the Slim Jim |
 | **Key Cloner** (keyless) | Clone the key with the **Key Cloner** | **Chapter 3** |
 
@@ -142,10 +163,10 @@ On our PS5 copy, walking up to a locked car gives two choices: **Triangle: Slim 
 | Tracker | What it means | Who takes it (reported) |
 | --- | --- | --- |
 | **None** | Nobody follows the car | **Moses** from Chapter 2; **Pay 'n' Sprays** from Chapter 3 |
-| **Standard** | The car can be followed | **Pay 'n' Sprays** from early **Chapter 3** |
+| **Standard** | Calls the police if the car **sits still** for a few seconds (most guides) | **Pay 'n' Sprays** from early **Chapter 3** |
 | **Advanced** | Sends the car's location to the police unless you're **driving fast** | **Randy** buys the ones on his wish list from mid-Chapter 3; registering them comes later in the story |
 
-GTABase says advanced-tracker cars can be registered after some **Chapter 4** car jobs; Beebom says after you finish Randy's jobs. Either way, **keep moving** in an advanced-tracker car until you reach a buyer.
+Advanced-tracker cars can be registered and sold at Pay 'n' Sprays once you've delivered a **'64 Declasse Mamba GT** for Randy, which GTABase places in **Chapter 4**. Until then, **keep moving** in an advanced-tracker car until you reach Randy. Full details: [vehicle trackers](article:gta-6-vehicle-trackers).
 
 ## Carjacking a car someone's driving
 
@@ -160,9 +181,10 @@ Open the map's **Robberies** or **Vehicles** tab and look under **Drop-offs**: o
 ![GTA 6 map Robberies tab listing vehicle drop-offs for Randy and Moses, with a pop-up: Moses is after a few specific vehicles and will pay extra for them](/assets/uploads/gta-6-map-robberies-filter.jpg)
 
 - **Moses** (Watkins Auto Parts, **Port Gellhorn**) opens in **Chapter 2**. He buys the **untracked** cars he's looking for. A Waink scan tells you when he'd be interested.
-- **Pay 'n' Sprays** start buying untracked and standard-tracker cars early in **Chapter 3**, with a **daily limit** on sales, GTA Boss reports.
+- **Pay 'n' Sprays** start buying untracked and standard-tracker cars early in **Chapter 3**, with a **daily limit** on sales (games.gg says three cars per in-game day).
 - **Randy** (Leonida Auto World, **Balsero**) opens in the middle of **Chapter 3** and pays more for the higher-end cars on his **wish list**, tracker or not.
-- Deliver cars **clean**: damage lowers the price. More on selling loot: [fence locations](article:gta-6-fence-stolen-goods).
+- Deliver cars **clean** and lose your **wanted level** first: damage lowers the price, and buyers turn you away while the police are after you.
+- Every buyer, the steps, limits and the best cars to sell: [how to sell cars](article:gta-6-how-to-sell-cars). Loot goes to the goods fences: [fence locations](article:gta-6-fence-stolen-goods).
 
 ## Keeping a car you take
 

@@ -50,7 +50,7 @@ faqs:
 
 ## How to tell if a car has a tracker
 
-- **Before you take it:** point your phone's **Waink** app at the car. The scan lists **Access**, **Security**, **Tracker** (None, Standard or Advanced), the **sell value** and the **cost to register**. See the [Waink app guide](article:gta-6-waink-app-car-scanner).
+- **Before you take it:** point your phone's **Waink** app at the car. The scan lists **Access**, **Security**, **Tracker** (None, Standard or Advanced), the **sell value** and the **cost to register**. See the [Waink app guide](article:gta-6-waink-app-car-scanner), and [how to sell cars](article:gta-6-how-to-sell-cars) for which buyer takes which tracker.
 - **While you drive it:** GTABase reports a **yellow** or **red** tracker icon sits **above the mini-map** on the bottom left.
 - **What doesn't help:** breaking in quietly, opening the hood or finishing the hotwire doesn't turn the tracker off, guides report. More on getting in: [how to steal cars](article:gta-6-how-to-steal-cars).
 

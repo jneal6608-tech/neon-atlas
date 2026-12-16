@@ -124,7 +124,7 @@ The rows aren't equal, GTABase reports:
 ## How each row counts (reported)
 
 - **Robberies:** a job only counts when **every objective** is done: cash drawer **and** safe at a small bank, plus the vault at the 8 large ones; counter cash **and** back-room safe at a payday loan store; the **back-room safe** at a pawn or jewelry store, not just the display cases.
-- **Fencing:** loot only counts once you **sell it** to the right buyer. Randy's car requests are the fastest way to the $200,000 vehicle total, guides say.
+- **Fencing:** loot only counts once you **sell it** to the right buyer. Randy's car requests are the fastest way to the $200,000 vehicle total, guides say ([how to sell cars](article:gta-6-how-to-sell-cars)).
 - **Vaults:** they open later, through an optional job in **Chapter 4**.
 - **Video games:** just **start** each of the four. You don't have to play them through.
 - **Mini golf:** any **2 of the 3** courses (King Gator, Frontier, Dino Golf). The full-size golf courses don't count.

@@ -43,7 +43,7 @@ collections:
       - name: category
         label: Section
         widget: select
-        options: [guides, missions, characters, locations, vehicles, gameplay, news]
+        options: [guides, characters, locations, vehicles, gameplay, news]
       - name: status
         label: Status
         widget: select

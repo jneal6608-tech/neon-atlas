@@ -55,7 +55,7 @@ Open the map and pick the **Vehicles** tab (the car icon), then **Mod Shops** or
 | **Repair** engine and collision damage | Yes | Yes |
 | **Respray to lose the police** | Yes (only when your car has heat) | No, just a normal paint job |
 | **Register** a stolen car | Yes, from **Chapter 3** | **No** |
-| **Sell** a car | Yes, from **Chapter 3** (daily limit) | No |
+| **Sell** a car ([how to sell cars](article:gta-6-how-to-sell-cars)) | Yes, from **Chapter 3** (daily limit) | No |
 | Upgrades, **nitrous**, wheels, liveries | No | Yes |
 
 ## The 19 Pay 'n' Sprays (reported)

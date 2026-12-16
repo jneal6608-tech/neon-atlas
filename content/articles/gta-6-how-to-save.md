@@ -27,7 +27,7 @@ faqs:
   - { q: "Does GTA 6 have cloud saves?", a: "Through your console: Xbox syncs saves to the cloud automatically, and on PS5 cloud backups need **PlayStation Plus**, players report." }
   - { q: "Can you replay missions in GTA 6?", a: "Not from a menu. The only way is to **load a manual save** from before the mission, so keep a few spread out." }
 updateLog:
-  - { date: '2026-12-13', note: "Re-checked against five guides and rewrote it: when you can't save (missions, wanted, combat, prologue, cheats), how the single autosave slot works and what triggers it, loading safely without losing the autosave, deleting saves, cloud saves, safehouses by chapter, and a save routine. Noted that VGC says the autosave uses one of the 15 slots, while other guides say it's separate." }
+  - { date: '2026-12-13', note: "Re-checked against current guides and rewrote it: when you can't save (missions, wanted, combat, prologue, cheats), how the single autosave slot works and what triggers it, loading safely without losing the autosave, deleting saves, cloud saves, safehouses by chapter, and a save routine. Noted that VGC says the autosave uses one of the 15 slots, while other guides say it's separate." }
   - date: '2026-11-22'
     note: "Added our own screenshot of the Save screen (15 slots)."
 updated: '2026-12-13'

@@ -13,7 +13,7 @@ updated: '2026-12-14'
 lastVerified: '2026-12-11'
 updateLog:
   - { date: '2026-12-14', note: 'Added a link to our new full Tenebrae Lux walkthrough (every puzzle, all 11 notes and the secret ending).' }
-  - { date: '2026-12-11', note: 'Re-checked against six guides. Added the 31 arcade cabinets (15 Bang For Your Buck, 16 Street Trash III, per GTABase) with the areas guides name, what each game plays like, the three-move Tenebrae Lux solution, cost and rewards, tips and FAQs.' }
+  - { date: '2026-12-11', note: 'Re-checked against current guides. Added the 31 arcade cabinets (15 Bang For Your Buck, 16 Street Trash III, per GTABase) with the areas guides name, what each game plays like, the three-move Tenebrae Lux solution, cost and rewards, tips and FAQs.' }
 related: [gta-6-100-percent-completion, gta-6-trophy-list, gta-6-activities-pool-basketball-gym]
 sources:
   - { type: reported, title: "GTA 6 All Video Game Locations (Arcade Games)", url: "https://www.powerpyx.com/gta-6-all-video-game-locations/", publisher: "PowerPyx" }

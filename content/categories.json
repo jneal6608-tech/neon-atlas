@@ -3,61 +3,32 @@
     {
       "slug": "guides",
       "name": "Guides",
-      "description": "Practical GTA VI help: buying, pre-loading, editions, setup and beginner guides, written from verified sources.",
-      "upcoming": [
-        "Beginner tips for your first hours",
-        "Best settings on PS5 and Xbox Series X|S",
-        "How saving works"
-      ]
-    },
-    {
-      "slug": "missions",
-      "name": "Missions",
-      "description": "GTA VI missions: names, tips and anything worth knowing, written from our own play, never guessed.",
-      "upcoming": [
-        "Full mission list in story order",
-        "Tips for tricky missions",
-        "Choices that change outcomes, if any"
-      ]
+      "description": "Practical GTA VI help: 100% completion, collectibles, side activities, beginner tips, settings and fixes, written from verified sources.",
+      "upcoming": []
     },
     {
       "slug": "characters",
       "name": "Characters",
-      "description": "Who's who in GTA VI, from Rockstar's official character profiles, with clear labels on anything unconfirmed.",
-      "upcoming": [
-        "Character pages updated with in-game details after launch"
-      ]
+      "description": "Who's who in GTA VI: Jason, Lucia and the people of Leonida, from Rockstar's official profiles and our own play, with no story spoilers.",
+      "upcoming": []
     },
     {
       "slug": "locations",
       "name": "Locations",
       "description": "Leonida, Vice City and every officially named region of the GTA VI map.",
-      "upcoming": [
-        "Interactive map notes after launch",
-        "Safehouses and properties",
-        "Points of interest by region"
-      ]
+      "upcoming": []
     },
     {
       "slug": "vehicles",
       "name": "Vehicles",
-      "description": "GTA VI cars, boats and more: every vehicle Rockstar has officially named, and after launch, where to find each one and how to customize it.",
-      "upcoming": [
-        "Vehicle list with locations",
-        "Rare and hidden vehicles",
-        "Customization shops"
-      ]
+      "description": "GTA VI cars, bikes, boats and aircraft: lists by class, the fastest rides, where to find rare ones, trackers, selling and customization.",
+      "upcoming": []
     },
     {
       "slug": "gameplay",
       "name": "Gameplay",
       "description": "How GTA VI's systems work: controls, money, wanted levels, character switching. Published only once verified in the game.",
-      "upcoming": [
-        "Controls for PS5 and Xbox",
-        "How the wanted level works",
-        "Making money",
-        "Switching between Jason and Lucia"
-      ]
+      "upcoming": []
     },
     {
       "slug": "news",
