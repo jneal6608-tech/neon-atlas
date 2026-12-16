@@ -142,7 +142,7 @@ You don't have to wait for a vault. The trucks themselves can be robbed.
 - **Where:** trucks only drive in **Vice City**, between the **8 large banks**. games.gg describes two routes: **Ocean Beach** (its four vault banks in a line, the easier one to watch) and **Downtown and west** (Downtown, Tequesta and the VCIA Fleeca). Small banks never get a delivery. Trucks keep **no set timetable**, so go by place, not by the clock.
 - **How:** follow at a distance to a quiet road, then **block it, ram it off the road or shoot its tires** so it can't drive off. Throw a sticky bomb on the back doors (**R2** on PS5), back away and set it off (**D-pad Right**). The guard can come out armed, so keep your gun up. Take the cash trays and leave in a car that isn't yours.
 - **What you get:** much less than a vault. games.gg recorded street trucks paying **$9,720 to $21,600** in marked bills; the $65,000+ figures you see elsewhere are vault takes.
-- **Trophy:** this is how you get **A Classic Blitz Play**: rob a truck yourself and lose the wanted level. Billy's **Chapter 2** story job and trucks another crew is already robbing **don't count**, games.gg and Insider Gaming say.
+- **Trophy:** this is how you get **A Classic Blitz Play**: rob a truck yourself and lose the wanted level. The armored truck in a **Chapter 2** story job and trucks another crew is already robbing **don't count**, games.gg and Insider Gaming say.
 - **Sticky bombs** are sold at [Ammu-Nation](article:gta-6-ammu-nation-weapons), games.gg says.
 
 ## Safes and cash drawers (every bank)
