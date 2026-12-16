@@ -1,46 +1,109 @@
 ---
-title: "GTA 6 Starter Checklist: 10 Things to Do Before and After You Start"
-seoTitle: "GTA 6 Starter Checklist: What to Do First"
-description: "New to GTA 6? Space to free up, codes to redeem, the settings to change first, how to save, and the habits that stop you losing cash. No story spoilers."
-answer: "Before you play: free up about **212 GB**, update your console and redeem any box code. Once you're in: change **Movement Speed** and turn on **Subtitles**, **save manually** (pause menu → Game → Save Game), and **don't carry lots of cash**."
+title: "GTA 6 First Hours Checklist: What to Do First, Chapter by Chapter"
+seoTitle: "GTA 6 First Hours Checklist: What to Do First"
+description: "Starting GTA 6? A tick-off checklist for your first hours: settings to change, saving, banking your cash, and what to do as Chapters 1, 2 and 3 open up. No spoilers."
+answer: "In your first hours of GTA 6: set **Movement Speed** (it starts on **Walk**) and turn on **Subtitles**, **save by hand** (pause → **Game → Save Game**, 15 slots), and **bank your cash** once **BuckMe** arrives in **Chapter 1**. In **Chapter 2**, use your **free registration** at **Moses**; in **Chapter 3**, Pay 'n' Sprays, the Vice City fences and Randy open up."
 category: guides
 status: published
 confidence: mixed
 targetQuery: gta 6 what to do first
 publishDate: 2026-11-18
-updated: 2026-11-27
-updatedAt: '2026-11-27T12:00:00Z'
-lastVerified: 2026-11-27
+updated: '2026-12-15'
+updatedAt: '2026-12-15T12:00:00Z'
+lastVerified: '2026-12-15'
 related: [gta-6-beginner-tips, gta-6-best-settings, gta-6-how-to-save]
 updateLog:
+  - { date: '2026-12-15', note: "Rewritten as a first-hours checklist you can tick off: what to set up before you start, then what to do as Chapters 1, 2 and 3 open up (bank, fences, Moses, garages, Pay 'n' Sprays, Randy). General tips now live in our beginner tips guide, so this page doesn't repeat them." }
   - { date: "2026-11-27", note: "Rewritten for players starting now the game is out (was a launch-night checklist)." }
 sources:
-  - { type: official, title: "Grand Theft Auto VI: official site", url: "https://www.rockstargames.com/VI", publisher: "Rockstar Games", accessed: 2026-11-27 }
-  - { type: official, title: "Rockstar Store: Grand Theft Auto VI", url: "https://store.rockstargames.com/game/buy-gta-vi", publisher: "Rockstar Games", accessed: 2026-11-27 }
+  - { type: community, title: "Neon Atlas: GTA VI on PS5, settings, save menu and map screens (our own copy)", url: "https://neonatlasguide.com/guides/gta-6-best-settings/", publisher: "Neon Atlas" }
+  - { type: official, title: "Grand Theft Auto VI: GTA+ benefits", url: "https://www.rockstargames.com/VI/gta-plus", publisher: "Rockstar Games", accessed: 2026-12-15 }
   - { type: reported, title: "Rockstar reveals GTA 6 pre-load times, confirms 212GB install size", url: "https://www.tweaktown.com/news/114473/rockstar-reveals-gta-6-pre-load-times-confirms-212gb-install-size/index.html", publisher: "TweakTown" }
-  - { type: community, title: "Neon Atlas: GTA VI on PS5, our own play (November 2026)", url: "https://neonatlasguide.com/", publisher: "Neon Atlas", accessed: 2026-11-27 }
+  - { type: reported, title: "GTA 6 Moses Guide: Missions, Unlocks, Vehicle List & Sultan", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-moses", publisher: "GTA Boss" }
+  - { type: reported, title: "How to Sell Cars and Other Vehicles in GTA 6", url: "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6", publisher: "GTABase" }
+  - { type: reported, title: "How to Sell Cars in GTA 6: Car Buyers, Trackers and Prices", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-sell-cars-in-grand-theft-auto-6/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 All Fence Locations (How to Fence Stolen Goods)", url: "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/", publisher: "PowerPyx" }
 faqs:
-  - { q: "How much space do I need for GTA 6?", a: "Plan for about **212 GB** of free space (reported, up to 212 GB depending on your console), plus some extra for updates." }
-  - { q: "Does the GTA 6 physical copy have a disc?", a: "No. The box holds a **download code**, so you still download the whole game. Our physical copy guide has the details." }
-  - { q: "What should I do first in GTA 6?", a: "Change **Movement Speed** and turn on **Subtitles** in settings, learn how to **save manually**, and avoid carrying lots of cash, since you lose it if you die or get busted." }
+  - { q: "What should I do first in GTA 6?", a: "Change **Movement Speed** (it starts on Walk) and turn on **Subtitles**, make a **manual save** in a fresh slot, and don't walk around with lots of cash: you lose pocket cash when Wasted or Busted." }
+  - { q: "When do you get a bank account in GTA 6?", a: "Early in **Chapter 1**, when the **BuckMe** app arrives as you progress the story. Until then, keep your cash low." }
+  - { q: "When can you sell and keep stolen cars in GTA 6?", a: "From **Chapter 2**, at **Moses's garage** in Port Gellhorn (untracked cars only). Pay 'n' Sprays start buying and registering cars in **Chapter 3**." }
+  - { q: "Is anything missable early in GTA 6?", a: "Not for 100%: nothing on the 100% list is missable. Collectibles and side activities can wait until you've unlocked more tools in later chapters." }
+  - { q: "How much space does GTA 6 need?", a: "About **212 GB** on PS5 and Xbox Series X|S, plus a few GB for each update." }
 ---
-**Just picked up GTA 6? Do these 10 things and your first hours will go a lot smoother.** The first four get the game installed and ready. The rest are for once you're playing. No story spoilers.
+**The first things to do in GTA 6 are change Movement Speed, make a manual save, and stop carrying big piles of cash.** After that, each chapter opens new ways to earn and keep money; tick off this checklist as you go, with no story spoilers.
 
-## Before you play
+> [!CONFIRMED]
+> From our own PS5 copy: **Movement Speed** starts on **Walk** and **Subtitles** start **off**; you save from the pause menu under **Game → Save Game**, with **15 slots**. You **lose the cash you're carrying** when you're Wasted or Busted.
 
-1. **Free up space.** The install is reported at up to about **212 GB**. Leave extra room for updates. Download steps are in our [download guide](article:gta-6-pre-load-guide).
-2. **Update your console.** Install any pending system update first, then let GTA VI finish its own update before you start.
-3. **Bought the box? Redeem the code.** The physical copy has a **download code, not a disc**, and PlayStation codes are region-locked. See [physical copy](article:gta-6-physical-copy-no-disc).
-4. **Pre-ordered digitally? Claim your free GTA+ month when you'll use it.** The deadline is **March 31, 2027** on PS5, or **180 days** after purchase on Xbox. See [GTA+](article:gta-6-free-month-gta-plus-redeem).
+> [!REPORTED]
+> Which chapter opens each unlock comes from players' guides (sources below) and our other guides, where the details are checked one by one. Chapter numbers here reveal nothing about the story.
 
-## Once you're in
+General advice (stealth, Focus, police, healing) is in our [beginner tips](article:gta-6-beginner-tips). This page is the **order to do things in**.
 
-5. **Change Movement Speed.** Ours was set to **Walk** by default. Turn on **Subtitles** too. See our [best settings](article:gta-6-best-settings).
-6. **Learn the controls.** Square is melee, L3 runs, and the touch pad opens the map on PS5. Full list: [controls](article:gta-6-controls-ps5-xbox).
-7. **Save manually.** Pause menu → **Game** → **Save Game**, with **15 slots**. Sleeping in a bed **doesn't** save. See [how to save](article:gta-6-how-to-save).
-8. **Don't carry lots of cash.** You lose it if you die or get busted. More in our [beginner tips](article:gta-6-beginner-tips).
-9. **Use Focus (L3 + R3)** to spot hidden things around you.
-10. **Stuck loading?** Wait about 5 minutes, then fully close the game and restart your console. Other fixes: [stuck on loading screen](article:gta-6-stuck-on-loading-screen).
+## Before you start
 
-> [!TIP]
-> Want something to do once you're free to roam? Try [making money early](article:gta-6-how-to-make-money), [fishing](article:gta-6-fishing) or the [shooting range](article:gta-6-shooting-range).
+<!-- checklist -->
+| What | Why |
+| --- | --- |
+| Free up about **212 GB**, plus a few GB for patches | The game won't start downloading without it. See [download and install](article:gta-6-pre-load-guide) |
+| Bought the box? **Redeem the download code** | The physical copy has a code, not a disc. See [physical copy](article:gta-6-physical-copy-no-disc) |
+| Install the **latest patch** before you play | The November and December patches fixed autosaves and wanted-level bugs |
+| Bought digitally before November 20? **Note your GTA+ deadline** | The free month is worth starting when you reach Chapter 3. See [free GTA+ month](article:gta-6-free-month-gta-plus-redeem) |
+
+## First session
+
+![GTA 6 Gameplay settings on PS5: Movement Speed set to Walk, with the description "Your max speed will be a walk when L is fully pushed"](/assets/uploads/gta-6-ps5-settings-gameplay-movement-speed.jpg)
+
+<!-- checklist -->
+| What | Where / how |
+| --- | --- |
+| Set **Movement Speed** above Walk | **Settings → Gameplay → Movement**. On ours it started on **Walk** |
+| Turn on **Subtitles** | **Settings → UI → Subtitles & Captions** (off by default on ours) |
+| Lower **Motion Blur Strength** if it bothers you | **Settings → Display → Visual Effects** (3 by default). More: [best settings](article:gta-6-best-settings) |
+| Learn **Focus** (**L3 + R3** on PS5) | Highlights people, clues and safe-code notes. See [controls](article:gta-6-controls-ps5-xbox) |
+| Make your **first manual save** | Pause → **Game → Save Game**. You can't save during a mission, while wanted or in combat. See [how to save](article:gta-6-how-to-save) |
+
+![GTA 6 save menu on PS5 showing the list of manual save slots](/assets/uploads/gta-6-save-menu-slots.jpg)
+
+**Save in a new slot before each story mission.** There's no mission replay, and the single autosave slot keeps overwriting itself.
+
+## Chapter 1
+
+<!-- checklist -->
+| What | Where / how |
+| --- | --- |
+| Keep pocket cash low until you can bank it | You lose it if you're Wasted or Busted |
+| Put your cash in **BuckMe** at an **ATM** | The bank app arrives early in Chapter 1 as you progress the story. See [BuckMe bank](article:gta-6-buckme-bank) |
+| Hold on to big loot hauls | The first fences, **Brian** and **Donnie** in **Key Lento**, pay the least. Small amounts are fine; save jewelry and marked bills for Chapter 3. See [fences](article:gta-6-fence-stolen-goods) |
+| Make a **save at the end of the chapter** | A clean point to come back to |
+
+## Chapter 2
+
+<!-- checklist -->
+| What | Where / how |
+| --- | --- |
+| Meet **Moses** at **Watkins Auto Parts**, **Port Gellhorn** | Opens the **Slim Jim**, **WAiNK** car values, car selling and registering, GTA Boss reports |
+| Bring a **good untracked car** to your first Moses visit | Your **first registration is free**, so don't spend it on a junker. Scan cars with [WAiNK](article:gta-6-waink-app-car-scanner) for **Tracker: None** |
+| Claim the **free garage** in Port Gellhorn | GTA Boss reports the **Port Gellhorn Station Garage** (one car) comes free after Moses's car jobs start. See [garages](article:gta-6-garages-properties) |
+| Sell untracked cars to Moses for early cash | About $1,000+ each, more for the cars he asks for. See [how to sell cars](article:gta-6-how-to-sell-cars) |
+| Fence goods with **Dunk** in Port Gellhorn if you need cash now | Pays a little more for jewelry than Brian and Donnie, still well below the Chapter 3 fences |
+
+## Chapter 3
+
+<!-- checklist -->
+| What | Where / how |
+| --- | --- |
+| Sell narcotics to **Tyrone** (**La Perle**) and jewelry and marked bills to **Yasmani** (**Little Cuba**) | They pay the most of the five goods fences. Marked bills also need the **Dye Pack Jammer**, which arrives in Chapter 3 |
+| Use **Pay 'n' Sprays** to sell, register and respray | From early Chapter 3 they buy and register untracked and **standard-tracker** cars. All 19: [Pay 'n' Spray locations](article:gta-6-pay-n-spray-mod-shops) |
+| Start **Randy's Wish List** at **Leonida Auto World**, **Balsero** | Comes with the **Key Cloner** for keyless cars and pays the most for stolen cars. See [Randy's Wish List](article:gta-6-randys-wish-list) |
+| Redeem your **free GTA+ month** now, if you have one | The GTA+ car and Crosstown garage can be claimed from Chapter 3 (Rockstar) |
+| Start on **collectibles** and **100%** | You now have most of the tools. See [collectibles](article:gta-6-collectibles) and the [100% checklist](article:gta-6-100-percent-completion) |
+
+## Habits that save you money
+
+- **Bank before risky jobs.** Only the cash in your pocket is lost when things go wrong.
+- **Clear your wanted level before you sell anything.** Buyers turn you away while the police are after you, and stash bags can be lost if you're caught. See [wanted level](article:gta-6-wanted-level).
+- **Check the map before you drive.** The **Robberies** tab lists every fence and car buyer you've unlocked, with what each pays.
+
+Stuck on a black screen before you even get here? See [stuck on loading screen](article:gta-6-stuck-on-loading-screen). For what to do with your money once it's coming in, see [how to make money](article:gta-6-how-to-make-money).
+
