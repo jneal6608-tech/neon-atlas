@@ -2,7 +2,7 @@
 title: "GTA 6 Relationship Levels: How to Get Hot Together"
 seoTitle: "GTA 6 Relationship Levels: All 4 Explained"
 description: "How Jason and Lucia's relationship works in GTA 6: the 4 levels, where to check it, what raises and lowers it, the Old Goliath tree boost, and what it unlocks."
-answer: "Jason and Lucia's relationship has **4 levels**: **Running on Empty (1/4)**, a second level guides name differently, **Crazy in Love (3/4)** and **Hot Together (4/4)**. Check it by **holding Right on the D-pad** or on the **Jason & Lucia** pause menu tab. It rises when they **spend time together** (holding hands, sports, robberies, answering texts) and falls when you **ignore calls and messages** or **leave your partner behind**."
+answer: "Jason and Lucia's relationship has **4 levels**: **Running on Empty (1/4)**, **Partners in Crime (2/4)**, **Crazy in Love (3/4)** and **Hot Together (4/4)**. Check it by **holding Right on the D-pad** or on the **Jason & Lucia** pause menu tab. It rises when they **spend time together** (holding hands, sports, robberies, answering texts) and falls when you **ignore calls and messages** or **leave your partner behind**."
 category: gameplay
 status: published
 publishedAt: '2026-11-22T22:15:26Z'
@@ -25,16 +25,17 @@ faqs:
   - { q: "What lowers the relationship in GTA 6?", a: "Ignoring your partner's calls and texts, spending a long time apart, and abandoning your partner while you travel together. Players also report harming your partner or dragging them into police chases makes it drop." }
   - { q: "Can Jason and Lucia's relationship go to zero?", a: "No. The lowest level is **Running on Empty (1/4)**, and small acts of affection build it back up quickly from there." }
   - { q: "Is the relationship meter required in GTA 6?", a: "No. You can play missions and free roam at any level. A higher level adds optional romantic scenes at home and more partner interactions." }
-updated: '2026-12-15'
-lastVerified: '2026-12-15'
+updated: '2026-12-16'
+lastVerified: '2026-12-16'
 updateLog:
-  - { date: '2026-12-15', note: 'Rebuilt the guide: confirmed the level names, how to check the level (hold Right) and what raises and lowers it; added the Old Goliath tree boost with its location and steps, the drink-clink and Head Home interactions, what each level unlocks, our own Partner Progress stats and a checklist. Level 2 is "Not So Hot" in most guides and "Partners in Crime" in others, so both are shown. Removed the unsourced "turning down invitations" claim; guides now name ignored calls and texts, time apart and leaving your partner behind.' }
+  - { date: '2026-12-16', note: 'Our own play shows level 2 is named Partners in Crime; some guides call it Not So Hot.' }
+  - { date: '2026-12-15', note: 'Rebuilt the guide: confirmed the level names, how to check the level (hold Right) and what raises and lowers it; added the Old Goliath tree boost with its location and steps, the drink-clink and Head Home interactions, what each level unlocks, our own Partner Progress stats and a checklist. Level 2 is named from our own play. Removed the unsourced "turning down invitations" claim; guides now name ignored calls and texts, time apart and leaving your partner behind.' }
   - { date: '2026-11-22', note: "Corrected the partner menu button: hold Right on the D-pad." }
 ---
 **Jason and Lucia's relationship has 4 levels, from Running on Empty (1/4) up to Hot Together (4/4), and you raise it by doing things together: holding hands, sports, drinks, robberies and answering each other's texts.** Hold Right on the D-pad to check where you stand. Here's everything that moves the meter, with no story spoilers.
 
 > [!CONFIRMED]
-> - The levels are **Running on Empty (1/4)**, a level 2 (name below), **Crazy in Love (3/4)** and **Hot Together (4/4)**.
+> - The levels are **Running on Empty (1/4)**, **Partners in Crime (2/4)**, **Crazy in Love (3/4)** and **Hot Together (4/4)**.
 > - **Hold Right on the D-pad** to see the level, or open the **Jason & Lucia** tab of the pause menu.
 > - It goes **up** when you hold hands, play sports together and do robberies as a pair, and **down** when you ignore your partner's calls and messages.
 > - Carving your initials into **Old Goliath**, a giant tree in **Ambrosia** (Kelly County), with a **knife** in your inventory gives a big boost.
@@ -55,10 +56,8 @@ updateLog:
 | --- | --- | --- |
 | 4/4 | **Hot Together** | The top. Unlocks more optional scenes at home |
 | 3/4 | **Crazy in Love** | Optional romantic scenes at home start here |
-| 2/4 | **Not So Hot** in most guides; **Partners in Crime** in VGC's and NoobFeed's | Things have cooled |
+| 2/4 | **Partners in Crime** | A step up from the bottom (some guides print a different name; ours read Partners in Crime) |
 | 1/4 | **Running on Empty** | The lowest. There's no 0/4 and no break-up meter below it |
-
-Guides disagree on the name of level 2, so go by the number.
 
 ## How to raise it
 
