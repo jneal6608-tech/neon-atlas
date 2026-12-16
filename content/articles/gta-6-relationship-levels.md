@@ -28,7 +28,7 @@ faqs:
 updated: '2026-12-16'
 lastVerified: '2026-12-16'
 updateLog:
-  - { date: '2026-12-16', note: 'Our own play shows level 2 is named Partners in Crime; some guides call it Not So Hot.' }
+  - { date: '2026-12-16', note: 'Our own play shows level 2 is named Partners in Crime; Not So Hot is a nickname some players use.' }
   - { date: '2026-12-15', note: 'Rebuilt the guide: confirmed the level names, how to check the level (hold Right) and what raises and lowers it; added the Old Goliath tree boost with its location and steps, the drink-clink and Head Home interactions, what each level unlocks, our own Partner Progress stats and a checklist. Level 2 is named from our own play. Removed the unsourced "turning down invitations" claim; guides now name ignored calls and texts, time apart and leaving your partner behind.' }
   - { date: '2026-11-22', note: "Corrected the partner menu button: hold Right on the D-pad." }
 ---
@@ -56,7 +56,7 @@ updateLog:
 | --- | --- | --- |
 | 4/4 | **Hot Together** | The top. Unlocks more optional scenes at home |
 | 3/4 | **Crazy in Love** | Optional romantic scenes at home start here |
-| 2/4 | **Partners in Crime** | A step up from the bottom (some guides print a different name; ours read Partners in Crime) |
+| 2/4 | **Partners in Crime** | A step up from the bottom (some players call it "Not So Hot") |
 | 1/4 | **Running on Empty** | The lowest. There's no 0/4 and no break-up meter below it |
 
 ## How to raise it
