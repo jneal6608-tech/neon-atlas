@@ -46,7 +46,6 @@ faqs:
 | New Zealand | Classification Office | **R18** | 18 (legally restricted, even with a parent present) |
 | South Korea | GRAC | **19+** (Beebom) | 19 |
 | Singapore | IMDA | **M18** (Beebom) | 18 |
-| Saudi Arabia and UAE | Local boards | **21+** on the PlayStation Store (Notebookcheck) | 21 |
 
 Reports agree the European rating lists **violence, sex, drugs** and **in-game purchases**, and Australia's lists **drug use, high impact violence and sex scenes**. In Australia and New Zealand an R18 rating is a legal restriction on sale, not just advice.
 
@@ -58,7 +57,7 @@ The descriptor names are the ESRB's; the "in GTA VI" column is what a player act
 | --- | --- | --- |
 | **Intense Violence** | Graphic, realistic-looking violence | Shootouts and fistfights are a core part of play. The player can attack anyone in the open world, including police |
 | **Blood and Gore** | Blood and mutilation | Blood is shown on people hurt or killed |
-| **Strong Sexual Content** | Explicit or frequent sexual behavior | Optional romantic scenes between the two main characters, and strip clubs with paid private dances |
+| **Strong Sexual Content** | Explicit or frequent sexual behavior | Optional romantic scenes between the two main characters, and strip clubs |
 | **Nudity** | Graphic or prolonged nudity | Nudity appears in clubs and in some scenes |
 | **Use of Drugs and Alcohol** | Characters use drugs or alcohol | Characters drink in bars, and drug dealing is one of the money-making activities |
 | **Strong Language** | Frequent, explicit profanity | Swearing is constant in dialogue, radio and street chatter |

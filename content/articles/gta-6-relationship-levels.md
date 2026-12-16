@@ -53,7 +53,7 @@ updateLog:
 
 | Level | Name | What it means |
 | --- | --- | --- |
-| 4/4 | **Hot Together** | The top. Unlocks the most intimate optional scenes at home |
+| 4/4 | **Hot Together** | The top. Unlocks more optional scenes at home |
 | 3/4 | **Crazy in Love** | Optional romantic scenes at home start here |
 | 2/4 | **Not So Hot** in most guides; **Partners in Crime** in VGC's and NoobFeed's | Things have cooled |
 | 1/4 | **Running on Empty** | The lowest. There's no 0/4 and no break-up meter below it |

@@ -185,7 +185,7 @@ Filters are new to GTA: each one changes the look of the whole game. Every filte
 | **Hellscape** | Red-orange world with heat haze | Steal **100 police vehicles** | Down, Down, Up, Right, Right, Up, Left, Left, Left, Left | Confirmed |
 
 - Easy way to remember them: after the shared start, the **9th press** picks a group (Up, Right, Down or Left) and the **10th** picks the filter in it.
-- Golden Hour: GTA BOOM says you hold hands with **R2** (RT on Xbox).
+- Golden Hour: GTA BOOM says you hold hands with **R2** (RT on Xbox). Holding hands also raises your [relationship level](article:gta-6-relationship-levels).
 - Related tasks: [collectible cards](article:gta-6-collectible-cards), [meditation spots](article:gta-6-meditation-spots), [fishing](article:gta-6-fishing), [WAiNK app](article:gta-6-waink-app-car-scanner).
 
 ## Where guides disagree on unlock tasks
