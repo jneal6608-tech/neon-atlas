@@ -65,6 +65,14 @@ sources:
     title: GTA 6 update patch notes
     url: 'https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/'
     publisher: GamesRadar+
+  - type: reported
+    title: 'How to Keep Your Money Safe in GTA 6: BuckMe & Family Savings'
+    url: 'https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6'
+    publisher: GTABase
+  - type: reported
+    title: 'GTA 6: How Do Shared Money, Bank Accounts & Inventories Work'
+    url: 'https://www.gfinityesports.com/article/gta-6-how-do-shared-money-bank-accounts-inventories-work'
+    publisher: Gfinity
   - type: community
     title: 'Neon Atlas: GTA VI settings and controls on PS5 (our own copy)'
     url: 'https://neonatlasguide.com/guides/gta-6-best-settings/'
@@ -86,13 +94,27 @@ faqs:
       rest wait in your car's trunk or an Ammu-Nation weapon locker.
   - q: Where do you hide cash before you get a bank account in GTA 6?
     a: >-
-      Players report a **loose floorboard** in Jason's bedroom works as a cash
-      stash until banking unlocks. Move it to the bank once you can.
+      Under the **loose floorboard** in Jason's bedroom. Cash there is safe if
+      you're Wasted or Busted, but it doesn't carry over past Chapter 1, so
+      move it to the bank once you can.
+  - q: Does your money carry over after Chapter 1 in GTA 6?
+    a: >-
+      Not all of it. GTABase reports your pocket cash, your BuckMe checking
+      balance and the floorboard stash are gone when Chapter 2 starts. Money in
+      **Family Savings** carries over, so move spare cash there before the last
+      missions of Chapter 1.
   - q: What does Focus do in GTA 6?
     a: >-
       Focus (**L3 + R3** on PS5) highlights things around you, like enemies,
       useful notes and spots where fish are. Players say it's worth using often.
 updateLog:
+  - date: '2026-12-15'
+    note: >-
+      Re-checked the money, banking and exploring tips. Added the warning that
+      pocket cash, checking and the floorboard stash don't carry over past
+      Chapter 1 (only Family Savings does), that shops only take pocket cash
+      for small buys, and that the floorboard stash and the $20,000 pocket-cash
+      cap are now confirmed.
   - date: '2026-12-09'
     note: >-
       Re-checked all 13 tips. Replaced the unsourced
@@ -105,21 +127,22 @@ updateLog:
     note: Added our own Focus view screenshot.
   - date: '2026-11-24'
     note: Added our own BuckMe bank screenshot.
-updated: '2026-12-09'
-lastVerified: '2026-12-09'
+updated: '2026-12-15'
+lastVerified: '2026-12-15'
 ---
-**New to GTA 6? These 13 tips will save you money and frustration.** No story spoilers, just how the game works. Re-checked on **December 9, 2026**, after the November 23, November 30 and December 8 patches.
+**New to GTA 6? These 13 tips will save you money and frustration.** No story spoilers, just how the game works. Re-checked on **December 15, 2026**, after the November 23, November 30 and December 8 patches.
 
 > [!CONFIRMED]
-> You **lose the cash you're carrying** when you're Wasted or Busted; there's **no mission replay**, so manual saves are the only way back; and you carry **two sidearms, two longarms and one melee weapon** at a time, as our [weapons list](article:gta-6-weapons-list) sets out.
+> You **lose the cash you're carrying** when you're Wasted or Busted, and each character carries up to **$20,000**; before you have a bank account, cash hidden under the **loose floorboard in Jason's bedroom** is safe; there's **no mission replay**, so manual saves are the only way back; and you carry **two sidearms, two longarms and one melee weapon** at a time, as our [weapons list](article:gta-6-weapons-list) sets out.
 
 > [!REPORTED]
 > The other tips come from experienced players and gaming sites (sources below). The settings, controls, save slots and healing items are from our own PS5 copy.
 
 ## Money and saving
 
-1. **Don't carry a lot of cash.** When you're **Wasted or Busted** you lose your **pocket cash**, plus a small BuckMe fee, and usually any **stash bags** of loot you were carrying. Money in the bank is safe. GTABase also reports pocket cash tops out at **$20,000 per character**. Everything else you lose is in [Wasted, Busted and mission failed](article:gta-6-mission-failed).
-2. **Stash it, then bank it.** You can't bank at first: **BuckMe** unlocks as you progress the story, early on. Until then, players report a **loose floorboard in Jason's bedroom** holds cash (stand by the bed until the Stash prompt shows). Once BuckMe unlocks, put your cash in the bank at an **ATM** (how it all works: [the BuckMe bank](article:gta-6-buckme-bank)). The app shows your checking account and a **Family Savings** goal, and the November 30 patch fixed **interest** not being paid.
+1. **Don't carry a lot of cash.** When you're **Wasted or Busted** you lose your **pocket cash**, plus a small BuckMe fee, and usually any **stash bags** of loot you were carrying. Money in the bank is safe. Pocket cash tops out at **$20,000 per character**, and shops only take it for buys **under about $1,000**: anything bigger comes out of BuckMe (GTABase, Gfinity). Everything else you lose is in [Wasted, Busted and mission failed](article:gta-6-mission-failed).
+2. **Stash it, then bank it.** You can't bank at first: **BuckMe** unlocks as you progress the story, early in Chapter 1. Until then, the **loose floorboard in Jason's bedroom** holds cash (stand by the bed until the Stash prompt shows). Once BuckMe unlocks, put your cash in the bank at an **ATM** (how it all works: [the BuckMe bank](article:gta-6-buckme-bank)). The app shows your checking account and a **Family Savings** goal, and the November 30 patch fixed **interest** not being paid.
+   - **Before Chapter 1 ends, move spare money into Family Savings.** GTABase reports your pocket cash, BuckMe checking and the floorboard stash don't carry over into Chapter 2; Family Savings does. Money in savings can't be taken back out, so spend what you need first. Aim for **$5,000** in savings, the Chapter 1 goal.
 
 ![GTA 6 BuckMe bank app showing a checking account, a Family Savings goal and Perks](/assets/uploads/gta-6-buckme-bank-app.jpg)
 3. **Save by hand, in a fresh slot.** There's **no mission replay** and no chapter select, so a manual save from before a mission is the only way back. Pause, then **Game → Save Game**: you get **15 slots**. The autosave uses **one slot that keeps overwriting itself**, and the November 23, November 30 and December 8 patches each fixed autosaves not working properly, so don't rely on it alone. PowerPyx suggests a save at the **start and end of each chapter**. See [how to save](article:gta-6-how-to-save).
