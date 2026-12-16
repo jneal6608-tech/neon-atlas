@@ -88,7 +88,7 @@ These are the ratings shown on the map, as PowerPyx lists them (Beebom and games
 | **Narcotics** | [Gang hideouts](article:gta-6-illegal-operations-safe-codes) (39 Illegal Operations), and the packages inside [cocaine flamingos](article:gta-6-cocaine-flamingos) | **Tyrone** |
 | **Jewelry** | Jewelry stores and pawn shops ([Smash 'n' Grabs](article:gta-6-smash-n-grab)), some [safes](article:gta-6-safe-locations) | **Yasmani** |
 | **Marked bills** | [Payday loans](article:gta-6-payday-loans-robbery), [banks, vaults and armored trucks](article:gta-6-bank-vaults-armored-trucks), towed ATMs | **Yasmani** |
-| **Cars** | [Stolen cars](article:gta-6-how-to-steal-cars) | **Moses** (no tracker) or **Randy** (wish list) |
+| **Cars** | [Stolen cars](article:gta-6-how-to-steal-cars) | **Moses** (no tracker), **Randy** (wish list) or a **Pay 'n' Spray** (from Chapter 3). See [how to sell cars](article:gta-6-how-to-sell-cars) |
 
 ### Cocaine flamingo packages
 
