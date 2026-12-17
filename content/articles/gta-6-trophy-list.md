@@ -1,5 +1,5 @@
 ---
-title: "GTA 6 Trophy List: All 43 Non-Story Trophies and How to Get Them"
+title: "GTA 6 Trophy List: 43 Non-Story Trophies and How to Get Them"
 seoTitle: "GTA 6 Trophy List: 55 Trophies, No Spoilers"
 description: "GTA 6 has 55 trophies and achievements. All 43 non-story trophies with what each takes and the guide that helps, plus cheats and Platinum tips. No spoilers."
 answer: "GTA 6 has **55 trophies** on PS5 (**1 Platinum, 2 Gold, 6 Silver, 46 Bronze**) and **1,000 Gamerscore** on Xbox, players report. **28 are hidden**, and **12 are for the story** (chapters and story missions). The other **43**, Platinum included, are for activities, side jobs, robberies, stunts and collecting. **Using a cheat turns trophies off** for that session."
