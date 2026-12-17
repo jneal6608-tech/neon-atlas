@@ -78,7 +78,7 @@ These are the groups guides list in the **Standout** tab (PowerPyx's counts). Ou
 | **Chopper** | 7 | **Demolition Derby** | 6 |
 | **Mudder** | 6 | **Topper** | 6 |
 | **Pedal Power** | 6 | **Donks** | 5 |
-| **Lowriders** | 5 | **Law & Order** | 5 |
+| **Lowriders** | 5 | **Law & Order** ([where they are](article:gta-6-police-emergency-vehicles)) | 5 |
 | **Throwback** | 5 | | |
 
 ## The best standouts and where to find them
