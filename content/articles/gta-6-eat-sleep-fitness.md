@@ -59,7 +59,7 @@ sources:
   - type: reported
     title: 'Can You Get Fat in GTA 6? How Jason and Lucia''s Weight Works'
     url: >-
-      https://games.gg/world-of-warcraft/guides/can-you-get-fat-in-gta-6-how-jason-and-lucias-weight-works/
+      https://games.gg/grand-theft-auto-vi/guides/can-you-get-fat-in-gta-6-how-jason-and-lucias-weight-works/
     publisher: games.gg
   - type: reported
     title: 'Grand Theft Auto 6 How to Skip Time: Sleep and Day Length'

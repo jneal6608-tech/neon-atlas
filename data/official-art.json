@@ -76,5 +76,6 @@
   "gta-6-hidden-packages": { "src": "Port_Gellhorn_03", "focus": "50% 50%" },
   "gta-6-randys-wish-list": { "src": "ULTIMATE_EDITION_GROTTI_CHEETAH_04", "focus": "50% 50%" },
   "gta-6-permanent-stat-boosts": { "src": "Jason_Duval_05", "focus": "50% 45%" },
-  "gta-6-how-to-sell-cars": { "src": "Real_Dimez_03", "focus": "50% 45%" }
+  "gta-6-how-to-sell-cars": { "src": "Real_Dimez_03", "focus": "50% 45%" },
+  "gta-6-stock-market-investments": { "src": "Boobie_Ike_02", "focus": "50% 45%" }
 }
