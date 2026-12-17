@@ -93,14 +93,21 @@ faqs:
       Guides list $30,000, $32,945 and $33,000, so keep it clean.
   - q: How much cash is in the Waxman Island safe?
     a: >-
-      One guide reports about **$10,000**. Others just say "cash", so treat the
-      amount as a rough figure.
+      About **$9,000 to $10,000**, guides report (games.gg gives that range,
+      Sportskeeda says about $10,000). It's not a fixed amount.
   - q: Does the Waxman Island Emerus have a tracker?
     a: >-
       Guides that scanned it on the spot say **no tracker**, with its security
       switched off. One database lists a standard tracker, so scan it yourself
       before you head off.
 updateLog:
+  - date: '2026-12-16'
+    note: >-
+      Re-checked every step. The safe now reads about $9,000 to $10,000 (two
+      guides), Randy pays $30,000 for it in top condition, and you need a
+      free storage slot to register it. Added our own scan screenshot showing
+      where the Tracker line is, so you can settle the tracker question on the
+      spot, and where the car counts in the game's standout total.
   - date: '2026-12-11'
     note: >-
       Re-checked every step against more guides. The $29,900 register price,
@@ -116,8 +123,8 @@ updateLog:
       Sprays can register it.
   - date: '2026-11-24'
     note: Confirmed you can Register a car at a Pay 'n' Spray.
-updated: '2026-12-11'
-lastVerified: '2026-12-11'
+updated: '2026-12-16'
+lastVerified: '2026-12-16'
 ---
 **There's a purple supercar you can take for free on Waxman Island,** plus a safe full of cash and a free pistol. Here's how, with no story spoilers.
 
@@ -138,7 +145,7 @@ lastVerified: '2026-12-11'
 | **Hideout type** | [Illegal Operation](article:gta-6-illegal-operations-safe-codes), "Other criminals" |
 | **Safe code** | **5800** |
 | **Key valuables** | Cash safe, Quarter Mile ES9 pistol, Purple Drank Emerus |
-| **Cash in the safe** | About $10,000 (one guide) |
+| **Cash in the safe** | About $9,000 to $10,000 (guides report) |
 | **Car access** | Unlocked, security off: no break-in needed |
 | **Register price** | **$29,900** |
 | **Sell value** | About $30,000 to $33,000 (guides differ, and damage lowers it) |
@@ -162,7 +169,7 @@ You need all three **key valuables** to clear the hideout:
 | **Quarter Mile ES9** pistol | Gun case on a desk in the same office, near the door | Pick it up. It's a unique pistol: see [free unique weapons](article:gta-6-free-unique-weapons) |
 | **Purple Drank Emerus** | An open shipping container in the yard (two guides say a **blue** one; Insider Gaming says it's next to a big crane) | Get in and drive it out |
 
-**How much cash?** Sportskeeda reports about **$10,000** in the safe. games.gg, Game Rant and Insider Gaming just say "cash", so take $10,000 as a rough figure, not a fixed amount. Sportskeeda also mentions a little extra cash in the office's cash register.
+**How much cash?** games.gg reports **$9,000 to $10,000** in the safe and Sportskeeda about **$10,000**; Game Rant and Insider Gaming just say "cash". Take it as a rough range, not a fixed amount. Sportskeeda also mentions a little extra cash in the office's cash register.
 
 ## Step by step
 
@@ -177,6 +184,10 @@ You need all three **key valuables** to clear the hideout:
 ## The car's scan
 
 Scan it with [Waink](article:gta-6-waink-app-car-scanner) before you drive off. games.gg's scan shows **Access Unlocked**, **Security Deactivated**, **Tracker None**, **Sell Value $32,945** and **Cost to Register $29,900**. Insider Gaming's matches, except the sell value ($30,000).
+
+![GTA 6 car scan from our own game: Jason pointing his phone at a parked Bravado Bison pickup, with the scan panel showing Access Locked, Security Alarmed and Tracker None](/assets/uploads/gta-6-waink-car-scan.jpg)
+
+That's a scan from our own game, on a different car (a Bravado Bison). The panel lists **Access**, **Security** and **Tracker** first; on the Emerus, the **Tracker** line is the one to read before you decide where to register or sell it.
 
 **Tracker: guides disagree.** games.gg, Insider Gaming, Game Rant and Sportskeeda all say there's **no tracker**. GTABase's vehicle database lists a **standard tracker** and a normal key instead. Its entry may describe the car in general rather than the one you find here, but check your own scan: GTABase says a tracked car can't be modded until it's registered, and games.gg says Moses turns tracked cars away.
 
@@ -195,16 +206,16 @@ Scan it with [Waink](article:gta-6-waink-app-car-scanner) before you drive off. 
 - **Two seats, no storage**, GTABase and Game Rant say, so it's no good for carrying stolen goods.
 - **Sell value:** GTABase says **$33,000**, Insider Gaming **$30,000**, games.gg's scan **$32,945**. The price drops with damage.
 - **Nitrous:** Game Rant and Sportskeeda say it comes with [nitrous](article:gta-6-nitrous-boost); GTABase says it has "custom mods" and a pearlescent finish.
-- It's a **Standout** vehicle in the **Ultra-Luxe** set, so it counts in the Standouts tab of Progress. See [standout vehicles](article:gta-6-standout-vehicles).
+- It's a **Standout** vehicle in the **Ultra-Luxe** set, so it counts toward **Standout Vehicles Found** on Progress → Stats. That total read **267** on our own stats page. See [standout vehicles](article:gta-6-standout-vehicles).
 
 ## Keeping the car
 
 You have to **register** it before it's yours to keep:
 
 - **Price: $29,900.** Game Rant rounds it to $29,000 and Sportskeeda to $30,000; the exact figure on the scan is $29,900.
-- **Where:** in **Chapter 2**, take it to **Moses** at his garage in **Port Gellhorn**. He refuses tracked cars, but guides say this one has none. From **Chapter 3**, any **Pay 'n' Spray** can register it too. We've confirmed a Pay 'n' Spray has a **Register** option (see [car customization](article:gta-6-car-customization)).
+- **Where:** from **Chapter 2**, take it to **Moses** at his garage in **Port Gellhorn**. He refuses tracked cars, but guides say this one has none. From **Chapter 3**, any **Pay 'n' Spray** can register it too, including the one right beside the yard. You need a **free vehicle storage slot** either way, games.gg says. We've confirmed a Pay 'n' Spray has a **Register** option (see [car customization](article:gta-6-car-customization)).
 - **Mods:** GTABase lists its specialist mod shop as **Luxury (Euroform Automotive)**.
-- **Or sell it** to Randy once his shop opens in Chapter 3. Park it in a garage until then, and drive carefully: damage lowers the price. Lose any wanted level first, games.gg says, because buyers won't deal with you while the police are looking.
+- **Or sell it** to Randy once his shop opens in Chapter 3: games.gg says he pays **$30,000** for it in top condition. Park it in a garage until then, and drive carefully: damage lowers the price. Lose any wanted level first, games.gg says, because buyers won't deal with you while the police are looking.
 
 ## Tips
 

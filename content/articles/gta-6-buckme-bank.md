@@ -97,6 +97,8 @@ Your account goes up a tier **as you progress the story**. You don't buy a tier,
 
 ## Interest
 
+Looking for a stock market? There isn't one: see [GTA 6 stock market and investments](article:gta-6-stock-market-investments) for what the game has instead.
+
 - **Family Savings earns interest** when you hit a savings goal. The goal texts say hitting the target will **"increase your next interest payment"** (Insider Gaming quotes the message).
 - **First goal: $5,000.** games.gg says reaching it pays a **$2,000 interest bonus** into Family Savings. After the Chapter 2 upgrade the next goal is **$100,000** (games.gg, Insider Gaming, and our own app's "$93,000 to next goal" at $7,000).
 - **Interest stays in savings.** It doesn't refill your spending money.

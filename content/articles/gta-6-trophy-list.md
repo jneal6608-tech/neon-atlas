@@ -1,16 +1,18 @@
 ---
-title: "GTA 6 Trophy List: Every Non-Story Trophy and How to Get It"
-seoTitle: "GTA 6 Trophy List (No Spoilers): All 55 Explained"
-description: "GTA 6 has 55 trophies and achievements. Every non-story trophy with what it takes, plus tips on cheats and the Platinum. Story trophies stay hidden."
-answer: "GTA 6 has **55 trophies** on PS5 (**1 Platinum, 2 Gold, 6 Silver, 46 Bronze**) and **1,000 Gamerscore** on Xbox, players report. **28 are hidden**, and **18 are for the story**. The rest are for activities, robberies, stunts and collecting. **Using a cheat turns trophies off** for that session."
+title: "GTA 6 Trophy List: 43 Non-Story Trophies and How to Get Them"
+seoTitle: "GTA 6 Trophy List: 55 Trophies, No Spoilers"
+description: "GTA 6 has 55 trophies and achievements. All 43 non-story trophies with what each takes and the guide that helps, plus cheats and Platinum tips. No spoilers."
+answer: "GTA 6 has **55 trophies** on PS5 (**1 Platinum, 2 Gold, 6 Silver, 46 Bronze**) and **1,000 Gamerscore** on Xbox, players report. **28 are hidden**, and **12 are for the story** (chapters and story missions). The other **43**, Platinum included, are for activities, side jobs, robberies, stunts and collecting. **Using a cheat turns trophies off** for that session."
 category: guides
 status: published
 publishedAt: '2026-11-29T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 trophy list
 publishDate: '2026-11-29'
-updated: '2026-12-09'
+updated: '2026-12-16'
+lastVerified: '2026-12-16'
 updateLog:
+  - { date: '2026-12-16', note: 'Re-checked the list against GTABase and GTA BOOM. Fixed the story count: 12 trophies are for the story, not 18, so 43 are not (we had left out six side-job trophies). Added the trophies for Andy, Kenton, Billy, Randy and Tyrone side jobs and the UFO, moved In The Beginning, Capital Offense and Ten Pin into the main tables now that they are worked out, fixed the Xbox count (55 achievements, one of them a 0G Mythic), and added a tick-off checklist showing which of our guides helps with each trophy.' }
   - { date: '2026-12-09', note: 'Linked the new unique races guide.' }
   - { date: '2026-12-05', note: 'Linked our new Target Decks and collectible cards guides.' }
   - { date: '2026-12-02', note: 'Linked our new secret bunker tank guide.' }
@@ -19,25 +21,28 @@ updateLog:
 related: [gta-6-100-percent-completion, gta-6-stunt-jumps, gta-6-shooting-range]
 sources:
   - { type: reported, title: "GTA 6 Trophy Guide & Achievements List (PS5 & Xbox Series X|S)", url: "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", publisher: "GTABase" }
+  - { type: reported, title: "Every GTA 6 Trophy and Achievement at Launch and How to Unlock Them", url: "https://www.gtaboom.com/every-gta-6-trophy-and-achievement-at-launch-and-how-to-unlock-them-fc5f", publisher: "GTA BOOM" }
+  - { type: reported, title: "GTA 6's trophy list is out, and the Platinum needs 100%", url: "https://www.ggrecon.com/articles/gta-6-trophies-achievements-list-platinum/", publisher: "GGRecon" }
   - { type: reported, title: "GTA 6 Bad Luck, I Guess trophy guide: How to rob the Payday Loans store", url: "https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/", publisher: "VGC" }
   - { type: reported, title: "What Do You Need to Do to 100% Complete GTA 6?", url: "https://gamerant.com/gta-6-100-percent-checklist/", publisher: "GameRant" }
   - { type: reported, title: "How to Buy Garages & Store Cars in GTA 6 (Little Boxes)", url: "https://gamerant.com/gta-6-store-cars-garage-little-boxes/", publisher: "GameRant" }
 faqs:
-  - { q: "How many trophies are in GTA 6?", a: "**55** on PS5: 1 Platinum, 2 Gold, 6 Silver and 46 Bronze. On Xbox it's 54 achievements worth **1,000 Gamerscore**." }
+  - { q: "How many trophies are in GTA 6?", a: "**55** on PS5: 1 Platinum, 2 Gold, 6 Silver and 46 Bronze. Xbox also has **55 achievements**: 54 worth **1,000 Gamerscore** plus a **0G Mythic** one in place of the Platinum." }
+  - { q: "How many GTA 6 trophies are for the story?", a: "**12**: one for an early story mission, one for each of the five chapters, the final mission, and five more story missions. The other 43 are for side content and can be done after the credits." }
   - { q: "Do cheats disable trophies in GTA 6?", a: "Yes. Players report using a cheat turns off trophies and saving for that session." }
   - { q: "What's the hardest trophy in GTA 6?", a: "**A Long Road**, for reaching **100% completion**." }
   - { q: "Are there missable trophies in GTA 6?", a: "Almost none, players report: nearly everything can be done after the story. See the section on missables below." }
 ---
-**GTA 6 has 55 trophies, and 37 of them have nothing to do with the story.** Here's every one of those, with no story spoilers.
+**GTA 6 has 55 trophies, and 43 of them have nothing to do with the story.** Here are all 43, what each takes and which of our guides helps, with no story spoilers.
 
 > [!REPORTED]
-> From trophy guides by people playing the game (sources below). A few hidden trophies haven't been fully worked out yet, and we say so where that's the case.
+> From trophy guides by people playing the game (sources below). PlayStation and Xbox show hidden trophies as "Hidden Trophy" until you earn them, so the names come from those guides.
 
 ## The numbers
 
 | | PS5 | Xbox |
 | --- | --- | --- |
-| **Total** | 55 trophies | 54 achievements + 1 (0G) |
+| **Total** | 55 trophies | 55 achievements (54 + a 0G Mythic) |
 | **Platinum** | 1 | n/a |
 | **Gold** | 2 | |
 | **Silver** | 6 | |
@@ -45,7 +50,7 @@ faqs:
 | **Gamerscore** | | 1,000 |
 | **Hidden** | 28 | 28 |
 
-**18 trophies** unlock just by playing the **story** (finishing chapters and missions). We don't list those here, so nothing is spoiled.
+**12 trophies** unlock just by playing the **story**: one early mission, the end of each of the **five chapters**, the **final mission** and **five** other story missions. You can't miss them and we don't name them here, so nothing is spoiled. Everything else (43 trophies, Platinum included) is below.
 
 ## Before you start
 
@@ -53,6 +58,57 @@ faqs:
 - **Almost nothing is missable.** Nearly everything can be done after the story. Two things to watch:
   - **Criminal Profile:** pushing it to the lowest tier is **permanent**, and players say that makes **Actions Speak Louder** harder.
   - **Meditation:** one early meditation spot may stop being available later. PowerPyx and FinalBoss say the trophy doesn't need it; Beebom isn't sure. Everything else you can miss is in our [missables guide](article:gta-6-missables).
+
+## Checklist: every non-story trophy and the guide that helps
+
+Tick them off as you go. This is our own index: each trophy points to the Neon Atlas guide that covers it in full. "–" means the guides we read don't give that trophy's grade.
+
+<!-- checklist -->
+| Trophy | Grade | Our guide |
+| --- | --- | --- |
+| Vice Got a Price! | Platinum | [100% checklist](article:gta-6-100-percent-completion) |
+| A Long Road | Gold | [100% checklist](article:gta-6-100-percent-completion) |
+| Master of None | Bronze | [activities](article:gta-6-activities-pool-basketball-gym), [things to do](article:gta-6-things-to-do) |
+| Cunning Stunts | Silver | [stunt jumps](article:gta-6-stunt-jumps), [base jumps](article:gta-6-parachute-base-jumps) |
+| The Shootist | Silver | [shooting ranges](article:gta-6-shooting-range) |
+| Earn Cash, Not Kudos | Bronze | [all 40 unique races](article:gta-6-unique-races) |
+| Top Fun | Bronze | [drone races](article:gta-6-drone-races-top-fun) |
+| Baited My Tackle | Bronze | [fishing](article:gta-6-fishing) |
+| Stick Fiddler | Bronze | [video games](article:gta-6-arcade-video-games) |
+| Strangers & Freaks | Silver | [which ones count](article:gta-6-strangers-and-freaks) |
+| Positive Mental Attitude | Bronze | [meditation spots](article:gta-6-meditation-spots) |
+| Fair Game | Bronze | [Target Decks and unique animals](article:gta-6-bret-target-decks-unique-animals) |
+| One Last Thing | Bronze | [all 80 challenges](article:gta-6-challenges-list) |
+| Personal Best | Bronze | [gyms](article:gta-6-gyms-strength-cardio-focus) |
+| The Goodtime State | Bronze | [map](article:gta-6-map-leonida-regions) |
+| Road to Rehabilitation | – | [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| This Was No Boat Accident | – | [Kenton's shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| The Lone Rider | – | [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| Supply & Demand | – | [Randy's Wish List](article:gta-6-randys-wish-list) |
+| Spin On This! | – | [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| The Truth Is Out There | – | [UFO and aliens](article:gta-6-ufo-aliens) |
+| Don't Touch My Deck | Silver | [collectible cards](article:gta-6-collectible-cards) |
+| You WAiNKer! | Silver | [every WAiNK scan spot](article:gta-6-waink-scan-locations) |
+| Whip It Good | Bronze | [Waink app](article:gta-6-waink-app-car-scanner) |
+| Maximum Withdrawal | Silver | [bank vaults](article:gta-6-bank-vaults-armored-trucks) |
+| A Classic Blitz Play | Bronze | [bank vaults](article:gta-6-bank-vaults-armored-trucks) |
+| Pest Control | Bronze | [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
+| Let's Go Bowling | Bronze | [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) |
+| Capital Offense | Bronze | [Randy's Wish List](article:gta-6-randys-wish-list) |
+| Sneakthief | Bronze | [Smash 'n' Grabs](article:gta-6-smash-n-grab) |
+| Retail Therapy | Bronze | [stick-ups](article:gta-6-rob-stores-stick-ups) |
+| Hot Together | Bronze | [wanted level](article:gta-6-wanted-level) |
+| Dime on the Dollar | Bronze | [fences](article:gta-6-fence-stolen-goods) |
+| Actions Speak Louder | Bronze | [Criminal Profile](article:gta-6-criminal-profile) |
+| Bad Luck, I Guess | Bronze | [Payday Loans](article:gta-6-payday-loans-robbery) |
+| Little Boxes | Bronze | [every garage and price](article:gta-6-garages-properties) |
+| On the Spot | Bronze | [Pay 'n' Sprays](article:gta-6-pay-n-spray-mod-shops) |
+| Treat Yo Self | Bronze | Any shop counts; guns, car mods and tattoos add up fastest |
+| Catch Me If You Can | Bronze | [planes](article:gta-6-planes-helicopters) |
+| Challenging Tank | Bronze | [stealing a fighter jet](article:gta-6-steal-fighter-jet), [secret bunker](article:gta-6-secret-bunker-tank) |
+| Gunslinger | Bronze | [gyms and Focus](article:gta-6-gyms-strength-cardio-focus) |
+| Ten Pin | Bronze | [fighting](article:gta-6-fighting-weave-tackle) |
+| In The Beginning… | Bronze | Rooftop bar on Ocean Beach (details below) |
 
 ## Activities and side content
 
@@ -74,6 +130,19 @@ faqs:
 | **Personal Best** (hidden) | Bronze | Max out **Strength** for both characters. See [gyms](article:gta-6-gyms-strength-cardio-focus) |
 | **The Goodtime State** | Bronze | Clear the map fog across **all of Leonida**. See the [map](article:gta-6-map-leonida-regions) |
 
+## Side jobs for characters
+
+Each of these pops when you finish a side character's last job. None is part of the main story, and all stay open after the credits.
+
+| Trophy | How to get it (reported) |
+| --- | --- |
+| **Road to Rehabilitation** | Finish **Andy's** five jobs. **Lucia only**; he first gets in touch in **Chapter 3** and sends her to **Belville**. See [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| **This Was No Boat Accident** | Finish **Kenton's** treasure jobs: dive **7 shipwrecks** for him, starting in **Chapter 1** in **Key Lento**. See [Kenton's shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| **The Lone Rider** | Finish **Billy's** five dirt-bike jobs from the **Thrillbilly Mud Club**, Kelly County (from **Chapter 2**). See [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| **Supply & Demand** | Finish **Randy's** car jobs at **Leonida Auto World**, Balsero (from **Chapter 3**). See [Randy's Wish List](article:gta-6-randys-wish-list) |
+| **Spin On This!** | **Jason only**: shut down **Tyrone's** drug labs around Vice City (from **Chapter 3**). See [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| **The Truth Is Out There** (hidden) | Find the **UFO** northwest of the **Starlet Motel**, Kelly County, **alone, late at night**. See [UFO and aliens](article:gta-6-ufo-aliens) |
+
 ## Collecting and scanning
 
 | Trophy | Type | How to get it (reported) |
@@ -87,9 +156,10 @@ faqs:
 | Trophy | Type | How to get it (reported) |
 | --- | --- | --- |
 | **Maximum Withdrawal** | Silver | Rob **5 bank vaults** and escape. Vaults unlock through an optional side mission. See [bank vaults](article:gta-6-bank-vaults-armored-trucks) |
-| **A Classic Blitz Play** | Bronze | Rob an **armored truck** and escape |
+| **A Classic Blitz Play** | Bronze | Rob an **armored truck** and escape. A bank vault robbery counts too, once you escape. See [bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 | **Pest Control** | Bronze | Rob one **Illegal Operation** from each of the **9 gangs**. See [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
-| **Let's Go Bowling** (hidden) | Bronze | Take the valuables from the **Kingpin Bowling** gang operation and lose the police |
+| **Let's Go Bowling** (hidden) | Bronze | Take the valuables from the **Kingpin Bowling** gang operation and lose the police. See [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) |
+| **Capital Offense** (hidden) | Bronze | Clone the key of the **blue Bravado Banshee** in the **Sunrise Premium Autos** showroom (Southside, Chapter 3) and drive it out **through the window**. See [Randy's Wish List](article:gta-6-randys-wish-list) |
 | **Sneakthief** | Bronze | Empty a **jewelry store safe** without being spotted. See [Smash 'n' Grabs](article:gta-6-smash-n-grab) |
 | **Retail Therapy** | Bronze | With your partner, rob **3 shops in a row** while still wanted. See [stick-ups](article:gta-6-rob-stores-stick-ups) |
 | **Hot Together** | Bronze | With your partner, get a **4-star** wanted level and escape. See [wanted level](article:gta-6-wanted-level) |
@@ -102,20 +172,10 @@ faqs:
 | Trophy | Type | How to get it (reported) |
 | --- | --- | --- |
 | **Little Boxes** | Bronze | Buy all **8 garages** for sale in the Vice City Real Estate app. Free garages don't count. See [every garage and price](article:gta-6-garages-properties) |
-| **On the Spot** | Bronze | Register **10 vehicles** to the Scooter Bros app |
-| **Treat Yo Self** | Bronze | Spend **$100,000** in shops |
-| **Catch Me If You Can** (hidden) | Bronze | Steal a **passenger jet** from an airport gate, take off and fly about 1 km away |
+| **On the Spot** | Bronze | Register **10 vehicles** to the Scooter Bros app. Use cheap cars and bikes, and you need free garage space. See [Pay 'n' Sprays](article:gta-6-pay-n-spray-mod-shops) |
+| **Treat Yo Self** | Bronze | Spend **$100,000** in shops in total. Guns, car mods and tattoos use it up fastest (GTABase). See [Ammu-Nation](article:gta-6-ammu-nation-weapons) and [tattoo studios](article:gta-6-tattoo-studios) |
+| **Catch Me If You Can** (hidden) | Bronze | Steal a **passenger jet** from a boarding gate at **VCIA** (not one out on the airfield), take off and fly about 1 km away. See [planes](article:gta-6-planes-helicopters) |
 | **Challenging Tank** (hidden) | Bronze | Steal a **tank** from Mile Zero Air Station and take out enemies with it. See [stealing a fighter jet](article:gta-6-steal-fighter-jet). Another tank is hidden in a [secret bunker](article:gta-6-secret-bunker-tank) |
-| **Gunslinger** | Bronze | Take down **5 enemies** in one use of **Combat Focus** |
-
-## Hidden trophies still being worked out
-
-Players haven't pinned down the exact steps for these yet:
-
-| Trophy | Type | What players think |
-| --- | --- | --- |
-| **In The Beginning…** (hidden) | Bronze | Have a cocktail at a view spot on Ocean Beach |
-| **Capital Offense** (hidden) | Bronze | Smash your way out of a vehicle showroom |
-| **Ten Pin** (hidden) | Bronze | Knock people down with a melee attack from a vehicle |
-
-**Bad Luck, I Guess** has now been worked out: it's in the robberies table above.
+| **Gunslinger** | Bronze | Take down **5 enemies** in one use of **Combat Focus**. Gang-operation thugs count; cops and civilians don't. See [gyms and Focus](article:gta-6-gyms-strength-cardio-focus) |
+| **Ten Pin** (hidden) | Bronze | **Kick 10 people** off a bike within **60 seconds** (**Square** / **X** while riding). See [fighting](article:gta-6-fighting-weave-tackle) |
+| **In The Beginning…** (hidden) | Bronze | Order an **Apple Martini** at the **Ocean View rooftop bar** on **Ocean Beach** and drink it standing at the bar (GTABase) |

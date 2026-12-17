@@ -1,8 +1,8 @@
 ---
-title: "GTA 6 Cheats: All 61 Codes for PS5 and Xbox, and How to Unlock Them"
-seoTitle: "GTA 6 Cheats: All Codes for PS5 & Xbox and Unlocks"
-description: "All 61 GTA 6 cheats with every D-pad code, what each one does, how to unlock it after the story, how to enter it on PS5 and Xbox, and the trophy catch."
-answer: "**Yes, GTA 6 has 61 cheats**, and we list **all 61 D-pad codes**. The Cheats list only opens **after you finish the story**, and each cheat then needs its **own task** (like 100 workouts). To enter one, press **Up** to open your phone, hold **L1 + R1** (LB + RB on Xbox) and type the **D-pad code**. Using a cheat **turns off saving and trophies** until you quit."
+title: "GTA 6 Cheats: 61 Codes for PS5 and Xbox, and How to Unlock Them"
+seoTitle: "GTA 6 Cheats: 61 Codes for PS5 & Xbox and Unlocks"
+description: "The 61 GTA 6 cheats guides list, with D-pad codes, what each does, its unlock task after the story, how to enter it on PS5 and Xbox, and the trophy catch."
+answer: "**Yes, GTA 6 has cheats: 61 by most guides' count**, and we list a **D-pad code for each of the 61**. The Cheats list only opens **after you finish the story**, and each cheat then needs its **own task** (like 100 workouts). To enter one, press **Up** to open your phone, hold **L1 + R1** (LB + RB on Xbox) and type the **D-pad code**. Using a cheat **turns off saving and trophies** until you quit."
 category: gameplay
 status: published
 featured: true
@@ -10,9 +10,10 @@ publishedAt: '2026-11-20T23:22:54Z'
 confidence: mixed
 targetQuery: gta 6 cheats
 publishDate: '2026-11-20'
-updated: '2026-12-15'
-lastVerified: '2026-12-10'
+updated: '2026-12-16'
+lastVerified: '2026-12-16'
 updateLog:
+  - { date: '2026-12-16', note: 'Re-checked the count, the unlock tasks and the three disputed codes (still disputed). Added our own Partner Progress numbers to show how long the Golden Hour and other partner cheats take, made every cheat table a tick-off checklist, and stopped calling the list "all" cheats, since one guide lists a 62nd.' }
   - { date: '2026-12-10', note: 'Re-checked every cheat and filled in the 35 missing codes, so all 61 are listed. Unlimited Focus, Raise Wanted Level and Cycle Weather went back to reported because one guide prints a different code. Added where guides disagree on unlock tasks, and checked the November 23, November 30 and December 8 patch notes: no cheat was changed or removed.' }
   - { date: '2026-12-09', note: 'Linked the new Cocaine Flamingos guide from the Inflatable Flamingo cheat.' }
   - { date: '2026-12-07', note: 'Rewrote the guide now that cheats are known: all 61 cheats with effects and unlock tasks, the D-pad codes known at the time, how to enter them, and the saving and trophy catch. Corrected: cheats do not unlock during the story; the list only opens after the ending.' }
@@ -28,15 +29,16 @@ sources:
   - { type: reported, title: "Complete GTA 6 Cheat Codes List & How to Unlock", url: "https://www.gfinityesports.com/article/complete-gta-6-cheat-codes-list-how-to-unlock", publisher: "Gfinity" }
   - { type: reported, title: "GTA 6 cheat codes: Full list and how to unlock them", url: "https://www.dexerto.com/wikis/gta-6/cheat-codes/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6 Patch Notes and Updates Tracker", url: "https://beebom.com/gta-6-patch-notes-updates-tracker/", publisher: "Beebom" }
+  - { type: reported, title: "GTA 6 cheats: All the codes and how to unlock them", url: "https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/", publisher: "VGC" }
 faqs:
   - { q: "Does GTA 6 have cheats?", a: "Yes, **61** of them by most counts. But none work until you **finish the main story**, and each one then has its own unlock task. Tasks you finish during the story still count." }
   - { q: "How do you enter cheats in GTA 6?", a: "Press **Up** on the D-pad to open your phone, hold **L1 and R1** (LB and RB on Xbox), then press the cheat's **D-pad code**. The codes are the same on PS5 and Xbox." }
   - { q: "What is the GTA 6 money cheat?", a: "**Up, Right, Down, Left, Up, Left, Down, Right** gives **$250,000**. Most guides say it unlocks when you finish the story; one says you also need $250,000 from fenced goods." }
   - { q: "Do cheats disable trophies in GTA 6?", a: "Only for that session. Using a cheat turns off **trophies, achievements and saving** until you quit. Reload your save and they work again." }
   - { q: "Did a GTA 6 update remove or change any cheats?", a: "No. The patch notes for the **November 23**, **November 30** and **December 8** updates don't mention cheats at all, and guides updated after December 8 still list the same 61 codes." }
-  - { q: "How do you turn a cheat off in GTA 6?", a: "Enter the same code again, players report. Quitting and reloading your save also clears every cheat." }
+  - { q: "How long does the Golden Hour cheat take in GTA 6?", a: "It needs **4 hours of holding hands** with your partner, and it's easy to underestimate. Our own Partner Progress screen showed just **0:07:11** of holding hands after **22 hours** of normal play, so you have to hold hands on purpose (R2 or RT when the prompt shows)." }
 ---
-**Yes, GTA 6 has cheats: 61 of them. But they're a reward for finishing the game, not a shortcut through it.** Here's every cheat, what it does, how to unlock it and its D-pad code.
+**Yes, GTA 6 has cheats: 61 of them. But they're a reward for finishing the game, not a shortcut through it.** Here are the 61 cheats most guides list, what each does, how to unlock it and its D-pad code, plus our own numbers on how long the partner cheats take.
 
 > [!CONFIRMED]
 > Cheats only open **after you finish the main story** (under **Progress > Cheats**), each cheat has **its own unlock task**, you enter them through the **phone with L1 + R1 held and a D-pad code**, the codes are **the same on PS5 and Xbox**, and using one **turns off saving and trophies** for that session.
@@ -50,7 +52,7 @@ faqs:
 ## How cheats unlock
 
 1. **Finish the main story.** Before that, codes do nothing, even if you know them. PC Gamer tried on an earlier save to make sure.
-2. **Open the Cheats list:** press **Options** (Menu on Xbox), go to **Progress** and find **Cheats**. It shows every cheat and its unlock task. GTA BOOM says the game also tells you when a cheat unlocks and shows its code.
+2. **Open the Cheats list:** press **Options** (Menu on Xbox), go to **Progress** and find **Cheats**. It lists the cheats and each one's unlock task. GTA BOOM says the game also tells you when a cheat unlocks and shows its code.
 3. **Do each cheat's task.** Most guides say four cheats need nothing but the story: **$250,000, Unlimited Focus, Attack Force** and **Cycle Weather**. GTA BOOM gives those four a task too (see "Where guides disagree" below). The rest need a task, like **100 workouts** for Body Armor.
 4. **Tasks done before the ending count.** Workouts, medals and challenges you finished during the story still count, so many cheats unlock the moment the credits roll.
 
@@ -79,6 +81,7 @@ faqs:
 
 ## Player cheats (10)
 
+<!-- checklist -->
 | Cheat | What it does | How to unlock (after the story) | D-pad code | Status |
 | --- | --- | --- | --- | --- |
 | **$250,000** | Gives you **$250,000** | Finish the story (one guide disagrees) | Up, Right, Down, Left, Up, Left, Down, Right | Confirmed |
@@ -100,6 +103,7 @@ faqs:
 
 ## Combat cheats (11)
 
+<!-- checklist -->
 | Cheat | What it does | How to unlock (after the story) | D-pad code | Status |
 | --- | --- | --- | --- | --- |
 | **Max Ammo** | Refills all your ammo | **25 bronze medals** or better at [shooting ranges](article:gta-6-shooting-range) | Down, Up, Right, Down, Left, Left, Up, Up, Down, Left | Confirmed |
@@ -122,6 +126,7 @@ faqs:
 
 Every vehicle code starts with **Left, Up, Right, Down, Left**; only the **last three presses** change.
 
+<!-- checklist -->
 | Vehicle | How to unlock (after the story) | D-pad code | Status |
 | --- | --- | --- | --- |
 | **Maibatsu Boomazoom** | **5** Shopping challenges | Left, Up, Right, Down, Left, Left, Up, Left | Confirmed |
@@ -151,6 +156,7 @@ Every vehicle code starts with **Left, Up, Right, Down, Left**; only the **last 
 
 ## Environment cheats (3)
 
+<!-- checklist -->
 | Cheat | What it does | How to unlock (after the story) | D-pad code | Status |
 | --- | --- | --- | --- | --- |
 | **Cycle Weather** | Switches to the next weather | Finish the story (guides disagree) | Down, Right, Up, Down, Right, Up, Right | Reported |
@@ -165,6 +171,7 @@ Every vehicle code starts with **Left, Up, Right, Down, Left**; only the **last 
 
 Filters are new to GTA: each one changes the look of the whole game. Every filter code starts with **Down, Down, Up, Right, Right, Up, Left, Left**, and only the **last two presses** change.
 
+<!-- checklist -->
 | Filter | What it looks like | How to unlock (after the story) | D-pad code | Status |
 | --- | --- | --- | --- | --- |
 | **Cataclysm** | Murky smoke everywhere | Discover **Martha's Vamos** in the Progress menu | Down, Down, Up, Right, Right, Up, Left, Left, Right, Right | Confirmed |
@@ -185,8 +192,24 @@ Filters are new to GTA: each one changes the look of the whole game. Every filte
 | **Hellscape** | Red-orange world with heat haze | Steal **100 police vehicles** | Down, Down, Up, Right, Right, Up, Left, Left, Left, Left | Confirmed |
 
 - Easy way to remember them: after the shared start, the **9th press** picks a group (Up, Right, Down or Left) and the **10th** picks the filter in it.
-- Golden Hour: GTA BOOM says you hold hands with **R2** (RT on Xbox). Holding hands also raises your [relationship level](article:gta-6-relationship-levels).
+- Golden Hour: GTA BOOM says you hold hands with **R2** (RT on Xbox). Holding hands also raises your [relationship level](article:gta-6-relationship-levels). See our own numbers below for how slowly it adds up.
 - Related tasks: [collectible cards](article:gta-6-collectible-cards), [meditation spots](article:gta-6-meditation-spots), [fishing](article:gta-6-fishing), [WAiNK app](article:gta-6-waink-app-car-scanner).
+
+## How long the partner cheats take: our own numbers
+
+Five screen filters need time or jobs **with your partner**. The game counts some of this on **Progress → Stats → General → Jason & Lucia** (Partner Progress), so you can see how far off you are. Here's our own PS5 save after **22:02:17** of play (story **49.5%** done):
+
+![GTA 6 Progress Stats Partner Progress screen: 22:02:17 played, 3:23:56 played together, 0:07:11 holding hands, 13 robberies together and 6 gang operations hit together](/assets/uploads/gta-6-progress-stats-partner.jpg)
+
+| Cheat | What it needs | Closest stat on our screen | How far along |
+| --- | --- | --- | --- |
+| **Golden Hour** | Hold hands for **4 hours** | Time holding hands **0:07:11** | About **3%** |
+| **Dollhouse** | Spend **8 hours** with your partner | Time played together **3:23:56** | About **42%** |
+| **Pinhole** | Clear **25 gang operations** with your partner | Gang operations hit together **6** | 6 of 25 |
+| **Faded Glory** | Rob **50 stores** with your partner | Robberies together **13** (all robbery types, not only stores) | At most 13 of 50 |
+| **Videotape** | Do **50 activities** with your partner | Not on this screen | Check Progress → Cheats |
+
+**What this tells you:** Golden Hour is the slow one. Our 22 hours of ordinary play added up to just seven minutes of holding hands; at that pace, 4 hours would take **over 700 hours**. If you want it, hold hands (**R2**/RT when the prompt shows) every time you walk somewhere together, and do your partner robberies and gang operations as a pair from the start. Robberies together counts more than stores, so treat it as a rough guide for Faded Glory.
 
 ## Where guides disagree on unlock tasks
 
@@ -206,13 +229,12 @@ Filters are new to GTA: each one changes the look of the whole game. Every filte
 
 ## How many cheats are there?
 
-- **61** is the count GTABase, games.gg, Beebom, Dot Esports and Gfinity give: **10 player, 11 combat, 21 vehicle, 3 environment and 16 screen filters**.
+- **61** is the count GTABase, VGC, games.gg, Beebom, Dot Esports and Gfinity give: **10 player, 11 combat, 21 vehicle, 3 environment and 16 screen filters**.
 - **GTA BOOM lists 62**, adding a **super jump** cheat (jump ten times higher, no fall damage) with the code **Down, Up, Up, Down, Up, Down, Up, Down, Up, Up**, which it says unlocks by jumping a vehicle at least **15 metres** over a drawbridge **50 times**. No other guide we checked lists it, so treat it as reported by one guide only.
 - Of the **61 codes**, **58** are confirmed and **3** are reported because one guide prints them differently.
 
 ## Things to know
 
 - **Copy codes carefully.** Many codes share long starts, so one wrong press at the end gives you a different cheat. If a code doesn't work, make sure you've finished the story and done that cheat's task, then check the list in your Progress menu.
-- **Older lists may be wrong.** Code lists made before the game came out were guesses.
 - **Cheats are for Story Mode only.**
 - **No invincibility cheat.** Body Armor and No Fall Damage are the closest, GTABase and GTA BOOM note.

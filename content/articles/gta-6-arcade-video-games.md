@@ -9,9 +9,10 @@ publishedAt: '2026-12-01T23:59:00Z'
 confidence: mixed
 targetQuery: gta 6 arcade games
 publishDate: '2026-12-01'
-updated: '2026-12-14'
-lastVerified: '2026-12-11'
+updated: '2026-12-16'
+lastVerified: '2026-12-16'
 updateLog:
+  - { date: '2026-12-16', note: 'Re-checked the four games, the console gap, the 31 cabinets and the 100% and trophy rules against current guides (no changes needed). Added our own picture of a Tenebrae Lux board, which shows that first boards differ from the common layout guides solve.' }
   - { date: '2026-12-14', note: 'Added a link to our new full Tenebrae Lux walkthrough (every puzzle, all 11 notes and the secret ending).' }
   - { date: '2026-12-11', note: 'Re-checked against current guides. Added the 31 arcade cabinets (15 Bang For Your Buck, 16 Street Trash III, per GTABase) with the areas guides name, what each game plays like, the three-move Tenebrae Lux solution, cost and rewards, tips and FAQs.' }
 related: [gta-6-100-percent-completion, gta-6-trophy-list, gta-6-activities-pool-basketball-gym]
@@ -86,7 +87,9 @@ A moody black-and-white **puzzle game**. On the first board you slide **towers**
 2. Move the **middle tower down** (it clears the last flat piece).
 3. Move the **top-right tower down** (it clears the rest).
 
-The boards are **random**, so yours may differ. This page only covers the start: the bunker phone code, the rune bridge, the lighthouse doors, all **11 notes** and the **secret ending** are in our full [Tenebrae Lux walkthrough](article:gta-6-tenebrae-lux).
+![Tenebrae Lux in black and white on the JoySystem in our own game: a wooden grid on a crate table between candles, with flat tiles, tall towers and pyramid pieces](/assets/ours/art/gta-6-tenebrae-lux.jpg)
+
+The boards are **random**, so yours may differ. Our own first board (above) did: it had **pyramid pieces** as well as flat tiles and towers, so the three-move answer didn't fit it. This page only covers the start: the bunker phone code, the rune bridge, the lighthouse doors, all **11 notes** and the **secret ending** are in our full [Tenebrae Lux walkthrough](article:gta-6-tenebrae-lux).
 
 **Stuck the first time you play it in the story?** OutputLag says you can exit Tenebrae Lux, play Street Trash III instead, then exit again, and the mission moves on.
 
