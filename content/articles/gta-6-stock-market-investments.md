@@ -12,7 +12,7 @@ publishDate: '2026-12-16'
 related: [gta-6-buckme-bank, gta-6-how-to-make-money, gta-6-garages-properties]
 sources:
   - { type: official, title: "Cannot put any more money in my BuckMe account in Grand Theft Auto VI", url: "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi", publisher: "Rockstar Games Support" }
-  - { type: reported, title: "GTA 6 Stock Market: Is There One, and How Do You Make Money?", url: "https://games.gg/world-of-warcraft/guides/gta-6-stock-market-is-there-one-and-how-do-you-make-money/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Stock Market: Is There One, and How Do You Make Money?", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-stock-market-is-there-one-and-how-do-you-make-money/", publisher: "games.gg" }
   - { type: reported, title: "GTA 6: Stock Market Explained", url: "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-stock-market", publisher: "Mobalytics" }
   - { type: reported, title: "Best things to buy in GTA 6: What to spend your money on", url: "https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6 Guide: How Family Savings Work", url: "https://games.gg/grand-theft-auto-vi/guides/how-family-savings-work-in-gta-6/", publisher: "games.gg" }
