@@ -21,17 +21,35 @@ sources:
   - { type: reported, title: "GTA 6 All Basketball Hoop Locations", url: "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations", publisher: "PowerPyx" }
   - { type: reported, title: "All GTA 6 Safe Codes & Locations | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=safe", publisher: "GTABase" }
   - { type: reported, title: "All 33 Underwater Discovery Locations in GTA 6 | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=underwater", publisher: "GTABase" }
+  - { type: reported, title: "All GTA 6 Stunt Jump Locations (130) | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=stunt-jumps", publisher: "GTABase" }
+  - { type: reported, title: "GTA 6 All Stunt Jump Locations", url: "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/", publisher: "PowerPyx" }
+  - { type: reported, title: "Novak Laurent Alcazar Location in Grand Theft Auto 6", url: "https://games.gg/grand-theft-auto-vi/guides/novak-laurent-alcazar-location-grand-theft-auto-6/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Leonida Keys Guide: Key Lento Secrets, Shops and Early Missions", url: "https://finalboss.io/gta-6-leonida-keys-locations", publisher: "FinalBoss" }
+  - { type: reported, title: "All GTA 6 Luxury Watches and Where to Find Them", url: "https://beebom.com/gta-6-luxury-watches-locations/", publisher: "Beebom" }
+  - { type: reported, title: "Novak Laurent Alcázar: Marbles, Key Lento", url: "https://www.gtaboss.gg/gta-6/map/luxury-watches-watch-011", publisher: "GTA Boss" }
+  - { type: community, title: "Neon Atlas: our own map and collectible card screenshots (PS5)", url: "https://neonatlasguide.com/guides/gta-6-collectible-cards/", publisher: "Neon Atlas", accessed: 2026-12-15 }
 faqs:
   - { q: "How many collectible cards are in Key Lento in GTA 6?", a: "About **16**, players report, from the Rusty Anchor in the north to the beach houses on Surfside Dr in the southwest. One sits on a tiny island off the east coast, so bring a boat." }
   - { q: "What can you miss in Key Lento?", a: "The **five magazines and books in Jason's house** and the **meditation spot** there are only available during **Chapter 1**. Other copies of those reads turn up later, so you can still reach the 100% target." }
   - { q: "How many Cocaine Flamingos are in Key Lento?", a: "**Five** on PowerPyx's list. Push Square's walkthrough route passes four of them." }
   - { q: "Are there stunt jumps in Key Lento?", a: "Yes, **three**: one at the Schlott Construction site and one at each end of the Key Lento bridge, players report." }
-  - { q: "Where is the luxury watch in Key Lento?", a: "The **Novak Laurent Alcazar** is in the party house on north Dolphin Dr: go up the outside stairs, and it's on the table by the window in the first bedroom on the left." }
+  - { q: "Where is the luxury watch in Key Lento?", a: "The **Novak Laurent Alcazar** is in a house at the north end of **Dolphin Dr**, next to the house by the Corsair Key bridge. Most guides put it upstairs in a bedroom by the window." }
+updateLog:
+  - { date: '2026-12-17', note: 'Re-checked the watch and stunt jumps against more guides (both now confirmed), noted where guides describe the watch room and the bridge jumps differently, and added our own map and collectible card screenshots.' }
+updated: '2026-12-17'
+lastVerified: '2026-12-17'
 ---
 **Key Lento is the first place you can explore in GTA 6, and it's packed with collectibles.** This guide walks the island from **The Rusty Anchor** in the north down to the **southwest tip**, landmark by landmark, so you can clear it in one sweep. No story spoilers.
 
 > [!REPORTED]
 > The route and most spots come from **Push Square's** Key Lento walkthrough, by people playing the game. We checked them against **GTA Boss's** card, magazine and WAiNK maps (the landmarks match), **PowerPyx's** flamingo and hoop lists, **GTABase's** safe and wreck maps, and our own type guides. Where sources differ, we say so.
+
+> [!CONFIRMED]
+> Key Lento has **3 stunt jumps**: **Schlott Construction Key Lento**, **Key Lento Bridge East** and **Key Lento Bridge West**. Its luxury watch is the **Novak Laurent Alcazar**, in a house at the **north end of Dolphin Dr**.
+
+![GTA 6 pause map zoomed in on Mariana County, with the lit strip of islands in the lower right and the player arrow on it](/assets/uploads/gta-6-map-mariana-county.jpg)
+
+*Our own pause map, zoomed in on **Mariana County**. The lit strip of islands in the lower right is the Keys, with the player arrow on Key Lento. The pink gun icon near the arrow is a gun store; Key Lento's is **Chuck's Tackle & Shot**, guides report. Everything in this guide is on that strip or in the water around it.*
 
 ## Key Lento at a glance
 
@@ -70,13 +88,17 @@ Start at **The Rusty Anchor** in the northwest corner and work southwest. Each t
 | 7 | Card: **Right Wing** | On the roof by the giant slushie cup at the **247 Gas** across the highway. Climb up from the neighbouring roof |
 | 8 | Comic: **RX Men** | Magazine rack inside the **247 Supermarket** |
 
+![GTA 6 collectible card in hand: Right Wing, a winged superhero card with Strength 81, Patriotism 99, Bigotry 96 and Speed 63](/assets/ours/art/gta-6-collectible-cards.jpg)
+
+*What you're looking for at stop 7: the **Right Wing** card, from our own game. When you pick a card up, your character holds it to the camera with its stats (this one: Strength 81, Patriotism 99, Bigotry 96, Speed 63). Cards can turn up in more than one spot, so ours may not be the 247 Gas copy.*
+
 ### 2. Dolphin Dr (north to south)
 
 <!-- checklist -->
 | # | What | Where exactly |
 | --- | --- | --- |
 | 9 | **Basketball hoop** | Garden of the northeasternmost house, by the bridge to Corsair Key. The ball is by the front door |
-| 10 | Watch: **Novak Laurent Alcazar** | The **party house** next door: take the outside stairs up, first bedroom on the left, on the table by the window |
+| 10 | Watch: **Novak Laurent Alcazar** | The **party house** next door: take the outside stairs up, first bedroom on the left, on the table by the window. games.gg says the party house has a **green walrus statue** out front; GTA Boss puts the watch on the **chest of drawers** under the window, in the bedroom with a pop-art poster |
 | 11 | Magazine: **Pêche** | Same bedroom |
 | 12 | Card: **Lionel Taber** (Los Santos Pounders) | Upstairs toilet of the same house, on the closed lid |
 | 13 | Style magazine: **Red Braided Cornrows** (Lucia) | The round, fenced-off building south of the party house, across from Lookout Ln: climb to the top and scan the magazine on the floor |
@@ -165,8 +187,8 @@ PowerPyx lists **five** Cocaine Flamingos in Key Lento. Push Square's route pass
 | Jump | Where |
 | --- | --- |
 | **Schlott Construction Key Lento** | Southeast of the Christmas House, near Laguna Ln |
-| **Key Lento Bridge East** | On the track beside the Sunbelt Hwy bridge |
-| **Key Lento Bridge West** | The other end of the bridge |
+| **Key Lento Bridge East** | On the bridge track next to the Sunbelt Hwy, Push Square reports. Our [stunt jumps guide](article:gta-6-stunt-jumps) describes the pair as the ramps at each end of the gap in the old, disused Key Lento Bridge |
+| **Key Lento Bridge West** | The other end of the same bridge: chain the two |
 
 ## Safes and cash
 
