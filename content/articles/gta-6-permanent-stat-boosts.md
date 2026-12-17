@@ -19,6 +19,11 @@ sources:
   - { type: reported, title: "GTA 6: Get Shirley's Rum Walkthrough", url: "https://www.pushsquare.com/guides/gta-6-get-shirleys-rum-walkthrough", publisher: "Push Square" }
   - { type: reported, title: "Grand Theft Auto 6 Guide: How to Get Shirley's Rum", url: "https://www.noobfeed.com/articles/gta-6-get-shirleys-rum", publisher: "NoobFeed" }
   - { type: reported, title: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", publisher: "Dexerto" }
+  - { type: community, title: "Neon Atlas: GTA VI phone Fitness app on PS5, our own screenshot", url: "https://neonatlasguide.com/", publisher: "Neon Atlas" }
+updated: '2026-12-17'
+lastVerified: '2026-12-17'
+updateLog:
+  - { date: '2026-12-17', note: 'Re-checked against Push Square and Insider Gaming. Added our own Fitness app screenshot and a table showing how gym training levels differ from permanent boosts, and noted that some guides call the metalhead quest the Satan encounter.' }
 faqs:
   - { q: "How do you permanently increase health in GTA 6?", a: "Take the experimental drug in the lab at the **Mill Station Radar Base** (Grassrivers), finish the night-time **metalhead side quest** in north **Port Gellhorn**, and find the **UFO**, which raises health, stamina and Focus together. Gym **Strength** training raises max health too, but it drops if you stop training." }
   - { q: "How do you permanently increase stamina in GTA 6?", a: "Finish **The Final Flush** (scan a No Flushers poster), eat Kyle's **strawberry** at the end of his chemicals job, and do the **mushroom trip** in the shipping container at **Lake Tallaloko**. The **UFO encounter** adds stamina too." }
@@ -42,6 +47,18 @@ faqs:
 - They're **separate from training**. Gym **Strength** (max health) and **Cardio** (max stamina) go up to level 4 but **drop if you miss workouts**; Dexerto says only Focus training is guaranteed to stick. See [Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
 - They're **one-offs**: you get each boost once.
 
+![GTA 6 phone Fitness app from our own game: Strength Workout level 1 of 4, Cardio Workout level 2 of 4 with "Workout complete. Rest and recover.", Focus level 1 of 4](/assets/uploads/gta-6-phone-fitness-app.jpg)
+
+That's the phone's **Fitness** app in our own game: the gym tracks (**Strength**, **Cardio**, **Focus**) each go up to **level 4**, and ours read 1/4, 2/4 and 1/4. The boosts on this page are separate from those levels.
+
+| | Gym training (Fitness app) | Permanent boosts (this page) |
+| --- | --- | --- |
+| **How you get it** | Complete workouts: gym machines, running, cycling | One-off quests, encounters and pickups |
+| **How far it goes** | Level **4** per stat | One extra section each time |
+| **Can you lose it?** | Strength and Cardio **drop** if you stop training | **No**, they're permanent |
+| **Who gets it** | Shown per character (Lucia's stats page lists her own Strength level) | **Both** Jason and Lucia (Push Square) |
+| **Where to check** | Phone → **Fitness**, or pause → Jason & Lucia | The bars in the top-left corner |
+
 ## The permanent boosts at a glance
 
 <!-- checklist -->
@@ -61,7 +78,7 @@ faqs:
 ## Health boosts
 
 - **Mill Station Radar Base (Grassrivers):** climb onto the main roof and drop through the open hatch. Clear the guards, find the big **science lab** and the room you can see through an open window: the **experimental drug** sits on a silver tray. It's a gang hideout too, with a safe: see [Illegal Operations](article:gta-6-illegal-operations-safe-codes). Insider Gaming and Push Square both list it.
-- **Metalhead side quest (Port Gellhorn, night):** listen for heavy metal on **Gellhorn Ave** at the north edge of town after 8pm and look for the garage with red light. Talk to the two guys and go along with them; finish the quest for the health boost, plus a **shirt**, a **tattoo design** and a unique weapon (Insider Gaming, VGC). It's a big fight at the end, so bring [healing items and armor](article:gta-6-healing-body-armor).
+- **Metalhead side quest (Port Gellhorn, night):** Push Square and Insider Gaming call this the **Satan** encounter. Listen for heavy metal on **Gellhorn Ave** at the north edge of town after 8pm and look for the garage with red light. Talk to the two guys and go along with them; finish the quest for the health boost, plus a **shirt**, a **tattoo design** and a unique weapon (Insider Gaming, VGC). It's a big fight at the end, so bring [healing items and armor](article:gta-6-healing-body-armor).
 - **UFO encounter:** see below.
 
 ## Stamina boosts
