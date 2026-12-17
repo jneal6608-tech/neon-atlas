@@ -9,6 +9,10 @@ publishedAt: '2026-12-13T23:51:00Z'
 confidence: mixed
 targetQuery: gta 6 randys wish list
 publishDate: '2026-12-13'
+updated: '2026-12-16'
+lastVerified: '2026-12-16'
+updateLog:
+  - { date: '2026-12-16', note: 'Re-checked the payouts against PowerPyx and GTA Boss (unchanged). Added what the whole list pays in total, a highest-paying-first list, and a comparison with our own numbers: our Lucia fenced $34,075 of cars in 17.5 hours, and our Pay n Spray sell screen offered $13,650 for her own Growler. Linked the how-to-sell-cars guide.' }
 related: [gta-6-fence-stolen-goods, gta-6-vehicle-trackers, gta-6-how-to-steal-cars]
 sources:
   - { type: reported, title: "GTA 6 Randy's Wish List Car Locations Walkthrough", url: "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/", publisher: "PowerPyx" }
@@ -17,6 +21,7 @@ sources:
   - { type: reported, title: "GTA 6: All Randy's Wish List car locations", url: "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/", publisher: "VGC" }
   - { type: reported, title: "All Randy's Car Locations in GTA 6: Randy's Wishlist Mission Guide", url: "https://beebom.com/gta-6-randys-wishlist-car-locations/", publisher: "Beebom" }
   - { type: reported, title: "Full list of Randy's cars in GTA 6 and their locations", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-randy-cars/", publisher: "GamesRadar+" }
+  - { type: community, title: "Neon Atlas: GTA VI on PS5, Lucia's Progress > Stats > Time & Money screen and the La Perle Pay 'n' Spray Stored Vehicles sell screen (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-pause-menu-stats-progress/", publisher: "Neon Atlas" }
   - { type: reported, title: "GTA 6 Randy's Wish List: Where to Find and Deliver His Cars", url: "https://finalboss.io/gta-6-randy-wish-list", publisher: "FinalBoss" }
 faqs:
   - { q: "How many cars are on Randy's Wish List in GTA 6?", a: "It depends on what you count. The in-game list shows **19** names, four of them already ticked off, so **15** are left to steal. Randy adds the **Coquette D10** later (20), then asks for a **Mamba GT** and a **Truffade Thrax** at the end (22). That's why guides say 16, 18, 20 or 22." }
@@ -100,6 +105,30 @@ Guides disagree on a few spots: Beebom puts the Vitello, Furia, Windsor Drop and
 - **Southside next:** the **hexagonal showrooms** and nearby lots have the **Toros, Growler, Banshee** and **Baller ST-D**.
 - **Rialto Islands** (Vespucci and Casanova Islands) for the **Tempesta, Furia** and **Baller**.
 - Then the tip cars out of town: **Waning Sands**, **north Belville**, **Tallaloko**, **Hamlet**, **Peacock Estates** and **Crosstown**.
+
+## What the list pays in total, and how it compares
+
+We added up PowerPyx's full-condition prices for the **15 open cars** (rows 2 to 16): **$196,555**. Add the Zorrusso (about **$21,250**), the Coquette D10 (**$8,500**) and the final job (**$25,000**), and the list is worth roughly **$250,000** before clean-car bonuses. The Mamba GT and Thrax pays aren't reported, so they're not in that total.
+
+**Best pay first** (PowerPyx prices):
+
+1. **Piccia Furia** and **Gallivanter Baller ST-D**: **$20,200** each
+2. **Pegassi Vitello**: **$17,150**
+3. **Grotti Itali RSX**: **$16,600**
+4. **Pegassi Tempesta**: **$16,300**
+5. **Buckingham Jubilee**: **$15,650**
+
+The cheapest is the **Bravado Banshee** at **$3,150**, but it's quick and comes with a trophy.
+
+### Our own numbers
+
+![GTA 6 Pay 'n' Spray La Perle, Stored Vehicles tab: Lucia's Growler, a pink Pfister, offered for +$13,650 to BuckMe, with a '72 Tulip and '84 Bobcat XL also stored](/assets/uploads/gta-6-pay-n-spray-stored-vehicles.jpg)
+
+- **A single Wish List car pays a lot.** Our Lucia's **Progress → Stats** screen showed **$34,075** in **Vehicles fenced** after **17 hours 26 minutes** of play. Randy pays more than half of that for a single **Furia** or **Baller ST-D** ($20,200).
+- **Randy vs a Pay 'n' Spray for the same model.** Randy lists a plain **Pfister Growler** at **$12,100**. Our own Growler, Lucia's personal car, showed **+$13,650** on the La Perle Pay 'n' Spray **Stored Vehicles** sell screen. The difference is that a Pay 'n' Spray buys a car **you own**, while Randy buys stolen ones, and each Wish List model only pays out once.
+- **The 100% goal:** the list's open cars alone come close to the **$200,000** in vehicles fenced that 100% asks for.
+
+More on every buyer and their limits: [how to sell cars](article:gta-6-how-to-sell-cars).
 
 ## What finishing it unlocks
 

@@ -9,14 +9,15 @@ answer: >-
   **Standard** is **$79.99** (US, digital or code-in-box); **Ultimate** is
   **$99.99** (digital only) and adds bonus cars, weapons, mod shops, stores and
   outfits that unlock as you progress the story. You can **upgrade** from
-  Standard to Ultimate later.
+  Standard to Ultimate later for **$20**. The boxed (code-in-box) Standard is
+  **sold out** on the Rockstar Store right now.
 category: guides
 status: published
 confidence: confirmed
 targetQuery: gta 6 standard vs ultimate edition
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-15'
-lastVerified: '2026-12-04'
+updated: '2026-12-16'
+lastVerified: '2026-12-16'
 related:
   - gta-6-pre-order-bonus-vintage-vice-city-pack
   - gta-6-physical-copy-no-disc
@@ -32,6 +33,16 @@ sources:
     url: 'https://store.rockstargames.com/game/buy-gta-vi'
     publisher: Rockstar Games
     accessed: '2026-11-20'
+  - type: official
+    title: 'Buy Grand Theft Auto VI | Xbox'
+    url: 'https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9NL3WWNZLZZN'
+    publisher: Microsoft
+    accessed: '2026-12-16'
+  - type: official
+    title: 'Grand Theft Auto VI: Ultimate Edition | PlayStation Store'
+    url: 'https://store.playstation.com/en-us/concept/10000730'
+    publisher: Sony Interactive Entertainment
+    accessed: '2026-12-16'
   - type: reported
     title: 'All GTA 6 Editions, Prices, Content Included & Pre-Order Bonuses'
     url: 'https://insider-gaming.com/gta-6-editions-prices-pre-order-bonuses/'
@@ -75,8 +86,15 @@ faqs:
     a: >-
       Yes. The Rockstar Store says you can upgrade to the Ultimate Edition on
       PlayStation Store or Microsoft Store "at any time" after buying the game.
+      The upgrade is **$20.00** on the US Xbox store.
+  - q: Can I still buy the GTA 6 code-in-box version?
+    a: >-
+      Not from the Rockstar Store at the moment: its physical (code-in-box)
+      Standard Edition shows **Sold Out**. It has sold out and come back
+      several times since launch. The box holds a download code, not a disc.
 updatedAt: '2026-11-20T23:21:41.481Z'
 updateLog:
+  - { date: '2026-12-16', note: 'Re-checked prices and contents on the Rockstar Store, PlayStation Store and Xbox store: Standard $79.99, Ultimate $99.99 and the Ultimate upgrade $20.00 (now confirmed on the Xbox store), and the 16 Ultimate items are unchanged. The boxed (code-in-box) version is sold out on the Rockstar Store. Added our own table of what the extra $20 gets you, item by item.' }
   - { date: '2026-12-10', note: 'The collector''s box: it doesn''t include the game, and there''s no collector''s edition of the game. Linked the full contents.' }
   - { date: '2026-12-09', note: 'Linked the Classic Car Collection to our new Wyman''s cars guide.' }
   - date: '2026-12-04'
@@ -96,16 +114,34 @@ updateLog:
 | --- | --- | --- |
 | The full game | Yes | Yes |
 | Format | Digital or Code in Box | Digital only |
-| US price | **$79.99** (Rockstar Store) | **$99.99** |
-| Vintage Vice City Pack | Was free before Nov 20; now a paid add-on | Was free before Nov 20; now a paid add-on |
+| US price | **$79.99** (Rockstar Store, Xbox) | **$99.99** |
+| Boxed copy right now | **Sold Out** on the Rockstar Store (code in box, no disc) | Not sold boxed |
+| Vintage Vice City Pack | Not included: **$4.99** add-on | Not included: **$4.99** add-on |
 | Ultimate Edition items (list below) | No | Yes |
-| Can upgrade later | Yes, to Ultimate | n/a |
+| Can upgrade later | Yes, to Ultimate for **$20** | n/a |
 
 > [!CONFIRMED]
-> Standard is **$79.99** on the US Rockstar Store, and Ultimate is **$99.99**. Your platform store shows your local price.
+> Standard is **$79.99** and Ultimate is **$99.99** in the US. The **Standard → Ultimate upgrade** is **$20.00** on the Xbox store, the same as the price gap. The **physical (code-in-box)** version is **Sold Out** on the Rockstar Store. Your platform store shows your local price.
 
-> [!REPORTED]
-> The **Standard → Ultimate upgrade** is reported at about **$20** on the PlayStation Store and Microsoft Store, the same as the price gap. Check your store before buying.
+## Boxed copies: sold out on the Rockstar Store
+
+The only boxed version is the **Standard Edition** in a box with a **download code** inside: there's **no disc**. On the Rockstar Store it has sold out and come back in stock several times since launch, and when we checked on **December 16** it showed **Sold Out** again. The digital Standard and Ultimate Editions are always available. Full details: [the physical copy has no disc](article:gta-6-physical-copy-no-disc).
+
+## What the extra $20 gets you
+
+We sorted Rockstar's 16 Ultimate items into what they add in the game, and what Standard players get instead.
+
+| What you get | Ultimate items | Count | What Standard players have |
+| --- | --- | --- | --- |
+| **Vehicles** | '95 Grotti Cheetah, '67 Vapid Dominator Buggy (with a garage in Watson Bay), Shitzu Squalo boat, Ganado Retro Build, Jason's Safehouse Vehicles (a Dinka Enduro bike and a kayak) | 5 | Every other car, which you can [steal or buy](article:gta-6-can-you-buy-cars) |
+| **Side content** | Classic Car Collection (Wyman's cars), PTT Youngin$ Compound | 2 | Every other side job and gang operation |
+| **Weapons** | Hawk & Little Morgan Revolvers, Personalized Weapon Variants (engraved pistols) | 2 | The full [weapon list](article:gta-6-weapons-list) |
+| **Mod shops** | Rideout Customs, One-Eyed Willie's | 2 | **12 of the 14** mod shops |
+| **Tattoos** | Electric Fang Tattoo Parlor | 1 | **10 of the 11** tattoo studios |
+| **Clothes and looks** | Vice City Style, Goodtime Gear, Stock 305 Clothing Store, Sara's Unisex Salon | 4 | Every other clothing store, barber and salon |
+| **Total** | | **16** | The full game |
+
+**In short:** about a third of the extras are vehicles, and a third are places to shop. None is needed for the story or 100%, guides report.
 
 ## What's in the Ultimate Edition?
 
@@ -155,7 +191,7 @@ Yes. The Rockstar Store says: "Purchased the game? Upgrade to the Ultimate Editi
 
 ## What about the pre-order bonus?
 
-The free **Vintage Vice City Pack** offer ended on **November 20, 2026**; Rockstar now sells the pack as a **Digital Add-On**. Digital pre-orders also came with a free month of GTA+, which can still be redeemed until its deadline. Full details: [pre-order bonus guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack) and [how to redeem the free GTA+ month](article:gta-6-free-month-gta-plus-redeem).
+The free **Vintage Vice City Pack** offer ended on **November 20, 2026**; Rockstar now sells the pack as a **Digital Add-On** (**$4.99** on the US Xbox store). Digital pre-orders also came with a free month of GTA+, which can still be redeemed until its deadline. Full details: [pre-order bonus guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack) and [how to redeem the free GTA+ month](article:gta-6-free-month-gta-plus-redeem).
 
 ## Is there a collector's edition?
 
