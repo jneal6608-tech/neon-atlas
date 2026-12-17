@@ -93,7 +93,7 @@ Where GTABase's pins were, by area (top areas, counted on December 7 when the ma
 
 ![GTA 6 hideout back room: Jason next to a small black safe on a filing cabinet with the prompt Triangle Break Open](/assets/uploads/gta-6-stash-safe-break-open.jpg)
 
-*From our own game (PS5): a small safe in the back room of a sneaker shop in La Perle, part of the **Illegal Sneaker Trade** hideout (note the **Drip Drops** bag). There was no keypad, just **Triangle: Break Open**. Inside is the note with code **4124** for the bigger safe across the alley, guides report.*
+*From our own game (PS5): a small safe in a sneaker shop's back room (note the **Drip Drops** bag). There was no keypad, just **Triangle: Break Open**. Guides say this is the **Illegal Sneaker Trade** hideout in La Perle, and that the note inside gives code **4124** for the bigger safe across the alley.*
 
 ### Which way in? A quick check
 
