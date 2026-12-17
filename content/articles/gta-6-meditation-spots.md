@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 Meditation Spots: All 18 Meditations at 10 Spots"
 seoTitle: "GTA 6 Meditation Spots: All 18 Meditations & Map"
-description: "Where GTA 6's 10 meditation spots are, how the 18 meditations add up for Jason and Lucia, the L2 + R2 controls, the missable one, and what 100% and the trophy need."
+description: "Where GTA 6's 10 meditation spots are, how the 18 meditations add up for Jason and Lucia, the L2 + R2 controls, the missable one, and what 100% needs."
 answer: "GTA 6 counts **18 meditations** at **10 spots**: **8 spots count once for Jason and once for Lucia**, plus the early **house meditation** and the final **Ascent** spot on top of **Mount Kalaga**. To meditate, **hold L2 + R2** (LT + RT) until the bar fills, **let go** until it empties, and steer the stick icons back into their circles. It raises **Focus**, and **100%** needs **15 of 18**."
 category: gameplay
 status: published
