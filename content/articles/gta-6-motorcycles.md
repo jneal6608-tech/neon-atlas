@@ -23,6 +23,7 @@ sources:
   - { type: reported, title: "GTA 6 Mod Shops: All 14 Locations and Specialties", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mod-shops-locations-specialties/", publisher: "games.gg" }
   - { type: reported, title: "Fastest Bikes in GTA 6", url: "https://www.dexerto.com/wikis/gta-6/fastest-bikes/", publisher: "Dexerto" }
   - { type: reported, title: "10 Best Standout Vehicles in GTA 6 You Must Get Now", url: "https://beebom.com/best-gta-6-standout-vehicles/", publisher: "Beebom" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Vehicles and map filters on PS5, our own screenshots", url: "https://neonatlasguide.com/", publisher: "Neon Atlas" }
 faqs:
   - { q: "How many motorcycles are in GTA 6?", a: "The Progress menu's **Bikes** list has **29** entries, PowerPyx reports: **22 motorbikes** and **7 bicycles**. GTABase lists the same models, plus a **police** Sovereign 107 that isn't in the Progress list." }
   - { q: "What is the fastest motorcycle in GTA 6?", a: "Stock, the **Principe Burnished Alvino** (**7.6** Speed). The fastest regular bike is the **Nagasaki SFB 1000** (**7.1**), and fully upgraded it reaches about **8.2**, the highest of any bike, GTA Boss reports." }
@@ -31,9 +32,10 @@ faqs:
   - { q: "Where do I upgrade a motorcycle in GTA 6?", a: "At the specialist mod shop: **Two Wheel Fury Motorsport** for sports bikes, **Dirt Merchants** for dirt bikes and **Ledford Motorcycle Workshop** for choppers." }
   - { q: "Can you keep a motorcycle in GTA 6?", a: "Yes. Register it at a **Pay 'n' Spray** like a car, and it becomes a personal vehicle you can call in with **Scooter Bros**." }
 updateLog:
+  - { date: '2026-12-17', note: 'Re-checked the 29-bike count and the scan-or-ride rule against PowerPyx. Added our own screenshots of the Progress → Vehicles menu (the Bikes tab) and the map''s Mod Shops filter.' }
   - { date: '2026-12-14', note: 'Re-checked against games.gg, GTA Boss, Beebom and PowerPyx. The 29-bike count, the Burnished Alvino as the fastest stock bike (7.6) and Emilio''s Lectro (7.4, Rockridge) are now confirmed. Fixed the Burnished Alvino spot (southeast side of Starfish Island), added KD''s SFB 1000, upgraded top speeds and register prices.' }
-updated: '2026-12-14'
-lastVerified: '2026-12-14'
+updated: '2026-12-17'
+lastVerified: '2026-12-17'
 ---
 **GTA 6 has a proper garage's worth of two-wheelers: superbikes, choppers, dirt bikes, mobility scooters and pedal bikes.** Here's every one guides have listed, the fastest, the free one-offs and how to ride them, with no story spoilers.
 
@@ -49,6 +51,10 @@ lastVerified: '2026-12-14'
 - A bike is added once you **scan it** with the [Waink app](article:gta-6-waink-app-car-scanner) or **ride it** once.
 - Most are **random traffic**: they turn up driving around the map. A few one-off **standout** bikes sit at set spots (below).
 - Bikes sit in Progress with the other vehicles, so scanning them helps the **Base model vehicles** goal for [100%](article:gta-6-100-percent-completion) (**200 of 277**) and the **Whip It Good** trophy (scan **100 different vehicles**).
+
+![GTA 6 pause menu, Progress → Vehicles, from our own game: tabs for Cars, Bikes, Watercraft, Aircraft, Service and Standout, with the Cars tab open](/assets/uploads/gta-6-progress-vehicles-cars-classes.jpg)
+
+In our own game, **Bikes** is the second tab of **Progress → Vehicles**, right after Cars (press **R1 / RB** once). Each class shows a **Discovered** counter, like the **10 / 18** coupes here, so you can see which bikes you still need to scan or ride.
 
 ## Every motorbike (reported)
 
@@ -141,6 +147,9 @@ The wheelie and stoppie are from GTABase's controls table; the kick is from GTAB
 
 ## Upgrade and keep a bike
 
+![GTA 6 map, from our own game: the Vehicles filter list with Mod Shops highlighted, above Pay 'n' Sprays, Gas Stations, Car Washes, Electric Chargers and Garages](/assets/uploads/gta-6-map-vehicles-filter.jpg)
+
+- **Find them on the map:** open the map's **Vehicles** filter and pick **Mod Shops** (the first entry in our game), then scroll to the bike specialist you want.
 - **Mod shops:** sports bikes at **Two Wheel Fury Motorsport**, dirt bikes at **Dirt Merchants** (south of Port Gellhorn), choppers at **Ledford Motorcycle Workshop** (near Grayson). Bicycles and mobility scooters have **no** specialist shop. Every location: [Pay 'n' Sprays and mod shops](article:gta-6-pay-n-spray-mod-shops).
 - **Keep it:** register a bike at a **Pay 'n' Spray** just like a car. It becomes a personal vehicle you can call in with **Scooter Bros**. See [can you buy cars](article:gta-6-can-you-buy-cars).
 - **Steal it:** many bikes are unlocked, but scan first for a tracker. See [how to steal cars](article:gta-6-how-to-steal-cars).
