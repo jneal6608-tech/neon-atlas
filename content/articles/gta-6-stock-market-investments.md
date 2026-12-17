@@ -22,7 +22,7 @@ faqs:
   - { q: "Is there a stock market in GTA 6?", a: "No. There's no BAWSAQ, no LCN, no trading app on the phone and no in-game websites, so you can't buy or sell shares." }
   - { q: "Can you invest money in GTA 6?", a: "Only in **Family Savings**, the second account in the BuckMe app. It pays interest bonuses when you hit savings goals, but money you put in can never come back out." }
   - { q: "Can you buy businesses or houses in GTA 6?", a: "No. You can buy **garages** through the Vice City Real Estate app, and safehouses come with the story, but there are no businesses or houses that earn you money." }
-  - { q: "What does 'Investments made' mean on the GTA 6 stats screen?", a: "The game doesn't say, and no guide we found explains it. It's a per-character line under Progress, Stats, Time & Money. Family Savings is the only place the game locks money away for a return, so that's the likeliest fit, but treat it as unconfirmed." }
+  - { q: "What does 'Investments made' mean on the GTA 6 stats screen?", a: "The game doesn't say, and no guide we found explains it. It's a per-character line under Progress, Stats, Time & Money. We don't know yet what it counts, so we won't guess; it's a good question for your own stats screen." }
   - { q: "Can you lose money in Family Savings?", a: "No. Dying or getting busted never touches it, and neither do hospital bills or police. The catch is that you can't spend it either." }
   - { q: "Is GTA 6 stock the same as Take-Two stock?", a: "If you mean the real world, GTA 6 isn't sold as a share. Rockstar's parent company, Take-Two Interactive, trades as TTWO. This page is about the game, not real investing." }
 ---
@@ -102,7 +102,7 @@ Open the pause menu, then **Progress → Stats**, pick **Jason** or **Lucia** an
 | Narcotics fenced | $1,790 | 0.1% |
 | Stash bag value lost | $0 | 0% |
 
-- **What it counts:** the game doesn't explain the line, and no guide we found does either. Family Savings is the **only** place the game locks money away for a return, so it's the likeliest fit, but **we haven't confirmed it**.
+- **What it counts:** the game doesn't explain the line, and no guide we found does either. It may not be Family Savings: our own BuckMe app showed only **$7,000** in Family Savings, far below this **$91,000** (the two screenshots weren't taken at the same time, so they don't settle it). **We haven't worked out what it counts.**
 - **It's a round number.** $91,000 is an exact thousand, which matches transfers you type in, not loot payouts.
 - **It's per character.** Jason has his own Time & Money tab, so check both. More on this screen: [pause menu stats](article:gta-6-pause-menu-stats-progress).
 - **It's small next to crime.** Our Lucia put away about **half as much** as she spent, and **less than 5%** of what she earned. Most of her money came from [fencing](article:gta-6-fence-stolen-goods) marked bills and jewelry.
