@@ -30,7 +30,7 @@ sources:
   - { type: reported, title: "Lacewing Maverick: GTA 6 Standout Location & How To Get", url: "https://www.gtabase.com/gta-6/vehicles/lacewing-maverick", publisher: "GTABase" }
   - { type: reported, title: "Cold Case L35P: GTA 6 Standout Location & How To Get", url: "https://www.gtabase.com/gta-6/vehicles/cold-case-l35p", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 Car Stealing Guide: Hotwiring, Trackers & Selling Cars", url: "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles", publisher: "GTABase" }
-  - { type: community, title: "Neon Atlas: a Vice City Police stop on our PS5 (our own screenshot)", url: "https://neonatlasguide.com/gameplay/gta-6-random-events/", publisher: "Neon Atlas", accessed: 2026-12-15 }
+  - { type: community, title: "Neon Atlas: GTA VI Progress > Vehicles screen with the Service and Standout tabs, on our PS5 (our own screenshot)", url: "https://neonatlasguide.com/vehicles/gta-6-all-cars-list/", publisher: "Neon Atlas", accessed: 2026-12-17 }
 faqs:
   - { q: "Where do you find a police car in GTA 6?", a: "Parked outside **police stations** (PC Gamer names the ones in Port Gellhorn and Vice City) or on patrol. Parked ones at a station are the easiest to take without a fight." }
   - { q: "Where is the fire truck in GTA 6?", a: "The **MTL Pumper** spawns most around **VC International Airport**, then **Vice Beach** and **Hamlet**, GTABase reports. Fire stations are worth a look too." }
@@ -40,7 +40,7 @@ faqs:
   - { q: "What are the Law & Order cars in GTA 6?", a: "Five one-off police vehicles in the **Standout** list: the **Enforcer Coquette** (outside the Capri police station), **Valiant Tempesta** (a police display on the Vice City beachfront), **Alpha Bison** (a highway patrol garage in Moreau), **Lacewing Maverick** (a police station roof in Crosstown) and the **Cold Case L35P** boat (the swamps south of Watson Bay)." }
   - { q: "What's in the trunk of a police car in GTA 6?", a: "Guns like an **assault rifle** or **shotgun**, and sometimes **body armor** or healing items, guides report. Unlock the car with a Slim Jim first and the trunk opens without the alarm." }
 updateLog:
-  - { date: '2026-12-17', note: 'Added the five Law & Order police standouts with where to find each, our own screenshot of a Vice City Police stop, and the in-game Progress lists police vehicles count toward. Reworded overclaims.' }
+  - { date: '2026-12-17', note: 'Added the five Law & Order police standouts with where to find each, our own Progress → Vehicles screenshot (Standout tab), and the in-game Progress lists police vehicles count toward. Reworded overclaims.' }
 updated: '2026-12-17'
 lastVerified: '2026-12-17'
 ---
@@ -58,7 +58,9 @@ lastVerified: '2026-12-17'
 - **Stealing one is a crime.** If an officer or a witness sees you, expect a [wanted level](article:gta-6-wanted-level).
 - **Five rare police vehicles** (the **Law & Order** standouts) sit at fixed spots: see below.
 
-![GTA 6 Vice City Police stop as Lucia: a white police sedan with VICE CITY POLICE on the trunk and a light bar, parked by a mural wall while officers search a man](/assets/uploads/gta-6-random-event-lucia-police.jpg)
+![GTA 6 Progress, Vehicles screen on our PS5: the Cars, Bikes, Watercraft, Aircraft, Service and Standout tabs, with the Coupes class showing 10 of 18 discovered](/assets/uploads/gta-6-progress-vehicles-cars-classes.jpg)
+
+*Our own Progress → Vehicles screen. The five Law & Order police cars are a set under the **Standout** tab (below).*
 
 *From our own game: a Vice City Police patrol car at a street stop (a [random event](article:gta-6-random-events)) in Vice City. This is what an everyday patrol cruiser looks like: white, with **VICE CITY POLICE** across the trunk and a light bar on the roof. Key Lento's cars read **KEY LENTO POLICE** instead, games.gg reports.*
 
