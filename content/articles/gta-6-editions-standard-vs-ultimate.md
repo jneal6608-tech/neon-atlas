@@ -115,9 +115,9 @@ faqs:
       and Microsoft Store.
   - q: Can I still buy the GTA 6 code-in-box version?
     a: >-
-      Not from the Rockstar Store at the moment: its physical (code-in-box)
-      Standard Edition shows **Sold Out**. It has sold out and come back
-      several times since launch. The box holds a download code, not a disc.
+      Yes: on **December 18** the Rockstar Store listed the physical
+      (code-in-box) Standard Edition at **$79.99** again, while supplies last.
+      It has sold out and come back several times since launch. The box holds a download code, not a disc.
 updatedAt: '2026-11-20T23:21:41.481Z'
 updateLog:
   - { date: '2026-12-18', note: 'Re-checked the Xbox and PlayStation stores: Ultimate $99.99, the upgrade $20.00 and the Vintage Vice City Pack $4.99 are unchanged. Added our own PS5 photo of the Vintage Vice City Pack contents and how it relates to the editions, fixed the collector''s box name (The Goodtime State – Vice City Collection) and listed what''s in it.' }
@@ -142,17 +142,17 @@ updateLog:
 | The full game | Yes | Yes |
 | Format | Digital or Code in Box | Digital only |
 | US price | **$79.99** (Rockstar Store, Xbox) | **$99.99** |
-| Boxed copy | Code in box, no disc (**Sold Out** on the Rockstar Store on December 16) | Not sold boxed |
+| Boxed copy | Code in box, no disc (back in stock on the Rockstar Store at $79.99 on December 18, after selling out on December 15) | Not sold boxed |
 | Vintage Vice City Pack | Not included: **$4.99** add-on | Not included: **$4.99** add-on |
 | Ultimate Edition items (list below) | No | Yes |
 | Can upgrade later | Yes, to Ultimate for **$20** | n/a |
 
 > [!CONFIRMED]
-> Standard is **$79.99** and Ultimate is **$99.99** in the US. The **Standard → Ultimate upgrade** is **$20.00** on the Xbox store, the same as the price gap. The **physical (code-in-box)** version is **Sold Out** on the Rockstar Store. Your platform store shows your local price.
+> Standard is **$79.99** and Ultimate is **$99.99** in the US. The **Standard → Ultimate upgrade** is **$20.00** on the Xbox store, the same as the price gap. The **physical (code-in-box)** version was back in stock on the Rockstar Store at **$79.99** on December 18. Your platform store shows your local price.
 
-## Boxed copies: sold out on the Rockstar Store
+## Boxed copies: code in a box, stock comes and goes
 
-The only boxed version is the **Standard Edition** in a box with a **download code** inside: there's **no disc**. On the Rockstar Store it has sold out and come back in stock several times since launch, and when we checked on **December 16** it showed **Sold Out** again. The digital Standard and Ultimate Editions are always available. Full details: [the physical copy has no disc](article:gta-6-physical-copy-no-disc).
+The only boxed version is the **Standard Edition** in a box with a **download code** inside: there's **no disc**. On the Rockstar Store it has sold out and come back in stock several times since launch, and on **December 18** it was back in stock at **$79.99** (it had sold out on December 15). The digital Standard and Ultimate Editions are always available. Full details: [the physical copy has no disc](article:gta-6-physical-copy-no-disc).
 
 ## What the extra $20 gets you
 
