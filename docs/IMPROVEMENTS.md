@@ -4,38 +4,36 @@ The nightly run reviews the whole site from many angles (search, AI answers, acc
 speed, ads readiness, content and sourcing, trust) and keeps this list. The goal it judges by: people arrive from Google
 and AI search, get the exact answer, keep browsing, and see ads.
 
-## AdSense approval: Pass / Fix / Needs me (updated 2026-12-16 review)
+## AdSense approval: Pass / Fix / Needs me (updated 2026-12-17 review)
 
-Verdict: **not yet** (closer). Policies read directly tonight from support.google.com and developers.google.com.
-AdSense Program policies: last updated **Aug 4, 2026**, nothing new for us. Publisher Policies: same sections as before
-(the ones that matter to us: "screens without publisher-content or with low-value content", "replicated content" without
-added value, "sexually explicit content" / adult themes, privacy disclosures). Search spam policies: last updated
-**Nov 23, 2026** (AI-answer manipulation, back button hijacking and the EEA site-reputation changes are all in; nothing
-we do). Search Status Dashboard: the **December 2026 spam update** (Dec 8) finished in about a day; a **January 2027 core
-update started Dec 16**, so expect ranking swings for 2 weeks and don't react to them. EU user consent policy unchanged:
-consent is required before ad *and* analytics cookies for EEA/UK/Swiss visitors.
+Verdict: **not yet** (closer again). Policies read directly tonight. AdSense Program policies: still last updated
+**Aug 4, 2026**; the AdSense change log's newest entry (posted November) merges the AdSense for Search and Search ads
+policies on **Jan 17, 2027**, which doesn't touch us (we don't run AdSense for Search). Publisher Policies: same sections
+(low-value content, replicated content, sexually explicit content / adult themes in family content, privacy disclosures,
+EU user consent). Search spam policies: still last updated **Nov 23, 2026**, no new sections. Search Status Dashboard
+(Dec 17): the **December 2026 core update** (from Nov 24) and the **January 2027 core update** (from Dec 16) are both
+still listed as rolling out; expect ranking swings and don't react to them.
 
 **Pass**
-- ads.txt (`google.com, pub-1342898006615155, DIRECT, f08c47fec0942fa0`, live), AdSense script on every page, robots.txt lets Google's ad crawler in.
+- ads.txt (`google.com, pub-1342898006615155, DIRECT, f08c47fec0942fa0`), AdSense script on every page, robots.txt lets Google's ad crawler in.
 - About, Editorial standards, Contact & corrections, Privacy and Affiliate disclosure linked in every page footer.
-- Phone navigation: menu works, no sideways scroll at 390 px on home, a section, a long guide, the trophy checklist and search; no script errors.
+- Phone and desktop (Playwright, 390 px and 1366 px, scale 1): home, Gameplay section, safe locations, meditation spots, police vehicles and search load with no sideways scroll and no script errors.
 - No empty sections or placeholder pages; 133 published articles, all with sources, dates and labels; no generated art; spoilers boxed.
-- No duplicate covers: every displayed card picture is different (dHash check on all 133).
-- Restricted wording: violence, drugs and nudity appear only as factual game descriptions (age-rating guide, in-game names such as Cocaine Flamingos).
+- Restricted content: the Lucia bikini random-event screenshot is used inline only on random-events (owner-approved); tonight's police-vehicles page swapped it out for our Progress → Vehicles screenshot. Its crop is still the random-events cover, so it also shows as that page's card on the Gameplay section page (covered by proposal 2). Drug and violence wording stays factual game description (hidden-package stashes, the meth-lab safe, the mushroom stat boost).
 
 **Fix (we can do it)**
-- **Sexually suggestive cover pictures (new tonight, quick):** the **cheats** cover (official Rockstar strip-club shot, close-up of dancers in thongs, one of our most-visited pages) is the one an ad reviewer is most likely to stop at; also **random-events** (our screenshot, woman in a thong bikini from behind), **bank-vaults** and **character-quiz** (women in bikinis dancing). Adult themes limit ads and can sink a review. Proposal 2.
-- **47 of 133 pages (35%) have nothing of our own** (last night 52 of 132): still the biggest "low-value / replicated content" risk. Proposal 1.
-- 7 pages under 400 words: character-quiz (75), first-10-minutes (127), trailers (267), release-date-time (288), launch-week-everything-confirmed (343), game-awards (355), story-what-we-know (387). Proposals 3 and 4.
-- Overlap: release-date-time and launch-week-everything-confirmed cover the same release facts (proposal 3).
-- Privacy page out of date (Cloudflare Pages, no theory-vote cookie, dated Nov 15) (proposal 5; wording is the user's call).
+- **Sexually suggestive cover pictures:** cheats (strip-club dancers, one of our most-visited pages), random-events (thong bikini, plus TV frame), bank-vaults and character-quiz. Proposal 2, unanswered.
+- **36 of 133 pages (27%) still have nothing of our own** (last night 47). And 26 of the 97 that do lean only on a menu screenshot shared with other pages (the Progress → Collections shot is on 4 pages, Progress → Stats on 7). A reviewer sees the same menu picture over and over, so topic screenshots are worth more now than more pages counted. Proposal 1.
+- 7 pages under 400 words (unchanged): character-quiz (75), first-10-minutes (127), trailers (267), release-date-time (288), launch-week-everything-confirmed (343), game-awards (355), story-what-we-know (385). Proposals 3 and 4.
+- Overlap: release-date-time and launch-week-everything-confirmed (proposal 3).
+- Privacy page out of date (proposal 5; wording is the user's call).
 - The "Live" nav item still reads as launch week (proposal 6).
-- Low-quality covers: radio-stations, vehicle-menu-radio-podcasts, fighting, healing-body-armor and photo-studio covers are heavily blurred; random-events shows a corner of the TV frame (breaks the crop rule). Proposal 7.
+- Blurry covers (radio-stations, vehicle-menu-radio-podcasts, fighting, healing-body-armor, photo-studio). Fighting sits first in "Popular right now", so the blur shows on every article page on desktop. Proposal 7.
 
 **Needs me (only the user can do it)**
-- **Consent:** still no consent message. Turn on AdSense → Privacy & messaging → European regulations message (Google's certified CMP) and check that GTM/GA waits for it. Required by Google's EU user consent policy.
-- Screenshots for the 47 pages with nothing of our own (list in proposal 1).
-- Yes/no on proposals 2–7; consider contact@neonatlasguide.com instead of a Gmail address.
+- **Consent:** still no consent message (no Funding Choices tag in the build). Turn on AdSense → Privacy & messaging → European regulations message (Google's certified CMP) and check that GTM/GA waits for it.
+- Screenshots for the 36 pages with nothing of our own, and topic shots for the 26 that only reuse a menu screenshot (proposal 1).
+- Yes/no on proposals 2–7 and 9; consider contact@neonatlasguide.com instead of a Gmail address.
 
 - **Proposed:** ideas waiting for the user's yes, ranked by impact on the goal and effort.
 - **Approved:** the user said yes; the nightly run builds up to 2 per night.
@@ -45,15 +43,18 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 
 ## Proposed
 
-### Ranked by impact x effort (2026-12-16 review; for the user's yes; 1, 3–6, 8, 10 and 11 carried from 2026-12-15, unanswered)
-1. **Something of our own on every page (biggest AdSense blocker).** 47 pages still have no screenshot and no own-play
-   source (86 of 133, 65%, now do). For each: one of the user's screenshots (cover + one inline) and one line of what
-   our play showed. Highest first: safe-locations, hidden-packages, waink-scan-locations, stuck-on-loading-screen,
-   motorcycles, tattoo-studios, cocaine-flamingos, strangers-and-freaks, missables, trophy-list (a PS5 trophy-list
-   screenshot), editions (the Ultimate items in-game), patch-notes (the console's version screen). Tonight's editions,
-   patch-notes and trophy-list upgrades added our own tables, which help, but don't count as our own pictures.
+### Ranked by impact x effort (2026-12-17 review; all carried, unanswered; same order, proposal 1 updated)
+1. **Something of our own on every page (biggest AdSense blocker).** 36 pages still have no screenshot and no own-play
+   source (97 of 133, 72.9%, now do; tonight's 10 upgrades all count). For each: one of the user's screenshots (cover +
+   one inline) and one line of what our play showed. Highest first: stuck-on-loading-screen, tattoo-studios,
+   cocaine-flamingos, strangers-and-freaks, missables, trophy-list (a PS5 trophy-list screenshot), editions (the
+   Ultimate items in-game), patch-notes (the console's version screen), golf, stunt-jumps, boats-jet-skis,
+   luxury-watches, no-flusher-tags, ufo-aliens. **Also:** 26 counted pages use only a menu screenshot that other
+   pages use too (hidden-packages, safe-locations, waink-scan-locations, motorcycles, fishing, hunting,
+   meditation-spots, police-emergency-vehicles, cheats, bank-vaults...). One topic shot each (a safe being cracked, a
+   fish on the line, a meditation circle, a cop car in the street) would make them clearly original.
    (High impact, needs screenshots.)
-2. **NEW: swap the sexually suggestive covers** for other official Rockstar images (or the user's screenshots): cheats
+2. **Swap the sexually suggestive covers** for other official Rockstar images (or the user's screenshots): cheats
    (`Vice_City_07`, strip-club dancers), character-quiz (`DreQuan_Priest_01`), bank-vaults-armored-trucks (bikinis by a
    police car), and random-events (our thong-bikini screenshot, which also shows the TV frame). dHash-check each new
    cover against every `assets/*/art/*-card.jpg` first. (High for AdSense, small.)
@@ -68,7 +69,7 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
    cookie; name the consent message once it's on; new date. (Medium, tiny.)
 6. **Retire the "launch" framing of the live page:** nav "Live" → "Latest", page title "GTA 6 news and updates feed"
    (same URL). (Medium, small.)
-7. **NEW: replace the blurry covers** (radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle,
+7. **Replace the blurry covers** (radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle,
    healing-body-armor, photo-studio): they look like low-quality photos of a TV at card size. Use a sharper screenshot
    from the same set, or an official image until one exists. Fighting is our best blue-link page, so start there.
    (Medium, small; needs a dHash check.)
@@ -76,7 +77,7 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
    permanent-stat-boosts, eat-sleep-fitness), weapons (best-guns, free-unique-weapons, weapons-list,
    ammu-nation-weapons), selling (how-to-sell-cars, randys-wish-list, fence-stolen-goods), money (how-to-make-money,
    buckme-bank, stock-market-investments): one sentence near the top of each pointing to its siblings. (Medium, small.)
-9. **NEW: home hero wording.** "Every GTA 6 answer, checked before you read it" breaks our own "never say every unless
+9. **Home hero wording.** "Every GTA 6 answer, checked before you read it" breaks our own "never say every unless
    it's the full list" rule and a reviewer reads it as an overclaim. Suggest "GTA 6 answers, checked before you read
    them." (Low-medium, tiny; the user's wording call.)
 10. **Ad slot plan for after approval:** first in-article slot after the first section (never between the title and the
@@ -119,11 +120,10 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 - UFO quest start: permanent-stat-boosts says "Bump" (stargazing) starts it; ufo-aliens and port-gellhorn-collectibles say "Bud" is a separate encounter.
 - ufo-aliens puts Capri in Kelly County and Ambrosia in Lummox County; other pages say Mariana and Kelly.
 - Jet Ski Dog: random-events says Gambit Bay, pets-dogs says off Key Lento.
-- No Flusher tags: we say 15, one games.gg page lists 23.
+- No Flusher tags: we say 15, one games.gg page lists 23. The no-flusher-tags title and description say "All 15" / "Every": keep only if the game's No Flusher tab shows /15 (a screenshot settles it); otherwise "15 locations".
 - Weapons: our Progress → Weapons → Guns tab lists 52 entries; PowerPyx and FinalBoss count 53 guns (66 total). Recount the Melee and Explosives tabs, and find which gun the guides count that our tab does not.
 - Pay 'n' Sprays: we say 19, Dexerto says 20.
 - all-cars-list off-road class lists 9 names but the in-game count is 8.
-- meditation-spots lists 10 spots but says the counter reaches 18.
 - Standout vehicles: our stats page showed 267, guides say 281 (waiting on the user's screenshot).
 - editions: Ultimate item notes come from guides missing from its sources; launch-week names Engadget without a source.
 - gta-6-online-what-we-know (unpublished) is a pre-release draft: rewrite from research or retire.
@@ -148,6 +148,13 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 
 ## Done
 
+- 2026-12-17 review: nine "Neon Atlas" own-screenshot sources pointed at the home page; each now points at the
+  screenshot itself (fishing, hunting, motorcycles, permanent-stat-boosts, waink-scan-locations, phone-while-driving,
+  trains-buses-ferries, vehicle-menu-radio-podcasts, waink-app-car-scanner). Gameplay section no longer claims
+  "published only once verified in the game" (we publish reported claims, labeled); Locations section no longer says
+  "every officially named region". waink-scan-locations: "All 15 No Flusher tags" heading now "The 15 No Flusher tags
+  (guides' count)". Resolved: meditation-spots now explains 10 spots = 18 meditations (Jason and Lucia). Policies read
+  directly; own-element recount (97 of 133).
 - 2026-12-16 review: two source links pointed at games.gg's World of Warcraft path; now its GTA VI path
   (stock-market-investments, eat-sleep-fitness). Policies read directly; own-element recount (86 of 133).
 - 2026-12-15 review: home hero and search placeholders no longer pre-launch ("pre-load size"); Guides, Characters and

@@ -11,7 +11,7 @@ targetQuery: gta 6 train stations
 publishDate: '2026-12-11'
 related: [gta-6-fast-travel, gta-6-map-leonida-regions, gta-6-challenges-list]
 sources:
-  - { type: community, title: "Neon Atlas: GTA VI on PS5, our own screenshots (map Vehicles tab)", url: "https://neonatlasguide.com/", publisher: "Neon Atlas" }
+  - { type: community, title: "Neon Atlas: GTA VI on PS5, our own screenshots (map Vehicles tab)", url: "https://neonatlasguide.com/assets/uploads/gta-6-map-vehicles-filter.jpg", publisher: "Neon Atlas" }
   - { type: reported, title: "GTA 6 All Train Stations Locations", url: "https://www.powerpyx.com/gta-6-all-train-stations-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 All Ferry Terminals Locations", url: "https://www.powerpyx.com/?p=371143", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Public Transport: Train, Metro and Bus Stops in Leonida", url: "https://finalboss.io/gta-6-transit-map", publisher: "FinalBoss" }

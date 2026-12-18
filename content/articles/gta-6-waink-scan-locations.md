@@ -22,7 +22,7 @@ sources:
   - { type: reported, title: "GTA 6 AHOL Street Art and 1010 Murals: All Scan Spots", url: "https://finalboss.io/gta-6-ahol-street-art-murals", publisher: "FinalBoss" }
   - { type: reported, title: "GTA 6 All WAiNK Scan Locations", url: "https://www.powerpyx.com/gta-6-all-waink-scan-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 No Flusher Tags: Locations and Free Thrax", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags", publisher: "GTA Boss" }
-  - { type: community, title: "Neon Atlas: GTA VI Progress → Collections on PS5, our own screenshot", url: "https://neonatlasguide.com/", publisher: "Neon Atlas" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Collections on PS5, our own screenshot", url: "https://neonatlasguide.com/assets/uploads/gta-6-progress-collections-cards.jpg", publisher: "Neon Atlas" }
 updated: '2026-12-17'
 lastVerified: '2026-12-17'
 updateLog:
@@ -209,7 +209,7 @@ These are pink **Mr Enigma** billboards for the Peewees chicken chain. Scan them
 
 **The reward:** after each scan you get a photo of that billboard with two letters hidden. All eight letters spell **BELVILLE**. Go to the **Peewees in Belville** (next to Belville Hospital), find the **manager** behind the counter and pick **Collect Prize**. You get the **Mr Enigma x Peewees cap and T-shirt** for both characters ([GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-peewees-billboards), [games.gg](https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/)). GTA Boss says wearing both makes Peewees meals **free**. If the manager isn't there late at night, come back in the day.
 
-## All 15 No Flusher tags
+## The 15 No Flusher tags (guides' count)
 
 The fifth set is 15 toilet symbols on the sidewalks of **Ocean Beach (10)**, **Washington Beach (4)** and **Oldby Island (1)**. Any 10 lead to a hideout and then to **Andrew Node's Thrax**, the fastest car in the game. Full list, route and reward: [No Flusher tags](article:gta-6-no-flusher-tags).
 
