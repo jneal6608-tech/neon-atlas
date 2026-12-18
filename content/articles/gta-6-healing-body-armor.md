@@ -1,6 +1,6 @@
 ---
 title: "How to Heal in GTA 6: Health Items, Adrenaline and Body Armor"
-seoTitle: "How to Heal in GTA 6 (and Get Body Armor)"
+seoTitle: "How to Heal and Equip Body Armor in GTA 6"
 description: "How to heal in GTA 6: Zombix pills, adrenaline, first aid kits, food and sleep, how far health regenerates, and where to buy and how to equip $250 body armor."
 answer: "Hold **L1** and press **Square** to take a **Zombix** health pill, or **Triangle** for **adrenaline** (**LB** + **X** / **Y** on Xbox). Health only regenerates up to a **white line** on its own, so top up with Zombix, food or sleep. **Body armor** costs **$250** at any **Ammu-Nation** (or free from police car trunks): equip it from the **Items** tab of the same wheel, and it shows as a **blue bar** that healing can't refill."
 category: gameplay
