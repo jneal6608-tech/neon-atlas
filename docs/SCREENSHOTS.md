@@ -446,3 +446,14 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Wish List tracker:** pause map → Robberies → Randy's Wish List, with the car list showing. Reference: https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/. Article: `gta-6-randys-wish-list`
 - [ ] **Trophy list in game:** PS5 trophy list for GTA VI, sorted by grade, with only non-story trophies visible. Reference: https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series. Article: `gta-6-trophy-list`
 - [ ] **Ultimate tattoo studio:** outside Electric Fang Tattoo in Stockyard, daytime, with the sign in view. Reference: https://store.playstation.com/en-us/concept/10000730. Article: `gta-6-editions-standard-vs-ultimate`
+
+## New guides (2026-12-17)
+- [ ] **Downtown WAiNK cluster:** the park at Mariner's Hwy and Catalan Blvd, daytime, WAiNK open on the Leonida Snow sculpture with the Downtown Periscope behind. Reference: https://finalboss.io/gta-6-waink-scan-locations. Article: `gta-6-waink-scan-locations`
+- [ ] **Progress → Animals → Fishing tab:** the fish grid with its counter, any time. Reference: https://www.ign.com/wikis/gta-6/Fishing. Article: `gta-6-fishing`
+- [ ] **Progress → Animals → Hunting tab:** the hunting grid with its counter, as Jason. Reference: https://www.ign.com/wikis/gta-6/Hunting. Article: `gta-6-hunting`
+- [ ] **Enforcer Coquette display:** outside the Capri police station (Mariana County), daytime, the Coquette on its raised stand on the front lawn. Reference: https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/. Article: `gta-6-police-emergency-vehicles`
+- [ ] **Lacewing Maverick:** on the Crosstown police station roof helipad, daytime, the helicopter in full view. Reference: https://www.gtabase.com/gta-6/vehicles/lacewing-maverick. Article: `gta-6-police-emergency-vehicles`
+- [ ] **Starlet Motel safebox:** inside a Starlet Motel room in Port Gellhorn, the safebox with its prompt on screen. Reference: https://www.gtabase.com/gta-6/map/?feature=safe. Article: `gta-6-safe-locations`
+- [ ] **Alcazar watch:** north Dolphin Dr party house in Key Lento (green walrus statue out front), the upstairs bedroom with the watch by the window. Reference: https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough. Article: `gta-6-key-lento-collectibles`
+- [ ] **Meditations counter:** Progress → Collections → Exploration, with the Meditations x / 18 entry selected. Reference: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/. Article: `gta-6-meditation-spots`
+- [ ] **Ascent stone circle:** the peak of Mount Kalaga, daytime, the stone circle with the Meditate prompt. Reference: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/. Article: `gta-6-meditation-spots`

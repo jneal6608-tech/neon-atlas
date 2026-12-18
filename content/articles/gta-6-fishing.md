@@ -9,9 +9,10 @@ publishedAt: '2026-11-21T23:47:47Z'
 confidence: mixed
 targetQuery: gta 6 fishing
 publishDate: '2026-11-21'
-updated: '2026-12-12'
-lastVerified: '2026-12-12'
+updated: '2026-12-17'
+lastVerified: '2026-12-17'
 updateLog:
+  - { date: '2026-12-17', note: 'Re-checked against GTABase, GTA Boss and IGN. The 35 fish species are now confirmed. Added that IGN lists lower lure prices ($40, $50, $112) and slightly different names for six fish, and our own screenshot of the Progress → Animals tabs where catches are logged.' }
   - { date: '2026-12-12', note: 'Re-checked and expanded: full controls, all 6 lures with prices, all 35 fish grouped by lure, the best spots, how to fish from a boat, Cal''s fishing dares and the Baited My Tackle trophy, the four fishing challenges and the Fisheye cheat.' }
 related: [gta-6-activities-pool-basketball-gym, gta-6-gyms-strength-cardio-focus, gta-6-challenges-list]
 sources:
@@ -22,9 +23,11 @@ sources:
   - { type: reported, title: "All Fishing Locations in GTA 6 (Map)", url: "https://www.dexerto.com/wikis/gta-6/fishing-locations/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6 Fishing Guide: How to Fish and Catch Bigger Fish", url: "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/", publisher: "KeenGamer" }
   - { type: reported, title: "GTA 6 Fishing Guide: Rod, Controls, Spots and Cal", url: "https://outputlag.com/guides/gta-6-fishing-guide/", publisher: "OutputLag" }
+  - { type: reported, title: "All Fish and Fishing Locations in GTA6", url: "https://www.ign.com/wikis/gta-6/Fishing", publisher: "IGN" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Animals on PS5, our own screenshot", url: "https://neonatlasguide.com/assets/ours/art/gta-6-pets-dogs.jpg", publisher: "Neon Atlas" }
 faqs:
   - { q: "Where do you get a fishing rod in GTA 6?", a: "Free, on the small **dock by Jason's house** in Key Lento, from the start. Once you have it, it stays in the **equipment** part of your weapon wheel (hold **L1**)." }
-  - { q: "How many fish are in GTA 6?", a: "**35 species**. GTABase and GTA Boss list 35; Dexerto's map shows 36 pins because one fish has two spots. Track them under **Progress → Animals → Fishing**." }
+  - { q: "How many fish are in GTA 6?", a: "**35 species**. Dexerto's map shows 36 pins because one fish has two spots. Track them under **Progress → Animals → Fishing**." }
   - { q: "Can you sell fish in GTA 6?", a: "No. Fishing is **catch and release**: your character always lets the fish go. You get **Focus**, challenge progress and a trophy instead of cash." }
   - { q: "How do you get the Baited My Tackle trophy?", a: "In Chapter 1, Cal texts Jason a fishing dare: catch a **Stoplight Parrotfish over 2 lb** in the marked area of **Gambit Bay**, west of Key Lento, with the **Small Saltwater Lure**, then send Cal the photo. The dare stays open after Chapter 1." }
   - { q: "How do you catch the Candy Fish in GTA 6?", a: "It only bites on the **Candy Cane Lure**, which you find in a tackle box in a garage **southwest of Ambrosia**. Then fish **Lake Leonida**, northeast of Ambrosia, from a boat, guides report." }
@@ -33,10 +36,10 @@ faqs:
 **Fishing is GTA 6's most relaxing side activity, and you can start in the first hour.** Here's how it works, every lure and fish, where to go, and what it's good for, with no story spoilers.
 
 > [!CONFIRMED]
-> The controls are below: hold **L2** to ready the rod, hold and release **R2** to cast, turn the **right stick** slowly for a bite, **R2** to hook, **left stick** against the fish, **right stick** to reel. **Cal's first fishing dare** is a **Stoplight Parrotfish over 2 lb** in **Gambit Bay** with the **Small Saltwater Lure**, unlocked during Chapter 1, and it earns the **Baited My Tackle** trophy.
+> There are **35 fish species**. The controls are below: hold **L2** to ready the rod, hold and release **R2** to cast, turn the **right stick** slowly for a bite, **R2** to hook, **left stick** against the fish, **right stick** to reel. **Cal's first fishing dare** is a **Stoplight Parrotfish over 2 lb** in **Gambit Bay** with the **Small Saltwater Lure**, unlocked during Chapter 1, and it earns the **Baited My Tackle** trophy.
 
 > [!REPORTED]
-> Lure prices, the fish list and spots come from players' guides (sources below). GTABase and GTA Boss agree on every lure price; spots are less settled, and guides note some fish also bite away from their named spot.
+> Lure prices, fish names and spots come from players' guides (sources below). GTABase and GTA Boss agree on every lure price, but IGN lists lower ones (see the lure table). Spots are less settled, and guides note some fish also bite away from their named spot.
 
 ## Getting a rod
 
@@ -74,6 +77,8 @@ The bite, fight, reset and lure tips are from GTA Boss. Don't like spinning the 
 | **Large Saltwater** | Open sea | **$125** | Sold out until **Chapter 3** or later (GTA Boss) |
 | **Candy Cane** | Lake Leonida | Free (found) | Tackle box on a workbench in a white garage **southwest of Ambrosia** (GTA Boss calls it the Anti Sugar Residence). The only lure the **Candy Fish** takes |
 
+**Prices disagree:** GTABase and GTA Boss list **$45 / $56 / $125**; IGN lists **$40 / $50 / $112** for the same three lures. Check the shop counter before you budget.
+
 Rule of thumb: **freshwater lures in lakes and rivers, saltwater lures on the coast and at sea**. Each lure attracts different fish, so switch lures if nothing bites.
 
 ## All 35 fish
@@ -102,7 +107,13 @@ GTA Boss splits the 35 fish by the lure they take: **5** on Small Freshwater, **
 | 17 | Hogfish | 35 | Yellowtail Snapper |
 | 18 | Lake Chubsucker | | |
 
-Names from GTABase's list. Track your catches under **Progress → Animals → Fishing**.
+Names from GTABase's list. IGN uses slightly different names for six of them: **Leonida Gar** (Florida Gar), **Atlantic Thread Herring** (Atlantic Herring), **Atlantic Spanish Mackerel** (Spanish Mackerel), **Bluestriped Grunt**, **Northern Red Snapper** and **Rock Sea Bass**. It's the same 35 either way.
+
+**Where catches are logged:** pause menu → **Progress → Animals → Fishing**. IGN says this fish log is part of the Animals collection.
+
+![GTA 6 pause menu, Progress → Animals, from our own game: tabs for Hunting, Fishing, Mammals, Cats & Dogs, Reptiles & Amphibians, Birds and Aquatic, with the Cats & Dogs tab open](/assets/ours/art/gta-6-pets-dogs.jpg)
+
+In our own game, **Fishing** is the second tab of Progress → Animals, right after Hunting (press **L1 / R1** to switch tabs). On the Cats & Dogs tab shown here, animals we hadn't found yet are **locked tiles**, so the Animals log works as a checklist of what's left.
 
 ## Best fishing spots
 
