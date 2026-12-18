@@ -19,7 +19,7 @@ sources:
   - { type: reported, title: "GTA 6: Get Shirley's Rum Walkthrough", url: "https://www.pushsquare.com/guides/gta-6-get-shirleys-rum-walkthrough", publisher: "Push Square" }
   - { type: reported, title: "Grand Theft Auto 6 Guide: How to Get Shirley's Rum", url: "https://www.noobfeed.com/articles/gta-6-get-shirleys-rum", publisher: "NoobFeed" }
   - { type: reported, title: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", publisher: "Dexerto" }
-  - { type: community, title: "Neon Atlas: GTA VI phone Fitness app on PS5, our own screenshot", url: "https://neonatlasguide.com/", publisher: "Neon Atlas" }
+  - { type: community, title: "Neon Atlas: GTA VI phone Fitness app on PS5, our own screenshot", url: "https://neonatlasguide.com/assets/uploads/gta-6-phone-fitness-app.jpg", publisher: "Neon Atlas" }
 updated: '2026-12-17'
 lastVerified: '2026-12-17'
 updateLog:

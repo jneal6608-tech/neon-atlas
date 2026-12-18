@@ -24,7 +24,7 @@ sources:
   - { type: reported, title: "GTA 6 Fishing Guide: How to Fish and Catch Bigger Fish", url: "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/", publisher: "KeenGamer" }
   - { type: reported, title: "GTA 6 Fishing Guide: Rod, Controls, Spots and Cal", url: "https://outputlag.com/guides/gta-6-fishing-guide/", publisher: "OutputLag" }
   - { type: reported, title: "All Fish and Fishing Locations in GTA6", url: "https://www.ign.com/wikis/gta-6/Fishing", publisher: "IGN" }
-  - { type: community, title: "Neon Atlas: GTA VI Progress → Animals on PS5, our own screenshot", url: "https://neonatlasguide.com/", publisher: "Neon Atlas" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Animals on PS5, our own screenshot", url: "https://neonatlasguide.com/assets/ours/art/gta-6-pets-dogs.jpg", publisher: "Neon Atlas" }
 faqs:
   - { q: "Where do you get a fishing rod in GTA 6?", a: "Free, on the small **dock by Jason's house** in Key Lento, from the start. Once you have it, it stays in the **equipment** part of your weapon wheel (hold **L1**)." }
   - { q: "How many fish are in GTA 6?", a: "**35 species**. Dexerto's map shows 36 pins because one fish has two spots. Track them under **Progress → Animals → Fishing**." }

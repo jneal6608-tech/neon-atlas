@@ -23,7 +23,7 @@ sources:
   - { type: reported, title: "GTA 6 Mod Shops: All 14 Locations and Specialties", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mod-shops-locations-specialties/", publisher: "games.gg" }
   - { type: reported, title: "Fastest Bikes in GTA 6", url: "https://www.dexerto.com/wikis/gta-6/fastest-bikes/", publisher: "Dexerto" }
   - { type: reported, title: "10 Best Standout Vehicles in GTA 6 You Must Get Now", url: "https://beebom.com/best-gta-6-standout-vehicles/", publisher: "Beebom" }
-  - { type: community, title: "Neon Atlas: GTA VI Progress → Vehicles and map filters on PS5, our own screenshots", url: "https://neonatlasguide.com/", publisher: "Neon Atlas" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Vehicles and map filters on PS5, our own screenshots", url: "https://neonatlasguide.com/assets/uploads/gta-6-progress-vehicles-cars-classes.jpg", publisher: "Neon Atlas" }
 faqs:
   - { q: "How many motorcycles are in GTA 6?", a: "The Progress menu's **Bikes** list has **29** entries, PowerPyx reports: **22 motorbikes** and **7 bicycles**. GTABase lists the same models, plus a **police** Sovereign 107 that isn't in the Progress list." }
   - { q: "What is the fastest motorcycle in GTA 6?", a: "Stock, the **Principe Burnished Alvino** (**7.6** Speed). The fastest regular bike is the **Nagasaki SFB 1000** (**7.1**), and fully upgraded it reaches about **8.2**, the highest of any bike, GTA Boss reports." }

@@ -31,7 +31,7 @@ sources:
   - { type: reported, title: "Best Animals to Hunt in GTA 6", url: "https://beebom.com/best-animals-to-hunt-in-gta-6/", publisher: "Beebom" }
   - { type: reported, title: "Every Legendary Animal Location in GTA 6", url: "https://gamesfuze.com/guides/every-legendary-animal-location-in-gta-6/", publisher: "GamesFuze" }
   - { type: reported, title: "Hunting - GTA 6 Guide", url: "https://www.ign.com/wikis/gta-6/Hunting", publisher: "IGN" }
-  - { type: community, title: "Neon Atlas: GTA VI Progress → Animals on PS5, our own screenshot", url: "https://neonatlasguide.com/", publisher: "Neon Atlas" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Animals on PS5, our own screenshot", url: "https://neonatlasguide.com/assets/ours/art/gta-6-pets-dogs.jpg", publisher: "Neon Atlas" }
 faqs:
   - { q: "How do you unlock hunting in GTA 6?", a: "Players report it unlocks in **Chapter 2** through a side mission with Bret, as you progress the story. It isn't missable." }
   - { q: "Where do you sell animals in GTA 6?", a: "To **Bret** at **Killtelligence Provisions**, his hunting store in **Mount Kalaga National Park**, Lummox County. Take the carcass round the back of the building." }

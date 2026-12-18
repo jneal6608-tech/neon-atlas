@@ -11,7 +11,7 @@ targetQuery: gta 6 vehicle menu
 publishDate: '2026-11-19'
 related: [gta-6-gas-refuel, gta-6-phone-while-driving, gta-6-vehicles-named-so-far]
 sources:
-  - { type: community, title: "Neon Atlas: GTA VI vehicle menu on PS5, our own screenshots (November 19, 2026)", url: "https://neonatlasguide.com/", publisher: "Neon Atlas", accessed: 2026-11-19 }
+  - { type: community, title: "Neon Atlas: GTA VI vehicle menu on PS5, our own screenshots (November 19, 2026)", url: "https://neonatlasguide.com/assets/uploads/gta-6-vehicle-menu-radio.jpg", publisher: "Neon Atlas", accessed: 2026-11-19 }
   - { type: official, title: "The Music of Grand Theft Auto VI: In-Game Radio Stations", url: "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations", publisher: "Rockstar Games" }
   - { type: reported, title: "GTA 6 Car Controls: Headlights, Horn and Indicators", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-car-controls-headlights-horn-indicators/", publisher: "games.gg" }
   - { type: reported, title: "GTA 6 Vehicle Menu and Controller Shortcuts", url: "https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c", publisher: "GTA Boom" }
