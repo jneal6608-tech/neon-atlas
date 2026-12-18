@@ -9,15 +9,15 @@ answer: >-
   **Standard** is **$79.99** (US, digital or code-in-box); **Ultimate** is
   **$99.99** (digital only) and adds bonus cars, weapons, mod shops, stores and
   outfits that unlock as you progress the story. You can **upgrade** from
-  Standard to Ultimate later for **$20**. The boxed (code-in-box) Standard is
-  **sold out** on the Rockstar Store right now.
+  Standard to Ultimate later for **$20**. There's **no collector's edition**
+  of the game: Rockstar's $399.99 collector's box is merchandise only.
 category: guides
 status: published
 confidence: confirmed
 targetQuery: gta 6 standard vs ultimate edition
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-16'
-lastVerified: '2026-12-16'
+updated: '2026-12-18'
+lastVerified: '2026-12-18'
 related:
   - gta-6-pre-order-bonus-vintage-vice-city-pack
   - gta-6-physical-copy-no-disc
@@ -43,6 +43,19 @@ sources:
     url: 'https://store.playstation.com/en-us/concept/10000730'
     publisher: Sony Interactive Entertainment
     accessed: '2026-12-16'
+  - type: official
+    title: 'Rockstar Store: Grand Theft Auto VI: The Goodtime State – Vice City Collection'
+    url: 'https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection'
+    publisher: Rockstar Games
+    accessed: '2026-12-18'
+  - type: reported
+    title: "GTA 6 Collector's Box Is $400, Doesn't Include the Game"
+    url: 'https://www.pushsquare.com/news/2026/09/gta-6-collectors-box-is-usd400-doesnt-include-the-game'
+    publisher: Push Square
+  - type: community
+    title: 'Neon Atlas: Vintage Vice City Pack contents on our PS5, our own photo'
+    url: 'https://neonatlasguide.com/assets/uploads/gta-6-vintage-vice-city-pack-contents.jpg'
+    publisher: Neon Atlas
   - type: reported
     title: 'All GTA 6 Editions, Prices, Content Included & Pre-Order Bonuses'
     url: 'https://insider-gaming.com/gta-6-editions-prices-pre-order-bonuses/'
@@ -87,6 +100,19 @@ faqs:
       Yes. The Rockstar Store says you can upgrade to the Ultimate Edition on
       PlayStation Store or Microsoft Store "at any time" after buying the game.
       The upgrade is **$20.00** on the US Xbox store.
+  - q: What is in the GTA 6 collector's box?
+    a: >-
+      Rockstar's collector's box, **The Goodtime State – Vice City
+      Collection**, holds **11 collectibles**: a Macca the Gator figure with a
+      stash base, Oakley Frogskins sunglasses, a New Era hat, a crossbody bag,
+      a magnetic mirror, a shot glass, a swizzle spoon, a keychain, an enamel
+      pin set, a sticker pack and a poster with a map of Leonida. It
+      **doesn't include the game**.
+  - q: Is the Vintage Vice City Pack in the Ultimate Edition?
+    a: >-
+      No. It isn't part of either edition. It was a free pre-order bonus until
+      November 20, 2026, and is now a **$4.99** add-on on the PlayStation Store
+      and Microsoft Store.
   - q: Can I still buy the GTA 6 code-in-box version?
     a: >-
       Not from the Rockstar Store at the moment: its physical (code-in-box)
@@ -94,6 +120,7 @@ faqs:
       several times since launch. The box holds a download code, not a disc.
 updatedAt: '2026-11-20T23:21:41.481Z'
 updateLog:
+  - { date: '2026-12-18', note: 'Re-checked the Xbox and PlayStation stores: Ultimate $99.99, the upgrade $20.00 and the Vintage Vice City Pack $4.99 are unchanged. Added our own PS5 photo of the Vintage Vice City Pack contents and how it relates to the editions, fixed the collector''s box name (The Goodtime State – Vice City Collection) and listed what''s in it.' }
   - { date: '2026-12-16', note: 'Re-checked prices and contents on the Rockstar Store, PlayStation Store and Xbox store: Standard $79.99, Ultimate $99.99 and the Ultimate upgrade $20.00 (now confirmed on the Xbox store), and the 16 Ultimate items are unchanged. The boxed (code-in-box) version is sold out on the Rockstar Store. Added our own table of what the extra $20 gets you, item by item.' }
   - { date: '2026-12-10', note: 'The collector''s box: it doesn''t include the game, and there''s no collector''s edition of the game. Linked the full contents.' }
   - { date: '2026-12-09', note: 'Linked the Classic Car Collection to our new Wyman''s cars guide.' }
@@ -115,7 +142,7 @@ updateLog:
 | The full game | Yes | Yes |
 | Format | Digital or Code in Box | Digital only |
 | US price | **$79.99** (Rockstar Store, Xbox) | **$99.99** |
-| Boxed copy right now | **Sold Out** on the Rockstar Store (code in box, no disc) | Not sold boxed |
+| Boxed copy | Code in box, no disc (**Sold Out** on the Rockstar Store on December 16) | Not sold boxed |
 | Vintage Vice City Pack | Not included: **$4.99** add-on | Not included: **$4.99** add-on |
 | Ultimate Edition items (list below) | No | Yes |
 | Can upgrade later | Yes, to Ultimate for **$20** | n/a |
@@ -189,10 +216,42 @@ None of the guides we checked list an Ultimate item as needed to finish the stor
 
 Yes. The Rockstar Store says: "Purchased the game? Upgrade to the Ultimate Edition on PlayStation Store at any time." It says the same for the Microsoft Store.
 
-## What about the pre-order bonus?
+## Is the Vintage Vice City Pack part of an edition?
 
-The free **Vintage Vice City Pack** offer ended on **November 20, 2026**; Rockstar now sells the pack as a **Digital Add-On** (**$4.99** on the US Xbox store). Digital pre-orders also came with a free month of GTA+, which can still be redeemed until its deadline. Full details: [pre-order bonus guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack) and [how to redeem the free GTA+ month](article:gta-6-free-month-gta-plus-redeem).
+**No: it's separate from both editions.** It was the free pre-order bonus for **any** edition until **November 20, 2026**; if you bought before then, you already own it. Now it's a **Digital Add-On** for **$4.99** on the US Xbox store (and on the PlayStation Store), whichever edition you have.
 
-## Is there a collector's edition?
+![The Vintage Vice City Pack's description on the PlayStation Store, photographed on our own PS5: the '55 Vapid Stanier with the Shore Court garage, outfits and hairstyles for Jason and Lucia, and an exclusive palm-tree weapon pattern](/assets/uploads/gta-6-vintage-vice-city-pack-contents.jpg)
 
-Rockstar's site promotes a **"Collector's Box: The Vice City Collection"** in its merchandise section. It's listed under Shop alongside other merchandise, separate from the game editions, and it **doesn't include the game**. There's no collector's edition of the game itself. See [what's in the collector's box](article:gta-6-physical-copy-no-disc).
+*The pack's contents as our PS5 shows them. It's three things, none of them on the Ultimate list:*
+
+| Pack item | What it is |
+| --- | --- |
+| **'55 Vapid Stanier** + **Shore Court garage** | A classic sedan and a garage near Ocean Beach with a **weapon locker** and a spot to **drop stolen goods for fencing** |
+| **Outfits and hairstyles** | A pastel linen suit for Jason and a red sequin mini dress for Lucia, with matching hair |
+| **Exclusive weapon pattern** | A palm-tree pattern for most guns |
+
+The same screen says the items arrive "as their story progresses" and that the game is sold separately. Full details: [Vintage Vice City Pack guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack).
+
+## What about the other pre-order bonus?
+
+Digital pre-orders also came with a free month of GTA+, which can still be redeemed until its deadline. Full details: [pre-order bonus guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack) and [how to redeem the free GTA+ month](article:gta-6-free-month-gta-plus-redeem).
+
+## Is there a collector's edition? What's in the collector's box?
+
+**There's no collector's edition of the game.** The only editions are **Standard** (digital or code in a box) and **Ultimate** (digital only). What Rockstar does sell is a merchandise **Collector's Box** called **Grand Theft Auto VI: The Goodtime State – Vice City Collection**, and the Rockstar Store says plainly: "Grand Theft Auto VI game sold separately."
+
+> [!CONFIRMED]
+> The Vice City Collection box holds **11 collectibles** and **no game or download code**.
+
+What's inside, per the Rockstar Store:
+
+| In the box | |
+| --- | --- |
+| **Macca the Gator figure** (with a twist-open stash base) | **Oakley Frogskins sunglasses** |
+| **Leonida Keys crossbody bag** | **New Era 9FORTY snapback hat** |
+| **Macca the Gator magnetic mirror** | **Chunkee the Manatee shot glass** |
+| **Vice City swizzle spoon** | **Vice City razor blade keychain** |
+| **Leonida Keys enamel pin set** (in a tin) | **Leonida Keys sticker pack** |
+| **Double-sided poster** with a map of Leonida | |
+
+It costs **$399.99** in the US, Push Square reports, and it isn't eligible for free shipping. Want a box with the game in it? Buy the code-in-box Standard Edition. More on both: [the physical copy has no disc](article:gta-6-physical-copy-no-disc).

@@ -9,7 +9,10 @@ publishedAt: '2026-12-11T23:40:00Z'
 confidence: mixed
 targetQuery: gta 6 missables
 publishDate: '2026-12-11'
-lastVerified: '2026-12-11'
+updated: '2026-12-18'
+lastVerified: '2026-12-18'
+updateLog:
+  - { date: '2026-12-18', note: 'Added our own Progress → Stats screenshot: 100% Completion stays locked until you finish the story, which is why nothing on the 100% list can be missed. Re-checked the missables against FinalBoss and PowerPyx, added a quick where-it-matters summary table, and replaced side characters'' names with plain descriptions.' }
 related: [gta-6-100-percent-completion, gta-6-trophy-list, gta-6-collectibles]
 sources:
   - { type: reported, title: "GTA 6 Missables Checklist (Chapters 1–5) & Save Cutoffs", url: "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5", publisher: "FinalBoss" }
@@ -21,6 +24,7 @@ sources:
   - { type: reported, title: "GTA 6 Chapter 4 Missables and Items to Get Before It Ends", url: "https://beebom.com/gta-6-chapter-4-missables-items/", publisher: "Beebom" }
   - { type: reported, title: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 100% Completion Guide & Interactive Checklist", url: "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist", publisher: "GTABase" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Stats on PS5 (100% Completion locked), our own screenshot", url: "https://neonatlasguide.com/assets/uploads/gta-6-progress-stats-100-locked.jpg", publisher: "Neon Atlas" }
   - { type: reported, title: "GTA 6 100% Completion Checklist and Requirements", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/", publisher: "games.gg" }
 faqs:
   - { q: "Is anything missable for 100% in GTA 6?", a: "No. Every 100% requirement can still be done in free roam after the story, and everything you do before then counts." }
@@ -32,10 +36,24 @@ faqs:
 **GTA 6 won't lock you out of 100% or the Platinum, but it can lock you out of some nice extras.** Here are the missables guides report, chapter by chapter, with no story: just what to grab and by when.
 
 > [!CONFIRMED]
-> **Nothing on the 100% Completion list is missable.** Every requirement can still be done in free roam after the story, and progress made during the story counts. There's also **no mission replay**, as our [beginner tips](article:gta-6-beginner-tips) set out.
+> **Nothing on the 100% Completion list is missable.** In our own game, **Progress → Stats → 100% Completion** stays **locked** until you finish the story, and every requirement can still be done in free roam after that; progress made during the story counts. There's also **no mission replay**, as our [beginner tips](article:gta-6-beginner-tips) set out.
 
 > [!REPORTED]
 > The individual missables below come from players' chapter guides (sources at the bottom). Most items appear in two or more guides; where only one guide mentions something, we say so.
+
+![GTA 6 Progress, Stats screen from our own PS5 game on the General tab: 100% Completion has a padlock, with the message Finish Jason and Lucia's story to unlock 100% completion](/assets/uploads/gta-6-progress-stats-100-locked.jpg)
+
+*Our own Progress → Stats screen mid-story: the **100% Completion** checklist is locked with the message "Finish Jason and Lucia's story to unlock 100% completion." The game expects you to mop up after the credits, so the only things you can truly lose are the extras below.*
+
+## Missables at a glance
+
+| Chapter | Save before | What you can lose | Matters for 100% or a trophy? |
+| --- | --- | --- | --- |
+| **1** | The closing run of Chapter 1 story missions | A meditation credit, a unique revolver, sunglasses, cigars, two errands, a necklace, a jacket, three magazine copies, an early fence | No |
+| **2** | The last Chapter 2 story mission | Up to three Starlet Motel cards and two books | No (cards: 15 of 18 sets for 100%, any 3 for the trophy) |
+| **3** | The Chapter 3 heist | Two free garages with cars, two unique pistols, cash, a watch, a hot rod, a timed race | No |
+| **4** | The last run of Chapter 4 story missions | Two timed jobs (one pays **$20,000** or a car) | No |
+| **5** | The final missions | No collectible cutoff reported | No |
 
 ## The one tip that covers everything
 
@@ -68,13 +86,13 @@ Tick these off as you go. "Mission only" means you can only grab it while that m
 | --- | --- | --- | --- | --- |
 | **Meditation at Jason's house** (with Lucia) | Meditation | End of **Chapter 1** | One meditation credit | No: 100% needs **15 of 18**. PowerPyx and FinalBoss say the trophy doesn't need it either |
 | **Donnie's H&L .38** | Unique revolver | **Mission only**, Chapter 1 | A one-off revolver variant | No |
-| **Donnie's aviator sunglasses** | Accessory | **Mission only**, Chapter 1 (same mission as the revolver) | A pair of sunglasses | No |
+| **Aviator sunglasses** | Accessory | **Mission only**, Chapter 1 (same mission as the revolver) | A pair of sunglasses | No |
 | **Macizo cigars (3)** | Consumable | **Mission only**, Chapter 1 (a box tossed in a neighbor's yard) | Three free cigars | No |
-| **Shirley's two errands** (rum, then a scooter) | Optional tasks | End of **Chapter 1** | Two small side jobs next door to Jason | No: optional tasks are plentiful |
+| **The neighbor's two errands** (rum, then a scooter) | Optional tasks | End of **Chapter 1** | Two small side jobs next door to Jason | No: optional tasks are plentiful |
 | **Lucia's necklace** from **The Siren's Chest**, Key Lento ($475) | Accessory | End of **Chapter 1** | A necklace for Lucia | No |
-| **Andy's jacket** for Lucia | Clothing | **Chapter 1** (guides differ on the exact moment) | One jacket | No |
+| **A jacket for Lucia** | Clothing | **Chapter 1** (guides differ on the exact moment) | One jacket | No |
 | **Key Lento magazines**: Passion B.C., Lethal by Design, Ashes of Glory | Magazines | End of **Chapter 1** | Those copies | No: other copies turn up later, and 100% needs 30 of 34 |
-| **Donnie's fence** | Fence | End of **Chapter 1** | Better early rates for narcotics. See [fences](article:gta-6-fence-stolen-goods) | No |
+| **The Chapter 1 trailer fence** | Fence | End of **Chapter 1** | Better early rates for narcotics. See [fences](article:gta-6-fence-stolen-goods) | No |
 | **Starlet Motel cards**: Vicki, Victor Maravilla, Bryson Powers | Collectible cards | End of **Chapter 2** | Up to three cards (see below) | No: 100% needs 15 of 18 sets, the trophy any 3 |
 | **Starlet Motel books**: Help Me Help You Help Me, Children of Wizard Wang | Books | End of **Chapter 2** | Those copies | No: Wizard Wang turns up again in Stockyard |
 | **Del Rio Boulevard Garage** + pink **Pfister Growler** | Garage + car | End of **Chapter 3** | A free garage and its car | No |
@@ -93,10 +111,10 @@ Tick these off as you go. "Mission only" means you can only grab it while that m
 
 Chapter 1 has the most missables, because a lot of it happens in one small area of **Key Lento**. FinalBoss and Beebom both say to keep a save before the chapter's **last stretch of story missions**, since free roam doesn't come back until Chapter 2.
 
-- **Mission pickups:** Donnie's **H&L .38** revolver and his **aviator sunglasses** are both grabbed during the same Chapter 1 mission (the revolver is in a car trunk, the sunglasses in a bathroom). The **Macizo cigars** are a box you can pick up off a lawn at the end of an earlier job. Leave without them and they're gone.
-- **Around the house:** read every **book and magazine** in Jason's home, and do the two errands for **Shirley**, the neighbor, while you can.
+- **Mission pickups:** the **H&L .38** revolver (guides call it Donnie's H&L .38) and a pair of **aviator sunglasses** are both grabbed during the same Chapter 1 mission (the revolver is in a car trunk, the sunglasses in a bathroom). The **Macizo cigars** are a box you can pick up off a lawn at the end of an earlier job. Leave without them and they're gone.
+- **Around the house:** read every **book and magazine** in Jason's home, and do the two errands for the **next-door neighbor** while you can.
 - **Meditation:** when the game offers a meditation at the house, say yes. Check **Progress → Collections** afterwards. It only adds one credit, and you can still reach **15 of 18** for 100% without it. See [meditation spots](article:gta-6-meditation-spots).
-- **Fence:** use **Donnie's** trailer for your loot while it's open. It pays a little more for narcotics than Brian's.
+- **Fence:** use the Key Lento **trailer fence** for your loot while it's open. It pays a little more for narcotics than Brian's.
 
 ## Chapter 2
 
@@ -141,13 +159,13 @@ FinalBoss reports **no separate collectible cutoff** in Chapter 5. Keep a manual
 
 We couldn't find a second source for these, so treat them as possible missables:
 
-- **Rusty Anchor merch** (Chapter 1): Beebom says an optional drinks job with **Cal** gives merch you can't buy.
-- **Pilot Pete's KZ-59** rifle and a **safe** (Chapter 4): Beebom says they're in the back room of the hangar at **Sundown Private Airfield** during one of Pete's side missions.
-- **Francisco's LMG 6** (Chapter 4): Beebom says it's on the ground near the end of one main mission.
+- **Rusty Anchor merch** (Chapter 1): Beebom says an optional drinks job there gives merch you can't buy.
+- A **KZ-59** rifle and a **safe** (Chapter 4): Beebom says they're in the back room of the hangar at **Sundown Private Airfield** during one of the airfield's side missions.
+- An **LMG 6** (Chapter 4): Beebom says it's on the ground near the end of one main mission.
 
 ## Tips
 
 - **Two saves per chapter**: one at the start, one just before the final stretch. Load the old one in a **separate slot** so you don't lose your current progress.
 - **Don't panic** if you miss something: none of it blocks 100% or a trophy.
-- **Check our trophy page** for the one thing that is permanent: pushing your [Criminal Profile](article:gta-6-criminal-profile) to the lowest tier.
+- **One permanent choice that isn't a missable:** pushing your [Criminal Profile](article:gta-6-criminal-profile) to the lowest tier can't be undone, players report. It doesn't lock a trophy, but it can make **Actions Speak Louder** slower.
 - Collecting everything? Start with [all collectibles](article:gta-6-collectibles).
