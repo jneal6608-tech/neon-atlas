@@ -11,7 +11,7 @@ targetQuery: gta 6 phone while driving
 publishDate: '2026-11-19'
 related: [gta-6-phone-apps, gta-6-first-person-mode, gta-6-waink-app-car-scanner]
 sources:
-  - { type: community, title: "Neon Atlas: GTA VI on PS5, our own screenshot (November 19, 2026)", url: "https://neonatlasguide.com/", publisher: "Neon Atlas", accessed: 2026-11-19 }
+  - { type: community, title: "Neon Atlas: GTA VI on PS5, our own screenshot (November 19, 2026)", url: "https://neonatlasguide.com/assets/uploads/gta-6-phone-while-driving.jpg", publisher: "Neon Atlas", accessed: 2026-11-19 }
   - { type: community, title: "Neon Atlas: GTA VI Camera settings (Phone Display) on our PS5 (our own copy)", url: "https://neonatlasguide.com/guides/gta-6-best-settings/", publisher: "Neon Atlas" }
   - { type: reported, title: "GTA 6 How to Play in First-Person View", url: "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/", publisher: "PowerPyx", accessed: 2026-12-10 }
   - { type: reported, title: "GTA 6 Phone Guide: Every App Explained", url: "https://www.gtabase.com/gta-6/articles/gta-6-phone-guide-every-app-explained", publisher: "GTABase", accessed: 2026-12-10 }

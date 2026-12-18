@@ -1,8 +1,8 @@
 ---
-title: "GTA 6 Hidden Packages: Every Stash We Could Find, Area by Area"
+title: "GTA 6 Hidden Packages: Stashes, Cash and Where to Find Them"
 seoTitle: "GTA 6 Hidden Packages: Stashes, Cash & Map"
-description: "GTA 6's hidden packages: what they are, how many GTABase's map counts (291), what's inside, whether they count for 100%, how to find them, and a list by area."
-answer: "GTA 6 has **no official Hidden Packages collectible** like old Vice City: there's no counter for them in **Progress**. The name comes from **GTABase's map**, which pins **291** one-off stashes (drugs, cash boxes, wallets, jewelry and mailboxes). They **don't count for 100% or any trophy** on their own, but the drugs and jewelry you **sell to a fence** do count toward the **fencing goals**."
+description: "GTA 6's hidden packages: what they are, how many GTABase's map counts (325), what's inside, if they count for 100%, how to find them, and a list by area."
+answer: "GTA 6 has **no official Hidden Packages collectible** like old Vice City: there's no counter for them in **Progress**. The name comes from **GTABase's map**, which pins **325** one-off stashes (drugs, cash boxes, wallets, jewelry and mailboxes). They **don't count for 100% or any trophy** on their own, but the drugs and jewelry you **sell to a fence** do count toward the **fencing goals**."
 category: guides
 status: published
 publishedAt: '2026-12-13T23:50:00Z'
@@ -11,43 +11,56 @@ targetQuery: gta 6 hidden packages
 publishDate: '2026-12-13'
 related: [gta-6-fence-stolen-goods, gta-6-safe-locations, gta-6-cocaine-flamingos]
 sources:
-  - { type: reported, title: "All GTA 6 Hidden Package Locations (291) | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=hidden-packages", publisher: "GTABase" }
+  - { type: reported, title: "All GTA 6 Hidden Package Locations (325) | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=hidden-packages", publisher: "GTABase" }
   - { type: reported, title: "How To Make Money In GTA 6: Full Money-Making Guide", url: "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide", publisher: "GTABase" }
   - { type: reported, title: "Best Early Money Spots in GTA 6", url: "https://beebom.com/gta-6-best-money-spots/", publisher: "Beebom" }
+  - { type: community, title: "Neon Atlas: Progress → Collections and Lucia's Time & Money stats on our PS5 (our own screenshots)", url: "https://neonatlasguide.com/guides/gta-6-collectible-cards/", publisher: "Neon Atlas", accessed: 2026-12-15 }
 faqs:
-  - { q: "How many hidden packages are in GTA 6?", a: "There's no official number, because GTA 6 doesn't track hidden packages as a collectible. **GTABase's map lists 291** stashes under that name, built partly from its members' finds, and other fan maps give quite different totals." }
+  - { q: "How many hidden packages are in GTA 6?", a: "There's no official number, because GTA 6 doesn't track hidden packages as a collectible. **GTABase's map lists 325** stashes under that name (December 17), built partly from its members' finds and still growing, and other fan maps give quite different totals." }
   - { q: "Do hidden packages count for 100% in GTA 6?", a: "Not by themselves: they aren't on the 100% Completion list or the trophy list. But the drugs and jewelry inside help with the **Narcotics fenced** and **Jewelry fenced** goals once you sell them to a fence." }
   - { q: "What's inside GTA 6's hidden packages?", a: "Mostly **drugs** (weed, cocaine, shrooms, acid, pills, crystal, purple drank), then **cash boxes, lockboxes and wallets** (usually a few hundred dollars), a few **jewelry boxes**, and the odd **collectible card**, weapon or piece of gear." }
   - { q: "How do you find hidden packages in GTA 6?", a: "Use **Focus (L3 + R3 on PS5, LS + RS on Xbox)**: it slows time and highlights things you can pick up. Check back rooms, garages, trailers, boats, rooftops and mailboxes, especially near other collectibles." }
   - { q: "Can you open mailboxes in GTA 6?", a: "Players report you can **kick, punch or shoot** some mailboxes open. Most are empty, but some hold **cash, drugs or a collectible card**. GTABase's members say Focus shows which ones have something inside." }
+updateLog:
+  - { date: '2026-12-17', note: 'GTABase now lists 325 hidden packages (was 291) and no longer files mailboxes under them, so we re-sorted its list. Added our own Progress screenshots: the four Collections tabs (none for hidden packages) and the fencing totals your stash loot adds to.' }
+updated: '2026-12-17'
+lastVerified: '2026-12-17'
 ---
 **"Hidden packages" in GTA 6 aren't a numbered collectible like in the old games: they're one-off stashes of drugs, cash and loot hidden all over Leonida.** Here's what they are, what they're worth, and the fullest list we could source, with no story spoilers.
 
+> [!CONFIRMED]
+> GTA 6 has **no in-game "Hidden Packages" list**. **Progress → Collections** has four tabs, **Kenton's Treasures**, **Collectible Cards**, **WAiNK Locations** and **Exploration**, and none of them is for hidden packages (our own game, screenshot below).
+
 > [!REPORTED]
-> GTA 6 has **no in-game "Hidden Packages" list**: it isn't on the **Progress** collections or the **100% Completion** list (see our [100% checklist](article:gta-6-100-percent-completion)). The **291** count is **GTABase's own**: its map files every one-off stash under "Hidden Packages", and many pins come from its members. We couldn't check the spots against a second trusted map, so treat every location below as **reported**. Smaller fan map sites give very different totals (from under 100 to 277), which shows how much depends on what each site counts.
+> Hidden packages aren't on the **100% Completion** list either, guides report (see our [100% checklist](article:gta-6-100-percent-completion)). The **325** count is **GTABase's own**: its map files every one-off stash under "Hidden Packages", and many pins come from its members. We couldn't check the spots against a second trusted map, so treat every location below as **reported**. Smaller fan map sites give very different totals (from under 100 to 277), which shows how much depends on what each site counts.
 
 ## What hidden packages are
 
-GTABase uses the name for **loot that isn't part of a bigger set**: a bag of weed on a porch, a brick of cocaine in a sunken car, a cash box in a garage office, a wallet at the top of a radio mast. Most are **one-time pickups**. A few (some mailboxes, crates and market boxes) have **random contents** that change.
+GTABase uses the name for **loot that isn't part of a bigger set**: a bag of weed on a porch, a brick of cocaine in a sunken car, a cash box in a garage office, a wallet at the top of a radio mast. Most are **one-time pickups**. A few (crates, market boxes and, players report, some mailboxes) have **random contents** that change.
 
 They're separate from GTA 6's real collectibles:
 
-- **Cocaine Flamingos** (125) are their own Progress list. See [Cocaine Flamingos](article:gta-6-cocaine-flamingos).
+- **Cocaine Flamingos** (125) have their own counter under **Progress → Collections → Exploration**, players report. See [Cocaine Flamingos](article:gta-6-cocaine-flamingos).
 - **Safes** have codes and their own map layer. See [safe locations](article:gta-6-safe-locations).
 - **Kenton's treasures** are dive hunts. See [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
 - **Collectible cards** and **luxury watches** count for 100%. See [cards](article:gta-6-collectible-cards) and [watches](article:gta-6-luxury-watches).
 
-## What's inside (GTABase's 291)
+![GTA 6 Progress, Collections screen on the Collectible Cards tab, with the tabs Kenton's Treasures, Collectible Cards, WAiNK Locations and Exploration along the top](/assets/uploads/gta-6-progress-collections-cards.jpg)
 
-We sorted GTABase's 291 entries by what they hold:
+*Our own **Progress → Collections** screen. The four tabs across the top are the game's collection lists; there's no hidden-packages tab, so nothing in game counts these stashes.*
+
+## What's inside (GTABase's 325)
+
+We sorted GTABase's 325 entries by the names on its list (December 17):
 
 | Contents | Entries | Typical value |
 | --- | --- | --- |
-| **Drugs** (weed, cocaine, shrooms, acid, pills, crystal, purple drank, ecstasy) | About **173** | **$60** for a single vape oil up to **$1,200+** for a cocaine lab stash |
-| **Cash boxes, lockboxes, wallets, envelopes** | About **62** | Usually **$200–$650**; a few hold thousands |
-| **Mailboxes** | **33** | Random: cash, drugs, a card or nothing |
-| **Jewelry** | **6** | About **$600**, up to one box worth about **$67,200** |
-| **Other** (gear, masks, cigars, crates, a fishing lure, the tank bunker) | About **17** | Items rather than cash |
+| **Drugs** (weed, cocaine, shrooms, acid, pills, crystal, purple drank, ecstasy) | About **185** | **$60** for a single vape oil up to **$1,200+** for a cocaine lab stash |
+| **Cash boxes, lockboxes, loot boxes, wallets, envelopes** | About **105** | Usually **$200–$650**; a few hold thousands |
+| **Jewelry** (some mixed with drugs) | **8** | About **$600**, up to one box worth about **$67,200** |
+| **Other** (cigars, crates, clutch bags, gear, a fishing lure, the tank bunker) | About **25** | Items rather than cash |
+
+**Mailboxes** were on GTABase's earlier list (33 of its 291 on December 13) but aren't filed under hidden packages any more. Players still report finds in them, so they're kept in the area lists below.
 
 **What to do with it:**
 
@@ -57,8 +70,12 @@ We sorted GTABase's 291 entries by what they hold:
 
 ## Do they count for 100% or trophies?
 
-- **No hidden-package counter:** nothing in **Progress** tracks them, and no trophy asks for them.
-- **They do help with fencing goals:** 100% needs **$100,000** of narcotics and **$100,000** of jewelry fenced. Every stash you sell adds to those. See the [100% checklist](article:gta-6-100-percent-completion).
+- **No hidden-package counter:** nothing in **Progress** tracks them (see our screenshot above), and no trophy asks for them, guides report.
+- **They do help with fencing goals:** 100% needs **$100,000** of narcotics and **$100,000** of jewelry fenced, guides report. Every stash you sell adds to those. See the [100% checklist](article:gta-6-100-percent-completion).
+
+![GTA 6 Progress, Stats, Lucia, Time & Money: Narcotics fenced $1,790, Jewelry fenced $722,710, Marked bills fenced $1,186,560, Stash bag value lost $0](/assets/uploads/gta-6-progress-stats-lucia-money.jpg)
+
+*Where your stash loot is counted: **Progress → Stats → (character) → Time & Money**. In our own game, with **17:26:50** on Lucia's clock, **Narcotics fenced** was only **$1,790** while **Jewelry fenced** was **$722,710**: jewelry from robberies can add up far faster than drug stashes. If you're chasing the $100,000 narcotics goal, hidden drug stashes are what fill it. **Stash bag value lost** shows what you've dropped by getting wasted or busted with loot on you.*
 - **Some hold real collectibles:** GTABase's members found **collectible cards** in mailboxes, lockboxes and cash boxes, and several stashes sit right next to a card, a magazine or a watch.
 
 ## How to find them
@@ -93,7 +110,7 @@ The biggest single finds on GTABase's map. All amounts are what its members foun
 | **Cocaine lab** | La Perle | Lab in a second-floor apartment | **$1,200** of cocaine |
 | **Small weed farm** | Emerald Springs | Knock out the man at the door; the farm is inside | About **$1,000** |
 
-## Every area: how many stashes GTABase lists
+## Area by area: how many stashes GTABase listed
 
 | Area | Stashes | Area | Stashes |
 | --- | --- | --- | --- |
@@ -110,7 +127,9 @@ The biggest single finds on GTABase's map. All amounts are what its members foun
 | **Bobcat Key**, **La Perle**, **Frampton Islands** | 8 each | **Riquezas Keys**, **Belpoint**, **Ocean Beach**, **Downtown**, **Draper Island** | 1 each |
 | **Bluegrass** | 7 | **Total** | **291** |
 
-The lists below are the stashes with a clear landmark. They're **partial**: about a third of GTABase's pins are mailboxes or "on the table" finds that only make sense on its map.
+These area counts are from GTABase's list on December 13, when it had **291** pins (it has **325** now, without the mailboxes), so treat them as a rough guide to where stashes cluster.
+
+The lists below are the stashes with a clear landmark. They're **partial**: many of GTABase's pins are mailboxes or "on the table" finds that only make sense on its map.
 
 ## Leonida Keys (reported)
 

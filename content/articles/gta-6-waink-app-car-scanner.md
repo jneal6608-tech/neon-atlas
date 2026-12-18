@@ -11,7 +11,7 @@ targetQuery: gta 6 waink app
 publishDate: '2026-11-19'
 related: [gta-6-all-cars-list, gta-6-how-to-steal-cars, gta-6-vehicle-trackers]
 sources:
-  - { type: community, title: "Neon Atlas: GTA VI car scan on PS5, our own screenshot (November 19, 2026)", url: "https://neonatlasguide.com/", publisher: "Neon Atlas", accessed: 2026-11-19 }
+  - { type: community, title: "Neon Atlas: GTA VI car scan on PS5, our own screenshot (November 19, 2026)", url: "https://neonatlasguide.com/assets/uploads/gta-6-waink-car-scan.jpg", publisher: "Neon Atlas", accessed: 2026-11-19 }
   - { type: reported, title: "All Apps on GTA 6 Phone and Their Uses", url: "https://beebom.com/all-gta-6-phone-apps/", publisher: "Beebom" }
   - { type: reported, title: "How to Steal Cars in GTA 6: Locks, Trackers and WAINK", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-car-stealing", publisher: "GTABoss" }
   - { type: reported, title: "GTA 6 Car Stealing Guide: Hotwiring, Trackers & Selling Cars", url: "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles", publisher: "GTABase" }
