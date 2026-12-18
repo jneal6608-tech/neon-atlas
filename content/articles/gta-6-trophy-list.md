@@ -12,7 +12,7 @@ publishDate: '2026-11-29'
 updated: '2026-12-18'
 lastVerified: '2026-12-18'
 updateLog:
-  - { date: '2026-12-18', note: 'Re-checked against PowerPyx, GTABase, Gfinity and GTA BOOM: the 55-trophy count and its grades are now confirmed. Filled in the grades for the six side-job trophies (all Bronze) and marked the five side-character trophies as hidden. Added our own screenshot of where 100% Completion is tracked (for A Long Road) and a three-step trophy order.' }
+  - { date: '2026-12-18', note: 'Re-checked the list: the 55-trophy count and its grades are now confirmed. Filled in the grades for the six side-job trophies (all Bronze) and marked the five side-character trophies as hidden. Added our own screenshot of where 100% Completion is tracked (for A Long Road) and a three-step trophy order.' }
   - { date: '2026-12-16', note: 'Re-checked the list against GTABase and GTA BOOM. Fixed the story count: 12 trophies are for the story, not 18, so 43 are not (we had left out six side-job trophies). Added the trophies for Andy, Kenton, Billy, Randy and Tyrone side jobs and the UFO, moved In The Beginning, Capital Offense and Ten Pin into the main tables now that they are worked out, fixed the Xbox count (55 achievements, one of them a 0G Mythic), and added a tick-off checklist showing which of our guides helps with each trophy.' }
   - { date: '2026-12-09', note: 'Linked the new unique races guide.' }
   - { date: '2026-12-05', note: 'Linked our new Target Decks and collectible cards guides.' }
@@ -73,7 +73,7 @@ Our own three-step plan, built from the trophy requirements and the game's 100% 
 
 | Step | When | What to do | Trophies that come with it |
 | --- | --- | --- | --- |
-| **1** | During the story | Do side jobs as they appear (they count toward 100% and some expire), scan every new vehicle and landmark with Waink, meditate whenever you pass a spot | The 12 story trophies, Whip It Good, You WAiNKer!, the side-character trophies, Positive Mental Attitude |
+| **1** | During the story | Do side jobs as they appear (they count toward 100%, and the hourglass jobs are timed), scan every new vehicle and landmark with Waink, meditate whenever you pass a spot | The 12 story trophies, Whip It Good, You WAiNKer!, the side-character trophies, Positive Mental Attitude |
 | **2** | After the credits | Open **Progress → Stats → 100% Completion** and work through what's left | A Long Road, The Shootist, Cunning Stunts, Top Fun, Pest Control, Maximum Withdrawal, One Last Thing |
 | **3** | Clean-up | The one-off hidden trophies and the 8 Strangers & Freaks strands | In The Beginning…, Ten Pin, Catch Me If You Can, Bad Luck, I Guess, Strangers & Freaks, then the Platinum |
 
