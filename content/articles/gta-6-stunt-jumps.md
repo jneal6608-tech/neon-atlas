@@ -1,8 +1,8 @@
 ---
-title: "GTA 6 Stunt Jumps: All 130 Locations Checklist and How They Count"
-seoTitle: "GTA 6 Stunt Jumps: All 130 and 100% Completion"
-description: "All 130 GTA 6 stunt jumps in one checklist, each with its area and launch spot, plus how to land them, the trophy, the nitrous cheat and the 300 stunts 100% needs."
-answer: "GTA 6 has **130 stunt jumps**, most of them in **Vice City and Vice-Dale County** (about 55). They're one of **four stunt types** (with Under the Bridge, Knife Flights and BASE jumps): **397 stunts** in all. **100% needs any 300**, **250** unlock the **Cunning Stunts** trophy, and **50 stunt jumps** unlock the **unlimited nitrous** cheat. Just landing a jump counts it; the extra trick on its map card is optional. Our checklist below lists all 130 with where to launch."
+title: "GTA 6 Stunt Jumps: 130 Locations Checklist and How They Count"
+seoTitle: "GTA 6 Stunt Jumps: 130 Locations and 100% Completion"
+description: "The 130 GTA 6 stunt jumps guides map, in one checklist, each with its area and launch spot, plus how to land them, the trophy, the nitrous cheat and the 300 stunts 100% needs."
+answer: "GTA 6 has **130 stunt jumps**, most of them in **Vice City and Vice-Dale County** (about 55). They're one of **four stunt types** (with Under the Bridge, Knife Flights and BASE jumps): **397 stunts** in all. **100% needs any 300**, **250** unlock the **Cunning Stunts** trophy, and **50 stunt jumps** unlock the **unlimited nitrous** cheat. Just landing a jump counts it; the extra trick on its map card is optional. Our checklist below lists the 130 with where to launch."
 category: gameplay
 status: published
 publishedAt: '2026-11-26T23:47:45Z'
@@ -12,7 +12,7 @@ publishDate: '2026-11-26'
 updated: '2026-12-19'
 lastVerified: '2026-12-19'
 updateLog:
-  - { date: '2026-12-19', note: 'Replaced the starter list with our own checklist of all 130 stunt jumps, each with its area and launch spot, after matching the jump names across two full guides. Confirmed that landing a jump is all it takes (the challenge is optional). Added the map filter that shows stunt spots.' }
+  - { date: '2026-12-19', note: 'Replaced the starter list with our own checklist of the 130 stunt jumps, each with its area and launch spot, after matching the jump names across two full guides. Confirmed that landing a jump is all it takes (the challenge is optional). Added the map filter that shows stunt spots.' }
   - { date: '2026-12-13', note: "Re-checked the count (130, confirmed) and the 300-of-397 stunts 100% rule. Added the Cunning Stunts trophy, the nitrous cheat, both guides' region counts, a checklist of the best-known jumps with landmarks, how to tell a jump is done, and the November 30 fix for jumps not counting." }
 related: [gta-6-parachute-base-jumps, gta-6-100-percent-completion, gta-6-motorcycles]
 sources:
@@ -64,7 +64,7 @@ faqs:
 
 The small differences come from jumps near county lines (for example the Key Lento Bridge pair and the broken bridge on the Vice-Dale and Kelly County border), which the guides file under different regions. PowerPyx's county counts match GTABase's. Regions explained: [map guide](article:gta-6-map-leonida-regions).
 
-## All 130 stunt jumps: our checklist
+## The 130 stunt jumps: our checklist
 
 Every jump in the game, grouped the way FinalBoss groups regions, with the jump's in-game name (match it to the map card), its area and where to line up. Tick them off as you go; the counter in **Progress → Activities → Stunts** should match your ticks.
 

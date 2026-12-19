@@ -47,7 +47,7 @@ faqs:
 > [!REPORTED]
 > The full list below follows Beebom's 34-watch list, rewritten in our words and checked against games.gg, PowerPyx and GTABase. GTABase's list also has 34 but names some finishes differently (it calls the dog watch 'Charlie' and lists the Elite as Gold & Black, for example). Where guides describe a spot differently, we say so.
 
-## Our watch tally
+## Watch count by character and area
 
 Counted from the full list below. Use it to see how many each character still needs.
 
