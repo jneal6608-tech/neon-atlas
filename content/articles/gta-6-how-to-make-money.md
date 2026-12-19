@@ -2,15 +2,14 @@
 title: 'How to Make Money Fast in GTA 6 (Early Game, No Spoilers)'
 seoTitle: 'GTA 6 Money: Best Ways to Make Money Fast Early'
 description: >-
-  The best ways to make money in GTA 6, ranked by take and chapter: stolen cars,
-  gang hideouts, jewelry stores, bank vaults and more, plus how to keep your
-  cash.
+  The best ways to make money in GTA 6, ranked by take and chapter, plus where
+  $2 million of our own earnings really came from. Early game, no spoilers.
 answer: >-
   Early on, **loot gang hideouts** (Chapter 1) and **sell stolen cars to
   Moses** from **Chapter 2** (about **$1,000+** each). **Chapter 3** opens
   **jewelry stores** (**$10,000–25,000**) and **Randy's high-end cars**
   (**$30,000+**). The biggest money is **bank vaults**, up to about
-  **$205,000** each, near the end of **Chapter 4**. **Bank your cash** so you
+  **$200,000** each, near the end of **Chapter 4**. **Bank your cash** so you
   don't lose it.
 category: gameplay
 status: published
@@ -53,6 +52,10 @@ sources:
     title: 'GTA 6 All Bank Jobs Locations (Bank Vaults)'
     url: 'https://www.powerpyx.com/gta-6-all-bank-jobs-locations/'
     publisher: PowerPyx
+  - type: community
+    title: 'Neon Atlas: GTA VI Progress, Stats, Lucia, Time & Money on PS5, our own screenshot'
+    url: 'https://neonatlasguide.com/assets/uploads/gta-6-progress-stats-lucia-money.jpg'
+    publisher: Neon Atlas
   - type: reported
     title: 'Store Robbery Guide: Grand Theft Auto 6 Cash and Escapes'
     url: 'https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-store-robbery-guide/'
@@ -65,18 +68,30 @@ faqs:
       **$1,000 or more** per car.
   - q: What is the best way to make money in GTA 6?
     a: >-
-      **Bank vaults**, near the end of **Chapter 4**: up to about **$205,000**
+      **Bank vaults**, near the end of **Chapter 4**: up to about **$200,000**
       each. Before that, **Randy's high-end cars** (**$30,000+**) and
       **jewelry stores** (**$10,000–25,000**) from Chapter 3.
   - q: Do you lose money when you die in GTA 6?
     a: >-
       You lose the **cash you're carrying** (and most stash bags) if you're
       wasted or busted. Money in the **bank** is safe, so deposit it at an ATM.
+  - q: Is stealing cars worth it in GTA 6?
+    a: >-
+      Early on, yes: Moses pays about **$1,000 or more** per car from Chapter 2.
+      Later it's small change. On our own save, cars made under **2%** of the
+      $2 million Lucia earned; robbery loot (marked bills and jewelry) made
+      about **95%**.
+  - q: Where can I see how much money I've made in GTA 6?
+    a: >-
+      Pause, then **Progress**, **Stats**, pick **Jason** or **Lucia** and
+      choose **Time & Money**. It shows money earned, BuckMe earned,
+      investments, money spent and how much each type of loot fenced for.
   - q: Is there a money cheat in GTA 6?
     a: >-
       Yes, but only after you **finish the story**, and nothing from a cheat
       session is kept, because cheats turn off saving and trophies.
 updateLog:
+  - { date: '2026-12-18', note: 'Re-checked the payouts. Added where our own money came from (Lucia''s Progress Stats: robbery loot about 95%, cars under 2%), with the screenshot and two FAQs. Bank vault top payout corrected to about $200,000 (guides give $200,000 to $205,000).' }
   - { date: '2026-12-09', note: 'Demolition derby payout marked unclear (fan sites disagree by half) and linked the new derby guide.' }
   - date: '2026-11-24'
     note: Added our own screenshot of a side job paying out through BuckMe.
@@ -89,16 +104,16 @@ updateLog:
       gang hideout and treasure payouts, replaced the car "daily limit" note
       with the short cooldown guides agree on, and removed figures and a tip no
       source could back up.
-updated: '2026-12-09'
-lastVerified: '2026-12-08'
+updated: '2026-12-18'
+lastVerified: '2026-12-18'
 ---
 **Short on cash in GTA 6? Here's what pays, ranked, and when each method opens up.** We've kept it to features only, with no story spoilers: unlocks are given as chapter numbers.
 
 > [!CONFIRMED]
-> **Moses** buys stolen cars from **Chapter 2** for about **$1,000 or more** each, with a **short cooldown** after each sale. **Chapter 3** opens **jewelry stores** at **$10,000–25,000** and **Randy's high-end cars** at **$30,000+**. **Bank vaults** pay up to **$205,000** near the end of **Chapter 4**.
+> **Moses** buys stolen cars from **Chapter 2** for about **$1,000 or more** each, with a **short cooldown** after each sale. **Chapter 3** opens **jewelry stores** at **$10,000–25,000** and **Randy's high-end cars** at **$30,000+**. **Bank vaults**, the biggest single payday, open near the end of **Chapter 4** and give an instant **4-star** wanted level.
 
 > [!REPORTED]
-> Other payouts come from guides by people playing the game (sources below), and the take on any robbery varies. The BuckMe payout and the Robberies tab are from our own PS5 copy.
+> Other payouts come from guides by people playing the game (sources below), and the take on any robbery varies. The top vault is about **$200,000** (Insider Gaming, Dexerto); PowerPyx lists the two richest at **$135,000–$205,000**. The BuckMe payout, the Robberies tab and the stats table below are from our own PS5 copy.
 
 ## Best money methods ranked
 
@@ -106,7 +121,7 @@ Roughly ranked by what a typical job pays. "Opens" is when it unlocks as you pro
 
 | # | Method | Typical take (reported) | Opens | Our guide |
 | --- | --- | --- | --- | --- |
-| 1 | **Bank vaults** | Up to about **$205,000** per vault, in marked bills | Late **Chapter 4** | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
+| 1 | **Bank vaults** | Up to about **$200,000** per vault (PowerPyx: up to $205,000), in marked bills | Late **Chapter 4** | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 | 2 | **Gang hideouts** (Illegal Operations) | A few thousand dollars, up to about **$47,000** at the best one | **Chapter 1** (more in Chapter 2) | [Illegal Operations and safe codes](article:gta-6-illegal-operations-safe-codes) |
 | 3 | **Small banks** (drawer + safe) | **$5,000–45,000** | **Chapter 3** | [Bank jobs](article:gta-6-bank-vaults-armored-trucks) |
 | 4 | **Randy's high-end cars** | **$30,000+** per car | **Chapter 3** | [Fastest cars](article:gta-6-fastest-cars) |
@@ -122,6 +137,32 @@ Roughly ranked by what a typical job pays. "Opens" is when it unlocks as you pro
 | 14 | **Safes** you find around the map | Varies | Any time | [Safe locations](article:gta-6-safe-locations) |
 
 Robbery loot (jewelry, drugs, marked bills) only becomes money once a fence buys it: see [where to sell stolen goods](article:gta-6-fence-stolen-goods).
+
+## Where our money actually came from
+
+Guides rank methods by what one job pays. Our own stats show what adds up over a real save. This is **Lucia's** Time & Money page on our PS5 copy after **17 hours 26 minutes** played as her:
+
+![GTA 6 Progress, Stats, Lucia tab, Time & Money: time played 17:26:50, money earned $2,001,446, BuckMe earned $274,605, investments made $91,000, money spent $170,103, vehicles fenced $34,075, narcotics fenced $1,790, jewelry fenced $722,710, marked bills fenced $1,186,560, stash bag value lost $0](/assets/uploads/gta-6-progress-stats-lucia-money.jpg)
+
+*Our own screenshot: pause menu → **Progress → Stats → Lucia → Time & Money**. Jason has his own page with separate totals.*
+
+| Where it came from (Lucia) | Total | Share of the $2,001,446 earned | Methods that pay in this |
+| --- | --- | --- | --- |
+| **Marked bills fenced** | **$1,186,560** | About **59%** | Bank vaults, small banks, Payday Loans |
+| **Jewelry fenced** | **$722,710** | About **36%** | Jewelry stores, pawn shops, robbing other criminals |
+| Vehicles fenced | $34,075 | About 1.7% | Stolen cars |
+| Narcotics fenced | $1,790 | Under 0.1% | Drugs taken in robberies |
+| BuckMe earned | $274,605 | Shown as its own line | Side jobs and other payments into the bank |
+
+What that tells you:
+
+- **Robbery loot is the real money.** Marked bills and jewelry made about **95%** of everything Lucia earned. Cars, the classic early-game method, made under 2%.
+- **Cars are a starter, not a plan.** Use Moses to get going in Chapter 2, then move to jewelry stores and banks as soon as they open.
+- **Fence everything.** Every big line here is *fenced* money: loot only counts once a fence buys it.
+- **Bank and fence before you take risks.** Our **stash bag value lost** reads **$0**: in all those hours no loot was lost to being wasted or busted before it reached a fence.
+- **You keep plenty.** Lucia spent **$170,103** and put **$91,000** into investments ([stock market](article:gta-6-stock-market-investments)), under 14% of what she earned.
+
+Your numbers will differ with how you play. Check your own at **Progress → Stats**: see the [pause menu guide](article:gta-6-pause-menu-stats-progress).
 
 ## Early game (Chapters 1-2)
 
