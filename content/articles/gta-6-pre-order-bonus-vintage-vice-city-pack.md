@@ -130,6 +130,8 @@ The pack's description on the **PlayStation Store**:
 
 The free offer ran until **November 19, 2026** (launch day); Rockstar renamed it an "Early Purchase Bonus" at launch and put the pack on sale separately on **November 20**.
 
+The pack isn't part of the Standard or Ultimate Edition: see [what each edition includes](article:gta-6-editions-standard-vs-ultimate).
+
 ## Is it worth $4.99?
 
 It's mostly looks: two outfits, two hairstyles and a weapon pattern. The useful part is the **Shore Court garage** near Ocean Beach, with a weapon locker and a stash spot for loot you plan to fence. You get other garages as you play, so it's a nice extra rather than a must. See [garages and properties](article:gta-6-garages-properties).

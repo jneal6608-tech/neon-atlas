@@ -1,9 +1,10 @@
 ---
-title: 'How to Fight in GTA 6: Slap, Punch, Body Slam, Choke and Tackle'
-seoTitle: "GTA 6 Slap Button: Slap vs Punch, Body Slam & Fight Controls"
+title: 'How to Fight in GTA 6: Fighting Controls for PS5 and Xbox'
+seoTitle: 'GTA 6 Slap Button and Fighting Controls (PS5 & Xbox)'
 description: >-
-  Every GTA 6 fighting control on PS5 and Xbox: slap, punch, body slam, dodge,
-  counter, grab, choke and tackle, plus why you can't punch. With our video.
+  How to fight in GTA 6: punch with Square/X, block and dodge with Cross/A,
+  grab with R2/RT, lock on with L2/LT, plus slaps, chokes and tackles. With
+  our video.
 answer: >-
   The fight button is **Square on PS5** and **X on Xbox**: tap it to
   **punch** (or **slap** someone you're not fighting yet) and **hold** it for a
@@ -48,12 +49,12 @@ sources:
     title: GTA 6 fighting moves and combos
     url: 'https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/'
     publisher: Dexerto
-    accessed: '2026-12-04'
+    accessed: '2026-12-18'
   - type: reported
     title: 'How to Master Melee Combat in GTA 6: Punches, Dodges, Grapples'
     url: 'https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples'
     publisher: GTABase
-    accessed: '2026-12-09'
+    accessed: '2026-12-18'
   - type: reported
     title: 'GTA 6 Combat & Stealth Guide: Melee, Shooting, Takedowns & Hiding'
     url: 'https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide'
@@ -63,12 +64,12 @@ sources:
     title: 'Grand Theft Auto 6: How to Block, Dodge and Use Lock-On'
     url: 'https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-block-dodge-and-use-lock/'
     publisher: games.gg
-    accessed: '2026-12-09'
+    accessed: '2026-12-18'
   - type: reported
     title: 'GTA 6: Melee Combat Guide - How To Attack & Block'
     url: 'https://www.gfinityesports.com/article/gta-6-melee-combat-guide-how-to-attack-block'
     publisher: Gfinity
-    accessed: '2026-12-09'
+    accessed: '2026-12-18'
   - type: reported
     title: 'GTA 6 Guide: How to Unlock Ten Pin Achievement'
     url: 'https://games.gg/grand-theft-auto-vi/guides/how-to-unlock-ten-pin-achievement-in-gta-6/'
@@ -80,6 +81,15 @@ sources:
     publisher: Insider Gaming
     accessed: '2026-12-12'
 faqs:
+  - q: How do you fight in GTA 6?
+    a: >-
+      Pick **Unarmed** on the weapon wheel, hold **L2 / LT** to lock on, and
+      press **Square / X** to punch. **Hold Cross / A** to block, **tap** it
+      just before a hit to dodge, then punch to counter. **R2 / RT** grabs.
+  - q: How do you lock on in a fist fight in GTA 6?
+    a: >-
+      **Hold L2** on PS5 or **LT** on Xbox. You stay facing your opponent and
+      can circle them while you punch, block and dodge.
   - q: How do you slap someone in GTA 6?
     a: >-
       Walk up to someone you're **not already fighting** (for example while
@@ -141,6 +151,12 @@ faqs:
       Yes: **hold Cross** on PS5 (**A** on Xbox) to block. **Tap** it just as a
       punch comes in to **dodge or parry** instead, then punch to counter.
 updateLog:
+  - date: '2026-12-18'
+    note: >-
+      Re-checked every control against current guides. Lock-on (hold L2 / LT)
+      is now confirmed. New title and summary that say what the guide covers,
+      a quick "how to fight" start, a note that the block button jumps when
+      you're out of reach, and two new FAQs.
   - date: '2026-12-12'
     note: >-
       Added the kick from a bike, and the fighting trophy and challenge: Ten
@@ -166,10 +182,22 @@ updateLog:
       play.
   - date: '2026-11-22'
     note: 'Added grabbing and headlock chokes, from our own play.'
-updated: '2026-12-12'
-lastVerified: '2026-12-09'
+updated: '2026-12-18'
+lastVerified: '2026-12-18'
 ---
-**In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a special attack like a body slam.** Fighting is more than mashing punch, though: you can also **grab** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for every move.
+**In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a special attack like a body slam.** Fighting is more than mashing punch, though: you can also **grab** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for each move.
+
+## How to fight: the 5 buttons that matter
+
+| Do this | PS5 | Xbox |
+| --- | --- | --- |
+| Put your fists up | Hold **L1**, pick **Unarmed** | Hold **LB**, pick **Unarmed** |
+| Lock on to one opponent | Hold **L2** | Hold **LT** |
+| Punch (tap) or heavy attack (hold) | **Square** | **X** |
+| Block (hold) or dodge (tap just before the hit) | **Cross** | **A** |
+| Grab | **R2** | **RT** |
+
+That's the **Default** control scheme. Lock on first, wait for their swing, dodge, then punch: that beats mashing.
 
 {{ourvideo:946jNO-GOpU|GTA 6 Fighting Gameplay: Tackle, Choke and Grab (PS5)}}
 
@@ -189,7 +217,7 @@ Watch the moves in action above: tackling, grabbing, choking and hitting, from o
 > PS5 buttons are from our own play. On Xbox the fight button is **X** and grab is **RT**, and the **Classic** scheme moves punch to **Circle / B**.
 
 > [!CONFIRMED]
-> **Hold Cross / A to block**, **tap Cross / A** just before a hit to dodge, then **Square / X** to counter; **hold Square / X** for a heavy attack; and while grappling, **hold Square / X** to force your opponent into a weaker hold.
+> **Hold L2 / LT** to lock on, **hold Cross / A to block**, **tap Cross / A** just before a hit to dodge, then **Square / X** to counter; **hold Square / X** for a heavy attack; and while grappling, **hold Square / X** to force your opponent into a weaker hold.
 
 ## How to slap someone
 
@@ -223,7 +251,7 @@ When someone is **on the ground**, holding Square makes him **kick** them instea
 | Pick your fists | Hold **L1**, choose Unarmed | Hold **LB**, choose Unarmed |
 | Slap (out of combat) | **Square** | **X** |
 | Punch (once the fight starts) | **Square** | **X** |
-| Lock on and circle your opponent (reported) | Hold **L2** | Hold **LT** |
+| Lock on and circle your opponent | Hold **L2** | Hold **LT** |
 | Block | **Hold Cross** | **Hold A** |
 | Dodge or parry an incoming attack | **Tap Cross** just before the hit | **Tap A** just before the hit |
 | Counterattack (after a dodge or parry) | **Square** | **X** |
@@ -241,7 +269,7 @@ When someone is **on the ground**, holding Square makes him **kick** them instea
 These are the **Default** scheme. On **Classic**, the fight button moves to **Circle / B**, and GTABase says block and dodge move to **Square / X**. Check **Settings → Control Scheme** if your buttons don't match.
 
 > [!REPORTED]
-> **LB** for the weapon wheel and **clicking the left stick** to sprint on Xbox come from Dexerto and GTABase and sit in the same spot as the PS5 buttons we use, but we haven't checked them on an Xbox ourselves. **Lock-on** (hold L2 / LT) comes from GTABase and Dexerto; games.gg notes that how lock-on behaves depends on **Settings → Gameplay → Targeting**. The **throw** is only in Dexerto's list.
+> **LB** for the weapon wheel and **clicking the left stick** to sprint on Xbox come from Dexerto and GTABase and sit in the same spot as the PS5 buttons we use, but we haven't checked them on an Xbox ourselves. The **throw** is only in Dexerto's list. games.gg adds that **Settings → Gameplay → Targeting** changes how lock-on works with guns, not in fist fights.
 
 ## Get ready to fight
 
@@ -257,6 +285,8 @@ These are the **Default** scheme. On **Classic**, the fight button moves to **Ci
 Time it right: press it too early or too late and you take the hit. On Xbox, it's **A** to dodge and **X** to counter.
 
 **Blocking:** **hold** Cross / A to **block** punches instead of dodging them. Blocking is safer when you can't read the timing; dodging is what opens them up for a counter.
+
+**Jumping instead of blocking?** games.gg says Cross / A only blocks when you're **in close range**; further away it's still the jump button. Get close and **hold L2 / LT** to lock on first.
 
 ## Grab and choke
 

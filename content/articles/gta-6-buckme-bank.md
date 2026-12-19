@@ -62,7 +62,7 @@ BuckMe has **two pots**, and they work very differently. Our own app (above) sho
 | What it's for | Spending money | Long-term savings |
 | Take money out? | **Yes**, at any ATM | **Never** |
 | Safe if Wasted or Busted? | Yes, minus a small BuckMe fee | Yes |
-| Limit | **$15,000** at first, rising with the story | Has its own goals and cap |
+| Limit | **$15,000** at first, rising with the story | Its own goals and cap (**$5,000** at the start, Insider Gaming reports), rising with the story |
 | Shared? | Each character has their own, games.gg says | One pot shared by Jason and Lucia |
 | Shown on screen | The **purple** money figure (top right) | In the app |
 
