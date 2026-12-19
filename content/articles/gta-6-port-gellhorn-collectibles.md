@@ -2,7 +2,7 @@
 title: "GTA 6 Port Gellhorn Collectibles: Cards, Flamingos, Hoops and Secrets"
 seoTitle: "GTA 6 Port Gellhorn Collectibles & Secrets Guide"
 description: "GTA 6's Port Gellhorn collectibles by street: 25 cards, flamingos, 6 hoops, magazines, the bowling alley watch, safe codes, stunt jumps and secrets."
-answer: "Port Gellhorn holds about **25 collectible cards** (3 at the **Starlet Motel**, grab them before **Chapter 2** ends), **10 Cocaine Flamingos**, **6 basketball hoops**, **2 style magazines**, a few reads, the **Crowex Octane 'Orca'** watch at **Kingpin Bowling** (safe **0300**), **1 WAiNK landmark** and **3 stunt jumps**, players report."
+answer: "Port Gellhorn holds about **25 collectible cards** (3 at the **Starlet Motel**, grab them before **Chapter 2** ends), **10 Cocaine Flamingos**, **6 basketball hoops**, **2 style magazines**, a few reads, **1 WAiNK landmark** and **3 stunt jumps**, players report. The **Crowex Octane 'Orca'** watch (Jason) is at the **Kingpin Bowling** hideout, whose office safe is **0300**."
 category: locations
 status: published
 publishedAt: '2026-12-13T23:54:00Z'
@@ -18,14 +18,30 @@ sources:
   - { type: reported, title: "GTA 6 All Cocaine Flamingo Locations", url: "https://www.powerpyx.com/?p=373486", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 All Basketball Hoop Locations", url: "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations", publisher: "PowerPyx" }
   - { type: reported, title: "All GTA 6 Safe Codes & Locations | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=safe", publisher: "GTABase" }
+  - { type: reported, title: "How to Find and Complete Kingpin Bowling Alley in GTA 6: All Key Valuables", url: "https://insider-gaming.com/gta-6-kingpin-bowling-alley-all-key-valuables/", publisher: "Insider Gaming" }
+  - { type: reported, title: "All GTA 6 Luxury Watch Locations", url: "https://beebom.com/gta-6-luxury-watches-locations/", publisher: "Beebom" }
+  - { type: reported, title: "GTA 6 Luxury Watches: All 34 Watch Locations", url: "https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 All Luxury Watches Locations", url: "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/", publisher: "PowerPyx" }
+  - { type: reported, title: "All GTA 6 Vice City Flamingos Card Locations", url: "https://beebom.com/gta-6-vice-city-flamingos-collectible-card-locations/", publisher: "Beebom" }
+  - { type: reported, title: "GTA 6 Chapter 2 Missables and Items Before Checking Out", url: "https://games.gg/grand-theft-auto-vi/guides/all-chapter-2-missables-in-gta-6/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Missables Checklist (Chapters 1–5) & Save Cutoffs", url: "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5", publisher: "FinalBoss" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Collections → Collectible Cards on PS5, our own screenshot", url: "https://neonatlasguide.com/assets/uploads/gta-6-progress-collections-cards.jpg", publisher: "Neon Atlas" }
 faqs:
   - { q: "How many collectible cards are in Port Gellhorn in GTA 6?", a: "About **25**, players report: 22 around town plus 3 at the **Starlet Motel**. One of them only appears from **Chapter 3**." }
   - { q: "What can you miss in Port Gellhorn?", a: "Some pickups at the **Starlet Motel**: the **Vicki**, **Victor Maravilla** and **Bryson Powers** cards and two books. Guides disagree on exactly which ones close, so take them all before **Chapter 2** ends." }
   - { q: "How many Cocaine Flamingos are in Port Gellhorn?", a: "**10** on PowerPyx's list. Push Square's route covers 9; the tenth is on a mud bank in the river at the town's northeast tip." }
-  - { q: "Where is the luxury watch in Port Gellhorn?", a: "The **Crowex Octane 'Orca'** is in the back office of **Kingpin Bowling**, a gang hideout. The safe in the same office uses code **0300**, players report." }
+  - { q: "Where is the luxury watch in Port Gellhorn?", a: "The **Crowex Octane 'Orca'** (a Jason watch) is inside the **Kingpin Bowling** hideout, on the round table in the room with the security monitors. The hideout's office safe uses code **0300**." }
   - { q: "Is the UFO in Port Gellhorn?", a: "Nearby. Players report a night-time UFO encounter on the dirt roads of southern **Kelly County**, around **Pitchpole Rd**, from about **Chapter 2**." }
+  - { q: "How do I check which Port Gellhorn cards I still need?", a: "Open **Progress → Collections → Collectible Cards**. The game tracks cards by **set**, not by town, so compare the names in our checklist with the sets you still have locked." }
+updated: '2026-12-19'
+lastVerified: '2026-12-19'
+updateLog:
+  - { date: '2026-12-19', note: 'Re-checked the route. Added our own Collectible Cards screenshot and a by-type checklist of everything in town. Fixed where the Orca watch sits inside Kingpin Bowling (the monitor room, not the back office) and noted it is a Jason watch. Added the fourth stunt jump at the raceway just south of town.' }
 ---
 **Port Gellhorn is GTA 6's rundown industrial town in Kelly County, and it hides more cards than almost anywhere outside Vice City.** This guide sweeps it street by street, from the old trenches in the north to the trailer parks in the south. No story spoilers.
+
+> [!CONFIRMED]
+> The **Crowex Octane 'Orca'** luxury watch is one of the three key valuables in the **Kingpin Bowling** hideout, with the **Gutterball Moreland 850** shotgun and the office safe (code **0300**). It is a **Jason** watch.
 
 > [!REPORTED]
 > The route comes from **Push Square's** Port Gellhorn walkthrough, by people playing the game. We checked it against **GTA Boss's** card, magazine and WAiNK maps, **PowerPyx's** flamingo and hoop lists, **GTABase's** safe map and our own type guides. Most places in town, like the fences and garages, open as you progress the story in **Chapter 2**.
@@ -44,6 +60,28 @@ faqs:
 | **Stunt jumps** | **3** | [Stunt jumps](article:gta-6-stunt-jumps) |
 | **Safes** | **20** pins on GTABase's map, the most of any area | [Safe locations](article:gta-6-safe-locations) |
 | **Meditation spots** | **0** in town (the nearest are in Kelly County's swamp and canyon) | [Meditation spots](article:gta-6-meditation-spots) |
+
+## Port Gellhorn checklist by type
+
+We built this from the route below, so you can see at a glance what's left. The **#** numbers point to the rows in the street-by-street tables. The story brings you to Port Gellhorn in **Chapter 2**; everything here stays available after that unless the last column says otherwise.
+
+<!-- checklist -->
+| Findable | How many | Route # | How you collect it | Missable? |
+| --- | --- | --- | --- | --- |
+| **Collectible cards** (town) | 22 | 1, 2, 6, 11, 15–18, 21, 22, 24–26, 29, 30, 33, 34, 37, 39–42 | Walk up and pick it up | **Officer XXX** (#40) only appears from **Chapter 3** |
+| **Collectible cards** (Starlet Motel) | 3 | 43–45 | Pick up | Yes: take them before **Chapter 2** ends |
+| **Cocaine Flamingos** | 10 | 3, 13, 14, 20, 23, 28, 31, 36, 38 + the river mud bank | Shoot it until the counter pops | No |
+| **Basketball hoops** | 6 | 7–10, 27, 35 | Score one shot | No |
+| **Style magazines** | 2 | 4 (Lucia), 19 (Jason) | Scan with WAiNK as the right character | No |
+| **WAiNK tattoo style** | 1 | 5 | Scan with WAiNK | No |
+| **WAiNK landmark** | 1 | 32 | Scan with WAiNK | No |
+| **Books and comics** | 1 + 2 at the motel | 12, 46, 47 | Examine it | Motel copies: before **Chapter 2** ends |
+| **Luxury watch** (Jason) | 1 | Kingpin Bowling (below) | Pick up while clearing the hideout | No |
+| **Stunt jumps** | 3 in town | Stunt jumps section | Land the jump | No |
+
+![GTA 6 pause menu, Progress → Collections on the Collectible Cards tab, from our own PS5 game: one Liberty City Penetrators card found, the other sets locked, counter at 1 of 18](/assets/uploads/gta-6-progress-collections-cards.jpg)
+
+Our own **Progress → Collections → Collectible Cards** screen, early in the game. It tracks cards by **set** (18 entries), not by town, and a set stays a locked tile until you find a card from it. So the names in this guide are the way to tell which Port Gellhorn cards you still need. More in our [collectible cards guide](article:gta-6-collectible-cards).
 
 ## The route, street by street
 
@@ -136,12 +174,14 @@ Our [missables guide](article:gta-6-missables) has five pickups here, from GTABa
 
 ## Luxury watch and safes
 
+**Kingpin Bowling** sits right behind **Moses's garage** in the south of town. Walk in the front door and head for the room with the monitors and cash register: the **Orca** is on the round table there. Take the shotgun and empty the office safe too, because a hideout only counts as cleared once you have every key valuable. See [luxury watches](article:gta-6-luxury-watches).
+
 GTABase pins **20** safe spots in Port Gellhorn, more than any other area. The ones our [safe guide](article:gta-6-safe-locations) can describe:
 
 <!-- checklist -->
 | Safe | Code | What's there |
 | --- | --- | --- |
-| **Kingpin Bowling** office (gang hideout) | **0300** | The **Crowex Octane 'Orca'** watch and the **Gutterball Moreland 850** shotgun (by the pool table) |
+| **Kingpin Bowling** office (gang hideout) | **0300** | The other two key valuables: the **Crowex Octane 'Orca'** watch (round table in the room with the security monitors, Jason only) and the **Gutterball Moreland 850** shotgun (by the pool table) |
 | **Brooks Boatworks** (hideout, 2 safes) | **6823** | The upstairs **wall map** gives all three hideout codes. The **Clunker 556** rifle is in the upstairs office |
 | **La Cascara Motel** (hideout) | **6969** | Lieutenant's room on the gated top floor; the **Scrapper VF5C** SMG is upstairs |
 | **Stash House**, **June Warehouse**, **Backroom Weed Front** (hideouts) | - | Hideout safes and more free guns. See [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
@@ -153,7 +193,7 @@ GTABase pins **20** safe spots in Port Gellhorn, more than any other area. The o
 
 The three Kolt hideout codes (**0300**, **6823**, **6969**) are confirmed; see our [safe guide](article:gta-6-safe-locations). Also free in town: the **Couch Potato Mustang .357** (shoot down the couch hanging from a tree on Tanglewood Ln, then sit on it). More in [free unique weapons](article:gta-6-free-unique-weapons).
 
-## Stunt jumps (3)
+## Stunt jumps (3 in town)
 
 <!-- checklist -->
 | Jump | Where |
@@ -161,6 +201,8 @@ The three Kolt hideout codes (**0300**, **6823**, **6969**) are confirmed; see o
 | **Prairie Court** | Trailer park on Prairie Ct, west of Avery Pawn |
 | **Gellhorn Drive-In Theatre** | In the middle of the drive-in |
 | **Port Gellhorn Center of Praise & Purpose** | East side of town: ramp from the construction site over the church |
+
+Just south of town, GTABase also maps a jump at the **Gellhorn International Raceway**: an earth ramp on the raceway's southern edge by the I-404. See [stunt jumps](article:gta-6-stunt-jumps).
 
 ## Things to do and shops
 
