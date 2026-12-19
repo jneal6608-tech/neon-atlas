@@ -9,9 +9,10 @@ publishedAt: '2026-12-04T23:58:00Z'
 confidence: mixed
 targetQuery: gta 6 luxury watches
 publishDate: '2026-12-04'
-updated: '2026-12-13'
-lastVerified: '2026-12-13'
+updated: '2026-12-19'
+lastVerified: '2026-12-19'
 updateLog:
+  - { date: '2026-12-19', note: 'Re-checked the 34 watches against three full lists. Added our own tally (18 for Jason, 16 for Lucia, by area), a table of what each type of watch is worth (the 34 collectibles can''t be sold; only the two watches from Yasmani''s job sell, to him), the tools each tricky pickup needs, and what our own stats screen shows. Noted that one guide lists the Elite watch as Gold & Black and that guides name some finishes differently.' }
   - { date: '2026-12-13', note: 'Re-checked against five watch guides and added the full list of all 34 watches by area, with who wears each. Confirmed: the 34 total, the 70-of-79 Styles rule, the Orca at Kingpin Bowling, the Casa Guardia watch, the Marbelle Hotel safe (955214) and the Domestobot watch. Fixed three spots: the yacht watch (code 731997) is on an overturned yacht at Belpoint, not a sunken yacht off Capri; you get the Domestobot watch by flipping the robot off (a rude gesture), not knocking it over; and the lost-and-found watch is at Vice City International Airport, not Hamlet. Removed an unsourced Hamlet kitchen watch.' }
   - { date: '2026-12-08', note: 'Fixed the Crowex Octane Elite watch: it is at the Palmer Fishing Warehouse on Bobcat Key (west of Watson Bay), on the upstairs table next to the 1886 safe, not inside a Watson Bay safe.' }
 related: [gta-6-collectibles, gta-6-100-percent-completion, gta-6-illegal-operations-safe-codes, gta-6-clothes-outfits-haircuts]
@@ -25,10 +26,13 @@ sources:
   - { type: reported, title: "GTA 6 Collectibles Guide", url: "https://www.gtaboss.gg/gta-6/collectibles", publisher: "GTA Boss" }
   - { type: reported, title: "All Illegal Operations Locations & Key Valuables In GTA 6", url: "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/", publisher: "Insider Gaming" }
   - { type: reported, title: "GTA 6 Guide: Palmer Fishing Warehouse Safe Code", url: "https://games.gg/grand-theft-auto-vi/guides/palmer-fishing-warehouse-safe-code-in-gta-6/", publisher: "games.gg" }
+  - { type: reported, title: "Can You Sell Watches in GTA 6? Yasmani's Watch Job Explained", url: "https://games.gg/grand-theft-auto-vi/guides/can-you-sell-watches-in-gta-6/", publisher: "games.gg", accessed: 2026-12-19 }
+  - { type: reported, title: "Can You Sell Watches in GTA 6? Answered", url: "https://beebom.com/gta-6-sell-watches/", publisher: "Beebom", accessed: 2026-12-19 }
 faqs:
   - { q: "How many luxury watches are in GTA 6?", a: "**34**. On Beebom's list, **18** go to Jason and **16** to Lucia." }
-  - { q: "Can you sell luxury watches in GTA 6?", a: "No. The 34 collectible watches go into your wardrobe and can't be sold, games.gg reports. Watches you steal as loot on jobs are a different thing." }
+  - { q: "Can you sell luxury watches in GTA 6?", a: "Not the 34 collectible ones: they go into your wardrobe, and fences and pawn shops won't take them (games.gg, Beebom). The only watches that turn into cash are the **Novak** and **Crowex** watches **Yasmani** sends you to steal, which you sell back to him in person. Guides don't give a price for those." }
   - { q: "Do you need all the watches for 100% in GTA 6?", a: "No. Watches are one of four **Style** groups, and 100% needs **70 of 79** Styles in total. If you get every other Style, you only need **25 watches**." }
+  - { q: "How many watches does Jason get and how many does Lucia get?", a: "**18 for Jason and 16 for Lucia**. Each watch only goes into one character's wardrobe, and the pickup message shows that character's icon next to the watch's name." }
   - { q: "Where are luxury watches usually found in GTA 6?", a: "In **bedrooms of big houses**, **safes**, **eight gang hideouts** during Illegal Operations, and a few **random events**, players report. Most are in Vice City and Capri." }
   - { q: "What do luxury watches unlock in GTA 6?", a: "Finding **10** unlocks the **Move Time Forward** cheat and **20** unlocks **Pause Time of Day**, both usable after you finish the story. Each watch is also a Style toward 100%." }
   - { q: "Where is the Crowex Octane 'Elite' watch, and what is the 1886 safe?", a: "At the **Palmer Fishing Warehouse** on Bobcat Key, west of Watson Bay: the watch is on the **table in the middle of the upstairs room** of the northern storage building. The safe in the same room uses code **1886**, players report." }
@@ -41,7 +45,45 @@ faqs:
 > - The **Marbelle Hotel** safe in Crosstown uses code **955214** for the 'Breakfast' watch, and the **Domestobot** watch comes out when you **flip the robot off**.
 
 > [!REPORTED]
-> The full list below follows Beebom's 34-watch list, rewritten in our words and checked against games.gg, PowerPyx and GTABase. Where guides describe a spot differently, we say so.
+> The full list below follows Beebom's 34-watch list, rewritten in our words and checked against games.gg, PowerPyx and GTABase. GTABase's list also has 34 but names some finishes differently (it calls the dog watch 'Charlie' and lists the Elite as Gold & Black, for example). Where guides describe a spot differently, we say so.
+
+## Our watch tally
+
+Counted from the full list below. Use it to see how many each character still needs.
+
+| Area | Jason | Lucia | Total |
+| --- | --- | --- | --- |
+| Mariana County (Keys, Capri, Belpoint) | 5 | 4 | 9 |
+| Kelly, Leonard and Lummox counties | 3 | 1 | 4 |
+| Vice City and the Vice-Dale islands | 10 | 11 | 21 |
+| **All of Leonida** | **18** | **16** | **34** |
+| In gang hideouts (Illegal Operations) | 5 | 3 | 8 |
+
+**Reading it:** a Lucia-only run of the countryside gets you just **1** watch, so do the north as Jason. Vice City is the one area where Lucia has more than Jason.
+
+## What watches are worth
+
+| Watch | Sell it? | What you get instead |
+| --- | --- | --- |
+| The **34 collectible** luxury watches | **No**: fences and pawn shops won't buy them | A wardrobe accessory, one **Discovered Style** each, and the two time cheats at 10 and 20 |
+| Watches you **buy** in clothing stores | No | Something to wear (thrift stores are cheap, Feruccio Tucci is the high end, Beebom says) |
+| The **Novak** watch from **Yasmani's** watch job (safe code **5853** at **Rococo Rich**, Ocean Beach, per games.gg) | **Yes**, to Yasmani in person | Cash; guides don't give the amount |
+| The **Crowex** watch from Yasmani's job (a **Decor District** jewelry store) | **Yes**, to Yasmani in person | Cash |
+| Loot from **jewelry store robberies** | The jewelry, yes; any watches, no | Jewelry sells to fences as normal; watches don't add to the haul (Beebom) |
+
+**Our own save:** the **Progress → Stats → Lucia → Time & Money** screen splits fence earnings into **vehicles, narcotics, jewelry and marked bills**. There's no line for watches, which fits the guides above. We haven't checked whether Yasmani's two watches add to the jewelry total, so we don't count them there. Robberies: [Yasmani's jobs in Strangers & Freaks](article:gta-6-strangers-and-freaks) and [fences](article:gta-6-fence-stolen-goods).
+
+## Gear for the tricky ones
+
+<!-- checklist -->
+| Watch | Bring |
+| --- | --- |
+| Capri and Vespucci Island mansions | **Snap gun** (from Yasmani's first jobs) |
+| Marbelle Hotel 'Breakfast' (Crosstown) | A **flashlight**; the safe code appears in the hotel (955214) |
+| Millport container (Haute Grandeur, Lacquered Blue) | The **cut-off tool**, plus a vehicle stack or a [helicopter](article:gta-6-planes-helicopters) to reach it |
+| Level-Headed Machining Submerge | No gun out: aim and **flip off the Domestobot** |
+| Naked Gene's Haute Grandeur (Vice Beach) | A car, **after midnight** (the watch goes to Lucia) |
+| Eight hideout watches | Weapons and armor: guards are inside |
 
 ## How watches count for 100%
 
@@ -50,7 +92,7 @@ faqs:
 - 100% needs **70 of 79**. Grab every other Style and you only need **25 watches**; get all 34 watches and you need 36 of the other 45.
 - Track them under **Progress → Collections → Exploration → Discovered Styles**. The screen counts your watches out of 34 but **doesn't name the missing ones**, so compare with your wardrobe (**Accessories → Watches**, for each character).
 - **Cheats:** 10 watches unlock **Move Time Forward** and 20 unlock **Pause Time of Day**, usable after the story. See [cheats](article:gta-6-cheats).
-- Watches are for wearing: you **can't sell** them, games.gg says.
+- Watches are for wearing: you **can't sell** the 34 collectibles (see [what watches are worth](#what-watches-are-worth)).
 - More on the full list: [100% checklist](article:gta-6-100-percent-completion) and [collectibles](article:gta-6-collectibles).
 
 ## All 34 watches by area
@@ -65,7 +107,7 @@ faqs:
 | **Novak Laurent Alcazar** (Steel & Opaline Salmon) | Lucia | Key Lento | A house on **Dolphin Dr**. games.gg and Push Square: the party house, up the outside stairs, first bedroom on the left, on the table by the window. Beebom describes a yellow house with lizard decorations on the same street |
 | **B&G Ark Royal Quantum** (Titanium & Gray) | Lucia | Key Lento | A waterfront house near the Key Lento Marina that changes who's inside. When the **VR gamer** is home, break the safe in the room behind him. Reload or come back if someone else is there |
 | **B&G Ark Royal Quantum** (Titanium & Black) | Jason | Watson Bay | **La Polilla Negra safehouse** (a gang hideout) on the north edge of Watson Bay: on the table with the monitors |
-| **Crowex Octane 'Elite'** (Gold & Green) | Jason | Bobcat Key | **Palmer Fishing Warehouse** (a hideout): upstairs in the northern storage building, on the middle table. The **safe** in the same room is code **1886** |
+| **Crowex Octane 'Elite'** (Gold & Green; GTABase says Gold & Black) | Jason | Bobcat Key | **Palmer Fishing Warehouse** (a hideout): upstairs in the northern storage building, on the middle table. The **safe** in the same room is code **1886** |
 | **B&G Ark Royal Ashore Chrono** (Platinum & Blue) | Lucia | Capri | Villa in southern Capri: snap-gun in, upstairs, bedroom on the left |
 | **Novak Laurent Argonaut** (Steel & Gray) | Jason | Capri | Yellow house with a round driveway on **Clovis Way**, northwest Capri: bedroom to the left |
 | **Crowex Ambassador** (Platinum & Diamond) | Jason | Capri | Big white house on **Coconut Cove Ct**, west Capri: upstairs, bedroom on the left |
