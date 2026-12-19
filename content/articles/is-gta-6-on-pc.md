@@ -40,7 +40,7 @@ faqs:
 
 *Our own PS5 screenshot: a night drive on a Vice City highway toward the exit for SW 4th St, Tequesta and VCI Airport. This is the console game; there's no PC version to compare it with.*
 
-## Every way to play GTA 6, and what you need
+## Ways to play GTA 6, and what you need
 
 | Device | Can it play GTA VI? | What you need |
 | --- | --- | --- |

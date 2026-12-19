@@ -39,7 +39,7 @@ faqs:
 **If GTA 6 is stuck on the loading screen, update the game to the latest version (01.003.001) and power your console off completely, then start it again.** Most hangs clear with those two steps; if yours doesn't, work down the checklist below, which goes from the quickest fix to the slowest and never touches your saves.
 
 > [!CONFIRMED]
-> The latest GTA 6 update is version **01.003.001** (December 8, 2026), and nothing newer had come out by December 18. The November 30 update (**01.003.000**) is the big fix patch before it. See [every patch and what it fixed](article:gta-6-patch-notes-updates).
+> The latest GTA 6 update is version **01.003.001** (December 8, 2026), and nothing newer had come out by December 18. The November 30 update (**01.003.000**) is the big fix patch before it. See [each patch and what it fixed](article:gta-6-patch-notes-updates).
 
 > [!CONFIRMED]
 > PlayStation's own GTA VI troubleshooting page gives these PS5 steps: **pause and resume** a stuck download (or **Cancel and Delete** and download again from Game Library), check **PlayStation status**, install the **latest system software**, check **free space**, **Clear Cache and Rebuild Database** in Safe Mode, **Restore Licenses**, and turn on **Console Sharing and Offline Play** if you play on an account that doesn't own the game.
