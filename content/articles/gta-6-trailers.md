@@ -1,7 +1,7 @@
 ---
-title: "GTA 6 Trailers: Every Official Trailer in One Place"
-seoTitle: "GTA 6 Trailers: Watch Every Official Trailer"
-description: "Watch every official GTA VI trailer in one place: Trailer 1 (2023), Trailer 2 (2025), An Extended Look and the Launch Trailer (October 2026), with dates."
+title: "GTA 6 Trailers: The Official Trailers in One Place"
+seoTitle: "GTA 6 Trailers: Watch the Official Trailers"
+description: "Watch the official GTA VI trailers in one place: Trailer 1 (2023), Trailer 2 (2025), An Extended Look and the Launch Trailer (October 2026), with dates."
 answer: "Rockstar released four official GTA VI trailers before the game came out on November 19, 2026: **Trailer 1** (December 2023), **Trailer 2** (May 2025), **An Extended Look**, and the **Launch Trailer** (October 15, 2026)."
 category: news
 status: published

@@ -44,7 +44,7 @@ faqs:
   - { q: "How do you spot a unique weapon in GTA 6?", a: "Unique weapons show a **yellow (gold) gun icon** on the ground, and their names are **yellow** in the loadout and weapon locker." }
   - { q: "Is there a free rocket launcher in GTA 6?", a: "Yes, guides say: the **Hauners H-AT** is in the same underground armory as the Conspiracist Type 9, under a trailer across the road from **Griffin Shooting Range** in Balsero." }
 ---
-**Some of GTA 6's best guns cost nothing: they're hidden in shacks, bunkers, rooftops and shipwrecks around Leonida.** Here are the best ones to grab early, then a full checklist of every free unique weapon guides have found, by area. No story spoilers.
+**Some of GTA 6's best guns cost nothing: they're hidden in shacks, bunkers, rooftops and shipwrecks around Leonida.** Here are the best ones to grab early, then a full checklist of every free unique weapon guides have found, by area. Rather buy one? See the [best guns to buy](article:gta-6-best-guns). No story spoilers.
 
 > [!CONFIRMED]
 > Where to find the best-known free ones:

@@ -1,6 +1,6 @@
 ---
 title: "How to Save in GTA 6: Manual Saves, Autosave and Beds"
-seoTitle: "GTA 6: How to Save Your Game (Manual Save and Autosave)"
+seoTitle: "How to Manual Save in GTA 6 (and Does Sleeping Save?)"
 description: "How saving works in GTA 6: 15 manual slots in the pause menu, when autosave kicks in, when you can't save, cloud saves, safe loading and why beds don't save."
 answer: "To save in GTA 6, open the **pause menu**, choose **Game**, then **Save Game**, and pick one of **15 slots**. You can save in **free roam**, but not during a mission, while **wanted** or in **combat**. The game also keeps **one autosave**, made after missions. **Sleeping in a bed doesn't save**; it just skips time."
 category: gameplay

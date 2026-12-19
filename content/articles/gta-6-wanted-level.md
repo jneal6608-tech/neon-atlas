@@ -1,6 +1,6 @@
 ---
 title: 'GTA 6 Wanted Level: Stars, Heat and How to Lose the Cops'
-seoTitle: 'GTA 6 Wanted Level: 6 Stars, Heat & Losing Cops'
+seoTitle: 'How to Lose a Wanted Level in GTA 6 (All 6 Stars)'
 description: >-
   How the GTA 6 wanted level works: six stars, what white, red and hollow stars
   mean, the heat icons, what each level brings and the best way to lose each one.

@@ -1,17 +1,18 @@
 ---
-title: "How to Get a Boat in GTA 6: Free Boats, Jet Skis and 18 Marinas"
+title: "How to Get a Boat in GTA 6: Free Boats, Jet Skis and 17 Marinas"
 seoTitle: "GTA 6 Boats: How to Get a Boat or Jet Ski"
-description: "How to get a boat in GTA 6: the free boat and jet ski in the Keys, 18 marinas, the best boats to take, yachts and the key cloner, controls, anchor and fuel."
-answer: "The quickest **free boat** is Jason's **fishing boat** at the **dock behind his house** in **Key Lento**, with a **jet ski** on a trailer next to it; both are there during **Chapter 1**. After that you **take boats** from any of about **18 marinas** and docks (luxury yachts need the **key cloner**). You **can't buy or register** a boat. Hold **Left** on the D-pad and pick **Anchor** in the vehicle menu to keep one in place."
+description: "How to get a boat in GTA 6: the free boat and jet ski in the Keys, 17 marinas, the 28 watercraft in Progress, yachts and the key cloner, controls and anchor."
+answer: "The quickest **free boat** is Jason's **fishing boat** at the **dock behind his house** in **Key Lento**, with a **jet ski** on a trailer next to it; both are there during **Chapter 1**. After that you **take boats** from any of the **17 marinas** GTABase maps, or any dock (luxury yachts need the **key cloner**). You **can't buy or register** a boat. Hold **Left** on the D-pad and pick **Anchor** in the vehicle menu to keep one in place."
 category: vehicles
 status: published
 publishedAt: '2026-11-25T23:46:55Z'
 confidence: mixed
 targetQuery: gta 6 boat
 publishDate: '2026-11-25'
-updated: '2026-12-15'
-lastVerified: '2026-12-13'
+updated: '2026-12-18'
+lastVerified: '2026-12-18'
 updateLog:
+  - { date: '2026-12-18', note: 'Added our own Progress → Vehicles screenshot (the game files boats under a Watercraft tab) and a checklist of the 28 watercraft models in that tab. GTABase now maps 17 marinas, not 18 (it had Key Lento Marina twice), so the list and title are fixed. Added the Dock prompt at Jason''s jetty.' }
   - { date: '2026-12-13', note: 'Re-checked with more guides. Fixed Kenton''s boat: it''s a Hulls Sea Enchantress, not a Huntress. Added the Ultimate Edition Crest Kayak, what happens if Jason''s boat sinks, PowerPyx''s 28 boat models, and that boats can''t be refuelled.' }
   - { date: '2026-12-08', note: 'Much deeper guide: all 18 marinas by area as a checklist, every way to get a boat or jet ski (including Kenton''s dive boat and the Ultimate Edition Squalo), the boats worth taking, driving controls, anchor and auto-drive, fuel, whether you can keep a boat, tips and more FAQs.' }
 related: [gta-6-fishing, gta-6-scuba-gear-diving, gta-6-vehicle-menu-radio-podcasts]
@@ -33,6 +34,9 @@ sources:
   - { type: reported, title: "GTA 6 All Watercraft (Boats)", url: "https://www.powerpyx.com/?p=380548", publisher: "PowerPyx" }
   - { type: reported, title: "Grand Theft Auto 6 Boats List: All Boats and Jet Skis", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-boats-list-all-boats-and-jet-skis/", publisher: "games.gg" }
   - { type: reported, title: "GTA 6 Boat Sinking: Why It Happens and How to Get Your Boat Back", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-boat-sinking-why-it-happens-and-how-to-get-your-boat-back/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Watercraft: Full List & Stats", url: "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/", publisher: "Dexerto" }
+  - { type: reported, title: "GTA 6 Boats List: Airboat, Seasharks & Trackers", url: "https://www.gtaboss.gg/gta-6/vehicles/boats", publisher: "GTA Boss" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress → Vehicles on PS5, our own screenshot", url: "https://neonatlasguide.com/assets/uploads/gta-6-progress-vehicles-cars-classes.jpg", publisher: "Neon Atlas" }
   - { type: official, title: "Grand Theft Auto VI: Editions", url: "https://www.rockstargames.com/VI/editions", publisher: "Rockstar Games" }
 faqs:
   - { q: "How do you get a boat in GTA 6?", a: "Your first one is Jason's **fishing boat** (a Bombora S23) at the **dock behind his house** in Key Lento, during **Chapter 1**. After that, take any boat you find at a **marina** or dock, the same way you'd take a car." }
@@ -42,7 +46,7 @@ faqs:
   - { q: "How do you anchor a boat in GTA 6?", a: "Hold **Left** on the D-pad, go to the **Vehicle** tab and pick **Anchor**. Do the same again to raise it." }
   - { q: "How do you steal a yacht in GTA 6?", a: "Big yachts and luxury speedboats are locked until you get the **key cloner**, which comes as you progress the story. Small and older boats can be taken any time." }
 ---
-**Leonida is surrounded by water, and you can have a boat in the first hour.** Here are the ways to get one, 18 marinas, and how to drive, anchor and keep a boat, with no story spoilers.
+**Leonida is surrounded by water, and you can have a boat in the first hour.** Here are the ways to get one, the 17 marinas, the 28 boat models the game tracks, and how to drive, anchor and keep a boat, with no story spoilers.
 
 > [!CONFIRMED]
 > - Jason's **fishing boat** is at the **dock behind his house** in Key Lento during **Chapter 1**.
@@ -51,7 +55,7 @@ faqs:
 > - **Ultimate Edition** owners find the **Shitzu Squalo** at the **Washington Beach** dock from **Chapter 4**. Rockstar's own [editions page](https://www.rockstargames.com/VI/editions) lists the Squalo in the Ultimate Edition.
 
 > [!REPORTED]
-> Everything else is from guides by people playing the game (sources below). The **18 marinas** are GTABase's count; their areas come from GTA Boss's map, which says its pins are approximate. Guides **disagree** on whether you can store a boat anywhere, so we say what each one says.
+> Everything else is from guides by people playing the game (sources below). The **17 marinas** are GTABase's count; their areas come from GTA Boss's map, which says its pins are approximate. Guides **disagree** on whether you can store a boat anywhere, so we say what each one says.
 
 ## Ways to get a boat or jet ski
 
@@ -77,16 +81,15 @@ faqs:
 
 Game Rant and gta.guide describe the same steps: the hitch connects by itself, no button needed.
 
-## 18 marinas
+## 17 marinas
 
-GTABase's map lists **18** marinas. Every one is a good place to find a boat to take.
+GTABase's map lists **17** marinas (it used to list 18, with Key Lento Marina twice). Every one is a good place to find a boat to take.
 
 <!-- checklist -->
 | Marina | Area |
 | --- | --- |
 | **Brian's Boat Works & Marina** | Key Lento, Mariana County |
-| **Key Lento Marina** (GTABase lists two of this name) | Key Lento, Mariana County |
-| **Key Lento Marina** (second spot) | Key Lento, Mariana County |
+| **Key Lento Marina** | Key Lento, Mariana County |
 | **Key Lento Marina Club** | Key Lento, Mariana County |
 | **Goose Key Marina** | Southwind, Mariana County |
 | **Mariana Marina** | Mariana County: check your map |
@@ -103,20 +106,60 @@ GTABase's map lists **18** marinas. Every one is a good place to find a boat to 
 | **Shoreline Marina** | Vice City, Vice-Dale County |
 | **Salty Seagull** | Vice City, Vice-Dale County |
 
-GTA Boss also marks a marina at **Watson Bay** (Mariana County) that isn't on GTABase's list. Dexerto's map only has 5 marinas, all in the Keys and the swamp.
+GTA Boss also marks a marina at **Watson Bay** (Mariana County) that isn't on GTABase's list.
 
 ## Boats worth taking
 
 | Type | Examples | Good for |
 | --- | --- | --- |
 | **Jet ski** | Seashark Hydroblast, Seashark Azure | Speed and fun. GTABase ranks the **Seashark Hydroblast** top of all boats |
-| **Speedboat** | Dingus Como, Calder Marquis, Shitzu Squalo | Crossing open water fast, reaching islands |
+| **Speedboat** | Dingus Como, Shitzu Squalo | Crossing open water fast, reaching islands |
 | **Dive boat** | Kenton's Sea Enchantress, Rugger Fortune | [Scuba diving](article:gta-6-scuba-gear-diving), [Kenton's treasure](article:gta-6-shipwreck-treasure-kenton) and [underwater discoveries](article:gta-6-underwater-discoveries): they carry scuba gear |
 | **Fishing boat** | Jason's boat | [Fishing](article:gta-6-fishing) trips around the Keys |
 | **Airboat** | Airgator Airboat 09 | Swamps and shallow water in Grassrivers |
 | **Yacht** | Big yachts at Leaf Links | Showing off. Needs the key cloner |
 
-GTABase lists over **50 boats** in all, police boats and custom paint versions included; PowerPyx counts **28** watercraft models once you leave out the paint variants. Boats also count toward the **200 vehicles** you scan with [Waink](article:gta-6-waink-app-car-scanner) for the [100% checklist](article:gta-6-100-percent-completion), so scan every new one you see.
+## The 28 boats the game tracks
+
+![GTA 6 Progress, Vehicles screen from our own PS5 game: tabs for Cars, Bikes, Watercraft, Aircraft, Service and Standout, with the Cars tab open and Coupes showing 10 of 18 discovered](/assets/uploads/gta-6-progress-vehicles-cars-classes.jpg)
+
+*Our own Progress → Vehicles screen. The game files every boat and jet ski under its own **Watercraft** tab, third from the left: press **R1 / RB** twice from Cars. The Cars tab shown here has a **Discovered** counter per class (10 of 18 coupes on our save).*
+
+A boat joins the Watercraft list once you **drive it** or **scan it** with the [Waink app](article:gta-6-waink-app-car-scanner). PowerPyx counts **28** watercraft models and lists them in the same order as the in-game menu; Dexerto's watercraft list has the same 28 names. GTABase lists over **50** because it also counts paint variants, police boats and yachts you can't drive (like the Lurssen superyacht). Use this list to tick off the ones you've found:
+
+<!-- checklist -->
+| # | Watercraft | Notes |
+| --- | --- | --- |
+| 1 | **Airgator Airboat 09** | Airboat for the swamps |
+| 2 | **Seashark Azure** | Jet ski |
+| 3 | **Blade 500** | |
+| 4 | **Calder CB69** | |
+| 5 | **Clarion** | |
+| 6 | **Dingus Como** | Speedboat |
+| 7 | **Rugger Cretacean** | |
+| 8 | **Calder Dibnah** | |
+| 9 | **Hulls Flatdeck** | |
+| 10 | **Rugger Fortune** | Dive boat with scuba gear |
+| 11 | **Rugger Hemming** | |
+| 12 | **Seashark Hydroblast** | Jet ski; GTABase ranks it the best boat |
+| 13 | **Crest Kayak** | Ultimate Edition, by Jason's house |
+| 14 | **Calder Marquis** | |
+| 15 | **Dingus Nepa** | |
+| 16 | **Hulls Pontoon** | |
+| 17 | **Lure Predator L20S** | |
+| 18 | **Lure Predator L35P** | A police version also exists |
+| 19 | **Rugger Rhode** | |
+| 20 | **Bombora S23 CCS** | Jason's fishing boat |
+| 21 | **Hulls Sea Enchantress** | Kenton's dive boat |
+| 22 | **Seashark Sedna** | Jet ski |
+| 23 | **Calder Shasa** | |
+| 24 | **Speeder 700 GT** | |
+| 25 | **Shitzu Squalo** | Ultimate Edition, Washington Beach |
+| 26 | **Nagasaki Tao** | |
+| 27 | **Calder Torlan** | |
+| 28 | **Calder Yakuruna** | |
+
+Boats also count toward the **200 vehicles** you scan for the [100% checklist](article:gta-6-100-percent-completion), so scan every new one you see.
 
 ## Driving controls
 
@@ -130,8 +173,9 @@ Boats use the same buttons as a car, games.gg reports:
 | Sharper turn | Hold **X** while steering | Hold **A** while steering |
 | Get off | **Triangle** | **Y** |
 
-### Anchor and auto-drive
+### Dock, anchor and auto-drive
 
+- **Dock:** at Jason's jetty a **Dock** prompt appears; hold **Square** (PS5) and the boat parks itself, games.gg reports.
 - **Anchor:** hold **Left** on the D-pad, open the **Vehicle** tab, pick **Anchor** and press **X** (A on Xbox). Do it again to raise it. The boat stays put while you fish or dive. See the [vehicle menu](article:gta-6-vehicle-menu-radio-podcasts).
 - **Auto-drive:** set a waypoint on open water and turn on auto-drive like in a car. The boat finds its own way. If the waypoint is on land, it stops where the water ends. On the dive boats, one guide says tapping **Triangle** twice starts autopilot.
 

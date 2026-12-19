@@ -201,7 +201,7 @@ Five of the six Expanded stores are in **Vice-Dale County**, so Vice City and Ha
 
 ## Prices
 
-From the store menus (reported unless the box at the top says confirmed). Every standard gun is in our [full weapons list](article:gta-6-weapons-list).
+From the store menus (reported unless the box at the top says confirmed). Every standard gun is in our [full weapons list](article:gta-6-weapons-list). Not sure what to buy? Our [best guns guide](article:gta-6-best-guns) picks one per class.
 
 | Weapon | Type | Price |
 | --- | --- | --- |
