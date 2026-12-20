@@ -18,6 +18,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { ROOT, config, loadArticles, isLive, isScheduled, STATUSES, readJSON } from "../src/content.mjs";
+import { thinReport } from "./thin-pages.mjs";
 import { keywordPriority, expectedCtr, SOURCE_WEIGHT, overlap, tokens } from "../src/scoring.mjs";
 
 const args = process.argv.slice(2);
@@ -236,6 +237,12 @@ function report() {
   L.push("_Depth = words, table rows, sections and independent sources. List topics (locations, codes, all X) need more._", "");
   if (!thin.length) L.push("Every guide meets its depth target.");
   for (const x of thin.slice(0, 15)) L.push(`- **${x.a.title}** (\`${x.a.file}\`): depth ${x.score}/${x.want} · ${x.words} words · ${x.rows} rows · ${x.pubs} sources${x.confirmed ? ` · ${x.confirmed} confirmed box(es)` : ""}`);
+  { const tr = thinReport(today);
+    L.push("", "## Thin or overlapping pages: merge, retire or deepen (npm run thin)", "");
+    L.push(`_Thin = under ${tr.floor} words of its own and no full table or interactive part of our own. Merge low-search thin pages into the closest page (retire with a 301 in data/retired.json); deepen the ones people search for._`, "");
+    if (!tr.pages.length) L.push("No thin pages.");
+    for (const p of tr.pages) L.push(`- ${p.level === "thin" ? "**THIN**" : "look"} \`${p.file}\`: ${p.words} words · ${p.rows} rows · ${p.impressions} impressions → ${p.action} (${p.why})`);
+    if (tr.overlaps.length) { L.push("", "Overlapping pairs:"); for (const o of tr.overlaps) L.push(`- ${o.overlap}%${o.sameQuery ? " SAME SEARCH" : ""}: ${o.a} (${o.aWords}w, ${o.aImp} impr) ↔ ${o.b} (${o.bWords}w, ${o.bImp} impr)`); } }
   L.push("", "## Ready for a confirm-by-agreement check", "");
   if (!confirmQ.length) L.push("No reported page cites 3+ reported sources yet.");
   for (const x of confirmQ.slice(0, 10)) L.push(`- **${x.a.title}** (\`${x.a.file}\`): ${x.a.sources.filter((s) => s.type === "reported").length} reported sources, ${x.confirmed} confirmed box(es)`);

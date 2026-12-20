@@ -86,7 +86,7 @@ GTABase also lists **Jackson Firearms** (Balsero), **Richardson Hunting Supplies
 | Open the weapon wheel | Hold **L1** | Hold **LB** |
 | Switch to the **Items** tab | Press **R1** | Press **RB** |
 | Pick the mask | Right stick | Right stick |
-| Put it on / take it off | **Cross** (Put On) | **A** (Put On) |
+| Put it on / take it off | **X** (Put On) | **A** (Put On) |
 | Raise or lower a bandana or gaiter | **D-pad up / down** | **D-pad up / down** |
 
 - The mask sits at the **top of the Items wheel**. It shows **ON** in color when you're wearing it and **OFF** in gray when you're not, GTABase reports.

@@ -6,6 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, config, loadArticles, isLive } from "../src/content.mjs";
+import { thinReport } from "./thin-pages.mjs";
 
 const DIST = path.join(ROOT, "dist");
 const cfg = config();
@@ -96,6 +97,18 @@ for (const a of loadArticles()) {
   if (isLive(a, now) && !a.answer) warn(a.file, "no quick answer (front matter `answer`): answer engines quote this first");
   if (!isLive(a, now) && built) err(a.file, `not-live article (${a.status}) was published`);
 }
+// Thin and duplicate guides (npm run thin): a new page that is thin fails the build (merge it into the closest page
+// or deepen it first); older thin pages are warnings until the nightly run merges or deepens them. Two live pages
+// aimed at the same search compete with each other, so that fails too.
+const THIN_FROM = "2026-12-21";
+const thinR = thinReport(now);
+const byslug = new Map(loadArticles().map((a) => [a.slug, a]));
+for (const p of thinR.pages.filter((p) => p.level === "thin")) {
+  const a = byslug.get(p.slug);
+  const msg = `thin page: ${p.words} words of its own, ${p.rows} table rows → ${p.action} (${p.why})`;
+  if ((a.publishDate || "") >= THIN_FROM) err(a.file, msg); else warn(a.file, msg);
+}
+for (const o of thinR.overlaps.filter((o) => o.sameQuery)) err(byslug.get(o.a).file, `same target search as ${o.b}: merge them or give one a different search`);
 const idx = JSON.parse(fs.readFileSync(path.join(DIST, "search-index.json"), "utf8"));
 for (const e of idx) if (!pages.has(e.u.split("#")[0])) err("search-index.json", `points to missing page ${e.u}`);
 
@@ -119,7 +132,8 @@ for (const e of idx) if (!pages.has(e.u.split("#")[0])) err("search-index.json",
       if (!fs.existsSync(path.join(ROOT, `assets/official/${kind}/${name}.jpg`)) && !fs.existsSync(path.join(ROOT, `assets/ours/art/${t.image}.jpg`))) err(f, `image "${t.image}" not found (see the list in docs/THEORIES.md)`);
       if (!t.imageAlt) err(f, "image needs imageAlt (describe what's in the picture)");
     } else warn(f, "no image: add one from the list in docs/THEORIES.md");
-    for (const r of t.related || []) if (!loadArticles().some((a) => a.slug === r)) err(f, `related article "${r}" does not exist`);
+    const retired = JSON.parse(fs.readFileSync(path.join(ROOT, "data/retired.json"), "utf8")).items.map((x) => x.slug);
+    for (const r of t.related || []) if (!retired.includes(r) && !loadArticles().some((a) => a.slug === r)) err(f, `related article "${r}" does not exist`);
   }
   if (th.items.length && !pages.has("/theories/")) err("theories", "/theories/ page was not built");
 }

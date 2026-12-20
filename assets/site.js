@@ -103,7 +103,7 @@
     if (framed) return; // let the link open YouTube in a new tab
     e.preventDefault();
     const f = document.createElement("iframe");
-    f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.id}?autoplay=1&rel=0&playsinline=1`;
+    f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.id}?autoplay=1&rel=0&playsinline=1${box.dataset.start ? `&start=${box.dataset.start}` : ""}${box.dataset.end ? `&end=${box.dataset.end}` : ""}`;
     f.title = link.getAttribute("aria-label");
     f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
     f.referrerPolicy = "strict-origin-when-cross-origin";

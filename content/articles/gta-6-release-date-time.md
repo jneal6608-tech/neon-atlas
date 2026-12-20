@@ -13,12 +13,12 @@ status: published
 confidence: mixed
 targetQuery: gta 6 release date
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-15'
+updated: '2026-12-20'
 lastVerified: '2026-11-23'
 related:
   - gta-6-pre-load-guide
   - is-gta-6-on-pc
-  - gta-6-launch-week-everything-confirmed
+  - gta-6-editions-standard-vs-ultimate
 sources:
   - type: official
     title: 'Grand Theft Auto VI: official site ("Coming November 19, 2026")'
@@ -68,6 +68,7 @@ faqs:
       released a PC version.
 updatedAt: '2026-11-20T23:21:41.482Z'
 updateLog:
+  - { date: '2026-12-20', note: 'Merged in our release facts page: one table of the confirmed release facts (platforms, editions, prices, physical copy, bonuses, age rating, setting and leads).' }
   - date: '2026-12-15'
     note: Rewritten for the released game; the launch countdown and unlock-time table are gone.
   - date: '2026-11-23'
@@ -87,6 +88,21 @@ updateLog:
 - **November 12, 2026:** Rockstar Store physical (code-in-box) orders started shipping.
 - **November 19, 2026:** launch. The game unlocked at **midnight local time**, outlets reported from Rockstar Support; on the US PlayStation Store, some West Coast players could start at 9 PM Pacific on November 18 ([Forbes](https://www.forbes.com/sites/brianmazique/2026/11/12/gta-6-unlocks-at-midnight-on-november-19-but-millions-of-americans-can-start-playing-the-night-before/), [Tech Times](https://www.techtimes.com/articles/330648/20261113/gta-6-release-time-west-coast-players-may-start-9-pm-wednesday-not-midnight-thursday.htm)).
 - **November 23, November 30 and December 8, 2026:** the first fix updates. See [patch notes](article:gta-6-patch-notes-updates).
+
+## GTA 6 release facts at a glance
+
+| Detail | What Rockstar and the stores confirm | Full guide |
+| --- | --- | --- |
+| Release date | Thursday, **November 19, 2026** | This page |
+| Platforms | **PlayStation 5** and **Xbox Series X\|S** only | [Is GTA 6 on PC?](article:is-gta-6-on-pc) |
+| Editions | **Standard** (digital or code in box) and **Ultimate** (digital only) | [Editions](article:gta-6-editions-standard-vs-ultimate) |
+| Price (US) | Standard **$79.99**, Ultimate **$99.99** | [Editions](article:gta-6-editions-standard-vs-ultimate) |
+| Physical copy | A download code in the box, **no disc** | [Physical copy](article:gta-6-physical-copy-no-disc) |
+| Vintage Vice City Pack | Free for purchases before **November 20**, now a paid add-on | [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack) |
+| GTA+ | A free month for PlayStation Store or Microsoft Store orders made before **November 20** | [Redeem GTA+](article:gta-6-free-month-gta-plus-redeem) |
+| Age | Minimum age **17** on the US store | [Age rating](article:gta-6-age-rating-parents-guide) |
+| Setting | **Vice City** and the state of **Leonida** | [Map](article:gta-6-map-leonida-regions) |
+| Playable leads | **Jason Duval** and **Lucia Caminos** | [Characters](article:gta-6-characters) |
 
 ## Which consoles is GTA 6 on?
 

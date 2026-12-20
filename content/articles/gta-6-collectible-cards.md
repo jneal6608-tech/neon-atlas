@@ -67,7 +67,7 @@ Each **color** of a card (bronze, silver, gold, pink and so on) counts as its ow
 - **Indoors:** tables, counters, shelves and walls in houses, apartments, motels, gyms, garages, break rooms and restrooms.
 - **Outdoors:** porches, **yellow phone boxes** and **toolboxes**.
 - **Safes:** look for the code nearby (a wall, desk or postcard). Players warn that blowing a safe open can damage the card, and some codes differ between players. See [safe codes](article:gta-6-illegal-operations-safe-codes). More safes and codes: [safe locations](article:gta-6-safe-locations).
-- Most are around **Vice City, Key Lento, Port Gellhorn** and **Watson Bay**.
+- Most are around **Vice City, Key Lento, Port Gellhorn** and **Watson Bay**. For Port Gellhorn's cards on a route, see [Port Gellhorn collectibles](article:gta-6-port-gellhorn-collectibles).
 
 After you pick one up, a counter appears at the top right (for example "Los Santos Panic 1 / 24"). Track everything under **Progress → Collections → Collectible Card Sets**.
 
@@ -91,7 +91,7 @@ See the [100% checklist](article:gta-6-100-percent-completion) and [trophy list]
 
 - Players report the **Vicki** card (**Delights Dancers**) can't be found after **Chapter 2**.
 - The **Jason** card in the same set only appears from **Chapter 3**.
-- Some pickup spots at the **Starlet Motel** in Port Gellhorn reportedly close at the end of Chapter 2. Guides disagree on which card is at risk: games.gg says it's the **Victor Maravilla** card on the kitchen fridge, not Vicki. Grab all three to be safe; see [every missable](article:gta-6-missables).
+- Some pickup spots at the **Starlet Motel** in Port Gellhorn reportedly close at the end of Chapter 2. Guides disagree on which card is at risk: games.gg says it's the **Victor Maravilla** card on the kitchen fridge, not Vicki. Grab all three to be safe; see [the missables guide](article:gta-6-missables).
 - **Save manually** before you move on to a new chapter, just in case.
 
 ## Tips

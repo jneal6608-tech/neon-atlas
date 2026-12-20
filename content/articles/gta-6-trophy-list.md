@@ -12,6 +12,7 @@ publishDate: '2026-11-29'
 updated: '2026-12-18'
 lastVerified: '2026-12-18'
 updateLog:
+  - { date: '2026-12-20', note: 'Billy, Andy and Tyrone (The Lone Rider, Road to Rehabilitation, Spin On This!) are optional story missions, not Strangers & Freaks, as our own game shows.' }
   - { date: '2026-12-18', note: 'Re-checked the list: the 55-trophy count and its grades are now confirmed. Filled in the grades for the six side-job trophies (all Bronze) and marked the five side-character trophies as hidden. Added our own screenshot of where 100% Completion is tracked (for A Long Road) and a three-step trophy order.' }
   - { date: '2026-12-16', note: 'Re-checked the list against GTABase and GTA BOOM. Fixed the story count: 12 trophies are for the story, not 18, so 43 are not (we had left out six side-job trophies). Added the trophies for Andy, Kenton, Billy, Randy and Tyrone side jobs and the UFO, moved In The Beginning, Capital Offense and Ten Pin into the main tables now that they are worked out, fixed the Xbox count (55 achievements, one of them a 0G Mythic), and added a tick-off checklist showing which of our guides helps with each trophy.' }
   - { date: '2026-12-09', note: 'Linked the new unique races guide.' }
@@ -103,11 +104,11 @@ Tick them off as you go. This is our own index: each trophy points to the Neon A
 | One Last Thing | Bronze | [all 80 challenges](article:gta-6-challenges-list) |
 | Personal Best | Bronze | [gyms](article:gta-6-gyms-strength-cardio-focus) |
 | The Goodtime State | Bronze | [map](article:gta-6-map-leonida-regions) |
-| Road to Rehabilitation | Bronze | [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| Road to Rehabilitation | Bronze | [Optional story missions](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
 | This Was No Boat Accident | Bronze | [Kenton's shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
-| The Lone Rider | Bronze | [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| The Lone Rider | Bronze | [Optional story missions](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
 | Supply & Demand | Bronze | [Randy's Wish List](article:gta-6-randys-wish-list) |
-| Spin On This! | Bronze | [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| Spin On This! | Bronze | [Optional story missions](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
 | The Truth Is Out There | Bronze | [UFO and aliens](article:gta-6-ufo-aliens) |
 | Don't Touch My Deck | Silver | [collectible cards](article:gta-6-collectible-cards) |
 | You WAiNKer! | Silver | [every WAiNK scan spot](article:gta-6-waink-scan-locations) |
@@ -154,15 +155,15 @@ Tick them off as you go. This is our own index: each trophy points to the Neon A
 
 ## Side jobs for characters
 
-Each of these is a hidden **Bronze** that pops when you finish a side character's last job. None is part of the main story, and all stay open after the credits.
+Each of these is a hidden **Bronze** that pops when you finish a side character's last job. None is needed to finish the main story (Billy's, Andy's and Tyrone's are optional story missions), and all stay open after the credits.
 
 | Trophy | How to get it (reported) |
 | --- | --- |
-| **Road to Rehabilitation** (hidden) | Finish **Andy's** five jobs. **Lucia only**; he first gets in touch in **Chapter 3** and sends her to **Belville**. See [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| **Road to Rehabilitation** (hidden) | Finish **Andy's** five jobs. **Lucia only**; he first gets in touch in **Chapter 3** and sends her to **Belville**. Optional story missions, not Strangers & Freaks: [where they start](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
 | **This Was No Boat Accident** (hidden) | Finish **Kenton's** treasure jobs: dive **7 shipwrecks** for him, starting in **Chapter 1** in **Key Lento**. See [Kenton's shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
-| **The Lone Rider** (hidden) | Finish **Billy's** five dirt-bike jobs from the **Thrillbilly Mud Club**, Kelly County (from **Chapter 2**). See [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| **The Lone Rider** (hidden) | Finish **Billy's** five dirt-bike jobs from the **Thrillbilly Mud Club**, Kelly County (from **Chapter 2**). Optional story missions, not Strangers & Freaks: [where they start](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
 | **Supply & Demand** (hidden) | Finish **Randy's** car jobs at **Leonida Auto World**, Balsero (from **Chapter 3**). See [Randy's Wish List](article:gta-6-randys-wish-list) |
-| **Spin On This!** (hidden) | **Jason only**: shut down **Tyrone's** drug labs around Vice City (from **Chapter 3**). See [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| **Spin On This!** (hidden) | **Jason only**: shut down **Tyrone's** drug labs around Vice City (from **Chapter 3**). Optional story missions, not Strangers & Freaks: [where they start](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
 | **The Truth Is Out There** (hidden) | Find the **UFO** northwest of the **Starlet Motel**, Kelly County, **alone, late at night**. See [UFO and aliens](article:gta-6-ufo-aliens) |
 
 ## Collecting and scanning

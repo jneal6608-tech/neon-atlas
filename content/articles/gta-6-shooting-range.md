@@ -54,9 +54,9 @@ Unlike GTA V, they're **not inside Ammu-Nation**: each range has its own shop fo
 
 1. Talk to the **clerk** in the range's store and buy the **$5 Waiver Pass**. Each range needs its own.
 2. The courses now show on your map. Walk to a course's **clipboard table** and press **Triangle / Y**.
-3. Pick a tier with **Cross / A**. Higher tiers start **locked** until you play the one before.
+3. Pick a tier with **X / A**. Higher tiers start **locked** until you play the one before.
 4. Use your own gun if it's the right type, or **rent one for $10**. Guides agree the rentals are good enough for every gold.
-5. On the result screen, **Cross / A** retries and **Circle / B** quits.
+5. On the result screen, **X / A** retries and **Circle / B** quits.
 
 Check which tiers still need gold under **Progress → Activities → Shooting Ranges** in the [pause menu](article:gta-6-pause-menu-stats-progress).
 

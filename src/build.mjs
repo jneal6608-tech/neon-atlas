@@ -19,6 +19,9 @@ const catBy = Object.fromEntries(CATS.map((c) => [c.slug, c]));
 const ALL = loadArticles();
 const LIVE = ALL.filter((a) => isLive(a, NOW)).sort((a, b) => b.updated.localeCompare(a.updated));
 const liveBy = Object.fromEntries(LIVE.map((a) => [a.slug, a]));
+// Retired pages (data/retired.json): old article: links point at the replacement, and _redirects sends the old address there.
+const RETIRED = readJSON("data/retired.json").items;
+for (const r of RETIRED) if (!liveBy[r.slug] && liveBy[r.to]) liveBy[r.slug] = liveBy[r.to];
 const PAGES = loadPages();
 const warnings = [];
 
@@ -142,13 +145,14 @@ function renderMarkdown(md, fromUrl, ctxName) {
       link({ href: h, title, tokens }) {
         const text = this.parser.parseInline(tokens);
         if (h.startsWith("article:")) {
-          const target = liveBy[h.slice(8)];
+          const [slug, hash] = h.slice(8).split("#");
+          const target = liveBy[slug];
           if (!target) {
-            const exists = ALL.find((a) => a.slug === h.slice(8));
-            if (!exists) warnings.push(`${ctxName}: link to unknown article "${h.slice(8)}"`);
+            const exists = ALL.find((a) => a.slug === slug);
+            if (!exists) warnings.push(`${ctxName}: link to unknown article "${slug}"`);
             return text; // target not published yet: plain text, no broken link
           }
-          return `<a href="${esc(href(target.url))}">${text}</a>`;
+          return `<a href="${esc(href(target.url) + (hash ? "#" + hash : ""))}">${text}</a>`;
         }
         if (h.startsWith("/")) return `<a href="${esc(href(h))}">${text}</a>`;
         const ext = /^https?:/.test(h);
@@ -163,6 +167,13 @@ function renderMarkdown(md, fromUrl, ctxName) {
   // "<!-- checklist -->" on the line before a table turns it into a "mark as found" checklist (ticks saved in the
   // reader's browser by site.js). Used for collectible and location lists.
   let html = marked.parse(md).replace(/(<!-- checklist -->\s*)?<table>/g, (_, ck) => `<div class="table-wrap${ck ? " checklist" : ""}" tabindex="0" role="region" aria-label="${ck ? "Checklist: tick what you've found" : "Table (scrolls sideways on small screens)"}"><table>`).replace(/<\/table>/g, "</table></div>");
+  // Phones: tables with 3+ columns become stacked cards under 640px (styles.css). Each cell gets its column name.
+  html = html.replace(/<div class="table-wrap([^"]*)"([^>]*)><table>([\s\S]*?)<\/table>/g, (all, cls, attrs, inner) => {
+    const heads = [...((inner.match(/<thead>([\s\S]*?)<\/thead>/) || [])[1] || "").matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => m[1].replace(/<[^>]+>/g, "").trim());
+    if (heads.length < 3) return all;
+    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => { let i = 0; return "<tr>" + cells.replace(/<td(?=[\s>])/g, () => `<td data-label="${esc(heads[i++] || "")}"`) + "</tr>"; });
+    return `<div class="table-wrap cards${cls}"${attrs}><table>${body}</table>`;
+  });
   // Spoilers: a click-to-reveal box. The text stays in the page (search engines still read it), it's just hidden until opened.
   html = html.replace(/<blockquote>\s*<p>\[!SPOILER\]\s*([\s\S]*?)<\/blockquote>/g, (_, inner) =>
     `<details class="spoiler"><summary><span class="spoiler-btn"><span class="sp-show">View spoiler</span><span class="sp-hide">Hide spoiler</span></span><span class="spoiler-note">Story spoilers inside. Click to reveal.</span></summary><div class="spoiler-body">${/^<\/p>/.test(inner) ? inner.replace(/^<\/p>\s*/, "") : "<p>" + inner}</div></details>`);
@@ -238,6 +249,7 @@ ${gtm ? `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${gt
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="${href("/")}" aria-label="${esc(cfg.name)} home">${LOGO}<span class="brand-name">${esc(cfg.name)}</span><span class="brand-tag">Unofficial GTA VI guide</span></a>
+    <a class="search-link" href="${href("/search/")}" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="sr">Menu</span><span class="bars" aria-hidden="true"></span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main"><ul>${nav}</ul></nav>
     <form class="header-search" role="search" action="${href("/search/")}" method="get">
@@ -389,6 +401,22 @@ function video(id, label, fromUrl, credit = "rockstar") {
   // A real link to the video: plays inline on the site (site.js), and opens YouTube wherever embedding is blocked.
   return `<div class="yt" data-id="${esc(id)}"><a class="yt-play" href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener" aria-label="Play ${esc(label)}, ${who.aria}"><img src="https://i.ytimg.com/vi/${esc(id)}/maxresdefault.jpg" data-alt-src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" data-fallback="${fallback ? href(fallback) : ""}" alt="" loading="lazy" width="1280" height="720"><span class="yt-btn" aria-hidden="true"></span><span class="yt-title">${esc(label)}</span></a><p class="yt-credit">${who.text} <a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener" target="_blank" class="ext">Open on YouTube</a></p></div>`;
 }
+// Another creator's YouTube video, cued to the exact moment: {{theirvideo:VIDEOID@3:12-3:40|What it shows|Channel name}}.
+// It plays in YouTube's own player (allowed by YouTube, the creator gets the view); the channel is credited under it.
+// No thumbnail of theirs is shown as our image (no third-party images): the poster is our own styled box.
+const toSec = (t) => (t ? String(t).split(":").reduce((a, b) => a * 60 + Number(b), 0) : 0);
+const fmtSec = (n) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, "0")}`;
+function theirVideo(arg, rest, ctx) {
+  const [id, range = ""] = String(arg).split("@");
+  const [from, to] = range.split("-");
+  const [label = "Watch this moment", channel = ""] = decode(rest || "").split("|").map((x) => x.trim());
+  const start = toSec(from), end = toSec(to);
+  if (!/^[\w-]{11}$/.test(id)) warnings.push(`${ctx}: theirvideo has a bad video id "${id}"`);
+  if (!channel) warnings.push(`${ctx}: theirvideo ${id} needs the channel name to credit`);
+  const watch = `https://www.youtube.com/watch?v=${esc(id)}${start ? `&amp;t=${start}s` : ""}`;
+  const when = start ? `Starts at ${fmtSec(start)}${end ? `, ${end - start} seconds` : ""}` : "";
+  return `<div class="yt yt-theirs" data-id="${esc(id)}"${start ? ` data-start="${start}"` : ""}${end ? ` data-end="${end}"` : ""}><a class="yt-play" href="${watch}" target="_blank" rel="noopener" aria-label="Play ${esc(label)}, video by ${esc(channel)} on YouTube${when ? ", " + when.toLowerCase() : ""}"><span class="yt-btn" aria-hidden="true"></span><span class="yt-title">${esc(label)}</span>${when ? `<span class="yt-when">${when}</span>` : ""}</a><p class="yt-credit">Video by <strong>${esc(channel)}</strong> on YouTube. <a href="${watch}" rel="noopener" target="_blank" class="ext">Watch on YouTube</a></p></div>`;
+}
 // Videos Rockstar hosts only in its own player (no YouTube upload we could verify): the poster links to Rockstar's page.
 function rockstarVideo(url, label, img, fromUrl) {
   const href = linker(fromUrl);
@@ -401,6 +429,7 @@ function shortcodes(html, fromUrl) {
     switch (name) {
       case "video": return video(arg, label || "Watch the trailer", fromUrl);
       case "ourvideo": return video(arg, label || "Watch our gameplay", fromUrl, "ours");
+      case "theirvideo": return theirVideo(arg, label, fromUrl);
       case "launchtrailer": return rockstarVideo(...LAUNCH_TRAILER, fromUrl);
       case "videos": return `<div class="video-row">${rockstarVideo(...LAUNCH_TRAILER, fromUrl)}${[["QdBZY2fkU-0", "Trailer 1"], ["VQRLujxTm3c", "Trailer 2"], ["tJbzMqJGH4k", "An Extended Look"]].map(([i, l]) => video(i, l, fromUrl)).join("")}</div>`;
       case "countdown": return countdownHtml();
@@ -521,21 +550,21 @@ ${upcoming}</div>`;
   const catArt = { guides: "gta-6-pre-load-guide-card", characters: "char-lucia-caminos", locations: "region-leonida-keys", vehicles: "gta-6-vehicles-named-so-far-card", gameplay: "region-port-gellhorn", news: "gta-6-launch-week-everything-confirmed-card" };
   // fan theories mixed in between sections as you scroll (hottest first, debunked ones stay on /theories/)
   const tBreak = (i) => (THEORY_OPEN[i] ? theoryFeature(THEORY_OPEN[i], url) : "");
-  const trailers = liveBy["gta-6-trailers"], quiz = liveBy["gta-6-character-quiz"], map = liveBy["gta-6-map-leonida-regions"], chars = liveBy["gta-6-characters"];
+  const trailers = LIVE.find((a) => a.slug === "gta-6-trailers"), quiz = liveBy["gta-6-character-quiz"], map = liveBy["gta-6-map-leonida-regions"], chars = liveBy["gta-6-characters"];
   const body = `<section class="hero">${ART("home-hero") ? `<img class="hero-art" src="${href(ART("home-hero"))}" alt="" width="2000" height="900" fetchpriority="high">${IS_OFFICIAL(ART("home-hero")) ? `<span class="hero-credit">Image: Rockstar Games</span>` : ""}` : ""}<div class="wrap hero-inner"><div class="hero-copy">
   <p class="hero-tags"><span class="eyebrow">Unofficial GTA 6 guide · Sourced &amp; verified</span><a class="fresh-pill" href="#fresh-h"><span class="live-dot" aria-hidden="true"></span> Updated daily</a></p>
-  <h1>Every GTA 6 answer, <span class="grad">checked</span> before you read it.</h1>
-  <p class="dek">Money, stealing and selling cars, the wanted level, collectibles and the map of Leonida. Every claim is labeled <strong>confirmed</strong>, <strong>reported</strong> or <strong>unconfirmed</strong>. New guides arrive as we play.</p>
+  <h1>GTA 6 answers, <span class="grad">checked</span> before you read them.</h1>
+  <p class="dek">Money, stealing and selling cars, the wanted level, collectibles and the map of Leonida. Every answer is checked against Rockstar, our own play and guides that played the game. New guides arrive as we play.</p>
   <form class="hero-search" role="search" action="${href("/search/")}" method="get"><label class="sr" for="q-hero">Search</label><input id="q-hero" name="q" type="search" placeholder="Try “sell cars”, “wanted level”, “heal”"><button type="submit">Search</button></form>
   ${ourFreshHtml(url)}
 </div></div></section>
 <div class="wrap">
-${LIVEFEED.length ? `<section class="live-strip" aria-labelledby="ls-h"><p class="live-strip-h" id="ls-h"><span class="live-dot" aria-hidden="true"></span> Live launch updates</p><ol>${LIVEFEED.slice(0, 3).map((e) => `<li><time datetime="${e.time}">${fmtLiveTime(e.time)}</time> ${new Marked().parseInline(e.text)}</li>`).join("")}</ol><a class="btn btn-ghost" href="${href(LIVE_URL)}">All live updates →</a></section>` : ""}
+${LIVEFEED.length ? `<section class="live-strip" aria-labelledby="ls-h"><p class="live-strip-h" id="ls-h"><span class="live-dot" aria-hidden="true"></span> Latest updates</p><ol>${LIVEFEED.slice(0, 3).map((e) => `<li><time datetime="${e.time}">${fmtLiveTime(e.time)}</time> ${new Marked().parseInline(e.text)}</li>`).join("")}</ol><a class="btn btn-ghost" href="${href(LIVE_URL)}">All live updates →</a></section>` : ""}
 <section class="fresh" aria-labelledby="fresh-h">
-  <div class="fresh-head"><p class="fresh-kicker"><span class="live-dot" aria-hidden="true"></span> Always current</p><h2 id="fresh-h">Updated daily</h2><p>GTA VI news moves fast in launch week. Neon Atlas is updated every day, so the unlock times, pre-load details, patches and server status you read here are the latest we've verified.</p></div>
+  <div class="fresh-head"><p class="fresh-kicker"><span class="live-dot" aria-hidden="true"></span> Always current</p><h2 id="fresh-h">Updated daily</h2><p>Neon Atlas is updated every day, so the patches, prices, store stock and guide details you read here are the latest we've verified.</p></div>
   <ol class="fresh-steps">
     <li><b>Every day<span class="sr">:</span></b> <span>We check Rockstar's official GTA VI pages, Newswire and support site for anything new or changed.</span></li>
-    <li><b>Verified first<span class="sr">:</span></b> <span>New details are checked and labeled <strong>confirmed</strong>, <strong>reported</strong> or <strong>unconfirmed</strong> before they go live.</span></li>
+    <li><b>Verified first<span class="sr">:</span></b> <span>New details are checked against Rockstar, our own play and guides that played the game before they go live.</span></li>
     <li><b>Timestamped<span class="sr">:</span></b> <span>Every page shows when it was last updated and last verified, so you always know how fresh it is.</span></li>
   </ol>
   ${SITE_UPDATED ? `<p class="fresh-last">Last updated: <time datetime="${SITE_UPDATED}">${fmtLiveTime(SITE_UPDATED)}</time>${LIVEFEED.length ? ` · <a href="${href(LIVE_URL)}">Follow the live updates →</a>` : ""}</p>` : ""}
@@ -566,14 +595,14 @@ ${tBreak(4)}
 if (LIVEFEED.length) {
   const url = LIVE_URL;
   const href = linker(url);
-  const items = [["Home", "/"], ["News & Updates", "/news/"], ["Launch live updates", url]];
+  const items = [["Home", "/"], ["News & Updates", "/news/"], ["Latest updates", url]];
   const entry = (e) => `<li class="live-entry" id="u-${String(e.time).replace(/[^0-9]/g, "")}"><time datetime="${e.time}">${fmtLiveTime(e.time)}</time>${e.confidence ? ` ${badge(e.confidence)}` : ""}<p>${new Marked().parseInline(e.text)}</p>${e.link ? `<p class="small"><a href="${href(e.link.startsWith("article:") ? (liveBy[e.link.slice(8)]?.url || "/") : e.link)}">${esc(e.linkText || "Full answer →")}</a></p>` : ""}</li>`;
-  const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Live · newest first</p><h1>GTA 6 launch: live updates</h1><p class="dek">Every confirmed GTA VI launch development as it happens: unlock times, patches, server status and new answers. Each entry is timestamped (US Eastern) and labeled.</p></header>
+  const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Live · newest first</p><h1>GTA 6 latest updates</h1><p class="dek">Every confirmed GTA VI change as it happens: patches, store stock, server status and new answers. Each entry is timestamped (US Eastern).</p></header>
 ${countdownHtml()}
 <ol class="live-list">${LIVEFEED.map(entry).join("")}</ol></div>`;
-  const ld = [{ "@context": "https://schema.org", "@type": "LiveBlogPosting", headline: "GTA 6 launch: live updates", description: "Timestamped, sourced GTA VI launch updates.", url: abs(url), coverageStartTime: "2026-11-15T00:00:00-05:00", dateModified: String(LIVEFEED[0].time).length > 10 ? new Date(LIVEFEED[0].time).toISOString() : LIVEFEED[0].time, publisher: { "@type": "Organization", name: cfg.name, logo: { "@type": "ImageObject", url: abs("/assets/logo-512.png") } }, about: { "@type": "VideoGame", name: "Grand Theft Auto VI" }, liveBlogUpdate: LIVEFEED.slice(0, 30).map((e) => ({ "@type": "BlogPosting", headline: e.text.replace(/[*_`]/g, "").slice(0, 110), articleBody: e.text.replace(/[*_`]/g, ""), datePublished: String(e.time).length > 10 ? new Date(e.time).toISOString() : e.time })) }, crumbLD(items)];
-  write(url, layout({ url, title: "GTA 6 Launch Live Updates", description: "Live, timestamped GTA VI launch updates: unlock times, pre-load, patches, server status and every new verified answer, newest first.", body, jsonld: ld, image: ART("gta-6-launch-week-everything-confirmed-share"), bodyClass: "page-live" }));
-  searchIndex.push({ t: "GTA 6 launch: live updates", d: LIVEFEED[0].text.replace(/[*_`]/g, ""), u: url, c: "Live", k: "mixed", h: "", b: LIVEFEED.map((e) => e.text).join(" ").slice(0, 1800), q: "" });
+  const ld = [{ "@context": "https://schema.org", "@type": "LiveBlogPosting", headline: "GTA 6 latest updates", description: "Timestamped, sourced GTA VI updates.", url: abs(url), coverageStartTime: "2026-11-15T00:00:00-05:00", dateModified: String(LIVEFEED[0].time).length > 10 ? new Date(LIVEFEED[0].time).toISOString() : LIVEFEED[0].time, publisher: { "@type": "Organization", name: cfg.name, logo: { "@type": "ImageObject", url: abs("/assets/logo-512.png") } }, about: { "@type": "VideoGame", name: "Grand Theft Auto VI" }, liveBlogUpdate: LIVEFEED.slice(0, 30).map((e) => ({ "@type": "BlogPosting", headline: e.text.replace(/[*_`]/g, "").slice(0, 110), articleBody: e.text.replace(/[*_`]/g, ""), datePublished: String(e.time).length > 10 ? new Date(e.time).toISOString() : e.time })) }, crumbLD(items)];
+  write(url, layout({ url, title: "GTA 6 Latest Updates: Patches, News and Changes", description: "Timestamped GTA VI updates: patches, Rockstar Store stock, server status and new verified answers, newest first.", body, jsonld: ld, image: ART("gta-6-launch-week-everything-confirmed-share"), bodyClass: "page-live" }));
+  searchIndex.push({ t: "GTA 6 latest updates", d: LIVEFEED[0].text.replace(/[*_`]/g, ""), u: url, c: "Live", k: "mixed", h: "", b: LIVEFEED.map((e) => e.text).join(" ").slice(0, 1800), q: "" });
 }
 
 // ---------- fan theories ----------
@@ -592,7 +621,7 @@ if (THEORIES.items.length) {
   const counts = Object.fromEntries(Object.keys(THEORY_STATUS).map((k) => [k, THEORIES.items.filter((t) => t.status === k).length]));
   const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><p class="eyebrow">${badge("theory")} Updated <time datetime="${THEORIES.updated}">${fmtDate(THEORIES.updated)}</time></p><h1>GTA 6 fan theories</h1>
 <p class="dek">The biggest GTA VI theories the community is debating right now, from Lucia's loyalty to returning characters. Each one shows what fans point to, the case against, and where fans are discussing it. Then you decide.</p></header>
-<aside class="callout callout-note theory-note"><p class="callout-label">Theories, not facts</p><p>Everything on this page is fan speculation, refreshed nightly from what people are discussing. The case against each theory uses Rockstar's official information. For confirmed facts, see our <a href="${href("/news/gta-6-launch-week-everything-confirmed/")}">launch-week fact sheet</a>. We don't cover leaks.</p></aside>
+<aside class="callout callout-note theory-note"><p class="callout-label">Theories, not facts</p><p>Everything on this page is fan speculation, refreshed nightly from what people are discussing. The case against each theory uses Rockstar's official information. For confirmed facts, see our <a href="${href("/guides/gta-6-release-date-time/")}">release facts</a>. We don't cover leaks.</p></aside>
 <ul class="t-key">${Object.entries(THEORY_STATUS).map(([k, [l, n]]) => `<li><span class="t-status t-${k}">${l}</span> ${esc(n)}${counts[k] ? ` <span class="muted">(${counts[k]})</span>` : ""}</li>`).join("")}</ul>
 <div class="theory-list">${THEORIES.items.map((t) => theoryCard(t, url)).join("")}</div>
 <p class="small muted">Votes are anonymous: we store a random ID in a cookie so you can change your vote, and nothing else. Percentages appear once a theory has 10 votes.</p></div>`;
@@ -604,20 +633,20 @@ if (THEORIES.items.length) {
 }
 
 // ---------- FAQ ----------
+// A short hub, not a copy of every article's FAQ: the most-searched guides' first question each (up to 60),
+// grouped by section, each linking to the guide that answers it in full. No FAQPage schema here.
 {
   const url = "/faq/";
   const href = linker(url);
-  const extra = readJSON("data/faq.json").items; // site-level FAQs managed in the CMS
+  const GSC = (() => { try { return readJSON("data/gsc/latest.json").pages || []; } catch { return []; } })();
+  const imp = Object.fromEntries(GSC.map((g) => [new URL(g.page).pathname, g.impressions]));
+  const ranked = LIVE.filter((a) => a.faqs.length).sort((x, y) => (imp[y.url] || 0) - (imp[x.url] || 0) || (x.featuredRank || 99) - (y.featuredRank || 99)).slice(0, 60);
   const groups = {};
-  for (const f of [...extra.map((e) => ({ ...e, article: liveBy[e.article] })), ...faqAll]) {
-    if (!f.article) continue;
-    (groups[f.article.category] ||= []).push(f);
-  }
+  for (const a of ranked) (groups[a.category] ||= []).push({ q: a.faqs[0].q, article: a });
   const items = [["Home", "/"], ["FAQ", url]];
-  const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><h1>GTA VI FAQ</h1><p class="dek">Short, sourced answers to the questions people ask most. Each links to the full guide with sources.</p></header>
-${CATS.filter((c) => groups[c.slug]).map((c) => `<section aria-labelledby="fq-${c.slug}"><h2 id="fq-${c.slug}">${esc(c.name)}</h2>${groups[c.slug].map((f) => `<details><summary>${esc(f.q)}</summary><div>${new Marked().parseInline(f.a)} <a href="${href(f.article.url)}">Full answer &amp; sources →</a></div></details>`).join("")}</section>`).join("")}</div>`;
-  const faqLD = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: CATS.flatMap((c) => groups[c.slug] || []).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: decode(new Marked().parseInline(f.a).replace(/<[^>]+>/g, "")) + ` Full answer: ${abs(f.article.url)}` } })) };
-  write(url, layout({ url, title: "GTA 6 FAQ: Quick, Sourced Answers", description: "Quick answers to the most-asked GTA VI questions (money, cars, the wanted level, collectibles, controls), each linked to a sourced guide.", body, jsonld: [crumbLD(items), faqLD] }));
+  const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><h1>GTA VI FAQ</h1><p class="dek">The questions people search most, each answered in full, with sources, in its guide.</p></header>
+${CATS.filter((c) => groups[c.slug]).map((c) => `<section aria-labelledby="fq-${c.slug}"><h2 id="fq-${c.slug}">${esc(c.name)}</h2><ul class="faq-hub">${groups[c.slug].map((f) => `<li><a href="${href(f.article.url)}">${esc(f.q)}</a> <span class="small">${esc(f.article.title)}</span></li>`).join("")}</ul></section>`).join("")}</div>`;
+  write(url, layout({ url, title: "GTA 6 FAQ: The Most-Asked Questions", description: "The GTA VI questions people search most (money, cars, the wanted level, collectibles, controls), each linked to the guide that answers it.", body, jsonld: [crumbLD(items)] }));
   for (const f of faqAll) searchIndex.push({ t: f.q, d: f.a.replace(/[*_`\[\]]/g, "").replace(/\(article:[^)]+\)/g, ""), u: f.article.url, c: "FAQ", k: f.article.confidence, h: "", b: "", q: "" });
 }
 
@@ -681,7 +710,8 @@ write("/404.html", layout({ url: "/404.html", title: "Page not found", descripti
   const feedItems = LIVE.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${abs(a.url)}</link><guid>${abs(a.url)}</guid><pubDate>${new Date(a.updatedAt || a.updated + "T12:00:00Z").toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join("");
   fs.writeFileSync(path.join(DIST, "feed.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(cfg.name)}</title><link>${abs("/")}</link><atom:link href="${abs("/feed.xml")}" rel="self" type="application/rss+xml"/><lastBuildDate>${NOW.toUTCString()}</lastBuildDate><description>${esc(cfg.tagline)}</description><language>${cfg.language}</language>${feedItems}</channel></rss>\n`);
   // Redirects (Cloudflare static assets): the empty Missions section was removed on 2026-12-15.
-  fs.writeFileSync(path.join(DIST, "_redirects"), "/missions /guides/ 301\n/missions/ /guides/ 301\n");
+  const retiredLines = RETIRED.map((r) => { const to = r.to.startsWith("/") ? r.to : liveBy[r.to]?.url; return to ? `${r.from.replace(/\/$/, "")} ${to} 301\n${r.from} ${to} 301\n` : ""; }).join("");
+  fs.writeFileSync(path.join(DIST, "_redirects"), "/missions /guides/ 301\n/missions/ /guides/ 301\n" + retiredLines);
   // Cloudflare Pages headers: security + caching
   fs.writeFileSync(path.join(DIST, "_headers"), `/*
   X-Content-Type-Options: nosniff

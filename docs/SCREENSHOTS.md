@@ -1,3 +1,5 @@
+> **Retired 2026-12-20.** The screenshot list now lives only in the checklist artifact (https://claude.ai/artifact/TtqP3eTYf2v4VvxjiK3aKT). Everything below was copied there on 2026-12-20; don't add to this file.
+
 # Screenshots to take
 
 This is the user's list of in-game screenshots we still need. Each one replaces an official Rockstar cover with our own
@@ -472,3 +474,21 @@ These guides still use an official Rockstar picture as the cover. One of your ow
 - [ ] **Block mid-fight:** in a locked-on fist fight, hold Cross as the NPC swings, guard pose on screen. Reference: https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples. Article: `gta-6-fighting-weave-tackle`
 - [ ] **Jason's Time & Money page:** pause → Progress → Stats → Jason → Time & Money, to set beside Lucia's. Reference: https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6. Article: `gta-6-how-to-make-money`
 - [ ] **Moses payout on the map:** Port Gellhorn, open the map and hover Moses' garage so the car payout shows (Chapter 2 on). Reference: https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6. Article: `gta-6-how-to-make-money`
+
+## New guides (2026-12-19)
+- [ ] **Kingpin Bowling Orca watch:** inside the Kingpin Bowling hideout behind Moses's garage, south Port Gellhorn, the round table with the Crowex Octane 'Orca' in the room with the security monitors, daytime, as Jason. Reference: https://beebom.com/gta-6-luxury-watches-locations/. Article: `gta-6-port-gellhorn-collectibles`
+- [ ] **Port Gellhorn caged court:** the caged basketball court off Gellhorn Ave with all 4 hoops in frame, daytime. Reference: https://www.pushsquare.com/guides/gta-6-port-gellhorn-collectibles-and-secrets-walkthrough. Article: `gta-6-port-gellhorn-collectibles`
+- [ ] **Target Deck list:** Map → Activities → Target Deck with Bret's current deck and its search areas, as Jason. Reference: https://powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/. Article: `gta-6-bret-target-decks-unique-animals`
+- [ ] **Unique Panther on Belpoint Island:** south end of Belpoint Island, west of Capri, the unique panther (or its photo prompt) on screen, daytime, as Jason. Reference: https://beebom.com/best-animals-to-hunt-in-gta-6/. Article: `gta-6-bret-target-decks-unique-animals`
+- [ ] **Drone progress:** Progress → Activities → Top Fun Drones showing sites and best times. Reference: https://finalboss.io/gta-6-drone-time-trials. Article: `gta-6-drone-races-top-fun`
+- [ ] **Top Fun van:** at a Top Fun drone van (e.g. Moreau Sawmill) with the trial menu and par time on screen, daytime. Reference: https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/. Article: `gta-6-drone-races-top-fun`
+- [ ] **Badger radio tower TV:** the control room at the top of the Badger R&D radio tower in Key Lento, the TV showing the Malibu logo, as Jason. Reference: https://games.gg/grand-theft-auto-vi/guides/how-to-find-secret-2002-vice-city-portal-gta-6/. Article: `gta-6-easter-eggs`
+- [ ] **Cool Dog on the jet ski:** open water in Gambit Bay, west of Key Lento, Cool Dog in sunglasses on his jet ski beside you, daytime. Reference: https://beebom.com/gta-6-jet-ski-dog/. Article: `gta-6-easter-eggs`
+- [ ] **Strangers & Freaks marker:** the map near Hamlet (Chapter 1 or later), zoomed on an Optional Mission icon with its info card. Reference: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions. Article: `gta-6-strangers-and-freaks`
+- [ ] **Strangers & Freaks trophy progress:** PS5 trophy list with the Strangers & Freaks trophy selected showing x/8. Reference: https://www.gtabase.com/gta-6/strangers-missions/. Article: `gta-6-strangers-and-freaks`
+- [ ] **Tattoo map counter:** Map → Style → Tattoos with the studio list and counter. Reference: https://www.powerpyx.com/gta-6-all-tattoo-studios-locations/. Article: `gta-6-tattoo-studios`
+- [ ] **Tattoo shop menu:** inside The Inked Mermaid, north Key Lento, daytime, the Tattoos & Piercings menu on a design with its prices. Reference: https://games.gg/grand-theft-auto-vi/guides/best-tattoo-shops-in-gta-6/. Article: `gta-6-tattoo-studios`
+- [ ] **Stunt jump counter:** Progress → Activities → Stunts with Stunt Jumps highlighted, then R3 for region totals. Reference: https://finalboss.io/gta-6-stunt-jump-locations. Article: `gta-6-stunt-jumps`
+- [ ] **Key Lento Bridge stunt jump:** the old disused Key Lento Bridge, west end of the gap, jump marker and map card visible, daytime. Reference: https://www.gtabase.com/gta-6/map/?feature=stunt-jumps. Article: `gta-6-stunt-jumps`
+- [ ] **Watches in the wardrobe:** Jason's wardrobe → Accessories → Watches, owned and locked. Reference: https://games.gg/grand-theft-auto-vi/guides/can-you-sell-watches-in-gta-6/. Article: `gta-6-luxury-watches`
+- [ ] **Discovered Styles counter:** Progress → Collections → Exploration → Discovered Styles with the watch count. Reference: https://www.gtabase.com/gta-6/map/?feature=luxury-watch. Article: `gta-6-luxury-watches`
