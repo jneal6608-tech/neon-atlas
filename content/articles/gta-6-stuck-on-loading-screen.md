@@ -9,9 +9,10 @@ publishedAt: '2026-11-20T23:47:20Z'
 confidence: mixed
 targetQuery: gta 6 stuck on loading screen
 publishDate: '2026-11-20'
-updated: '2026-12-18'
-lastVerified: '2026-12-18'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 updateLog:
+  - { date: '2026-12-20', note: 'Settled the open claims: the autosave fixes now come straight from the November 30 and December 8 patch notes, the Xbox steps are Xbox''s own menu paths, and the lower-video-output step is now a plain two-minute test. Took off what players said about it and about error CE-108255-1. Still no update newer than December 8.' }
   - { date: '2026-12-18', note: 'Re-checked every PS5 step against PlayStation''s own GTA VI troubleshooting page and error-code list, which now back the download, space, license, Safe Mode and error-code steps. Added a protect-your-save step with our own Save screen, the quicker way to check the space the game needs, and Restore License from the game tile. Dropped a system software version number no official page gives. Still no update newer than December 8.' }
   - { date: '2026-12-15', note: 'Rewrote the guide for the game as it is now: the three post-launch patches and which ones fixed black screens, exact PS5 and Xbox menu paths for each step, Restore Licenses and Console Sharing for a padlock, a stalled-download fix, the lower-video-output test, PS5 error codes, a step-by-step checklist table and a "what not to delete" table.' }
 related: [gta-6-patch-notes-updates, gta-6-how-to-save, gta-6-pre-load-guide]
@@ -39,13 +40,12 @@ faqs:
 **If GTA 6 is stuck on the loading screen, update the game to the latest version (01.003.001) and power your console off completely, then start it again.** Most hangs clear with those two steps; if yours doesn't, work down the checklist below, which goes from the quickest fix to the slowest and never touches your saves.
 
 > [!CONFIRMED]
-> The latest GTA 6 update is version **01.003.001** (December 8, 2026), and nothing newer had come out by December 18. The November 30 update (**01.003.000**) is the big fix patch before it. See [each patch and what it fixed](article:gta-6-patch-notes-updates).
+> The latest GTA 6 update is version **01.003.001** (December 8, 2026), and nothing newer had come out by December 20. The November 30 update (**01.003.000**) is the big fix patch before it. See [each patch and what it fixed](article:gta-6-patch-notes-updates).
 
 > [!CONFIRMED]
 > PlayStation's own GTA VI troubleshooting page gives these PS5 steps: **pause and resume** a stuck download (or **Cancel and Delete** and download again from Game Library), check **PlayStation status**, install the **latest system software**, check **free space**, **Clear Cache and Rebuild Database** in Safe Mode, **Restore Licenses**, and turn on **Console Sharing and Offline Play** if you play on an account that doesn't own the game.
 
-> [!REPORTED]
-> The Xbox steps, the wait, the full power-off and the lower video output are general console steps plus what players and troubleshooting guides report working for GTA 6 (sources below). Rockstar hasn't named a single cause of loading hangs, and results vary, so test after each step.
+The Xbox menu paths are Xbox's own. Rockstar hasn't named a single cause of loading hangs, so **test the game after each step** and stop as soon as it loads.
 
 ## Quick checklist: try these in order
 
@@ -133,7 +133,7 @@ Restoring licenses doesn't touch your saves.
 
 ## 9. Try a lower video output
 
-Some players got past freezes and black screens by lowering the video output; others changed it and saw no difference. It takes two minutes to test, and you can switch back afterwards.
+A quick test that rules out your TV settings. It takes two minutes, and you can switch back afterwards.
 
 - **PS5:** **Settings → Screen and Video → Video Output**: Resolution **1080p**, **HDR off**, **120 Hz Output off**. Restart and try again.
 - **Xbox Series X|S:** **Settings → General → TV & display options**: refresh rate **60 Hz**, **variable refresh rate (VRR) off**.
@@ -158,7 +158,7 @@ Back up first: upload your saves to **PS Plus cloud storage** or a USB drive on 
 
 ## Only one save won't load?
 
-If the game loads but **one save** hangs, load a different **manual slot** or an older save, and **don't delete** the one that failed. Players report the patches fixed several autosave problems, so update first. See [how to save](article:gta-6-how-to-save).
+If the game loads but **one save** hangs, load a different **manual slot** or an older save, and **don't delete** the one that failed. The **November 30** and **December 8** updates both fixed autosave problems, so update first. See [how to save](article:gta-6-how-to-save).
 
 ## What not to do
 
@@ -175,7 +175,7 @@ These are general PlayStation codes, not GTA-only ones. The meanings are PlaySta
 
 | Code | What it means | First thing to try |
 | --- | --- | --- |
-| **CE-108255-1** | An error with the game | Update the game (players still report it after the patches) |
+| **CE-108255-1** | An error with the game | Update the game |
 | **CE-107750-0** | An error while playing | Power off, unplug for 5 minutes, update game and console |
 | **CE-109573-5** | An error starting the game | Restart, then delete and reinstall |
 | **CE-100028-1** | Not enough free space | Free up space in Settings → Storage |
