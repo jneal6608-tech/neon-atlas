@@ -16,6 +16,7 @@
     "test:browser": "node tools/browser-test.mjs",
     "test": "node src/build.mjs && node tools/check.mjs && node tools/browser-test.mjs",
     "report": "node tools/editorial.mjs report",
+    "thin": "node tools/thin-pages.mjs",
     "editorial": "node tools/editorial.mjs",
     "keywords": "node tools/keywords.mjs",
     "cms": "npx --yes decap-server@3.11.3",
