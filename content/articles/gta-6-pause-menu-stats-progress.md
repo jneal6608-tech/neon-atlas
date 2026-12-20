@@ -90,7 +90,7 @@ updateLog:
   - date: '2026-12-15'
     note: "Added Lucia's Progress → Stats Time & Money page from our own screenshot."
   - date: '2026-12-04'
-    note: Added how to see which chapter you're in (reported).
+    note: Added how to see which chapter you're in.
   - date: '2026-11-24'
     note: Added the Progress → Stats page from our own screenshot.
   - date: '2026-11-22'
