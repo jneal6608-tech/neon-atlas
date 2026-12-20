@@ -115,18 +115,18 @@ if (!/email app should open/.test(await p.textContent(".form-status"))) fail("co
 // TOC anchors scroll to existing headings
 await p.goto(BASE + "/guides/gta-6-editions-standard-vs-ultimate/");
 for (const a of await p.$$eval(".toc a", (as) => as.map((x) => x.getAttribute("href")))) if (!(await p.$(a))) fail("toc", `anchor ${a} has no target`);
-// trailers: inline player on the site itself
-await p.goto(BASE + "/news/gta-6-trailers/");
+// our video: inline player on the site itself
+await p.goto(BASE + "/gameplay/gta-6-first-10-minutes/");
 await p.click(".yt-play >> nth=0");
 const src = await p.getAttribute(".yt iframe", "src").catch(() => null);
-if (!src || !src.includes("youtube-nocookie.com/embed/QdBZY2fkU-0")) fail("trailers", `inline player not inserted (got ${src})`);
+if (!src || !src.includes("youtube-nocookie.com/embed/ErM2modOMsM")) fail("trailers", `inline player not inserted (got ${src})`);
 // trailers inside a frame (like a preview): the link must open YouTube in a new tab instead
 await p.context().route("https://www.youtube.com/watch**", (r) => r.fulfill({ status: 200, contentType: "text/html", body: "youtube stand-in" }));
-await p.setContent(`<iframe id="fr" src="${BASE}/news/gta-6-trailers/" style="width:1000px;height:800px"></iframe>`);
+await p.setContent(`<iframe id="fr" src="${BASE}/gameplay/gta-6-first-10-minutes/" style="width:1000px;height:800px"></iframe>`);
 const fr = await (await p.waitForSelector("#fr")).contentFrame();
 await fr.waitForSelector(".yt-play");
 const [popup] = await Promise.all([p.context().waitForEvent("page", { timeout: 5000 }).catch(() => null), fr.click(".yt-play >> nth=0")]);
-if (!popup || !popup.url().includes("youtube.com/watch?v=QdBZY2fkU-0")) fail("trailers", `framed click did not open YouTube (got ${popup && popup.url()})`);
+if (!popup || !popup.url().includes("youtube.com/watch?v=ErM2modOMsM")) fail("trailers", `framed click did not open YouTube (got ${popup && popup.url()})`);
 if (popup) await popup.close();
 await ctx.close();
 await browser.close();

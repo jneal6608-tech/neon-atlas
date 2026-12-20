@@ -13,7 +13,7 @@ const LIMIT = 10;
 const START = new Date("2026-11-16T00:00:00Z"); // the day the site was added to Search Console
 const SKIP = /^\/(about|contact|privacy|affiliate-disclosure|editorial-standards)\/$/; // Google finds these via the sitemap
 // Most important first: the pages people search for most during launch week.
-const PRIORITY = ["/", "/news/gta-6-launch-live/", "/guides/gta-6-release-date-time/", "/guides/gta-6-pre-load-guide/", "/theories/", "/news/gta-6-launch-week-everything-confirmed/", "/guides/gta-6-physical-copy-no-disc/", "/guides/gta-6-editions-standard-vs-ultimate/", "/characters/gta-6-characters/", "/locations/gta-6-map-leonida-regions/"];
+const PRIORITY = ["/", "/news/gta-6-launch-live/", "/guides/gta-6-release-date-time/", "/guides/gta-6-pre-load-guide/", "/theories/", "/guides/gta-6-physical-copy-no-disc/", "/guides/gta-6-editions-standard-vs-ultimate/", "/characters/gta-6-characters/", "/locations/gta-6-map-leonida-regions/"];
 
 const sm = fs.readFileSync(path.join(ROOT, "dist/sitemap.xml"), "utf8");
 const now = process.env.TODAY ? new Date(process.env.TODAY + "T12:00:00Z") : new Date();
