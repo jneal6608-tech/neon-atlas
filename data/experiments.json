@@ -1,0 +1,118 @@
+{
+ "about": "Every change made to win search clicks, with the Search Console numbers before it. When a newer export covers at least 14 days after the change, compare the same page (clicks, CTR, position, and the main queries) and fill in result: worked | no change | worse | too early, plus what we learned. Don't change the same page's title again until its result is in. Zero-click suspects (position 1-3, CTR under 0.5%) are usually answered by AI Overviews: judge them by impressions and position, and give readers a reason to click instead of rewriting titles again.",
+ "items": [
+  {
+   "date": "2026-12-18",
+   "slug": "gta-6-waink-app-car-scanner",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-waink-app-car-scanner/",
+   "kind": "title",
+   "change": "seoTitle → \"What Does the Waink App Do in GTA 6? How to Scan Cars\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 13,
+    "impressions": 15126,
+    "ctr": "0.09%",
+    "position": 2.94
+   },
+   "checkAfter": "2027-01-01",
+   "result": null,
+   "note": "zero-click suspect (pos ~3, CTR <0.1%)"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "gta-6-wanted-level",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-wanted-level/",
+   "kind": "title",
+   "change": "seoTitle → \"How to Lose a Wanted Level in GTA 6 (All 6 Stars)\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 2,
+    "impressions": 2816,
+    "ctr": "0.07%",
+    "position": 3.15
+   },
+   "checkAfter": "2027-01-01",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "gta-6-healing-body-armor",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-healing-body-armor/",
+   "kind": "title",
+   "change": "seoTitle → \"How to Heal and Equip Body Armor in GTA 6\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 2204,
+    "ctr": "0.05%",
+    "position": 2.58
+   },
+   "checkAfter": "2027-01-01",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "gta-6-how-to-save",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-how-to-save/",
+   "kind": "title",
+   "change": "seoTitle → \"How to Manual Save in GTA 6 (and Does Sleeping Save?)\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 1106,
+    "ctr": "0.09%",
+    "position": 3.55
+   },
+   "checkAfter": "2027-01-01",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "gta-6-fighting-weave-tackle",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-fighting-weave-tackle/",
+   "kind": "title+content",
+   "change": "Title rewrite, 5-button table, lock-on confirmed; 12-20 seoTitle → \"How to Slap, Punch and Body Slam in GTA 6 (PS5 & Xbox)\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 621,
+    "impressions": 61772,
+    "ctr": "1.01%",
+    "position": 7.89
+   },
+   "checkAfter": "2027-01-01",
+   "result": null,
+   "note": "'how to punch' 2,340 impr / 0 clicks; 'how to fight' 1,506 / 0"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "is-gta-6-on-pc",
+   "url": "https://neonatlasguide.com/is-gta-6-on-pc/",
+   "kind": "content",
+   "change": "Own screenshot, ways-to-play table, cloud/Remote Play",
+   "baseline": null,
+   "checkAfter": "2027-01-01",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "gta-6-stuck-on-loading-screen",
+   "url": "https://neonatlasguide.com/guides/gta-6-stuck-on-loading-screen/",
+   "kind": "content",
+   "change": "PlayStation-verified steps, protect-your-save step with own screenshot",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 30,
+    "impressions": 4789,
+    "ctr": "0.63%",
+    "position": 8.67
+   },
+   "checkAfter": "2027-01-01",
+   "result": null,
+   "note": ""
+  }
+ ]
+}

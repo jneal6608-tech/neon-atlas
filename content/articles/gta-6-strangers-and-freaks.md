@@ -1,21 +1,23 @@
 ---
-title: "GTA 6 Strangers & Freaks: 24 Side Characters, Where Each Starts and What You Get"
-seoTitle: "GTA 6 Strangers & Freaks: 24 Side Characters Guide"
-description: "The 24 GTA 6 Strangers & Freaks side characters and their 69 missions: where each starts, how, which chapter and time, who can play, rewards and missables."
-answer: "The game files these jobs as **Optional Missions** and has no Strangers & Freaks list or total; guides count **24 side characters** with their own strands. Only **8 strands** are needed for the **Strangers & Freaks** trophy, and only certain ones count: **Dr. Merle, Freddie, Kirk, Kyle, Alvan (Gellhorn's Missing Tourists), Yago, Papa Audacity and Pilot Pete**. Strands like **Billy, Andy and Tyrone** don't count (they have their own trophies)."
+title: "GTA 6 Strangers & Freaks: 21 Side Characters, Where Each Starts and What You Get"
+seoTitle: "GTA 6 Strangers & Freaks: 21 Side Characters Guide"
+description: "The 21 GTA 6 Strangers & Freaks side characters: where each starts, how, which chapter and time, who can play, rewards and missables."
+answer: "The game files these jobs as **Optional Missions** and has no Strangers & Freaks list or total; guides count **24 side characters**, but **Billy, Andy and Tyrone** are optional story missions, not Strangers & Freaks, which leaves **21**. Only **8 strands** are needed for the **Strangers & Freaks** trophy, and only certain ones count: **Dr. Merle, Freddie, Kirk, Kyle, Alvan (Gellhorn's Missing Tourists), Yago, Papa Audacity and Pilot Pete**. Billy's, Andy's and Tyrone's jobs have their own trophies instead."
 category: guides
 status: published
 publishedAt: '2026-12-14T23:54:00Z'
 confidence: mixed
 targetQuery: gta 6 strangers and freaks
 publishDate: '2026-12-14'
-updated: '2026-12-19'
-lastVerified: '2026-12-19'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 updateLog:
+  - { date: '2026-12-20', note: 'Billy, Andy and Tyrone are not Strangers & Freaks: in our own game their jobs are optional story missions (Tyrone is also a fence). Moved them to their own section and corrected the count to 21 side characters.' }
   - { date: '2026-12-19', note: 'Added our own trophy checklist of all 24 side characters plus the three secret strands: which ones count toward the Strangers & Freaks trophy, which don''t, which have a trophy of their own, and where guides disagree (Dodos Rising, Bret). Confirmed the trophy rule (8 strands), the eight strands that count, and that Billy, Andy and Tyrone don''t. Explained how the game itself shows these jobs (Optional Missions, no counter). Added the contact name Alvan for Gellhorn''s Missing Tourists.' }
   - { date: '2026-12-15', note: 'Rebuilt as a full guide to all 24 side characters guides list, not just the strands that count for the trophy (we wrongly called those 9 "every" strand). Every character now has where and how it starts, chapter, time and who can play, each mission with its start spot and reward, and missables, checked against GTABase and PowerPyx mission by mission. Added the hidden quests GTABase files with them and how random events differ. Fixed Frank''s Waffles to Tequesta (one guide says a Vice-Dale strip mall), Freddie to one mission after an unmarked first break-in, Moses to start partway through Chapter 2, and noted where guides disagree (Freddie''s cash, Kirk''s last job, Shayna''s chapter).' }
 related: [gta-6-things-to-do, gta-6-100-percent-completion, gta-6-missables]
 sources:
+  - { type: community, title: "Neon Atlas: our own PS5 play (Billy, Andy and Tyrone are optional story missions, not Strangers & Freaks; Tyrone is a fence)", url: "https://neonatlasguide.com/guides/gta-6-strangers-and-freaks/", publisher: "Neon Atlas", accessed: 2026-12-20 }
   - { type: reported, title: "GTA 6 Strangers & Freaks and Side Missions List", url: "https://www.gtabase.com/gta-6/strangers-missions/", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 All Strangers & Freaks Side Missions", url: "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Full Walkthrough", url: "https://www.powerpyx.com/gta-6-full-walkthrough/", publisher: "PowerPyx" }
@@ -79,20 +81,20 @@ sources:
   - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
 faqs:
   - { q: "Which Strangers & Freaks count for the trophy in GTA 6?", a: "**Dr. Merle, Freddie, Kirk, Kyle, Alvan (Gellhorn's Missing Tourists), Yago, Papa Audacity and Pilot Pete**: exactly the 8 the trophy needs. PowerPyx also counts **Dodos Rising**; other guides leave it off. Billy, Andy, Tyrone and the rest don't count. The game doesn't mark which ones count, so check the trophy's progress before and after a strand's last mission." }
-  - { q: "How many Strangers & Freaks are there in GTA 6?", a: "PowerPyx and games.gg both list the same **24 side characters** with their own strands, **69 missions** in PowerPyx's count. GTABase files **66 missions** under Strangers & Freaks, including **7 hidden quests** the other two list elsewhere. The game itself shows no total." }
+  - { q: "How many Strangers & Freaks are there in GTA 6?", a: "PowerPyx and games.gg both list **24 side characters**, but three of those (**Billy, Andy and Tyrone**) are optional story missions in the game, not Strangers & Freaks, which leaves **21**. GTABase files **66 missions** under Strangers & Freaks, including **7 hidden quests** the other two list elsewhere. The game itself shows no total." }
   - { q: "Are Strangers & Freaks the same as random events?", a: "No. Strangers & Freaks have a contact, a marker and follow-up jobs by call or text. Random events just happen on the roadside with no marker; GTABase maps **555** spots." }
   - { q: "Which Strangers & Freaks can you miss in GTA 6?", a: "**Shirley's** two Chapter 1 jobs, **Race Against Yago** and **Pick Up Shayna** (both timed), and Yasmani's **ATM job** (the ATMs stay full for one in-game day). Everything else stays open after the story." }
   - { q: "Which Strangers & Freaks give permanent upgrades?", a: "**The Final Flush** and **Kyle's strawberry** raise max **Stamina**, **Shirley's rum** and **Cal's** fishing contest raise **Focus** (PowerPyx), and the hidden **UFO** quest raises **Health, Stamina and Focus**." }
   - { q: "Do you need Strangers & Freaks for 100% in GTA 6?", a: "Not as such. 100% needs **100 Optional Tasks**, and every Strangers & Freaks mission counts as one, along with car deliveries and meditations. The game has a few hundred, so you pass 100 easily." }
 ---
-**Strangers & Freaks are GTA 6's side characters: guides count 24 people around Leonida, each with a short strand of 1 to 7 jobs, and only 8 specific strands count toward the Strangers & Freaks trophy.** Our [trophy checklist](#which-strands-count-for-the-trophy) below shows which. This guide covers all 24 that guides list: where each starts (area and landmark), how it starts, which chapter and time of day, who can play it, every mission with its reward, and what you can miss. No story: we say what kind of job each one is, never what happens.
+**Strangers & Freaks are GTA 6's side characters: there are 21 people around Leonida (guides list 24, but three of those are optional story missions), each with a short strand of 1 to 7 jobs, and only 8 specific strands count toward the Strangers & Freaks trophy.** Our [trophy checklist](#which-strands-count-for-the-trophy) below shows which. This guide covers those 21: where each starts (area and landmark), how it starts, which chapter and time of day, who can play it, every mission with its reward, and what you can miss. No story: we say what kind of job each one is, never what happens.
 
 > [!CONFIRMED]
 > - The **Strangers & Freaks** trophy needs **8 finished strands**, and only certain strands count: **Dr. Merle, Freddie, Kirk, Kyle, Alvan (Gellhorn's Missing Tourists), Yago, Papa Audacity** and **Pilot Pete**.
-> - **Billy, Andy** and **Tyrone** don't count toward it; each has a trophy of its own.
+> - **Billy, Andy** and **Tyrone** aren't Strangers & Freaks at all: in our own game their jobs are **optional story missions**, each with a trophy of its own. Tyrone is also a [fence](article:gta-6-fence-stolen-goods).
 > - The game doesn't show which strands count. The only check is the trophy's progress, before and after a strand's last mission.
 >
-> **Retest Freddie's Defenses unlocks hurricane weather**, and Freddie's compound is **north of Lake Leonida in North Leonard County**, open in any chapter. **Kirk's first and last Skunk Ape jobs only start at night.** **Andy's strand is Lucia only**; **Bret's** and **Pilot Pete's** are **Jason only**.
+> **Retest Freddie's Defenses unlocks hurricane weather**, and Freddie's compound is **north of Lake Leonida in North Leonard County**, open in any chapter. **Kirk's first and last Skunk Ape jobs only start at night.** **Bret's** and **Pilot Pete's** are **Jason only**.
 
 > [!REPORTED]
 > Everything else (start spots, rewards, chapters, part counts) is from guides that played the game, checked mission by mission against **GTABase** and **PowerPyx**, plus games.gg, FinalBoss, GTA Boss, Gfinity and Dexerto. Where they disagree, we say so. Details only one guide gives are marked with that guide's name.
@@ -110,11 +112,11 @@ So every total comes from a guide:
 | **GTABase** | **66 missions** | Its Strangers & Freaks list: most of the 24, plus **7 hidden quests** (below). It files Shirley, Cal, Eddie, Shayna, Race Against Yago and Billy's first two jobs under "other optional missions" instead |
 | **Dexerto** | **28 missions** | Pins on its map; a partial list |
 
-**This page follows the 24 characters** that PowerPyx and games.gg agree on, with GTABase's extra hidden quests in their own section. For 100%, all of them feed one goal: **100 Optional Tasks**, out of what PowerPyx estimates is **200 to 300+** in the game (GTABase says "a few hundred").
+**This page follows 21 characters:** the 24 that PowerPyx and games.gg agree on, minus **Billy, Andy and Tyrone**, whose jobs are optional story missions in our own game ([below](#not-strangers-freaks-billy-andy-and-tyrone)). GTABase's extra hidden quests are in their own section. For 100%, all of them feed one goal: **100 Optional Tasks**, out of what PowerPyx estimates is **200 to 300+** in the game (GTABase says "a few hundred").
 
 ## Which strands count for the trophy
 
-Our checklist of all 24 characters plus the three secret strands, built from GTABase's, PowerPyx's and games.gg's trophy notes. A strand counts once its **last** mission is done. Do the eight "Yes" strands for the trophy; Dodos Rising is a cheap ninth to cover yourself.
+Our checklist of the 21 characters plus the three secret strands, built from GTABase's, PowerPyx's and games.gg's trophy notes. A strand counts once its **last** mission is done. Do the eight "Yes" strands for the trophy; Dodos Rising is a cheap ninth to cover yourself.
 
 <!-- checklist -->
 | Strand | Counts toward Strangers & Freaks? | Its own trophy | First chapter |
@@ -128,9 +130,6 @@ Our checklist of all 24 characters plus the three secret strands, built from GTA
 | **Papa Audacity** | **Yes** | None | 3 |
 | **Pilot Pete** | **Yes** | None | 4 |
 | **Dodos Rising** | Guides disagree: PowerPyx says yes; GTABase and games.gg leave it off their eight | None | Any or 3 |
-| **Billy** | No | **The Lone Rider** | 2 |
-| **Andy** | No | **Road to Rehabilitation** | 3 |
-| **Tyrone** | No | **Spin On This!** | 3 |
 | **Bret Vogel** | No status from PowerPyx; games.gg and FinalBoss say he has his own trophy instead | **Fair Game** | 2 |
 | **Randy** | No (PowerPyx; games.gg: own trophy instead) | **Supply & Demand** | 3 |
 | **Kenton** | No (PowerPyx; games.gg: own trophy instead) | **This Was No Boat Accident** | 1 |
@@ -155,7 +154,7 @@ Our checklist of all 24 characters plus the three secret strands, built from GTA
 - **Who plays:** most work as **Jason or Lucia**. A few are locked to one, and some need you to go **without your partner** (solo).
 - **Padlock on the marker:** the character isn't around yet. Sleep or pass time and come back.
 
-## All 24 side characters at a glance
+## The 21 side characters at a glance
 
 <!-- checklist -->
 | Character | First chapter | Where it starts | Missions | Who | What kind of jobs |
@@ -172,13 +171,10 @@ Our checklist of all 24 characters plus the three secret strands, built from GTA
 | **Alvan** (Gellhorn's Missing Tourists) | 2 | **Missing Persons** poster, Port Gellhorn | 2 | Either | Photo-clue investigation |
 | **Moses** | 2 | His shop, **Port Gellhorn** | 2 | Either | Steal cars to order |
 | **Bret Vogel** | 2 | A text, then his cabin in north **Lummox County** | 2 | Jason, solo | Hunting |
-| **Billy** | 2 | **Thrillbilly Mud Club**, Kelly County | 5 | Either | Dirt-bike crew jobs |
-| **Wyman** | 2 | After Thrillbillies (**Ultimate Edition**) | 1 | Either | Scan car wrecks |
+| **Wyman** | 2 | After Billy's first race, Thrillbillies (**Ultimate Edition**) | 1 | Either | Scan car wrecks |
 | **Yago** | 3 | A text, then a street race in **Salton** | 4 | Mostly Jason | Street racing |
-| **Andy** | 3 | A call, then her house in **Belville** | 5 | Lucia | Deliveries for a "wellness" company |
 | **Yasmani** | 3 | **Vape & Smoke Shop**, Little Cuba | 7 | Either | Robbery tips |
 | **Randy** | 3 | **Leonida Auto World**, Balsero | 6 | Either | Steal cars he asks for |
-| **Tyrone** | 3 | After a story mission, labs across Vice City | 2 (GTABase: 4) | Jason | Shut down drug labs |
 | **Dunk** | 3 | **Dunk's trailer**, Kelly County | 1 | Either | Find drug stashes |
 | **Papa Audacity** | 3 | Poster in the **Bayside Apartment** lobby, then **Ocean Beach** | 6 | Either | Stunts |
 | **Eddie Acosta** | 4 | Met at the **Y Hotel**, Ocean Beach | 1 | Either, solo | A party |
@@ -395,24 +391,6 @@ GTABase says the Vamos shed keypad code is **2727** (on signs at the homestead).
 
 Every deck: [Bret's target decks](article:gta-6-bret-target-decks-unique-animals).
 
-### Billy
-
-**Jobs:** dirt-bike crew jobs.
-
-- **How it starts:** marked partway through **Chapter 2** as you progress the story, at the **Thrillbilly Mud Club**, Kelly County.
-- **When:** the first two in Chapter 2; the rest come by call or text in **Chapter 3**.
-- **Who:** either; **Mall Rats is solo only**.
-- **Rewards:** **$24,000** in job pay plus up to **$2,500** from the first race, and **The Lone Rider** trophy.
-
-<!-- checklist -->
-| Mission | Where | Reward |
-| --- | --- | --- |
-| **Thrillbillies** | Thrillbilly Mud Club: a 14-rider race, don't finish last | Up to **$2,500** (1st) |
-| **Twist Wrist, Smash, Grab** | Port Gellhorn | **$2,000** |
-| **Mall Rats** | Ocean Beach (solo) | **$12,000** |
-| **The Impaler** | Police impound in **Ambrosia** (reply to Wyman's text) | None |
-| **Hometown Heroes** | Thrillbilly Mud Club | **$10,000** + **The Lone Rider** |
-
 ### Wyman
 
 **Jobs:** find and scan wrecked cars so he can rebuild them.
@@ -449,23 +427,6 @@ Every wreck: [Wyman's cars](article:gta-6-wymans-cars).
 | **Bumper to Bumper** | Little Cuba | **$500** |
 | **Race Against Yago** (timed) | Salton; pick the **Freeway Run** | Up to **$3,800** (1st) |
 | **Brother to Brother** | Back door of El Rincon Notorio, Little Cuba | **Yago's Elegy** |
-
-### Andy
-
-**Jobs:** deliveries and errands for a "wellness" company called Cellerica.
-
-- **How it starts:** a **call to Lucia** partway through **Chapter 3** as you progress the story, then a text with Andy's new address in **Belville**.
-- **Who:** **Lucia only.**
-- **Rewards:** a **Pure Manifestick** and **Cellerica Cap**, **$1,800**, then **$10,000** plus your **$5,000** fee back, and the **Road to Rehabilitation** trophy.
-
-<!-- checklist -->
-| Mission | Where | Reward |
-| --- | --- | --- |
-| **Climbing the Cellerichain** (3 deliveries) | Andy's house, Belville → Waning Sands, a North Vice City market, Ambrosia | Pure Manifestick, Cellerica Cap |
-| **Pay the Cellerica Fee** | Anywhere: send **$5,000** in **BuckMe** | None |
-| **Peach!** | Bench marker in Belville | None |
-| **Read the Label** | Vice City → warehouse in Belville | **$1,800** |
-| **Puff Puff Pass** | Warehouse / mansion in Belville | **$10,000** + **$5,000** back; **Road to Rehabilitation** |
 
 ### Yasmani
 
@@ -509,22 +470,6 @@ More: [Payday Loans](article:gta-6-payday-loans-robbery) and [smash and grabs](a
 | **Collect the Tempesta** | Garage in Balsero | **Tempesta** + garage |
 
 Every car: [Randy's wish list](article:gta-6-randys-wish-list).
-
-### Tyrone
-
-**Jobs:** find and destroy drug labs.
-
-- **How it starts:** after the Chapter 3 story mission **Here, Kitty Kitty**; the first lab is assigned straight away. Labs are purple search areas: look for **pink smoke**.
-- **Who:** PowerPyx and games.gg say **Jason only**; GTABase lists either character for the labs and Jason for the gift.
-- **Rewards:** **$2,000 or $2,500** per lab, **$10,000** and the **Spin On This!** trophy at a **diner outside Grayson**, then **Tyrone's W-10**, a gold unique SMG, at his place (GTABase).
-
-<!-- checklist -->
-| Mission | Where | Reward |
-| --- | --- | --- |
-| **Take Out Kitty Litter** | Labs in Balsero, Central Rockridge, Crosstown, Decor District, Little Cuba, Salton, Tequesta and Vice-Dale (GTABase) | **$2,000–2,500** each |
-| **Spin On This** | Diner outside **Grayson**, Lummox County | **$10,000** + **Spin On This!** |
-| **Collect Tyrone's Gift** (GTABase) | Tyrone's place | **Tyrone's W-10** |
-| **Tyrone's Robbery Tips** (GTABase) | Narcotics leads around Vice City | What you steal |
 
 ### Dunk
 
@@ -611,9 +556,64 @@ The two "Pete's Deliveries" jobs appear together and can be done in either order
 | --- | --- | --- |
 | **This Is a Free Call From…** (Pick Up Shayna) | Near Hamlet, then Southside | Up to about **$6,500** to fence |
 
+## Not Strangers & Freaks: Billy, Andy and Tyrone
+
+Some guides list these three with Strangers & Freaks, but in our own game their jobs are **optional story missions**, not Strangers & Freaks, and they don't count toward that trophy. Each has a trophy of its own: **The Lone Rider** (Billy), **Road to Rehabilitation** (Andy) and **Spin On This!** (Tyrone). Tyrone is also a [fence](article:gta-6-fence-stolen-goods) for stolen goods. Here's where each starts and what it pays, so you can find them.
+
+### Billy (optional story missions)
+
+**Jobs:** dirt-bike crew jobs.
+
+- **How it starts:** marked partway through **Chapter 2** as you progress the story, at the **Thrillbilly Mud Club**, Kelly County.
+- **When:** the first two in Chapter 2; the rest come by call or text in **Chapter 3**.
+- **Who:** either; **Mall Rats is solo only**.
+- **Rewards:** **$24,000** in job pay plus up to **$2,500** from the first race, and **The Lone Rider** trophy.
+
+<!-- checklist -->
+| Mission | Where | Reward |
+| --- | --- | --- |
+| **Thrillbillies** | Thrillbilly Mud Club: a 14-rider race, don't finish last | Up to **$2,500** (1st) |
+| **Twist Wrist, Smash, Grab** | Port Gellhorn | **$2,000** |
+| **Mall Rats** | Ocean Beach (solo) | **$12,000** |
+| **The Impaler** | Police impound in **Ambrosia** (reply to Wyman's text) | None |
+| **Hometown Heroes** | Thrillbilly Mud Club | **$10,000** + **The Lone Rider** |
+
+### Andy (optional story missions)
+
+**Jobs:** deliveries and errands for a "wellness" company called Cellerica.
+
+- **How it starts:** a **call to Lucia** partway through **Chapter 3** as you progress the story, then a text with Andy's new address in **Belville**.
+- **Who:** **Lucia only.**
+- **Rewards:** a **Pure Manifestick** and **Cellerica Cap**, **$1,800**, then **$10,000** plus your **$5,000** fee back, and the **Road to Rehabilitation** trophy.
+
+<!-- checklist -->
+| Mission | Where | Reward |
+| --- | --- | --- |
+| **Climbing the Cellerichain** (3 deliveries) | Andy's house, Belville → Waning Sands, a North Vice City market, Ambrosia | Pure Manifestick, Cellerica Cap |
+| **Pay the Cellerica Fee** | Anywhere: send **$5,000** in **BuckMe** | None |
+| **Peach!** | Bench marker in Belville | None |
+| **Read the Label** | Vice City → warehouse in Belville | **$1,800** |
+| **Puff Puff Pass** | Warehouse / mansion in Belville | **$10,000** + **$5,000** back; **Road to Rehabilitation** |
+
+### Tyrone (optional story missions, and a fence)
+
+**Jobs:** find and destroy drug labs.
+
+- **How it starts:** after the Chapter 3 story mission **Here, Kitty Kitty**; the first lab is assigned straight away. Labs are purple search areas: look for **pink smoke**.
+- **Who:** PowerPyx and games.gg say **Jason only**; GTABase lists either character for the labs and Jason for the gift.
+- **Rewards:** **$2,000 or $2,500** per lab, **$10,000** and the **Spin On This!** trophy at a **diner outside Grayson**, then **Tyrone's W-10**, a gold unique SMG, at his place (GTABase).
+
+<!-- checklist -->
+| Mission | Where | Reward |
+| --- | --- | --- |
+| **Take Out Kitty Litter** | Labs in Balsero, Central Rockridge, Crosstown, Decor District, Little Cuba, Salton, Tequesta and Vice-Dale (GTABase) | **$2,000–2,500** each |
+| **Spin On This** | Diner outside **Grayson**, Lummox County | **$10,000** + **Spin On This!** |
+| **Collect Tyrone's Gift** (GTABase) | Tyrone's place | **Tyrone's W-10** |
+| **Tyrone's Robbery Tips** (GTABase) | Narcotics leads around Vice City | What you steal |
+
 ## Hidden quests GTABase files with Strangers & Freaks
 
-GTABase lists these secret quests in its Strangers & Freaks list. PowerPyx and games.gg don't count them among the 24 characters, so treat this grouping as GTABase's. Details are GTABase's unless noted.
+GTABase lists these secret quests in its Strangers & Freaks list. PowerPyx and games.gg don't count them among their 24 characters, so treat this grouping as GTABase's. Details are GTABase's unless noted.
 
 <!-- checklist -->
 | Quest | Where and when | Reward |
@@ -647,7 +647,7 @@ None of these are needed for 100% or a trophy. Full list: [missables](article:gt
 ## Fun facts and trophies
 
 - **Strangers & Freaks trophy:** finish **8 strands** from the eight that count (see [the checklist](#which-strands-count-for-the-trophy)). Finishing any eight strands isn't enough.
-- **Own trophies:** **Fair Game** (Bret), **The Lone Rider** (Billy), **Road to Rehabilitation** (Andy), **Supply & Demand** (Randy), **Spin On This!** (Tyrone), **This Was No Boat Accident** (Kenton), **Baited My Tackle** (Cal, PowerPyx).
+- **Own trophies:** **Fair Game** (Bret), **Supply & Demand** (Randy), **This Was No Boat Accident** (Kenton), **Baited My Tackle** (Cal, PowerPyx).
 - **Most money:** Pilot Pete (**$92,000** if every drop is on time), then Randy's big jobs and Yasmani's vault tips.
 - **Free permanent upgrades:** Dr. Merle and Kyle (**Stamina**), Shirley and Cal (**Focus**, PowerPyx).
 
