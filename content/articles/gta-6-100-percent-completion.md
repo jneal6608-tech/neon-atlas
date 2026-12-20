@@ -140,5 +140,5 @@ The rows aren't equal, GTABase reports:
 - **Scan cars and study animals from day one.** You'll hit 200 vehicles and 100 animals without trying. Include boats and aircraft.
 - **Leave Challenges for last.** You'll finish many of them on the way, then pick off the quickest remaining ones.
 - **Bank your money** as you go: the fencing goals add up to $650,000. See [how to make money](article:gta-6-how-to-make-money).
-- Use **Focus (L3 + R3)** to spot collectibles and animals.
+- Use **Focus (L3 + R3)** to spot collectibles and animals. Our [collectibles hub](article:gta-6-collectibles) has the totals and what 100% needs.
 - **A Long Road** (the 100% trophy) is one of many: see the [trophy list](article:gta-6-trophy-list). Expect around **200 hours** in total: see [how long to beat](article:gta-6-how-long-to-beat).
