@@ -42,9 +42,12 @@ This repository has two parts:
   in our own play contradicts it, and Claude has checked it and judges it correct. Use `> [!CONFIRMED]` and state the fact plainly: **readers never see source counts or "confirmed by several outlets"** (user rule, 2026-12-15: "that's just for us to know"). Keep every agreeing source in the page's frontmatter `sources:` list and in data/corrections.json. If sources
   disagree, or there are fewer than three, it stays in pending-claims.json, off the page. If later evidence contradicts it, downgrade and log it.
 - **Match every screenshot the user sends to the checklist (user rule, 2026-12-15).** Work out which item each photo
-  is on the user's screenshot checklist (https://claude.ai/artifact/TtqP3eTYf2v4VvxjiK3aKT, items match
-  `docs/SCREENSHOTS.md`), tick it in both places, use it where it fits, and tell the user what each photo counted as
-  and what it is still missing. Read the checklist's done.json first so the user's own ticks are kept.
+  is on the user's screenshot checklist (https://claude.ai/artifact/TtqP3eTYf2v4VvxjiK3aKT), tick it there, use it
+  where it fits, and tell the user what each photo counted as and what it is still missing.
+- **The checklist artifact is the only screenshot list (user rule, 2026-12-20: "don't use screenshots.md, use the
+  artifact").** New shots go into it as items (id, group, title, where/what/when, page, reference link); used ones are
+  ticked in its `done.json`. Always read the live artifact and its `done.json` first so the user's own ticks are kept,
+  and add to them, never replace them. `docs/SCREENSHOTS.md` is retired.
 - **Use the user's own game pictures first.** When the user has sent screenshots for a topic, use one as that article's
   cover (`assets/ours/art/<slug>.jpg`, `-card`, `-share`), which the build prefers over official Rockstar art, so covers
   vary and show real gameplay. Every new post gets `publishedAt` (exact time) so Recent news lists it first.
