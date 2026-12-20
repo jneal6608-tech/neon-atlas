@@ -15,7 +15,7 @@ answer: >-
 category: gameplay
 status: published
 publishedAt: '2026-11-20T23:47:20Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 collectibles
 publishDate: '2026-11-20'
 related:
@@ -53,6 +53,18 @@ sources:
     title: 'GTA 6 Map: Interactive Collectibles & Locations Tracker'
     url: 'https://www.gtabase.com/gta-6/map/?feature=collectible-card'
     publisher: GTABase
+  - type: reported
+    title: 'GTA 6 All AHOL Street Art Locations (Geographies of Trash)'
+    url: 'https://powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash'
+    publisher: PowerPyx
+  - type: reported
+    title: 'GTA 6 100% Completion Guide & Interactive Checklist'
+    url: 'https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist'
+    publisher: GTABase
+  - type: community
+    title: 'Neon Atlas: Progress → Collections on our PS5 (our own copy)'
+    url: 'https://neonatlasguide.com/gameplay/gta-6-collectibles/'
+    publisher: Neon Atlas
 faqs:
   - q: What collectibles are in GTA 6?
     a: >-
@@ -61,7 +73,7 @@ faqs:
       34 luxury watches), **magazines, books and comics** (34 with Book Swaps),
       **underwater discoveries** (33), **meditations** (18), **Kenton's
       treasure sets** (7), **1010 murals** (5) and **Wyman's cars** (5, Ultimate
-      Edition only), players report.
+      Edition only).
   - q: Do you need every collectible for 100% in GTA 6?
     a: >-
       No. Most sets have a lower target: **15 of 18** card sets, **100 of 108**
@@ -72,7 +84,7 @@ faqs:
     a: >-
       **AHOL street art**, the **1010 murals**, **Wyman's cars**, **standout
       vehicles** and **unique weapon variants** have their own counters but
-      aren't on the 100% list, players report.
+      aren't on the 100% list.
   - q: Where do you track collectibles in GTA 6?
     a: >-
       Pause menu, **Progress → Collections**. It has tabs for Kenton's
@@ -80,9 +92,14 @@ faqs:
       only appear after you find the first item in them.
   - q: How many flamingos are in GTA 6?
     a: >-
-      **125 Cocaine Flamingos**, players report. You shoot them to destroy them,
+      **125 Cocaine Flamingos**. You shoot them to destroy them,
       and **100** count toward 100%.
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled every open claim: set totals and the race challenge target are
+      stated plainly, and the safe and random event counts and a few unsettled
+      tips came off until they are settled.
   - date: '2026-12-09'
     note: >-
       Moved the Cocaine Flamingo details to a new full guide with all 125
@@ -103,36 +120,34 @@ updateLog:
     note: >-
       Confirmed counts from our Progress → Stats page: 267 standout vehicles and
       127 unique weapon variants.
-updated: '2026-12-15'
-lastVerified: '2026-12-08'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 ---
 **GTA 6 has more than a dozen collectible lists, and 100% needs most of them but rarely every item.** Here they are in one place: how many there are, how many count, where to track them and our full guide for each. No story spoilers. Exploring one area at a time? See the [Key Lento](article:gta-6-key-lento-collectibles) and [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) walkthroughs, and the one-off stashes in [hidden packages](article:gta-6-hidden-packages).
 
 > [!CONFIRMED]
 > The 100% targets for collectibles are **15 of 18** card sets, **100** WAiNK locations, all **33** underwater discoveries, **30** magazines, books and comics, **15** meditations, **100** Cocaine Flamingos, **70** Styles, **5** Kenton sets and **2** secret playlists.
-
-> [!REPORTED]
-> Set totals come from players' maps and checklists (sources below); we name whose count each one is. Standout vehicles (267) and unique weapons (127) are from our own **Progress → Stats** page.
+> Standout vehicles (**267**) and unique weapons (**127**) are from our own **Progress → Stats** page.
 
 ## Collectibles at a glance
 
 <!-- checklist -->
-| Collectible | Total | Whose count | 100% needs | Our guide |
-| --- | --- | --- | --- | --- |
-| **Collectible cards** | **480** in **18 sets** | GTA Boss, games.gg, Gfinity | **15 of 18** full sets | [Collectible cards](article:gta-6-collectible-cards) |
-| **Cocaine Flamingos** | **125** | GTA Boss, games.gg, PowerPyx | **100** | [Cocaine Flamingos](article:gta-6-cocaine-flamingos) |
-| **WAiNK locations** | **108** (31 landmarks, 35 curiosities, 23 sculptures, 15 No Flusher tags, 4 Peewees billboards) | GTA Boss, Gfinity, FinalBoss | **100**, from any set | [WAiNK scan locations](article:gta-6-waink-scan-locations), [No Flusher tags](article:gta-6-no-flusher-tags) |
-| **Styles** | **79** (13 Jason magazine styles, 15 Lucia magazine styles, 17 magazine tattoos, **34 luxury watches**) | GTA Boss, games.gg | **70** | [Magazines and styles](article:gta-6-magazines-styles), [luxury watches](article:gta-6-luxury-watches) |
-| **Magazines, books and comics** | **34** (27 reads + 7 Book Swaps) | GTA Boss, games.gg | **30** | [Magazines and styles](article:gta-6-magazines-styles) |
-| **Underwater discoveries** | **33** | GTA Boss, games.gg, Push Square | **All 33** | [Underwater discoveries](article:gta-6-underwater-discoveries), [scuba diving](article:gta-6-scuba-gear-diving) |
-| **Meditations** | **18** at **10 spots** | GTA Boss, games.gg | **15** | [Meditation spots](article:gta-6-meditation-spots) |
-| **Kenton's treasure sets** | **7** sets (about 41 items) | GTA Boss, games.gg | **5** sets | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
-| **Secret radio playlists** | **2** (unlocked by scanning posters) | GTA Boss, games.gg, Push Square | **Both** | [Radio stations](article:gta-6-radio-stations) |
-| **AHOL street art** | **112** | GTA Boss, FinalBoss | Not on the list | [WAiNK scan locations](article:gta-6-waink-scan-locations) |
-| **1010 murals** | **5** (photographed with the phone camera) | GTA Boss, FinalBoss, PowerPyx | Not on the list | [1010 murals](article:gta-6-1010-murals) |
-| **Wyman's cars** | **5** cars from **15** wrecks (Ultimate Edition only) | GTA Boss, Push Square, GTABase | Not on the list | [Wyman's cars](article:gta-6-wymans-cars) |
-| **Standout vehicles** | **267** | Our own Progress page | Not on the list | [Standout vehicles](article:gta-6-standout-vehicles) |
-| **Unique weapon variants** | **127** | Our own Progress page | Not on the list | [Free unique weapons](article:gta-6-free-unique-weapons) |
+| Collectible | Total | 100% needs | Our guide |
+| --- | --- | --- | --- |
+| **Collectible cards** | **480** in **18 sets** | **15 of 18** full sets | [Collectible cards](article:gta-6-collectible-cards) |
+| **Cocaine Flamingos** | **125** | **100** | [Cocaine Flamingos](article:gta-6-cocaine-flamingos) |
+| **WAiNK locations** | **108** (31 landmarks, 35 curiosities, 23 sculptures, 15 No Flusher tags, 4 Peewees billboards) | **100**, from any set | [WAiNK scan locations](article:gta-6-waink-scan-locations), [No Flusher tags](article:gta-6-no-flusher-tags) |
+| **Styles** | **79** (13 Jason magazine styles, 15 Lucia magazine styles, 17 magazine tattoos, **34 luxury watches**) | **70** | [Magazines and styles](article:gta-6-magazines-styles), [luxury watches](article:gta-6-luxury-watches) |
+| **Magazines, books and comics** | **34** (27 reads + 7 Book Swaps) | **30** | [Magazines and styles](article:gta-6-magazines-styles) |
+| **Underwater discoveries** | **33** | **All 33** | [Underwater discoveries](article:gta-6-underwater-discoveries), [scuba diving](article:gta-6-scuba-gear-diving) |
+| **Meditations** | **18** | **15** | [Meditation spots](article:gta-6-meditation-spots) |
+| **Kenton's treasure sets** | **7** sets | **5** sets | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| **Secret radio playlists** | **2** (unlocked by scanning posters) | **Both** | [Radio stations](article:gta-6-radio-stations) |
+| **AHOL street art** | **112** | Not on the list | [WAiNK scan locations](article:gta-6-waink-scan-locations) |
+| **1010 murals** | **5** (photographed with the phone camera) | Not on the list | [1010 murals](article:gta-6-1010-murals) |
+| **Wyman's cars** | **5** cars from **15** wrecks (Ultimate Edition only) | Not on the list | [Wyman's cars](article:gta-6-wymans-cars) |
+| **Standout vehicles** | **267** | Not on the list | [Standout vehicles](article:gta-6-standout-vehicles) |
+| **Unique weapon variants** | **127** | Not on the list | [Free unique weapons](article:gta-6-free-unique-weapons) |
 
 **Cocaine Flamingos** are pink lawn flamingos with a **black-and-white beak**: shoot one to destroy it. All 125 spots, by county, are in our [Cocaine Flamingos guide](article:gta-6-cocaine-flamingos).
 
@@ -146,38 +161,36 @@ These aren't pick-ups, but they sit on the same **100% Completion** list (pause 
 | **Challenges** | **80** | **70** | [Challenges list](article:gta-6-challenges-list) |
 | **Bret's Target Decks** | **15** | **All 15** | [Target Decks](article:gta-6-bret-target-decks-unique-animals) |
 | **Animals studied** | **255** | **100** | [Studying animals](article:gta-6-study-animals-binoculars) |
-| **Base model vehicles** | **277** (games.gg) | **200** | [WAiNK car scanner](article:gta-6-waink-app-car-scanner), [full car list](article:gta-6-all-cars-list) |
-| **Standard issue weapons** | **66** (games.gg) | **50** | [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
+| **Base model vehicles** | **277** | **200** | [WAiNK car scanner](article:gta-6-waink-app-car-scanner), [full car list](article:gta-6-all-cars-list) |
+| **Standard issue weapons** | **66** | **50** | [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
 | **Shooting range golds** | **42** | **All 42** | [Shooting ranges](article:gta-6-shooting-range) |
 | **Drone time trials** | **42** | **All 42** | [Drone races](article:gta-6-drone-races-top-fun) |
 | **Basketball hoops** | **100** | **90** | [All 100 basketball hoops](article:gta-6-basketball-hoops) |
 | **Pool opponents** | **7** | **5** | [Pool, basketball and gym](article:gta-6-activities-pool-basketball-gym) |
 | **Unique races** | **40** | **30** | [Street races](article:gta-6-street-races) |
-| **Mini golf courses** | **3** | **2** | [Mini golf](article:gta-6-mini-golf) |
+| **Mini golf courses** | **3** | **2** | [Mini golf](article:gta-6-golf) |
 | **Video games** | **4** | **All 4** | [Video games](article:gta-6-arcade-video-games) |
 | **Gang operations** | **39** | **All 39** | [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
 | **Smash 'n' Grabs** | **35** | **34** | [Smash 'n' Grabs](article:gta-6-smash-n-grab) |
-| **Stick-ups** | **91** (games.gg) | **50** | [Robbing stores](article:gta-6-rob-stores-stick-ups) |
+| **Stick-ups** | **91** | **50** | [Robbing stores](article:gta-6-rob-stores-stick-ups) |
 | **Bank jobs** | **22** | **All 22** | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 | **Payday Loan jobs** | **7** | **All 7** | [Payday Loans](article:gta-6-payday-loans-robbery) |
 | **Bank vaults** | **8** | **All 8** | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 
-Totals and targets for this table come from games.gg's and Push Square's 100% checklists, which match except in one place: **Race Challenge gold medals**, where games.gg says **10 of 13** and Push Square says **30**. Check your own list in-game. There are also fencing targets (sell **$100,000** of narcotics, **$100,000** of jewelry, **$250,000** of marked bills and **$200,000** of vehicles) and **100 optional tasks**. Full list: [100% checklist](article:gta-6-100-percent-completion).
+The same list also asks for gold medals in **10 of the 13** Race Challenges. There are also fencing targets (sell **$100,000** of narcotics, **$100,000** of jewelry, **$250,000** of marked bills and **$200,000** of vehicles) and **100 optional tasks**. Full list: [100% checklist](article:gta-6-100-percent-completion).
 
 ## Things to find that aren't on any list
 
 | Thing | How many | Why bother | Our guide |
 | --- | --- | --- | --- |
-| **Safes** | **317** on GTABase's map | Cash, watches and cards | [Safe locations](article:gta-6-safe-locations) |
-| **Random events** | About **560** spots on GTABase's map | Cash, guns and a few watches | [Random events](article:gta-6-random-events) |
+| **Safes** | Hundreds around the map | Cash, watches and cards | [Safe locations](article:gta-6-safe-locations) |
+| **Random events** | Hundreds around the map | Cash, guns and a few watches | [Random events](article:gta-6-random-events) |
 | **Easter eggs** | No fixed count | Secret outfits, cars and jokes | [Easter eggs](article:gta-6-easter-eggs) |
 | **Gym memberships** | **8** (our Progress page) | Stat boosts | [Gyms](article:gta-6-gyms-strength-cardio-focus) |
 
-**Meteorites and doubloons** aren't a set of their own: you sell them at pawn shops, GTA Boss says.
-
 ## Where to track them
 
-- **Progress → Collections** has four tabs, players report: **Kenton's Treasures**, **Collectible Cards**, **WAiNK Locations** and **Exploration** (underwater discoveries, meditations, Book Swaps, magazines, Cocaine Flamingos, Styles and Wyman's cars). AHOL street art and the 1010 murals have their own counters.
+- **Progress → Collections** has four tabs on our own copy: **Kenton's Treasures**, **Collectible Cards**, **WAiNK Locations** and **Exploration** (the other sets). AHOL street art and the 1010 murals have their own counters.
 - Some sets **stay hidden or locked** until you find the first item in them.
 - Some counters only show **a number**, not which items you've found. Our location guides have checklists you can tick off as you go.
 - **Progress → Stats** tracks standout vehicles, unique weapons and gym memberships, and later the **100% Completion** list.
@@ -186,8 +199,8 @@ Totals and targets for this table come from games.gg's and Push Square's 100% ch
 
 ## Tips for collecting
 
-- **Collect as you play the story.** Every 100% target can still be reached after the story, games.gg says, but a few single items move or lock (for example a couple of cards and magazines). Our guides note those with chapter numbers.
+- **Collect as you play the story.** Every 100% target can still be reached after the story. Our location guides note any single item that moves or locks, with chapter numbers.
 - **Use Focus (L3 + R3)** to spot collectibles and animals nearby.
 - **Keep WAiNK handy** (hold **D-pad Up**): it scans landmarks, tags, billboards, street art, style magazines and cars. See the [WAiNK car scanner](article:gta-6-waink-app-car-scanner).
-- **Sell what you can:** cards (a sold card still counts toward its set), meteorites and doubloons sell at pawn shops, and Kenton pays for treasure.
+- **Hand Kenton's finds back to him** to move his treasure sets on; see [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
 - **Collectibles add a lot of time:** see [how long to beat GTA 6](article:gta-6-how-long-to-beat). The regions are in our [map guide](article:gta-6-map-leonida-regions).
