@@ -44,7 +44,7 @@ faqs:
 
 ## How Target Decks work
 
-- **When:** in **Chapter 2**, after the **Coffee Break** story job, Bret texts **Jason**. Visit his cabin store, **Killtelligence Provisions**, in the far north of **Lummox County** (Mount Kalaga country), alone, and do his tutorial hunt, **Veteran Hunted**. It pays **$500** and gives you a free **Killtelligence SM-69** rifle. More: [hunting basics](article:gta-6-hunting).
+- **When:** in **Chapter 2**, as you progress the story, Bret texts **Jason**. Visit his cabin store, **Killtelligence Provisions**, in the far north of **Lummox County** (Mount Kalaga country), alone, and do his tutorial hunt, **Veteran Hunted**. It pays **$500** and gives you a free **Killtelligence SM-69** rifle. More: [hunting basics](article:gta-6-hunting).
 - **Who:** Jason, playing on his own. If Bret's next text doesn't come, players say to save as solo Jason and reload, or drive off alone with the SM-69.
 - **How:** after each delivery, wait for Bret's text, then pick **Target Deck** in **Map → Activities**. He marks search areas for the current animals.
 - **Condition:** every carcass must be **Good** or **Pristine**. Pristine (the right rifle, a hit on the red vital spot in Focus) pays more.
