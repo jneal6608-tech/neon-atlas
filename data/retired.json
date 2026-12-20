@@ -1,0 +1,9 @@
+{
+ "about": "Pages taken off the site. The build skips them, sends their old address to the new one with a 301 redirect, and points any old article: links at the replacement. Content stays in git history.",
+ "items": [
+  { "slug": "gta-6-launch-week-everything-confirmed", "from": "/news/gta-6-launch-week-everything-confirmed/", "to": "gta-6-release-date-time", "date": "2026-12-20", "why": "Merged into the release date page (same question; the release page gets far more searches)." },
+  { "slug": "gta-6-story-what-we-know", "from": "/characters/gta-6-story-what-we-know/", "to": "gta-6-characters", "date": "2026-12-20", "why": "Pre-launch page overlapping the characters guide." },
+  { "slug": "gta-6-trailers", "from": "/news/gta-6-trailers/", "to": "gta-6-release-date-time", "date": "2026-12-20", "why": "Pre-launch page with almost no searches now the game is out." },
+  { "slug": "gta-6-game-awards-2026-game-of-the-year", "from": "/news/gta-6-game-awards-2026-game-of-the-year/", "to": "/news/gta-6-launch-live/", "date": "2026-12-20", "why": "One-off news with almost no searches; the result stays in the live updates." }
+ ]
+}

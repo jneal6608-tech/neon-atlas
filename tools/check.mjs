@@ -119,7 +119,8 @@ for (const e of idx) if (!pages.has(e.u.split("#")[0])) err("search-index.json",
       if (!fs.existsSync(path.join(ROOT, `assets/official/${kind}/${name}.jpg`)) && !fs.existsSync(path.join(ROOT, `assets/ours/art/${t.image}.jpg`))) err(f, `image "${t.image}" not found (see the list in docs/THEORIES.md)`);
       if (!t.imageAlt) err(f, "image needs imageAlt (describe what's in the picture)");
     } else warn(f, "no image: add one from the list in docs/THEORIES.md");
-    for (const r of t.related || []) if (!loadArticles().some((a) => a.slug === r)) err(f, `related article "${r}" does not exist`);
+    const retired = JSON.parse(fs.readFileSync(path.join(ROOT, "data/retired.json"), "utf8")).items.map((x) => x.slug);
+    for (const r of t.related || []) if (!retired.includes(r) && !loadArticles().some((a) => a.slug === r)) err(f, `related article "${r}" does not exist`);
   }
   if (th.items.length && !pages.has("/theories/")) err("theories", "/theories/ page was not built");
 }
