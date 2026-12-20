@@ -10,7 +10,7 @@ answer: >-
 category: vehicles
 status: published
 publishedAt: '2026-11-21T23:47:47Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 car customization
 publishDate: '2026-11-21'
 related:
@@ -33,12 +33,18 @@ sources:
     accessed: 2026-11-21T00:00:00.000Z
 faqs:
   - q: Can you customize cars in GTA 6?
-    a: 'Yes. Mod shops offer Performance, Bodywork, Wheels and Interior upgrades.'
+    a: 'Yes. Mod shops have six tabs: Pro Builds, Cosmetics, Bodywork, Performance, Wheels and Interior.'
+  - q: Does Pay 'n' Spray upgrade cars in GTA 6?
+    a: "No. Pay 'n' Spray repairs, resprays, registers and sells cars; performance parts are at a **mod shop**."
+  - q: Do you need the Ultimate Edition to mod cars in GTA 6?
+    a: "No. Every edition can use the regular mod shops; the Ultimate Edition adds **Rideout Customs** and **One-Eyed Willie's**." 
   - q: Where do you repair your car in GTA 6?
     a: >-
-      At a **Pay 'n' Spray** (repairs and resprays) or a **mod shop**, which may
-      ask you to repair before upgrading.
+      At a **Pay 'n' Spray**. On our PS5 its Services tab has **Repair**
+      (ours cost **$1,100**), **Respray**, **Register** and **Sell**.
 updateLog:
+  - date: '2026-12-20'
+    note: Checked every claim against our own mod shop and Pay 'n' Spray screenshots and Rockstar's Editions page; two unsettled tips came off.
   - date: '2026-11-24'
     note: Added all 6 mod shop tabs from our own screenshots (Euroform Automotive).
   - date: '2026-11-24'
@@ -49,13 +55,13 @@ updateLog:
     note: >-
       Added how to find mod shops with the map Vehicles tab, from our own
       screenshot.
-updated: '2026-11-24'
-lastVerified: '2026-11-24'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 ---
 **You can customize cars in GTA 6 at mod shops, from engine upgrades to new wheels.** Here's how it works, with no story spoilers.
 
-> [!REPORTED]
-> From guides by people playing the game (sources below); the Ultimate Edition shops are from Rockstar's official Editions page.
+> [!CONFIRMED]
+> Every tab, price and menu here is from our own PS5; the Ultimate Edition shops are from Rockstar's official Editions page.
 
 ![Jason's '70 Vapid Ganado pickup in GTA 6, one of the cars you can take to a mod shop](/assets/uploads/gta-6-vapid-70-ganado.jpg)
 
@@ -104,8 +110,6 @@ You can also **Remove Livery & Stickers** (ours was **$50**) or **Restore Finish
 
 Short on time? **Pro Builds** apply a full kit or a wheel kit in one step.
 
-**Tip:** players report some shops make you **repair** the car before you can mod it.
-
 ## Pay 'n' Spray: repairs and paint
 
 ![GTA 6 Pay 'n' Spray in La Perle: Lucia's pink Growler with the Services menu: Repair $1,100, Respray, Register and Sell](/assets/uploads/gta-6-pay-n-spray-services.jpg)
@@ -118,7 +122,7 @@ On our PS5, a **Pay 'n' Spray** has two tabs:
 ![GTA 6 Pay 'n' Spray Stored Vehicles tab listing Lucia's Growler, a '72 Tulip and an '84 Bobcat XL, with a sell value of $13,650](/assets/uploads/gta-6-pay-n-spray-stored-vehicles.jpg)
 
 - **Pay 'n' Spray** doesn't do performance upgrades: that's the mod shop.
-- A fresh coat of paint can help when the police remember your car: see [wanted level](article:gta-6-wanted-level).
+- Running from the police? See [wanted level](article:gta-6-wanted-level).
 
 ## Ultimate Edition shops
 
