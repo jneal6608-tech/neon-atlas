@@ -11,7 +11,14 @@ npm install
 npm run dev          # build + serve at http://localhost:4321
 npm test             # build + static checks + browser/accessibility tests
 npm run report       # today's editorial report (reports/daily-<date>.md + reports/dashboard.html)
+npm run thin         # thin and overlapping pages, with what to do: merge (retire + 301), deepen
+npm run index-today  # today's pages to request in Search Console (new first, then most-searched changed pages)
 ```
+
+Thin pages: a live page under 700 words of its own (prose + tables, not FAQs) with no full table (15+ rows) and no
+interactive part of our own (quiz, our video) is thin. A **new** thin page fails `npm test`; older ones are warnings
+the nightly run clears by merging them into the closest page (an entry in `data/retired.json` gives the 301) or
+deepening the ones people search for. Two live pages with the same `targetQuery` fail the build.
 
 Editing in the browser (local): run `npm run cms` in one terminal and `npm run dev` in another, then open http://localhost:4321/admin/.
 
