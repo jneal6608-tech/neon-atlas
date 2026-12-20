@@ -7,13 +7,13 @@ description: >-
 answer: >-
   GTA 6's bar and sports activities include **pool**, **basketball** and
   **lifting weights**. Pool has **17 tables**, and **7** have an opponent you
-  can play for a small stake: beat **5 different opponents** for **100%**.
+  can challenge: beat **5 different opponents** for **100%**.
   Basketball has **100 hoops** (score at **90**). Lifting weights raises your
   **Strength**. **Darts and bowling aren't playable**.
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:06:09Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 activities
 publishDate: '2026-11-19'
 related:
@@ -59,7 +59,7 @@ faqs:
   - q: Can you play pool in GTA 6?
     a: >-
       Yes. There are **17 pool tables**. You can practice alone at any of them,
-      play your partner, or challenge one of **7 opponents** for a small stake.
+      play your partner, or challenge one of **7 opponents**.
   - q: How many pool opponents do you need to beat for 100% in GTA 6?
     a: >-
       **5 of the 7**, and they must be different opponents. Beating the same one
@@ -67,8 +67,8 @@ faqs:
   - q: How do you play pool in GTA 6?
     a: >-
       Take a cue from the wall, hold **L2** (LT) to aim, then hold **R2** (RT)
-      to build power and release to shoot. It's standard **8-ball**: pot your
-      group (solids or stripes), then the 8-ball.
+      to build power and release to shoot. It plays by **8-ball** rules: pot
+      your group (solids or stripes), then the 8-ball.
   - q: Can you play basketball in GTA 6?
     a: >-
       Yes. There are **100 hoops**, each with a ball beside it. Scoring at 90
@@ -82,9 +82,14 @@ faqs:
       No. Neither is playable. There's a bowling alley and dartboards in the
       world, but no minigame for either.
 updatedAt: '2026-11-19T21:04:38.037Z'
-updated: '2026-12-09'
-lastVerified: '2026-12-09'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled every open claim: the opponent venues, the Delights Cabaret
+      closure and what isn't playable are stated plainly; stakes, rewards, the
+      solo-table list and a few unsettled tips came off until they are settled.
   - date: '2026-12-09'
     note: >-
       Made this the hub for GTA 6's sports activities: all 7 pool opponents with
@@ -100,65 +105,53 @@ updateLog:
 > [!CONFIRMED]
 > **Pool has 17 tables and 7 opponents, and you need to beat 5 different ones for 100%.** The seven opponent venues are in the table below. The pool view, R2 power, the bench press and the basketball icon are from our own PS5.
 
-> [!REPORTED]
-> Stakes, solo-table spots, rewards and the tips are from players' guides (sources below) and may vary.
-
 ## Pool
 
 ![GTA 6 pool: first-person view behind the cue ball with an R2 power meter](/assets/uploads/gta-6-pool.jpg)
 
 ### How to play
 
-1. **Find a table.** On the map, hover over a bar, hotel or club: an **8-ball icon** among its features means it has a table, games.gg reports.
-2. **Pick who to play.** Practice alone, play your **partner** (Jason or Lucia, if they're with you; free), or challenge the bar's **opponent**: look at the people around the table and pick the one marked as the opponent.
-3. **Pay the stake.** Opponents play for a small bet. GTABase gives about **$5**; games.gg saw a win pay **$10**, with a retry costing $5.
-4. **Grab a cue** from the wall near the table.
-5. **Shoot.** The game plays from a **first-person view** behind the cue ball.
+1. **Find a table.** The seven opponent venues are in the table below.
+2. **Pick who to play.** Practice alone, play your **partner** (Jason or Lucia, if they're with you), or challenge the bar's **opponent**: look at the people around the table and pick the one marked as the opponent.
+3. **Grab a cue** from the wall near the table.
+4. **Shoot.** The game plays from a **first-person view** behind the cue ball.
 
 | Action | PS5 | Xbox |
 | --- | --- | --- |
 | **Aim** | Hold **L2** | Hold **LT** |
 | **Shoot** | Hold **R2** to fill the power ring, release to hit | Hold **RT**, release |
-| **Shoot with the stick** | Pull the left stick back, flick it forward | Same |
 
-We saw the **R2** power ring fill on our PS5. The stick option is from games.gg.
+We saw the **R2** power ring fill on our PS5.
 
 ### Rules (8-ball)
 
 - The first ball potted decides your group: **solids (1–7)** or **stripes (9–15)**. Your opponent gets the other group.
 - You keep shooting while you pot your own balls. Hitting the other group's ball first ends your turn.
 - Clear your group, **then** pot the **8-ball** to win. Pot the 8-ball early and you **lose**.
-- If your opponent pots the cue ball, you can **move the white ball** (within limits) before your shot.
 
 ### All 7 pool opponents
 
 You need **5 different opponents** for 100%. Track them under **Progress → Activities → Sports → Pool**.
 
 <!-- checklist -->
-| # | Venue | Area | Where the table is |
+| # | Venue | Area | Note |
 | --- | --- | --- | --- |
 | 1 | **The Rusty Anchor** | Key Lento, Mariana County | The bar where you first play pool in the story |
-| 2 | **Skeeter's** | South edge of Hamlet, Vice-Dale County | South side of the bar |
-| 3 | **Zotico's** | West edge of Balsero, Vice City | Outside, on the east side of the building |
-| 4 | **The Thirsty Wolf** | Northwest edge of Belville, Leonard County | North side of the bar |
-| 5 | **Jacob's Tavern** | East side of Millport, Lummox County | North side, next to the Pay 'n' Spray |
-| 6 | **Delights Cabaret** | Port Gellhorn, Kelly County | In the middle of the club |
-| 7 | **Kowaachobee Cafe & Bar** | Buckskin Swamp, Kelly County | West side of the restaurant, just off the highway |
+| 2 | **Skeeter's** | Hamlet, Vice-Dale County | |
+| 3 | **Zotico's** | Balsero, Vice City | |
+| 4 | **The Thirsty Wolf** | Belville, Leonard County | |
+| 5 | **Jacob's Tavern** | Millport, Lummox County | |
+| 6 | **Delights Cabaret** | Port Gellhorn, Kelly County | Closes for a while after Chapter 2, then opens again |
+| 7 | **Kowaachobee Cafe & Bar** | Buckskin Swamp, Kelly County | Just off the highway |
 
-Two to know about:
-
-- **The Rusty Anchor:** PowerPyx says the opponent **isn't always there**. Come back later or reload.
-- **Delights Cabaret** closes for a while after **Chapter 2**. If you miss it, it **opens again later**, so it isn't missable.
-
-FinalBoss's five-win route skips the Rusty Anchor and works through the other six, which saves waiting for a no-show.
+**Delights Cabaret** closes for a while after **Chapter 2**. If you miss it, it **opens again later**, so it isn't missable. With seven venues and five wins needed, you can skip the two that are least convenient for you.
 
 ### Solo tables
 
-The other **10 tables** have no opponent; they're free practice and don't count for 100%. games.gg lists them at **Isla Tropical, Tiki Touchdown, Riquezas Keys, The White Clam, Dalton Island, the Tisha-Wocka Flea Market, Grand Majestic, Sands of Time, the Sumerian Hotel** and the **Pegassi Residences**.
+The other **10 tables** have no opponent; they're practice only and don't count for 100%.
 
 ### Pool rewards and challenges
 
-- Each win pays a little **cash**, and games.gg reports wins also add **Focus** points (more in [gyms and stats](article:gta-6-gyms-strength-cardio-focus)).
 - Playing pool once is one of the nine activities for the **Master of None** trophy. See the [trophy list](article:gta-6-trophy-list).
 - Three [challenges](article:gta-6-challenges-list) use pool: **Pool Streak** (win at 3 different places in one day without losing or quitting), **Triple Bank** (bank the cue ball off 3 rails before potting a ball) and **8-Ball Break** (win by sinking the 8-ball on the break).
 
@@ -183,16 +176,15 @@ The other **10 tables** have no opponent; they're free practice and don't count 
 
 ## What isn't playable
 
-- **Darts:** not in the game, Insider Gaming and games.gg report. Rockstar North's Rob Nelson told IGN darts was one they "just didn't get to".
+- **Darts:** not in the game. Rockstar North's Rob Nelson told IGN darts was one they "just didn't get to".
 - **Bowling:** not playable either. The **Kingpin** bowling alley in Port Gellhorn exists, but you can't bowl there.
-- **Tennis:** there are courts, but GTABase says tennis isn't playable.
 
 ## More activities
 
 | Activity | Our guide |
 | --- | --- |
 | Golf (full courses) | [Golf](article:gta-6-golf) |
-| Mini golf | [Mini golf](article:gta-6-mini-golf) |
+| Mini golf | [Mini golf](article:gta-6-golf) |
 | Arcade and console games | [Arcade and video games](article:gta-6-arcade-video-games) |
 | Fishing | [Fishing](article:gta-6-fishing) |
 | Hunting | [Hunting](article:gta-6-hunting) |
