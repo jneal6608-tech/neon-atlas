@@ -401,6 +401,22 @@ function video(id, label, fromUrl, credit = "rockstar") {
   // A real link to the video: plays inline on the site (site.js), and opens YouTube wherever embedding is blocked.
   return `<div class="yt" data-id="${esc(id)}"><a class="yt-play" href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener" aria-label="Play ${esc(label)}, ${who.aria}"><img src="https://i.ytimg.com/vi/${esc(id)}/maxresdefault.jpg" data-alt-src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" data-fallback="${fallback ? href(fallback) : ""}" alt="" loading="lazy" width="1280" height="720"><span class="yt-btn" aria-hidden="true"></span><span class="yt-title">${esc(label)}</span></a><p class="yt-credit">${who.text} <a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener" target="_blank" class="ext">Open on YouTube</a></p></div>`;
 }
+// Another creator's YouTube video, cued to the exact moment: {{theirvideo:VIDEOID@3:12-3:40|What it shows|Channel name}}.
+// It plays in YouTube's own player (allowed by YouTube, the creator gets the view); the channel is credited under it.
+// No thumbnail of theirs is shown as our image (no third-party images): the poster is our own styled box.
+const toSec = (t) => (t ? String(t).split(":").reduce((a, b) => a * 60 + Number(b), 0) : 0);
+const fmtSec = (n) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, "0")}`;
+function theirVideo(arg, rest, ctx) {
+  const [id, range = ""] = String(arg).split("@");
+  const [from, to] = range.split("-");
+  const [label = "Watch this moment", channel = ""] = decode(rest || "").split("|").map((x) => x.trim());
+  const start = toSec(from), end = toSec(to);
+  if (!/^[\w-]{11}$/.test(id)) warnings.push(`${ctx}: theirvideo has a bad video id "${id}"`);
+  if (!channel) warnings.push(`${ctx}: theirvideo ${id} needs the channel name to credit`);
+  const watch = `https://www.youtube.com/watch?v=${esc(id)}${start ? `&amp;t=${start}s` : ""}`;
+  const when = start ? `Starts at ${fmtSec(start)}${end ? `, ${end - start} seconds` : ""}` : "";
+  return `<div class="yt yt-theirs" data-id="${esc(id)}"${start ? ` data-start="${start}"` : ""}${end ? ` data-end="${end}"` : ""}><a class="yt-play" href="${watch}" target="_blank" rel="noopener" aria-label="Play ${esc(label)}, video by ${esc(channel)} on YouTube${when ? ", " + when.toLowerCase() : ""}"><span class="yt-btn" aria-hidden="true"></span><span class="yt-title">${esc(label)}</span>${when ? `<span class="yt-when">${when}</span>` : ""}</a><p class="yt-credit">Video by <strong>${esc(channel)}</strong> on YouTube. <a href="${watch}" rel="noopener" target="_blank" class="ext">Watch on YouTube</a></p></div>`;
+}
 // Videos Rockstar hosts only in its own player (no YouTube upload we could verify): the poster links to Rockstar's page.
 function rockstarVideo(url, label, img, fromUrl) {
   const href = linker(fromUrl);
@@ -413,6 +429,7 @@ function shortcodes(html, fromUrl) {
     switch (name) {
       case "video": return video(arg, label || "Watch the trailer", fromUrl);
       case "ourvideo": return video(arg, label || "Watch our gameplay", fromUrl, "ours");
+      case "theirvideo": return theirVideo(arg, label, fromUrl);
       case "launchtrailer": return rockstarVideo(...LAUNCH_TRAILER, fromUrl);
       case "videos": return `<div class="video-row">${rockstarVideo(...LAUNCH_TRAILER, fromUrl)}${[["QdBZY2fkU-0", "Trailer 1"], ["VQRLujxTm3c", "Trailer 2"], ["tJbzMqJGH4k", "An Extended Look"]].map(([i, l]) => video(i, l, fromUrl)).join("")}</div>`;
       case "countdown": return countdownHtml();
