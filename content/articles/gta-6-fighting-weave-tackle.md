@@ -1,6 +1,6 @@
 ---
 title: 'How to Fight in GTA 6: Fighting Controls for PS5 and Xbox'
-seoTitle: 'GTA 6 Slap Button and Fighting Controls (PS5 & Xbox)'
+seoTitle: "How to Slap, Punch and Body Slam in GTA 6 (PS5 & Xbox)"
 description: >-
   How to fight in GTA 6: punch with Square/X, block and dodge with Cross/A,
   grab with R2/RT, lock on with L2/LT, plus slaps, chokes and tackles. With
