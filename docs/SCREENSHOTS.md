@@ -1,3 +1,5 @@
+> **Retired 2026-12-20.** The screenshot list now lives only in the checklist artifact (https://claude.ai/artifact/TtqP3eTYf2v4VvxjiK3aKT). Everything below was copied there on 2026-12-20; don't add to this file.
+
 # Screenshots to take
 
 This is the user's list of in-game screenshots we still need. Each one replaces an official Rockstar cover with our own
