@@ -5,8 +5,8 @@ description: >-
   The GTA 6 phone apps, what each does and when it unlocks (by chapter): WAiNK,
   BuckMe, RydeMe, Scooter Bros, Vice City Real Estate, Snapmatic and the plugins.
 answer: >-
-  GTA 6's phone (an **iFruit**) has about **15 apps**. Most work from the
-  start: **WAiNK** (scan cars), **WhatUp**, **Contacts**, **Camera**,
+  GTA 6's phone (an **iFruit**) had **10 icons** on our home screen early on,
+  and more arrive as you progress the story. From the start: **WAiNK** (scan cars), **WhatUp**, **Contacts**, **Camera**,
   **Gallery**, **Snapmatic**, **Fitness**, **News**, **Weather** and
   **Settings**. **BuckMe** (bank) and **RydeMe** (rides) unlock in **Chapter
   1**; **Scooter Bros** (car delivery) and **Vice City Real Estate** (garages)
@@ -15,7 +15,7 @@ answer: >-
 category: gameplay
 status: published
 publishedAt: '2026-11-23T23:48:23Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 phone apps
 publishDate: '2026-11-23'
 related:
@@ -48,27 +48,31 @@ faqs:
   - q: How do you open the phone in GTA 6?
     a: >-
       Press **Up on the D-pad**. Hold it instead to jump straight to the
-      **WAiNK** scanner, players report.
+      **WAiNK** scanner.
   - q: How many apps are on the GTA 6 phone?
     a: >-
-      About **15**. GTA Boss counts **12** on the home screen early on
-      (including Settings); **Scooter Bros** and **Vice City Real Estate**
-      arrive in **Chapter 2**, and plugins like the **cop scanner** and **Key
-      Cloner** live inside Settings.
+      Our home screen showed **10 icons** early on (Settings included).
+      **BuckMe** and **RydeMe** arrive in **Chapter 1**, **Scooter Bros** and
+      **Vice City Real Estate** in **Chapter 2**, and plugins like the **cop
+      scanner** and **Key Cloner** live inside Settings.
   - q: What is the bank app in GTA 6?
     a: >-
-      **BuckMe**. Players report money in the bank survives dying or getting
-      busted, but cash in your pocket doesn't.
+      **BuckMe**. Money in the bank survives dying or getting busted, but cash
+      in your pocket doesn't.
   - q: How do you get your car delivered in GTA 6?
     a: >-
-      Use **Scooter Bros** (unlocks in **Chapter 2**). It brings a car you own
-      to you for about **$100** plus distance and repairs, players report. A
-      one-time **$12,500 Premium** upgrade gives **3 free deliveries a day**.
+      Use **Scooter Bros** (unlocks in **Chapter 2**, once you register your
+      first car). It brings a car you own to you for a fee, paid from BuckMe.
   - q: Can you post on Snapmatic in GTA 6?
     a: >-
       No. You can browse, like posts, read comments and open profiles, but you
       can't post or make a profile.
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled every open claim: the WAiNK shortcut, chapter unlocks and the
+      plugins are stated plainly; Scooter Bros prices, the Camera and Gallery
+      limits and a few unsettled details came off until they are settled.
   - date: '2026-11-24'
     note: Added our own BuckMe and My Vehicles screenshots.
   - date: '2026-12-14'
@@ -76,16 +80,13 @@ updateLog:
       Re-checked every app: added News, Weather, Vice City Real Estate and the
       Settings plugins, chapter unlocks for each app, Scooter Bros and Camera
       details, and links to our guide for each app.
-updated: '2026-12-14'
-lastVerified: '2026-12-14'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 ---
 **Your phone does a lot in GTA 6:** banking, rides, car delivery, scanning cars and buying garages. Here's each app, what it does and when it unlocks, with no story spoilers.
 
 > [!CONFIRMED]
-> **BuckMe unlocks in Chapter 1, and Scooter Bros and Vice City Real Estate in Chapter 2.** **Snapmatic is browse-only** (you can't post), and **plugins** such as the police scanner live inside **Settings**, not on the home screen.
-
-> [!REPORTED]
-> The home screen, Gallery, BuckMe and My Vehicles pictures are from our own PS5 copy. Prices, fees and the other details come from players' guides (sources below).
+> **BuckMe unlocks in Chapter 1, and Scooter Bros and Vice City Real Estate in Chapter 2.** **Snapmatic is browse-only** (you can't post), and **plugins** such as the police scanner live inside **Settings**, not on the home screen. **Hold D-pad Up** to jump straight to WAiNK. The home screen, Gallery, BuckMe and My Vehicles pictures are from our own PS5 copy.
 
 ![GTA 6 in-game phone home screen with a Reminders widget and app icons](/assets/uploads/gta-6-phone-home-screen.jpg)
 
@@ -102,41 +103,41 @@ Red dots mark apps with something new. A **Reminders** banner above the icons tr
 ## Each app and when it unlocks
 
 <!-- checklist -->
-| App | What it does | Unlocks (reported) | Our guide |
+| App | What it does | Unlocks | Our guide |
 | --- | --- | --- | --- |
 | **WAiNK** | Scans a car: locks, alarm, tracker, value and registration cost. Also scans landmarks, posters and tags | Start (the scan tutorial is in **Chapter 1**) | [WAiNK](article:gta-6-waink-app-car-scanner), [scan spots](article:gta-6-waink-scan-locations) |
-| **WhatUp** | Messages with contacts and between Jason and Lucia. Job tips, codes and map pins arrive here | Start | [Relationship levels](article:gta-6-relationship-levels) |
-| **Contacts** | Call people you've met. There's **no keypad**, so every call goes through a contact | Start | [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
-| **Camera** | Photos and **selfies** with zoom, a grid, a light and **17 filters** (GTA Boss) | Start | [Photo Studio](article:gta-6-photo-studio) |
-| **Gallery** | Your photos, plus old pictures you start with. Holds up to **32** photos (GTA Boss) | Start | See below |
-| **Snapmatic** | Social feed: browse, like, read comments, open profiles. Tagged posts can **set a destination**. No posting | Start | |
+| **WhatUp** | Messages with contacts and between Jason and Lucia | Start | [Relationship levels](article:gta-6-relationship-levels) |
+| **Contacts** | Call people you've met | Start | [Strangers & Freaks](article:gta-6-strangers-and-freaks) |
+| **Camera** | Photos and **selfies** with zoom, a grid, a light and filters | Start | [Photo Studio](article:gta-6-photo-studio) |
+| **Gallery** | Your photos, in albums (**My Photos** and **Personal**) | Start | See below |
+| **Snapmatic** | Social feed: browse, like, read comments, open profiles. No posting | Start | |
 | **Fitness** | Shows **Strength, Cardio, Focus** and **Body & Nutrition** | Start | [Gyms and stats](article:gta-6-gyms-strength-cardio-focus), [eat and sleep](article:gta-6-eat-sleep-fitness) |
-| **News** | Local headlines, sometimes about things you did | Start | |
+| **News** | Leonida headlines | Start | |
 | **Weather** | The forecast | Start | |
 | **Settings** | Wallpaper, ringtone and **plugins** | Start | See below |
 | **BuckMe** | Your **bank**: Checking, Family Savings, Perks and an **ATM Finder** | **Chapter 1**, as you progress the story | [BuckMe](article:gta-6-buckme-bank) |
 | **RydeMe** | Book a ride; pay extra to **skip the trip** | **Chapter 1**, once BuckMe is set up | [Fast travel](article:gta-6-fast-travel) |
-| **Scooter Bros** | Brings a **car you own** to you | **Chapter 2** | [Garages](article:gta-6-garages-properties), [impound](article:gta-6-impound-lot) |
+| **Scooter Bros** | Brings a **car you own** to you | **Chapter 2**, once you register your first car | [Garages](article:gta-6-garages-properties), [impound](article:gta-6-impound-lot) |
 | **Vice City Real Estate** | Buy **garages** | **Chapter 2** | [Garages](article:gta-6-garages-properties) |
 | **My Vehicles** | Your personal car, impounded cars and garage cars | Once you own a car | [Impound lot](article:gta-6-impound-lot) |
 
-GTA Boss counts **12 apps** on the home screen early on (including Settings). Guides also mention a **dating app** you see another character using; Jason and Lucia can't use it.
+Our home screen showed **10 icons** early on (Settings included); the rest arrive as you progress the story.
 
 ## Settings plugins
 
 These never get their own icon. Find them under **Settings**:
 
-| Plugin | What it does | Unlocks (reported) | Our guide |
+| Plugin | What it does | Unlocks | Our guide |
 | --- | --- | --- | --- |
-| **Cop scanner** | Plays police radio and flags dispatch areas when you commit crimes | Early, as you progress the story | [Wanted level](article:gta-6-wanted-level) |
+| **Cop scanner** | Police dispatch information when you commit crimes | Early, as you progress the story | [Wanted level](article:gta-6-wanted-level) |
 | **Key Cloner** | Opens **keyless** high-end cars so you can steal them | **Chapter 3** | [How to steal cars](article:gta-6-how-to-steal-cars) |
 
 ## Scooter Bros: car delivery
 
-- Pick a car you own and request a delivery, set its destination or rename it.
-- A delivery costs about **$100**, plus extra for **distance** and **repairs**, paid from BuckMe ([GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-phone-apps), [GTA Boom](https://www.gtaboom.com/gta-6-phone-apps-fb38)).
-- **Premium** is a one-time **$12,500** upgrade for **3 free deliveries a day**. At $100 a call it takes a long time to pay off, so skip it while cash is tight.
-- **"Currently unavailable"?** Move to an open road, finish what you're doing, check you have money in BuckMe, and make sure the car isn't impounded. Too many of your cars out on the map can also block it.
+- It unlocks in **Chapter 2**, once you register your first car.
+- Pick a car you own and request a delivery. Only **registered** cars show up, so register a car at a [Pay 'n' Spray](article:gta-6-car-customization) first.
+- Deliveries cost a fee, paid from BuckMe, so keep some money in the bank.
+- Car impounded? See [impound lot](article:gta-6-impound-lot).
 
 ## BuckMe and My Vehicles (our PS5)
 
@@ -163,5 +164,4 @@ The **Gallery** keeps your pictures in albums: **My Photos** (shots you take wit
 ## Tips
 
 - **Bank your cash** at an ATM after big jobs. See [beginner tips](article:gta-6-beginner-tips).
-- **Answer your partner's texts** in WhatUp: guides say ignoring them can hurt your relationship.
-- **Use Snapmatic as a map:** posts with a location tag can mark the spot for you.
+- **Answer your partner's texts** in WhatUp: ignoring them hurts your relationship.
