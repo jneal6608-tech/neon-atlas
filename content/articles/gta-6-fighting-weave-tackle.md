@@ -2,13 +2,13 @@
 title: 'How to Fight in GTA 6: Fighting Controls for PS5 and Xbox'
 seoTitle: "How to Slap, Punch and Body Slam in GTA 6 (PS5 & Xbox)"
 description: >-
-  How to fight in GTA 6: punch with Square/X, block and dodge with Cross/A,
+  How to fight in GTA 6: punch with Square/X, block and dodge with X/A,
   grab with R2/RT, lock on with L2/LT, plus slaps, chokes and tackles. With
   our video.
 answer: >-
   The fight button is **Square on PS5** and **X on Xbox**: tap it to
   **punch** (or **slap** someone you're not fighting yet) and **hold** it for a
-  special attack like a **body slam**. **Cross / A** dodges or parries (then
+  special attack like a **body slam**. **X / A** dodges or parries (then
   punch to counter), **R2 / RT** grabs, and from a **headlock** you **mash the
   fight button** to choke. To **tackle**, sprint (click the left stick) and
   press the fight button.
@@ -84,7 +84,7 @@ faqs:
   - q: How do you fight in GTA 6?
     a: >-
       Pick **Unarmed** on the weapon wheel, hold **L2 / LT** to lock on, and
-      press **Square / X** to punch. **Hold Cross / A** to block, **tap** it
+      press **Square / X** to punch. **Hold X / A** to block, **tap** it
       just before a hit to dodge, then punch to counter. **R2 / RT** grabs.
   - q: How do you lock on in a fist fight in GTA 6?
     a: >-
@@ -112,11 +112,11 @@ faqs:
       **special attack**. Jason's special attacks include a **body slam**.
   - q: Can you dodge punches in GTA 6?
     a: >-
-      Yes. Tap **Cross** on PS5 (**A** on Xbox) just as an attack comes in to
+      Yes. Tap **X** on PS5 (**A** on Xbox) just as an attack comes in to
       **dodge or parry** it.
   - q: How do you counterattack in GTA 6?
     a: >-
-      **Dodge or parry** an incoming attack with **Cross / A**, then press
+      **Dodge or parry** an incoming attack with **X / A**, then press
       **Square / X** right after to counterattack.
   - q: How do you choke someone in GTA 6?
     a: >-
@@ -148,7 +148,7 @@ faqs:
       60 seconds** earns the **Ten Pin** trophy; a crowded beach makes it easy.
   - q: Can you block punches in GTA 6?
     a: >-
-      Yes: **hold Cross** on PS5 (**A** on Xbox) to block. **Tap** it just as a
+      Yes: **hold X** on PS5 (**A** on Xbox) to block. **Tap** it just as a
       punch comes in to **dodge or parry** instead, then punch to counter.
 updateLog:
   - date: '2026-12-18'
@@ -166,7 +166,7 @@ updateLog:
   - date: '2026-12-09'
     note: >-
       Re-checked every button. Fixed the dodge button,
-      which we had written as "X" (that's Cross on PS5, A on Xbox). Added a
+      which we had written ambiguously (X on PS5, A on Xbox). Added a
       full melee controls table, wrestling moves and takedowns, stamina and
       Strength, lethal vs non-lethal fighting and melee weapons.
   - date: '2026-12-04'
@@ -187,6 +187,8 @@ lastVerified: '2026-12-18'
 ---
 **In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a special attack like a body slam.** Fighting is more than mashing punch, though: you can also **grab** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for each move.
 
+*Buttons are written PS5 first, then Xbox: **X / A** means X on PS5 and A on Xbox, and **Square / X** means Square on PS5 and X on Xbox.*
+
 ## How to fight: the 5 buttons that matter
 
 | Do this | PS5 | Xbox |
@@ -194,7 +196,7 @@ lastVerified: '2026-12-18'
 | Put your fists up | Hold **L1**, pick **Unarmed** | Hold **LB**, pick **Unarmed** |
 | Lock on to one opponent | Hold **L2** | Hold **LT** |
 | Punch (tap) or heavy attack (hold) | **Square** | **X** |
-| Block (hold) or dodge (tap just before the hit) | **Cross** | **A** |
+| Block (hold) or dodge (tap just before the hit) | **X** | **A** |
 | Grab | **R2** | **RT** |
 
 That's the **Default** control scheme. Lock on first, wait for their swing, dodge, then punch: that beats mashing.
@@ -217,7 +219,7 @@ Watch the moves in action above: tackling, grabbing, choking and hitting, from o
 > PS5 buttons are from our own play. On Xbox the fight button is **X** and grab is **RT**, and the **Classic** scheme moves punch to **Circle / B**.
 
 > [!CONFIRMED]
-> **Hold L2 / LT** to lock on, **hold Cross / A to block**, **tap Cross / A** just before a hit to dodge, then **Square / X** to counter; **hold Square / X** for a heavy attack; and while grappling, **hold Square / X** to force your opponent into a weaker hold.
+> **Hold L2 / LT** to lock on, **hold X / A to block**, **tap X / A** just before a hit to dodge, then **Square / X** to counter; **hold Square / X** for a heavy attack; and while grappling, **hold Square / X** to force your opponent into a weaker hold.
 
 ## How to slap someone
 
@@ -252,8 +254,8 @@ When someone is **on the ground**, holding Square makes him **kick** them instea
 | Slap (out of combat) | **Square** | **X** |
 | Punch (once the fight starts) | **Square** | **X** |
 | Lock on and circle your opponent | Hold **L2** | Hold **LT** |
-| Block | **Hold Cross** | **Hold A** |
-| Dodge or parry an incoming attack | **Tap Cross** just before the hit | **Tap A** just before the hit |
+| Block | **Hold X** | **Hold A** |
+| Dodge or parry an incoming attack | **Tap X** just before the hit | **Tap A** just before the hit |
 | Counterattack (after a dodge or parry) | **Square** | **X** |
 | Body slam / special attack | **Hold Square** | **Hold X** |
 | Kick someone who's down | **Hold Square** (when they're on the ground) | **Hold X** |
@@ -279,14 +281,14 @@ These are the **Default** scheme. On **Classic**, the fight button moves to **Ci
 ## Dodge, parry and counterattack
 
 1. Watch for an **incoming attack**.
-2. Tap **Cross** (**A** on Xbox) as it comes in to **dodge** (weave out of the way) or **parry** it.
+2. Tap **X** (**A** on Xbox) as it comes in to **dodge** (weave out of the way) or **parry** it.
 3. After a **successful** dodge or parry, press **Square** to **counterattack**.
 
 Time it right: press it too early or too late and you take the hit. On Xbox, it's **A** to dodge and **X** to counter.
 
-**Blocking:** **hold** Cross / A to **block** punches instead of dodging them. Blocking is safer when you can't read the timing; dodging is what opens them up for a counter.
+**Blocking:** **hold** X / A to **block** punches instead of dodging them. Blocking is safer when you can't read the timing; dodging is what opens them up for a counter.
 
-**Jumping instead of blocking?** games.gg says Cross / A only blocks when you're **in close range**; further away it's still the jump button. Get close and **hold L2 / LT** to lock on first.
+**Jumping instead of blocking?** games.gg says X / A only blocks when you're **in close range**; further away it's still the jump button. Get close and **hold L2 / LT** to lock on first.
 
 ## Grab and choke
 

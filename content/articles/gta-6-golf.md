@@ -74,7 +74,7 @@ Guards patrol both courses and **attack trespassers** who get too close. They ar
 | Change club | **D-pad left / right** | **D-pad left / right** |
 | Rangefinder (exact distance to where you aim) | **R1** | **RB** |
 | Show the ball's path at this power | Click **R3** | Click **RS** |
-| Move the target power marker | **Triangle / Cross** | **Y / A** |
+| Move the target power marker | **Triangle / X** | **Y / A** |
 | Find the next hole | **D-pad down** | **D-pad down** |
 
 GTABase and TheGamer agree on the aim, swing and club buttons. The rangefinder, path preview, power marker and next-hole buttons come from TheGamer.

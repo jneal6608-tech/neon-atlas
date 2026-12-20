@@ -6,7 +6,7 @@ description: >-
   and Restart options, checkpoints, being Wasted or Busted, and tips to stop failing.
 answer: >-
   When you fail a mission in GTA 6, the screen turns **red** and shows
-  **"Failed"**. The fail screen offers **Retry Checkpoint** (Cross / A),
+  **"Failed"**. The fail screen offers **Retry Checkpoint** (X / A),
   **Skip Checkpoint** (Square / X) and **Restart Mission** (Triangle / Y),
   guides report, so you can **skip a section you keep failing**, but never a
   whole mission. Outside missions, being **Wasted or Busted** costs you the
@@ -68,7 +68,7 @@ faqs:
   - q: What happens when you fail a mission in GTA 6?
     a: >-
       The screen turns red and shows "Failed". Then you pick **Retry
-      Checkpoint** (Cross / A), **Skip Checkpoint** (Square / X) or **Restart
+      Checkpoint** (X / A), **Skip Checkpoint** (Square / X) or **Restart
       Mission** (Triangle / Y), guides report. Some fail screens also offer
       Quit Mission.
   - q: Can you skip a mission in GTA 6?
@@ -117,7 +117,7 @@ updateLog:
 
 | Option | PS5 | Xbox | What it does |
 | --- | --- | --- | --- |
-| **Retry Checkpoint** | **Cross** | **A** | Starts the part you failed again, from the last checkpoint |
+| **Retry Checkpoint** | **X** | **A** | Starts the part you failed again, from the last checkpoint |
 | **Skip Checkpoint** | **Square** | **X** | Moves you on to the **next checkpoint**, past the part you failed |
 | **Restart Mission** | **Triangle** | **Y** | Starts the whole mission from the beginning |
 

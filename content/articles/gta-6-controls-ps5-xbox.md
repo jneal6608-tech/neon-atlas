@@ -95,7 +95,7 @@ faqs:
   - q: Can you change the controls in GTA 6?
     a: >-
       Yes. Settings → Control Scheme has 3 presets: **Default**, **Classic**
-      (run on Cross / A, crouch on the left stick) and **Left-Handed**, with
+      (run on X / A, crouch on the left stick) and **Left-Handed**, with
       previews for on foot, aiming, melee, vehicles, aircraft, bicycle,
       swimming and parachute.
 updatedAt: '2026-12-12T23:55:00Z'
@@ -115,9 +115,11 @@ updateLog:
 **GTA VI's default controls: R2 / RT shoots, L2 / LT aims (and interacts), R1 / RB takes cover, X / A jumps or climbs, L3 / LS runs and the touch pad / View opens the map.** Below is the full layout for PS5 and Xbox, then the hidden controls the game barely mentions. No story spoilers.
 
 > [!CONFIRMED]
-> The PS5 on-foot layout is from GTA VI's own Control Scheme screen on our PS5 (Default scheme), photographed on November 19, 2026. The Xbox buttons sit in the same places (RT shoot, LT aim, RB cover, LB loadout, A jump, X melee, Y interact, B crouch, LS run), and the Classic scheme moves run to **Cross / A**, jump to **Square / X**, melee to **Circle / B** and crouch to **L3 / LS**.
+> The PS5 on-foot layout is from GTA VI's own Control Scheme screen on our PS5 (Default scheme), photographed on November 19, 2026. The Xbox buttons sit in the same places (RT shoot, LT aim, RB cover, LB loadout, A jump, X melee, Y interact, B crouch, LS run), and the Classic scheme moves run to **X / A**, jump to **Square / X**, melee to **Circle / B** and crouch to **L3 / LS**.
 
 ![GTA 6 Control Scheme screen on PS5 showing the default on-foot button layout on a DualSense controller](/assets/uploads/gta-6-ps5-settings-controls-on-foot.jpg)
+
+*Buttons are written PS5 first, then Xbox: **X / A** means X on PS5 and A on Xbox, and **Square / X** means Square on PS5 and X on Xbox.*
 
 ## On foot (Default scheme)
 
@@ -127,7 +129,7 @@ updateLog:
 | **Run** (click again to sprint) | **L3** | **LS** |
 | Look | Right stick | Right stick |
 | Look behind | Hold **R3** | Hold **RS** |
-| Jump / climb | **Cross** | **A** |
+| Jump / climb | **X** | **A** |
 | **Crouch** | **Circle** | **B** |
 | Rest, sit or lean on a wall | Hold **Circle** | Hold **B** |
 | Take cover | **R1** | **RB** |
@@ -175,7 +177,7 @@ Melee (block, dodge, grapple, chokehold, tackle) is in our [fighting guide](arti
 | --- | --- | --- |
 | Accelerate | **R2** | **RT** |
 | Brake / reverse | **L2** | **LT** |
-| **Handbrake** (hold while turning to drift) | **Cross** | **A** |
+| **Handbrake** (hold while turning to drift) | **X** | **A** |
 | Steer | Left stick | Left stick |
 | Horn / [nitrous](article:gta-6-nitrous-boost) | **L3** | **LS** |
 | Headlights (each tap: off, low, high) | **Circle** | **B** |
@@ -187,7 +189,7 @@ Melee (block, dodge, grapple, chokehold, tackle) is in our [fighting guide](arti
 | Look behind | Hold **R3** | Hold **RS** |
 
 > [!CONFIRMED]
-> **R2 / RT** accelerate, **L2 / LT** brake and reverse, **Cross / A** handbrake, and **hold Circle / B** to duck.
+> **R2 / RT** accelerate, **L2 / LT** brake and reverse, **X / A** handbrake, and **hold Circle / B** to duck.
 
 More on the vehicle menu in [vehicle menu and radio](article:gta-6-vehicle-menu-radio-podcasts).
 
@@ -200,13 +202,13 @@ More on the vehicle menu in [vehicle menu and radio](article:gta-6-vehicle-menu-
 | Plane yaw (rudder) | **Square / Circle** | **X / B** |
 | Landing gear | **L3** | **LS** |
 | Bicycle pedal | Hold **R2** | Hold **RT** |
-| Bicycle sprint | **Cross** | **A** |
+| Bicycle sprint | **X** | **A** |
 | Bunny hop | **Circle** | **B** |
 | Bell | **L3** | **LS** |
 | Get off a bike | **Triangle** | **Y** |
 | Swim faster | **L3** | **LS** |
-| Dive / swim up | **R1** / **Cross** | **RB** / **A** |
-| Open parachute | **Cross** | **A** |
+| Dive / swim up | **R1** / **X** | **RB** / **A** |
+| Open parachute | **X** | **A** |
 | Parachute brakes (left / right) | **L2 / R2** | **LT / RT** |
 | Detach parachute | **Triangle** | **Y** |
 
@@ -232,7 +234,7 @@ Beebom and games.gg give the same buttons for these. Flying tips are in [planes 
 | **Ride the speed limit** (PS5) | Hold **R2** to the first point of resistance | — | The DualSense adaptive trigger resists at the speed limit (GTABase, Push Square). Needs adaptive triggers on |
 | **Auto-Drive** | Set a waypoint, hold **D-pad down** + **Options**, then hold **Circle** | Hold **D-pad down** + **Menu**, then hold **B** | Cinematic camera; the car drives itself to the waypoint (Beebom, games.gg) |
 | **Wheelie / stoppie** | Pull back / push forward on the left stick while accelerating | Same | Motorbikes (Beebom) |
-| **Let your partner drive** | Hold **D-pad right**, then **Cross** | Hold **D-pad right**, then **A** | Near a car with both characters (Push Square, Beebom). Push Square adds you can then take a second car and tell your partner to follow with **Square / X** |
+| **Let your partner drive** | Hold **D-pad right**, then **X** | Hold **D-pad right**, then **A** | Near a car with both characters (Push Square, Beebom). Push Square adds you can then take a second car and tell your partner to follow with **Square / X** |
 
 ### On foot
 
@@ -242,8 +244,8 @@ Beebom and games.gg give the same buttons for these. Flying tips are in [planes 
 | **Rest or sit** | Hold **Circle** | Hold **B** | Lean on a wall, sit on a bench or the end of a jetty, or sit on grass |
 | **Lean on a railing** | **L3** (GTABase, Gfinity) or **R3** (Beebom) | **LS** or **RS** | Guides disagree on the button; try both |
 | **Flip someone off** | Hold **L2** on them, press **R1** | Hold **LT**, press **RB** | Unarmed only |
-| **Slide over a car hood** | Run at the car and press **Cross** | **A** | Keeps your speed (GTABase, Beebom) |
-| **Chain jumps** | Press **Cross** again right after climbing | **A** | Keeps your momentum in a chase (GTABase) |
+| **Slide over a car hood** | Run at the car and press **X** | **A** | Keeps your speed (GTABase, Beebom) |
+| **Chain jumps** | Press **X** again right after climbing | **A** | Keeps your momentum in a chase (GTABase) |
 | **Flip your cap backwards** | Items wheel (**L1**, **R1**), highlight Headwear, **D-pad up / down** | **LB**, **RB**, D-pad | Same trick raises or lowers a bandana; see [masks](article:gta-6-masks) |
 | **Reject a call** | **Circle** when the phone rings | **B** | No need to open the phone (Beebom) |
 | **Flick a cigarette** | While smoking, hold **L2**, press **R2** | **LT**, then **RT** | Flicks it at someone (Beebom) |
