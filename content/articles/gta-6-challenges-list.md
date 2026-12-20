@@ -141,7 +141,7 @@ More on [pool and basketball](article:gta-6-activities-pool-basketball-gym), and
 | Pro Marksman | Earn gold in 3 different range events in a row without failing or quitting |
 | Hunting Spree | Kill a boar, a rattlesnake and a panther within 15 minutes, taking no damage. See [hunting](article:gta-6-hunting) |
 | Pro Angler | Catch every fish species |
-| Legendary Hunter | Kill all 8 unique animals |
+| Legendary Hunter | Kill all 8 unique animals ([where they are](article:gta-6-bret-target-decks-unique-animals)) |
 
 ## Vehicle
 

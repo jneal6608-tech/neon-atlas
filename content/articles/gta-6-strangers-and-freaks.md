@@ -2,23 +2,24 @@
 title: "GTA 6 Strangers & Freaks: 24 Side Characters, Where Each Starts and What You Get"
 seoTitle: "GTA 6 Strangers & Freaks: 24 Side Characters Guide"
 description: "The 24 GTA 6 Strangers & Freaks side characters and their 69 missions: where each starts, how, which chapter and time, who can play, rewards and missables."
-answer: "Guides list **24 side characters** with their own mission strands (**69 missions** in PowerPyx's list), from **Kirk's Skunk Ape hunts** (Chapter 1, **night only**) to **Pilot Pete's** drops (Chapter 4, **Jason only**). The game files them as **optional missions** and shows no total. GTABase also files **7 hidden quests** with them, like the **UFO** and the **Russo bunkers**. Random events (GTABase maps **555** spots) are a separate thing."
+answer: "The game files these jobs as **Optional Missions** and has no Strangers & Freaks list or total; guides count **24 side characters** with their own strands. Only **8 strands** are needed for the **Strangers & Freaks** trophy, and only certain ones count: **Dr. Merle, Freddie, Kirk, Kyle, Alvan (Gellhorn's Missing Tourists), Yago, Papa Audacity and Pilot Pete**. Strands like **Billy, Andy and Tyrone** don't count (they have their own trophies)."
 category: guides
 status: published
 publishedAt: '2026-12-14T23:54:00Z'
 confidence: mixed
 targetQuery: gta 6 strangers and freaks
 publishDate: '2026-12-14'
-updated: '2026-12-15'
-lastVerified: '2026-12-15'
+updated: '2026-12-19'
+lastVerified: '2026-12-19'
 updateLog:
+  - { date: '2026-12-19', note: 'Added our own trophy checklist of all 24 side characters plus the three secret strands: which ones count toward the Strangers & Freaks trophy, which don''t, which have a trophy of their own, and where guides disagree (Dodos Rising, Bret). Confirmed the trophy rule (8 strands), the eight strands that count, and that Billy, Andy and Tyrone don''t. Explained how the game itself shows these jobs (Optional Missions, no counter). Added the contact name Alvan for Gellhorn''s Missing Tourists.' }
   - { date: '2026-12-15', note: 'Rebuilt as a full guide to all 24 side characters guides list, not just the strands that count for the trophy (we wrongly called those 9 "every" strand). Every character now has where and how it starts, chapter, time and who can play, each mission with its start spot and reward, and missables, checked against GTABase and PowerPyx mission by mission. Added the hidden quests GTABase files with them and how random events differ. Fixed Frank''s Waffles to Tequesta (one guide says a Vice-Dale strip mall), Freddie to one mission after an unmarked first break-in, Moses to start partway through Chapter 2, and noted where guides disagree (Freddie''s cash, Kirk''s last job, Shayna''s chapter).' }
 related: [gta-6-things-to-do, gta-6-100-percent-completion, gta-6-missables]
 sources:
   - { type: reported, title: "GTA 6 Strangers & Freaks and Side Missions List", url: "https://www.gtabase.com/gta-6/strangers-missions/", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 All Strangers & Freaks Side Missions", url: "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Full Walkthrough", url: "https://www.powerpyx.com/gta-6-full-walkthrough/", publisher: "PowerPyx" }
-  - { type: reported, title: "GTA 6 Side Missions: All 24 Strangers and Freaks Questlines", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Side Missions: All 24 Strangers and Freaks Questlines", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/", publisher: "games.gg", accessed: 2026-12-19 }
   - { type: reported, title: "GTA 6 Strangers and Freaks Guide: Side Quests by Chapter", url: "https://finalboss.io/gta-6-strangers-and-freaks", publisher: "FinalBoss" }
   - { type: reported, title: "All Strangers and Freaks Locations in GTA 6 (Map)", url: "https://www.dexerto.com/wikis/gta-6/strangers-and-freaks-locations/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6 Skunk Ape Walkthrough: Kirk, All 3 Effigies and Mr. Mangrove", url: "https://finalboss.io/gta-6-skunk-ape-questline", publisher: "FinalBoss" }
@@ -77,16 +78,20 @@ sources:
   - { type: reported, title: "GTA 6 100% Completion Checklist & Guide", url: "https://www.powerpyx.com/gta-6-100-completion-checklist", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
 faqs:
+  - { q: "Which Strangers & Freaks count for the trophy in GTA 6?", a: "**Dr. Merle, Freddie, Kirk, Kyle, Alvan (Gellhorn's Missing Tourists), Yago, Papa Audacity and Pilot Pete**: exactly the 8 the trophy needs. PowerPyx also counts **Dodos Rising**; other guides leave it off. Billy, Andy, Tyrone and the rest don't count. The game doesn't mark which ones count, so check the trophy's progress before and after a strand's last mission." }
   - { q: "How many Strangers & Freaks are there in GTA 6?", a: "PowerPyx and games.gg both list the same **24 side characters** with their own strands, **69 missions** in PowerPyx's count. GTABase files **66 missions** under Strangers & Freaks, including **7 hidden quests** the other two list elsewhere. The game itself shows no total." }
-  - { q: "Does GTA 6 have a Strangers & Freaks menu?", a: "No. The game files these jobs as **optional missions** (black icons with pink letters, or purple icons) and completed ones aren't listed anywhere, PowerPyx reports. The name only appears on the trophy." }
   - { q: "Are Strangers & Freaks the same as random events?", a: "No. Strangers & Freaks have a contact, a marker and follow-up jobs by call or text. Random events just happen on the roadside with no marker; GTABase maps **555** spots." }
   - { q: "Which Strangers & Freaks can you miss in GTA 6?", a: "**Shirley's** two Chapter 1 jobs, **Race Against Yago** and **Pick Up Shayna** (both timed), and Yasmani's **ATM job** (the ATMs stay full for one in-game day). Everything else stays open after the story." }
   - { q: "Which Strangers & Freaks give permanent upgrades?", a: "**The Final Flush** and **Kyle's strawberry** raise max **Stamina**, **Shirley's rum** and **Cal's** fishing contest raise **Focus** (PowerPyx), and the hidden **UFO** quest raises **Health, Stamina and Focus**." }
   - { q: "Do you need Strangers & Freaks for 100% in GTA 6?", a: "Not as such. 100% needs **100 Optional Tasks**, and every Strangers & Freaks mission counts as one, along with car deliveries and meditations. The game has a few hundred, so you pass 100 easily." }
 ---
-**Strangers & Freaks are GTA 6's side characters: 24 people around Leonida, each with a short strand of 1 to 7 jobs.** This guide covers all 24 that guides list: where each starts (area and landmark), how it starts, which chapter and time of day, who can play it, every mission with its reward, and what you can miss. No story: we say what kind of job each one is, never what happens.
+**Strangers & Freaks are GTA 6's side characters: guides count 24 people around Leonida, each with a short strand of 1 to 7 jobs, and only 8 specific strands count toward the Strangers & Freaks trophy.** Our [trophy checklist](#which-strands-count-for-the-trophy) below shows which. This guide covers all 24 that guides list: where each starts (area and landmark), how it starts, which chapter and time of day, who can play it, every mission with its reward, and what you can miss. No story: we say what kind of job each one is, never what happens.
 
 > [!CONFIRMED]
+> - The **Strangers & Freaks** trophy needs **8 finished strands**, and only certain strands count: **Dr. Merle, Freddie, Kirk, Kyle, Alvan (Gellhorn's Missing Tourists), Yago, Papa Audacity** and **Pilot Pete**.
+> - **Billy, Andy** and **Tyrone** don't count toward it; each has a trophy of its own.
+> - The game doesn't show which strands count. The only check is the trophy's progress, before and after a strand's last mission.
+>
 > **Retest Freddie's Defenses unlocks hurricane weather**, and Freddie's compound is **north of Lake Leonida in North Leonard County**, open in any chapter. **Kirk's first and last Skunk Ape jobs only start at night.** **Andy's strand is Lucia only**; **Bret's** and **Pilot Pete's** are **Jason only**.
 
 > [!REPORTED]
@@ -106,6 +111,41 @@ So every total comes from a guide:
 | **Dexerto** | **28 missions** | Pins on its map; a partial list |
 
 **This page follows the 24 characters** that PowerPyx and games.gg agree on, with GTABase's extra hidden quests in their own section. For 100%, all of them feed one goal: **100 Optional Tasks**, out of what PowerPyx estimates is **200 to 300+** in the game (GTABase says "a few hundred").
+
+## Which strands count for the trophy
+
+Our checklist of all 24 characters plus the three secret strands, built from GTABase's, PowerPyx's and games.gg's trophy notes. A strand counts once its **last** mission is done. Do the eight "Yes" strands for the trophy; Dodos Rising is a cheap ninth to cover yourself.
+
+<!-- checklist -->
+| Strand | Counts toward Strangers & Freaks? | Its own trophy | First chapter |
+| --- | --- | --- | --- |
+| **Dr. Merle** (The Final Flush) | **Yes** | None | Any |
+| **Freddie** | **Yes** | None | Any |
+| **Kirk** (Skunk Ape) | **Yes** | None | 1 (finishes in 2) |
+| **Kyle** | **Yes** | None | 2 |
+| **Alvan** (Gellhorn's Missing Tourists) | **Yes** | None | 2 |
+| **Yago** | **Yes** | None | 3 |
+| **Papa Audacity** | **Yes** | None | 3 |
+| **Pilot Pete** | **Yes** | None | 4 |
+| **Dodos Rising** | Guides disagree: PowerPyx says yes; GTABase and games.gg leave it off their eight | None | Any or 3 |
+| **Billy** | No | **The Lone Rider** | 2 |
+| **Andy** | No | **Road to Rehabilitation** | 3 |
+| **Tyrone** | No | **Spin On This!** | 3 |
+| **Bret Vogel** | No status from PowerPyx; games.gg and FinalBoss say he has his own trophy instead | **Fair Game** | 2 |
+| **Randy** | No (PowerPyx; games.gg: own trophy instead) | **Supply & Demand** | 3 |
+| **Kenton** | No (PowerPyx; games.gg: own trophy instead) | **This Was No Boat Accident** | 1 |
+| **Cal** | No (PowerPyx) | **Baited My Tackle** (PowerPyx) | 1 |
+| **Shirley** | No (GTABase, PowerPyx); missable | None | 1 |
+| **Yasmani** | No (GTABase, PowerPyx) | None | 3 |
+| **Eddie Acosta** | No (GTABase, PowerPyx) | None | 4 |
+| **Scarlet Sun** | No (PowerPyx, games.gg) | None | Any |
+| **Moses** | No (PowerPyx) | None | 2 |
+| **Wyman** (Ultimate Edition) | No (PowerPyx) | None | 2 |
+| **Dunk** | No (PowerPyx) | None | 3 |
+| **Shayna** | No (PowerPyx); missable | None | 3 or 4 |
+| Secret: **No Paws Clause**, **Mushroom Trip**, **Hyde Island** | No (PowerPyx) | None | 2 or 3 |
+
+**How the game shows them:** there's no Strangers & Freaks menu or counter. These jobs are marked as **Optional Missions** (black icons with pink letters), the name "Strangers & Freaks" only appears on the trophy, and finished strands aren't ticked off anywhere. That's why every total on this page is a guide's count, not the game's.
 
 ## How Strangers & Freaks work
 
@@ -129,7 +169,7 @@ So every total comes from a guide:
 | **Kenton** | 1 | Kenton's shop, **Key Lento** | 3 | Jason | Treasure diving |
 | **Cal** | 1 | A text, then **Gambit Bay** | 1 | Jason | Fishing contest |
 | **Kyle** | 2 | Flyer outside the **Starlet Motel**, Port Gellhorn | 3 | Either | Crop-dusting and errands |
-| **Gellhorn's Missing Tourists** | 2 | **Missing Persons** poster, Port Gellhorn | 2 | Either | Photo-clue investigation |
+| **Alvan** (Gellhorn's Missing Tourists) | 2 | **Missing Persons** poster, Port Gellhorn | 2 | Either | Photo-clue investigation |
 | **Moses** | 2 | His shop, **Port Gellhorn** | 2 | Either | Steal cars to order |
 | **Bret Vogel** | 2 | A text, then his cabin in north **Lummox County** | 2 | Jason, solo | Hunting |
 | **Billy** | 2 | **Thrillbilly Mud Club**, Kelly County | 5 | Either | Dirt-bike crew jobs |
@@ -307,7 +347,7 @@ After Chapter 1 you lose Jason's boat: PowerPyx suggests taking one from the doc
 
 In the second job the sellers ask **$5,000**; GTABase says you can haggle to **$3,000**, PowerPyx says you can skip paying and fight instead.
 
-### Gellhorn's Missing Tourists
+### Gellhorn's Missing Tourists (Alvan)
 
 **Jobs:** follow photo clues to spots around Port Gellhorn.
 
@@ -606,7 +646,7 @@ None of these are needed for 100% or a trophy. Full list: [missables](article:gt
 
 ## Fun facts and trophies
 
-- **Strangers & Freaks trophy:** finish **8 strands**. GTABase, PowerPyx and games.gg agree on **Dr. Merle, Freddie, Kirk, Kyle, Gellhorn's Missing Tourists, Yago, Papa Audacity** and **Pilot Pete**; PowerPyx also marks **Dodos Rising**. The game doesn't say which count, so check the trophy progress before and after a last mission.
+- **Strangers & Freaks trophy:** finish **8 strands** from the eight that count (see [the checklist](#which-strands-count-for-the-trophy)). Finishing any eight strands isn't enough.
 - **Own trophies:** **Fair Game** (Bret), **The Lone Rider** (Billy), **Road to Rehabilitation** (Andy), **Supply & Demand** (Randy), **Spin On This!** (Tyrone), **This Was No Boat Accident** (Kenton), **Baited My Tackle** (Cal, PowerPyx).
 - **Most money:** Pilot Pete (**$92,000** if every drop is on time), then Randy's big jobs and Yasmani's vault tips.
 - **Free permanent upgrades:** Dr. Merle and Kyle (**Stamina**), Shirley and Cal (**Focus**, PowerPyx).
