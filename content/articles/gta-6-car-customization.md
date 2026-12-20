@@ -122,7 +122,7 @@ On our PS5, a **Pay 'n' Spray** has two tabs:
 ![GTA 6 Pay 'n' Spray Stored Vehicles tab listing Lucia's Growler, a '72 Tulip and an '84 Bobcat XL, with a sell value of $13,650](/assets/uploads/gta-6-pay-n-spray-stored-vehicles.jpg)
 
 - **Pay 'n' Spray** doesn't do performance upgrades: that's the mod shop.
-- Running from the police? See [wanted level](article:gta-6-wanted-level).
+- Police remember your car: a **respray** or a different car clears that, see [wanted level](article:gta-6-wanted-level).
 
 ## Ultimate Edition shops
 
