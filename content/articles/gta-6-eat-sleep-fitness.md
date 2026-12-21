@@ -187,7 +187,7 @@ Flip it: burn more than you eat. Stick to **protein shakes**, hit every workout 
 | **More health for fights** | A protein shake after each workout | Strength, every window | Every in-game night |
 | **A leaner look** | Protein shakes only | Cardio: running, cycling, swimming | Between workouts |
 | **A belly** | Fast food until the Calorie Surplus warning | Nothing | Straight after eating |
-| **To ignore it all** | A heart-icon snack when you're hurt | When a story job asks | When you need to skip time |
+| **To ignore it all** | A heart-icon snack when you're hurt | Nothing | When you need to skip time |
 
 ## Tips
 
