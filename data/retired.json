@@ -1,6 +1,7 @@
 {
  "about": "Pages taken off the site. The build skips them, sends their old address to the new one with a 301 redirect, and points any old article: links at the replacement. Content stays in git history.",
  "items": [
+  { "slug": "gta-6-payday-loans-robbery", "from": "/gameplay/gta-6-payday-loans-robbery/", "to": "gta-6-rob-stores-stick-ups", "date": "2026-12-20", "why": "Thin page merged into the store robberies guide." },
   { "slug": "gta-6-launch-week-everything-confirmed", "from": "/news/gta-6-launch-week-everything-confirmed/", "to": "gta-6-release-date-time", "date": "2026-12-20", "why": "Merged into the release date page (same question; the release page gets far more searches)." },
   { "slug": "gta-6-story-what-we-know", "from": "/characters/gta-6-story-what-we-know/", "to": "gta-6-characters", "date": "2026-12-20", "why": "Pre-launch page overlapping the characters guide." },
   { "slug": "gta-6-trailers", "from": "/news/gta-6-trailers/", "to": "gta-6-release-date-time", "date": "2026-12-20", "why": "Pre-launch page with almost no searches now the game is out." },
