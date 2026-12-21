@@ -151,7 +151,7 @@ The wheelie and stoppie are from GTABase's controls table; the kick is from GTAB
 
 - **Find them on the map:** open the map's **Vehicles** filter and pick **Mod Shops** (the first entry in our game), then scroll to the bike specialist you want.
 - **Mod shops:** sports bikes at **Two Wheel Fury Motorsport**, dirt bikes at **Dirt Merchants** (south of Port Gellhorn), choppers at **Ledford Motorcycle Workshop** (near Grayson). Bicycles and mobility scooters have **no** specialist shop. Every location: [Pay 'n' Sprays and mod shops](article:gta-6-pay-n-spray-mod-shops).
-- **Keep it:** register a bike at a **Pay 'n' Spray** just like a car. It becomes a personal vehicle you can call in with **Scooter Bros**. See [can you buy cars](article:gta-6-can-you-buy-cars).
+- **Keep it:** register a bike at a **Pay 'n' Spray** just like a car. It becomes a personal vehicle you can call in with **Scooter Bros**. See [how to keep a vehicle you take](article:gta-6-how-to-steal-cars#keeping-a-car-you-take).
 - **Steal it:** many bikes are unlocked, but scan first for a tracker. See [how to steal cars](article:gta-6-how-to-steal-cars).
 
 ## Challenges that need a bike

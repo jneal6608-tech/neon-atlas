@@ -75,7 +75,7 @@ Press **R3** to switch between scanned cars (the dots above the panel), and **Ci
 | **Sell Value** | A dollar amount | What a buyer pays in top condition; damage lowers it |
 | **Cost to Register** | A dollar amount | What a Pay 'n' Spray charges to make it yours |
 
-**Keep or sell?** Compare **Sell Value** with **Cost to Register** on the card: registering can cost far more than the car sells for, so only register cars you'll really use. See [can you buy cars](article:gta-6-can-you-buy-cars) and [fences](article:gta-6-fence-stolen-goods).
+**Keep or sell?** Compare **Sell Value** with **Cost to Register** on the card: registering can cost far more than the car sells for, so only register cars you'll really use. See [how to keep a car](article:gta-6-how-to-steal-cars#keeping-a-car-you-take) and [fences](article:gta-6-fence-stolen-goods).
 
 ## What scanning counts for
 

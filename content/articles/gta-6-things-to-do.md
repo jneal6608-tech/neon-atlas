@@ -121,4 +121,4 @@ Everything that counts for 100% is in one list: [100% completion](article:gta-6-
 
 ## Things that aren't in the game
 
-So you don't go looking: players report **no playable darts or bowling**, **no buying cars** (you steal and register them: see [can you buy cars](article:gta-6-can-you-buy-cars)), **no pet to keep** ([pets](article:gta-6-pets-dogs)), and no guide has found **businesses to buy** or a **stock market**.
+So you don't go looking: players report **no playable darts or bowling**, **no buying cars** (you steal and register them: see [how to keep a car](article:gta-6-how-to-steal-cars#keeping-a-car-you-take)), **no pet to keep** ([pets](article:gta-6-pets-dogs)), and no guide has found **businesses to buy** or a **stock market**.

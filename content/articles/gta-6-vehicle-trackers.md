@@ -10,7 +10,7 @@ confidence: mixed
 targetQuery: gta 6 how to remove trackers
 publishDate: '2026-12-12'
 lastVerified: '2026-12-12'
-related: [gta-6-how-to-steal-cars, gta-6-can-you-buy-cars, gta-6-fastest-cars]
+related: [gta-6-how-to-steal-cars, gta-6-how-to-sell-cars, gta-6-fastest-cars]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI Pay 'n' Spray Services menu (Repair, Respray, Register, Sell) on our PS5 (our own copy)", url: "https://neonatlasguide.com/vehicles/gta-6-car-customization/", publisher: "Neon Atlas" }
   - { type: reported, title: "How to Remove Trackers From Cars in GTA 6", url: "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6", publisher: "GTABase" }
@@ -98,7 +98,7 @@ Some examples from our [fastest cars guide](article:gta-6-fastest-cars) (GTABase
 | **Dante's Vitello** | Advanced | **$43,750** |
 | **Honeycomb Emerus** | Advanced | **$59,900** |
 
-You also need a free space to keep it. See [garages and properties](article:gta-6-garages-properties) and [can you buy cars](article:gta-6-can-you-buy-cars).
+You also need a free space to keep it. See [garages and properties](article:gta-6-garages-properties) and [how to keep a car you take](article:gta-6-how-to-steal-cars#keeping-a-car-you-take).
 
 ## Which cars have trackers
 

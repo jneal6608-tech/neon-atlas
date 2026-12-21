@@ -145,4 +145,4 @@ The Emerus Standouts are one of a kind: selling one gets you about $30,000 once,
 - **Look for Moses's note** on the scan ("Moses would be interested"): his requested cars pay extra, and GTA Boss reports a **$500** bonus for delivering one in top condition.
 - **Stack Pay 'n' Spray sales** with other jobs: sell your daily cars on the way to a [robbery](article:gta-6-rob-stores-stick-ups) rather than making separate trips.
 - **Keep the car moving** if it has an advanced tracker, and fill the tank first: see [gas and refuelling](article:gta-6-gas-refuel).
-- **Want to keep it instead?** Register it at Moses or a Pay 'n' Spray; the scan shows the **Cost to Register**. See [can you buy cars](article:gta-6-can-you-buy-cars).
+- **Want to keep it instead?** Register it at Moses or a Pay 'n' Spray; the scan shows the **Cost to Register**. See [how to keep a car you take](article:gta-6-how-to-steal-cars#keeping-a-car-you-take).

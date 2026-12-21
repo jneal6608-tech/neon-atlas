@@ -179,7 +179,7 @@ We sorted Rockstar's 16 Ultimate items into what they add in the game, and what 
 
 | What you get | Ultimate items | Count | What Standard players have |
 | --- | --- | --- | --- |
-| **Vehicles** | '95 Grotti Cheetah, '67 Vapid Dominator Buggy (with a garage in Watson Bay), Shitzu Squalo boat, Ganado Retro Build, Jason's Safehouse Vehicles (a Dinka Enduro bike and a kayak) | 5 | Every other car, which you can [steal or buy](article:gta-6-can-you-buy-cars) |
+| **Vehicles** | '95 Grotti Cheetah, '67 Vapid Dominator Buggy (with a garage in Watson Bay), Shitzu Squalo boat, Ganado Retro Build, Jason's Safehouse Vehicles (a Dinka Enduro bike and a kayak) | 5 | Every other car, which you can [steal and register](article:gta-6-how-to-steal-cars#keeping-a-car-you-take) |
 | **Side content** | Classic Car Collection (Wyman's cars), PTT Youngin$ Compound | 2 | Every other side job and gang operation |
 | **Weapons** | Hawk & Little Morgan Revolvers, Personalized Weapon Variants (engraved pistols) | 2 | The full [weapon list](article:gta-6-weapons-list) |
 | **Mod shops** | Rideout Customs, One-Eyed Willie's | 2 | **12 of the 14** mod shops |
