@@ -51,7 +51,7 @@ faqs:
 
 - **Small banks** (cash drawers and safes) open **as you progress the story**, in **Chapter 3**. The same point gives you the **Dye Pack Jammer**, which you need before a fence will buy **marked bills**.
 - **Vaults** open near the end of **Chapter 4**, after an **optional side job** from the fence Yasmani. It walks you through your first vault.
-- After that, Yasmani sells **tips on armored trucks** for **$10,000** each. If you haven't done his earlier jobs, finish those first (robbing **two Payday Loans** stores, see [Payday Loans](article:gta-6-payday-loans-robbery)). You can also skip the tip and just watch for trucks on the road.
+- After that, Yasmani sells **tips on armored trucks** for **$10,000** each. If you haven't done his earlier jobs, finish those first (robbing **two Payday Loans** stores, see [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores)). You can also skip the tip and just watch for trucks on the road.
 - Bank jobs **stay available after the story**, so there's no rush.
 
 ## How to find banks on the map
@@ -190,7 +190,7 @@ Your fenced totals are on **Progress → Stats**, on each character's **Time & M
 | Vehicles | $34,075 | About 2% |
 | Narcotics | $1,790 | Under 0.1% |
 
-**Marked bills were the biggest earner on that save by a long way**, well ahead of jewelry. The screen doesn't say where the bills came from: guides say marked bills come from **banks**, **armored trucks** and [Payday Loans](article:gta-6-payday-loans-robbery) robberies, so don't read the whole figure as bank money. It does show that cash robberies, once fenced, outpace everything else we sold. Jewelry: see [jewelry stores](article:gta-6-smash-n-grab).
+**Marked bills were the biggest earner on that save by a long way**, well ahead of jewelry. The screen doesn't say where the bills came from: guides say marked bills come from **banks**, **armored trucks** and [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) robberies, so don't read the whole figure as bank money. It does show that cash robberies, once fenced, outpace everything else we sold. Jewelry: see [jewelry stores](article:gta-6-smash-n-grab).
 
 ## Escaping a 4-star wanted level
 

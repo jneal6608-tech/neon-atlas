@@ -10,7 +10,7 @@ targetQuery: gta 6 free gta+ redeem
 publishDate: 2026-11-15
 updated: '2026-12-15'
 lastVerified: '2026-12-15'
-related: [gta-6-pre-order-bonus-vintage-vice-city-pack, gta-6-editions-standard-vs-ultimate, gta-6-garages-properties]
+related: [gta-6-editions-standard-vs-ultimate, gta-6-garages-properties, gta-6-release-date-time]
 updateLog:
   - { date: '2026-12-15', note: "Rewritten for players now the game is out: the purchase window has closed, so the page now covers who can still redeem, the steps on PS5 and Xbox (including from the in-game Store), what GTA+ adds in GTA 6, how to switch on GTA+ Boosts, how to cancel, and a table of Xbox deadlines by purchase date." }
 sources:
@@ -47,7 +47,7 @@ faqs:
 | **Digitally** on **PlayStation Store**, before November 20, 2026 | **Yes**: redeem by **March 31, 2027** |
 | **Digitally** on **Microsoft Store**, before November 20, 2026 | **Yes**: redeem within **180 days** of your purchase |
 | Digitally **on or after** November 20, 2026 | No: the offer window has closed |
-| **Boxed copy** (a download code in a box) | No. You got the [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack) instead |
+| **Boxed copy** (a download code in a box) | No. You got the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack) instead |
 | Refunded and bought again | No second month, games.gg reports |
 
 Both the **Standard** and **Ultimate** editions counted. It's **one month per platform account**, and only the account that bought the game can redeem it. See [editions compared](article:gta-6-editions-standard-vs-ultimate).
@@ -121,4 +121,4 @@ You can also cancel from the PlayStation or Microsoft account websites. GTABase 
 
 ## Didn't qualify?
 
-You can still pay for GTA+ monthly from PlayStation Store or Microsoft Store. The other pre-order bonus, the Vintage Vice City Pack, is sold separately now: see the [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack).
+You can still pay for GTA+ monthly from PlayStation Store or Microsoft Store. The other pre-order bonus, the Vintage Vice City Pack, is sold separately now: see the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack).

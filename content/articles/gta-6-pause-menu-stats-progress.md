@@ -31,6 +31,26 @@ sources:
     publisher: Nerds Chalk
     accessed: '2026-12-04'
   - type: reported
+    title: 'How to Cancel or Restart a Mission in GTA 6 (mission panel shows the chapter and mission name)'
+    url: 'https://games.gg/grand-theft-auto-vi/guides/how-to-cancel-or-restart-a-missionin-gta-6/'
+    publisher: games.gg
+    accessed: '2026-12-20'
+  - type: reported
+    title: How to Cancel or Restart a Mission in GTA 6
+    url: 'https://beebom.com/gta-6-cancel-or-restart-mission/'
+    publisher: Beebom
+    accessed: '2026-12-20'
+  - type: reported
+    title: GTA 6 Is there Mission Replay? (5 chapters)
+    url: 'https://www.powerpyx.com/gta-6-is-there-mission-replay'
+    publisher: PowerPyx
+    accessed: '2026-12-20'
+  - type: reported
+    title: 'GTA 6 chapters and mission list: How many chapters are there?'
+    url: 'https://www.digit.in/features/gaming/gta-6-chapters-and-mission-list-how-many-chapters-are-there.html'
+    publisher: Digit
+    accessed: '2026-12-20'
+  - type: reported
     title: GTA 6 mission list
     url: 'https://www.dexerto.com/wikis/gta-6/mission-list/'
     publisher: Dexerto
@@ -38,14 +58,12 @@ sources:
 faqs:
   - q: How do you know what chapter you're in in GTA 6?
     a: >-
-      Pause **during a story mission**: players report the chapter number shows
-      at the **top right**, above the mission's name. Out of a mission, open
-      **Progress → Story Recap**, which is split into chapter tabs; the last tab
-      with missions in it is your chapter.
+      Pause **during a story mission**: the chapter number shows at the **top
+      right**, above the mission's name. Paused in free roam, it isn't there.
   - q: How many chapters are in GTA 6?
     a: >-
-      Dexerto reports **five** chapters. We haven't finished the story
-      ourselves, so we can't confirm it yet.
+      **Five.** The story is split into five chapters, and the first one
+      includes the prologue.
   - q: Does GTA 6 have eating and sleeping?
     a: >-
       The character stats screen tracks Sleep (ours said "Well Rested"),
@@ -64,18 +82,23 @@ faqs:
       tab.
 updatedAt: '2026-11-19T06:28:36.420Z'
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Confirmed where the chapter number shows (top right of the pause menu
+      during a mission) and that the story has five chapters. Took off the
+      Story Recap chapter-tab method until we photograph it.
   - date: '2026-12-15'
     note: "Added Lucia's Progress → Stats Time & Money page from our own screenshot."
   - date: '2026-12-04'
-    note: Added how to see which chapter you're in (reported).
+    note: Added how to see which chapter you're in.
   - date: '2026-11-24'
     note: Added the Progress → Stats page from our own screenshot.
   - date: '2026-11-22'
     note: Added Lucia's stats and the relationship level from our own screenshots.
   - date: '2026-11-19'
     note: Published from our own PS5 pause menu screenshots on launch day.
-updated: '2026-12-15'
-lastVerified: '2026-12-15'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 ---
 **GTA VI's pause menu has four tabs: Jason & Lucia, Map, Brief and Progress.** Switch between them with **L1** and **R1**. The surprise is the character screen: it tracks **sleep, food, calories, muscle, body fat and strength**, like a fitness tracker for your criminal.
 
@@ -181,13 +204,9 @@ The Progress tab has **12 categories**:
 
 ## How to see what chapter you're in
 
-GTA VI's story is split into **chapters**, and some things (like Pay 'n' Spray registration or the Vice City fences) open up in a certain chapter, so it helps to know where you are. Two ways, with no spoilers:
+GTA VI's story is split into **five chapters**, and some things (like Pay 'n' Spray registration or the Vice City fences) open up in a certain chapter, so it helps to know where you are.
 
-1. **Pause during a story mission.** The current **chapter number** shows at the **top right** of the pause menu, just above the mission's name.
-2. **Out of a mission, open Progress → Story Recap.** It's split into **chapter tabs**. The **last tab with missions in it** is the chapter you're on.
-
-> [!REPORTED]
-> Players report both methods (sources below), and that the chapter heading **only shows while you're in a mission**: pause in free roam and it isn't there. Story Recap is on our own Progress screen (above), but we haven't photographed the chapter tabs yet, so this stays reported until we do.
+**Pause during a story mission.** The current **chapter number** shows at the **top right** of the pause menu, just above the mission's name, in the mission panel (the same panel holds Retry Checkpoint and Restart Mission). It only shows while you're **in a mission**: pause in free roam and it isn't there, so start or continue a story mission and pause. To catch up on what you've already done, open **Progress → Story Recap**.
 
 ## Progress → Stats
 

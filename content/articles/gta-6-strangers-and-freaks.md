@@ -448,7 +448,7 @@ Every wreck: [Wyman's cars](article:gta-6-wymans-cars).
 | **That's Where the Money Is…** | Chapter 4 | Opens bank vaults |
 | **Tail the Security Van** | Pay **$10,000** for the tip | About **$100,000** per vault |
 
-More: [Payday Loans](article:gta-6-payday-loans-robbery) and [smash and grabs](article:gta-6-smash-n-grab).
+More: [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) and [smash and grabs](article:gta-6-smash-n-grab).
 
 ### Randy
 

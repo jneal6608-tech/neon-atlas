@@ -42,6 +42,8 @@ faqs:
 
 Check your count under **Progress → Collections → Exploration → Discovered Styles**. It only shows numbers; a salon shows which looks you have.
 
+The **79 Styles** are these **28** hair and makeup magazines, **17 tattoo magazines** (they unlock designs at [tattoo studios](article:gta-6-tattoo-studios)) and the **34** [luxury watches](article:gta-6-luxury-watches).
+
 ## Easy ones to start with (reported)
 
 **Style magazines:**

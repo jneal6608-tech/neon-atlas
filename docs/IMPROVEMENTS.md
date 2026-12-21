@@ -4,55 +4,58 @@ The nightly run reviews the whole site from many angles (search, AI answers, acc
 speed, ads readiness, content and sourcing, trust) and keeps this list. The goal it judges by: people arrive from Google
 and AI search, get the exact answer, keep browsing, and see ads.
 
-## AdSense approval: Pass / Fix / Needs me (updated 2026-12-19 review)
+## AdSense approval: Pass / Fix / Needs me (updated 2026-12-20 review)
 
-Verdict: **not yet** (closer: own-element pages 103 → 105 of 133, 78.9%). Policies read directly tonight. AdSense
-Program policies: still last updated **Aug 4, 2026**. AdSense policy change log: newest entry is still the AdSense for
-Search / Search ads merge effective **Jan 17, 2027** (doesn't touch us). Publisher Policies change log: newest is still
-the Oct 22, 2026 video-inventory change; the Publisher Policies have no general AI-content rule, but they bar ads on
-screens "without publisher-content or with low-value content". Search spam policies: still last updated **Nov 23,
-2026**, same 17 sections (scaled content abuse and site reputation abuse are the ones that matter for a fast-growing
-guide site). Search Status Dashboard: the **January 2027 core update** (from Dec 16) is still rolling out; first time
-noted here: a **December 2026 spam update** ran Dec 8 (1 day, 4 hours, finished). Expect ranking swings; don't react.
+Verdict: **not yet, but the structure is nearly there** (review request planned Dec 28–29). Tonight's merges took the site
+from 133 to **126 live pages**; `npm run thin`: **6 thin, 17 worth a look, 2 overlapping pairs**. What a reviewer
+will still notice: the consent message, 28 pages with nothing of our own, and "reported" labels on most pages.
+Policies read directly tonight. AdSense Program policies: still last updated **Aug 4, 2026** (no AI-content,
+low-value or consent wording there). AdSense change log: newest still the AdSense for Search / Search ads merge,
+effective **Jan 17, 2027** (doesn't touch us). Publisher Policies change log: newest still the **Oct 22, 2026**
+video-inventory change. Search spam policies: same 17 sections. **New tonight:** the page no longer shows a "last
+updated" date, and the section is now called **"Site reputation policy"** (it links an August 2026 blog post); its
+wording targets third-party content that ranks on a host site's strength, not us. Search Status Dashboard: the
+**January 2027 core update** (from Dec 16) is still rolling out; the **December 2026 spam update** (Dec 8) finished.
+Expect ranking swings; don't react to them.
 
 **Pass**
-- ads.txt, the AdSense script on every page, and robots.txt letting Google's crawlers in (unchanged; not touched).
-- About, Editorial standards, Contact & corrections, Privacy and Affiliate disclosure linked in every page footer;
-  live site answers 200 on home, ads.txt, privacy and contact.
-- Phone (390 px) and desktop (1366 px), Playwright: home, Gameplay section, Stunt Jumps (130-row checklist), 100%
-  checklist, search, privacy and /faq/ load with no sideways page scroll, no script errors, no failed requests and no
-  broken images.
-- No empty sections or placeholder pages; 133 published articles, all with sources, dates and labels; no generated art;
-  spoilers boxed; fan theories page noindex while paused. `node tools/check.mjs` passes (150 pages, 12,235 links).
-- Accuracy audit tonight: 15 claims on 5 random pages, no errors (Done, below).
-- Restricted content: drug and violence wording stays factual game description. Covers are the owner's call ("Keep
-  covers", 2026-12-18).
+- ads.txt, the AdSense script on every page, robots.txt letting Google's crawlers in (not touched).
+- About, Editorial standards, Contact & corrections, Privacy and Affiliate disclosure linked in every footer; live
+  site answers 200.
+- **Thin and overlapping pages much better:** 7 pages retired with 301s tonight (payday loans, launch week, story,
+  trailers, Game Awards, mini golf, pre-order bonus; all in `_redirects`). /faq/ is now a curated hub (19 KB, no giant
+  FAQPage schema). Pre-launch pages gone except vehicles-named-so-far (proposal 3).
+- Phone walk (390 px, Playwright, tonight): no sideways scroll, no script errors, no broken images on 20 pages; search
+  icon in the phone header now; search finds the right page for slap, punch, register car, autosave, adrenaline,
+  flight school, switch characters, money glitch.
+- No generated art; spoilers boxed; no placeholder sections. `node tools/check.mjs` passes.
+- Restricted content: drug and violence wording stays factual game description; covers are the owner's call
+  ("Keep covers", 2026-12-18).
 
 **Fix (we can do it)**
-- **28 of 133 pages (21%) still have nothing of our own** (last night 30: port-gellhorn-collectibles and easter-eggs
-  moved over). Six of tonight's eight upgraded pages are still in the 28 (stunt-jumps, strangers-and-freaks,
-  luxury-watches, tattoo-studios, bret-target-decks, drone-races: checklists are ours but count for nothing visual).
-  Another 10 count only through a menu screenshot that 3+ other pages share, with no own cover or own source
-  (1010-murals, age-rating, bank-vaults, cheats, easter-eggs, how-long-to-beat, pre-order-bonus, stock-market,
-  underwater-discoveries, waxman-island-emerus). Proposal 1.
-- 6 pages under 400 words (unchanged): character-quiz (76), first-10-minutes (144), trailers (289), game-awards
-  (349), launch-week-everything-confirmed (358), release-date-time (387). Three of them (trailers, game-awards,
-  launch-week) have **no links in from any other article**. Proposals 3 and 4.
-- **/faq/ still repeats all article FAQ answers on one 515 KB page** with one huge FAQPage schema: replicated content
-  to a reviewer, and the heaviest page on the site. Proposal 2.
-- **Phones:** no search box on article and section pages (header search hidden, phone menu has none); long checklist
-  tables push the "where" column off-screen; phones download the 1600 px cover (often 400 KB+). Proposals 5, 6, 7.
-- Privacy page out of date (proposal 8; wording is the user's call). "Live" nav still reads as launch week (proposal 9).
+- **Own pictures: 98 of 126 pages (77.8%)** have our own cover or an /assets/uploads/ shot. The 28 without: arcade,
+  bret-target-decks, character-quiz, cocaine-flamingos, demolition-derby, drone-races, fishing*, free-month-gta-plus,
+  ghost-ship-lighthouse, hunting*, kraken, luxury-watches, magazines-styles, no-flusher-tags, parachute-base-jumps,
+  patch-notes, physical-copy-no-disc, pre-load-guide, president-russo, release-date-time, secret-bunker-tank,
+  shooting-range, stealth-whistle-tag, strangers-and-freaks, stunt-jumps, tattoo-studios, ufo-aliens, wymans-cars
+  (* uses a shared menu screenshot only). Proposal 1.
+- **"Reported" everywhere:** 94 of 126 pages still carry a `[!REPORTED]`/`[!UNCONFIRMED]` box, 73 also say "players
+  report / guides say / reportedly", and **105 show a "Confirmed + reported" badge** under the title. Under the
+  2026-12-20 rule that wording reads as unverified; at ~10 pages a night the cleanup finishes in about 9 nights,
+  i.e. right around the review date. Proposal 2.
+- **Near-empty sections:** News has **1** article (Patch Notes) and Characters **2** (one is the 211-word quiz). A
+  reviewer clicking News from the menu sees one card. Proposal 4.
+- **Short pages the thin tool exempts:** first-10-minutes (194 words + our video) and character-quiz (211 words) are
+  skipped as "interactive", but a reviewer reads them as short. Proposal 5.
+- Privacy page still dated Nov 15 and says "Cloudflare Pages", "contact form", "under 13" (proposal 9; wording is the
+  user's call). "Live" nav with the red dot still reads as launch week (proposal 10).
 
 **Needs me (only the user can do it)**
-- **Consent:** still no consent message (no Funding Choices tag on the live site or in the build). Turn on AdSense →
-  Privacy & messaging → European regulations message (Google's certified CMP) and check that GTM/GA waits for it.
-  Still the biggest single blocker for EEA/UK traffic.
-- Screenshots for the 28 pages with nothing of our own, and a topic shot for the 10 that only reuse a shared menu
-  screenshot (proposal 1). The six upgraded tonight are the quickest wins: one in-game shot each finishes them.
-- A fresh Search Console export: `data/gsc/latest.json` is still Dec 7–13, now two weeks old (Performance → Queries +
-  Pages CSV, then `node tools/editorial.mjs gsc-import`).
-- Yes/no on proposals 2–14; consider contact@neonatlasguide.com instead of a Gmail address.
+- **Consent:** still no consent message on the live site or in the build. AdSense → Privacy & messaging → European
+  regulations message (Google's certified CMP), then check GTM/GA waits for it. The biggest single blocker for
+  EEA/UK traffic; do it before the Dec 28–29 request.
+- Screenshots for the 28 pages above (one cover + one inline each); still frames from our own embedded videos count.
+- Yes/no on proposals 1–13; consider contact@neonatlasguide.com instead of a Gmail address.
 
 - **Proposed:** ideas waiting for the user's yes, ranked by impact on the goal and effort.
 - **Approved:** the user said yes; the nightly run builds up to 2 per night.
@@ -63,71 +66,83 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 
 ## Proposed
 
-### Ranked by impact x effort (2026-12-19 review; three new phone items at 5, 6 and 7; old 2 and 3 merged into 3 and 4)
-1. **Something of our own on every page (biggest AdSense blocker we can fix).** 28 pages still have no screenshot and
-   no own-play source (105 of 133, 78.9%, now do). For each: one of the user's screenshots (cover + one inline) and
-   one line of what our play showed. Highest first (traffic and length): strangers-and-freaks, stunt-jumps,
-   cocaine-flamingos, luxury-watches, patch-notes (the console's version screen), shooting-range, tattoo-studios,
-   bret-target-decks-unique-animals (Map → Activities → Target Deck), ufo-aliens, parachute-base-jumps,
-   no-flusher-tags (a No Flusher tab screenshot also settles "All 15"), wymans-cars, physical-copy-no-disc,
-   president-russo-conspiracy, drone-races-top-fun, golf, ghost-ship-lighthouse, demolition-derby, kraken,
-   secret-bunker-tank, magazines-styles, pre-load-guide. **Also:** the 10 pages that count only through a shared menu
-   screenshot (see Fix above) need one topic shot each (a safe being cracked, a mural, a sunken wreck).
-   (High impact, needs screenshots.)
-2. **Turn /faq/ into a curated hub.** It prints every article FAQ (515 KB, one giant FAQPage schema). Keep 40–60 of
-   the most-asked questions grouped by section, each with a one-line answer and a link to its guide, drop the FAQPage
-   schema there (the articles keep theirs), and stop pushing every FAQ into it automatically. Fixes replicated
-   content, page weight and a giant schema block in one go. (High for AdSense, small-medium.)
-3. **Merge gta-6-release-date-time into gta-6-launch-week-everything-confirmed** (one "GTA 6 release facts" page, 301
-   the other). Both are under 400 words, answer the same question, and the launch-week page has no links in from
-   other articles. Fold game-awards (349 words, no links in) into the news feed or the patch-notes/news page at the
-   same time. (High, small.)
-4. **Thin pages:** a spoiler-free "what the opening teaches you" (controls, tutorials, first unlocks) under the
-   gta-6-first-10-minutes video (144 words); **deepen** gta-6-character-quiz (84 impressions at position 8.5 in the
-   last export) with a short paragraph on each character's role in play; deepen trailers past 400 words and link it
-   from the characters page; story-what-we-know: retire it or rewrite it as a no-spoiler "how long is the story / how
-   many chapters" page. (High, small.)
-5. **NEW: Checklist tables that work on phones.** On a 390 px screen the 130-row stunt-jumps checklist shows #, Jump
-   and Area, and the most useful column ("Where to launch") is off to the right inside a sideways-scrolling box; each
-   row is ~150 px tall, so the list is ~20,000 px of mostly empty cells. For `<!-- checklist -->` tables under ~600 px,
-   show each row as a compact card (tick + name on one line, area and "where" underneath). One CSS change plus
-   `data-label` attributes in `src/build.mjs`; helps every collectible checklist (flamingos, hoops, watches, stunts).
-   (High for phone readers, small.)
-6. **Search on phones.** Add a search field (or a Search link) to the phone menu, or a search icon in the phone header.
-   Today a phone reader on an article or section page can't search at all, and 88% of impressions are mobile.
-   (Medium-high, small.)
-7. **NEW: Lighter covers on phones.** Article covers are served as the 1600 px file to every screen (several are
-   410–470 KB: street-races, unique-races, tenebrae-lux, pets-dogs). The 800 px `-card` file already exists: add
-   `srcset`/`sizes` to the cover `<img>` so phones take the card size. Faster first paint for 88% of visitors, same
-   pictures (not a cover change). (Medium, tiny.)
-8. **Privacy page refresh** (user's wording call): "Cloudflare" not "Cloudflare Pages"; add the anonymous theory-vote
-   cookie and the YouTube (no-cookie) embeds that load on click; there's no contact form (formEndpoint is empty), so
-   say "email"; "under 13" could be "under 18" given the M rating; name the consent message once it's on; new date.
-   (Medium, tiny.)
-9. **Retire the "launch" framing of the live page:** nav "Live" → "Latest", page title "GTA 6 news and updates feed"
-   (same URL). (Medium, small.)
-10. **Clear "which page do I want" lines in overlapping clusters** (not merges): stats (gyms-strength-cardio-focus,
-    permanent-stat-boosts, eat-sleep-fitness), weapons (best-guns, free-unique-weapons, weapons-list,
-    ammu-nation-weapons), selling (how-to-sell-cars, randys-wish-list, fence-stolen-goods), money (how-to-make-money,
-    buckme-bank, stock-market-investments), collectibles by area (key-lento-collectibles, port-gellhorn-collectibles,
-    collectibles): one sentence near the top of each pointing to its siblings. (Medium, small.)
-11. **Replace the blurry covers** (radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle,
-    healing-body-armor, photo-studio) with a sharper screenshot from the same set; fighting's still tops the
-    desktop "Popular right now" box. About sharpness, not content; if the owner's "Keep covers" (2026-12-18) covers
-    these too, drop it. (Medium, small; needs a dHash check.)
-12. **Home hero wording.** "Every GTA 6 answer, checked before you read it" breaks our own "never say every unless
-    it's the full list" rule and a reviewer reads it as an overclaim. Suggest "GTA 6 answers, checked before you read
-    them." (Low-medium, tiny; the user's wording call.)
-13. **Ad slot plan for after approval:** first in-article slot after the first section (never between the title and
-    the quick answer), one at article end, sidebar on desktop only; keep the picture-first top of page ad-free; give
-    inline Markdown images width/height so ads loading in don't shift the text (the 100% checklist still has two
-    without). On long checklists (stunts, flamingos, hoops), one slot between table halves, never inside a table.
-    (Medium, small.)
-14. **Rename four pre-launch slugs with 301s:** gta-6-story-what-we-know, gta-6-vehicles-named-so-far,
-    gta-6-launch-week-everything-confirmed, gta-6-launch-night-checklist (its title is already "First Hours
-    Checklist"). Low priority: they rank, and the visible titles are already fixed. (Low, small.)
+### Ranked by impact x effort (2026-12-20 review; deep angle tonight: readers on phones)
+Done since last night and dropped from this list: /faq/ curated hub, release-date/launch-week merge, trailers and Game
+Awards retired, story-what-we-know retired, phone search icon, phone checklist cards, home hero wording.
 
-### What Search Console says (Dec 7–13 export, 10,007 impressions, 24 clicks; read this before acting on CTR)
+1. **Something of our own on every page (biggest AdSense item we can fix).** 28 pages (list in Fix above). For each:
+   one of the user's screenshots or a still frame from our own video (cover + one inline) and one line of what our
+   play showed. Highest first (traffic and length): kraken (1,751 impressions), release-date-time (2,165),
+   strangers-and-freaks, stunt-jumps, cocaine-flamingos, luxury-watches, patch-notes (the console's version screen),
+   tattoo-studios, no-flusher-tags (a No Flusher tab shot also settles "15"), shooting-range. (High, needs screenshots.)
+2. **NEW: Retire the visible "Confirmed + reported" badge once a page's reported boxes are cleaned, and speed the
+   cleanup for the review.** 105 of 126 pages show the badge right under the title; under the 2026-12-20 rule
+   ("reported" reads as AI-generated) it is the first thing a reviewer sees. Options for the owner: (a) the badge
+   disappears automatically on any page with no `[!REPORTED]` box left (template change, tiny); (b) raise the
+   nightly cleanup from 10 to ~15 pages until Dec 28 so all 94 are done before the request. The home page's "How to
+   read our labels" box and the Gameplay section blurb would follow (Editorial standards wording stays the owner's).
+   (High, small.)
+3. **NEW: Merge gta-6-vehicles-named-so-far into the editions page** (its 7 named cars are exactly the Ultimate and
+   pre-order items the editions page now covers) and 301 it. It is thin (595 words), its slug and framing are
+   pre-launch, and it is the **"Up next" for gas-refuel (15,490 impressions) and car-customization (4,967)**: our two
+   big landers send phone readers to it. After the merge, point their first `related` at how-to-steal-cars /
+   pay-n-spray-mod-shops (gas-refuel and car-customization were cleaned tonight, so a later night). (High, small.)
+4. **NEW: Fix the near-empty News and Characters sections.** News has one article; list the live updates page there as
+   a card too, or fold News into "Latest" in the menu (one nav item instead of two). Characters (2 pages): add the
+   relationship-levels and how-to-switch-characters guides to it, or show "Characters" as a hub section on the
+   Guides page instead of its own menu item. (Medium-high for the review, small.)
+5. **Thin pages:** deepen release-date-time (618 words, 2,165 impressions at position 15.6: add where to buy, file
+   size, editions in one table), random-events (622), can-you-buy-cars (575: or merge into car-customization as the
+   tool suggests); merge shipwreck-treasure-kenton into scuba-gear-diving and nitrous-boost into fastest-cars; give
+   first-10-minutes a spoiler-free "what the opening teaches you" (controls, first unlocks) and character-quiz a short
+   paragraph on each character's role in play. (High, small each.)
+6. **NEW: Compact checklist cards on phones.** The cards fixed the sideways scroll, but each row is now ~310 px (the
+   "#" sits on its own line and every label stacks), so stunt-jumps is **52,700 px** tall on a phone (130 rows).
+   Tick + "#1 Apollo Aggregates South" on one line, area as a small tag, "where" underneath: ~120 px a row, the page
+   about 40% as long. Add a "Hide found" toggle and a page-wide "37 of 130 found" total (today each table counts on
+   its own). CSS + a few lines in assets/site.js. (High for completionists, small.)
+7. **NEW: Next step before the sources on phones.** After the FAQ a phone reader scrolls through 600–1,650 px of
+   sources and the update log before "Up next" (fighting: sources 1,658 px). Move "Up next" above Sources, or fold
+   Sources into a `<details>` "Sources (11)" that stays in the HTML. Also show 3 compact related cards instead of 6
+   big ones (2,900 px today). Keeps readers browsing (pages per visit = ad views). (Medium-high, small.)
+8. **NEW: Cross-page completion tracker.** The 100% checklist could read the ticks people already make on each
+   collectible page (same browser, localStorage) and show "Stunt jumps 37/130, Flamingos 12/…" beside each row,
+   with a "continue" link. A reason for completionists to come back to us instead of a map site; no account, no
+   server. (Medium-high for returning visitors, medium.)
+9. **Privacy page refresh** (user's wording call): "Cloudflare" not "Cloudflare Pages"; add the anonymous checklist
+   ticks (browser only), the theory-vote cookie and the click-to-load YouTube embeds; there's no contact form, so
+   "email"; "under 13" could be "under 18" given the M rating; name the consent message once on; new date.
+   (Medium, tiny.)
+10. **Retire the "launch" framing of the live page:** nav "Live" (red dot) → "Latest", page title "GTA 6 news and
+    updates feed" (same URL). Pairs with proposal 4. (Medium, small.)
+11. **Lighter covers on phones.** Covers still ship the 1600 px file to every screen (no `srcset`); the 800 px `-card`
+    file exists. Add `srcset`/`sizes`. (Medium, tiny.)
+12. **Empty search page:** /search/ with no query shows only a box. Show 8 popular questions (slap, register a car,
+    lose wanted level, save, heal, 100%) as tap-able chips. Also "heat" ranks Cheats first and "collectors box" the
+    fighting page; weight title/answer matches above fuzzy body matches. (Medium, small.)
+13. **Clear "which page do I want" lines in overlapping clusters** (not merges): weapons (best-guns,
+    free-unique-weapons ↔ weapons-list 50% overlap, ammu-nation), stats (gyms, permanent-stat-boosts,
+    eat-sleep-fitness), selling (how-to-sell-cars, randys-wish-list, fence), money (how-to-make-money, buckme-bank,
+    stock-market), conspiracy (president-russo ↔ secret-bunker-tank 36%). One sentence near the top of each.
+    (Medium, small.)
+14. **Replace the blurry covers** (radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle,
+    healing-body-armor, photo-studio) with a sharper shot from the same set; the fighting one tops "Popular right now"
+    and the new 404 page. About sharpness, not content; drop it if "Keep covers" covers these too. (Medium, small.)
+15. **Ad slot plan for after approval:** first in-article slot after the first section (never between the title and
+    the quick answer), one at article end, sidebar on desktop only; on long checklists one slot between tables, never
+    inside one; give inline images width/height so ads don't shift text. (Medium, small.)
+16. **Rename pre-launch slugs with 301s:** gta-6-launch-night-checklist (title already "First Hours Checklist"),
+    gta-6-vehicles-named-so-far if not merged (proposal 3). (Low, small.)
+
+### What Search Console says (read this before acting on CTR)
+- **New export (Nov 15 – Dec 18, imported 2026-12-20): 41,501 impressions, 386 clicks.** The fighting page is the
+  site: **61,772 page impressions, 621 clicks, position 7.9**; the slap / punch / body-slam / fight / tackle queries
+  sit at 7–10. "How to punch" (2,340) and "how to fight" (1,506) have **0 clicks** at 9.8–10.1 while slap queries
+  get 1–5%: competitors (Mobalytics, allthings.how, GTABase, Dexerto) title on "punch, block, dodge". Next AI-cited
+  big pages: pause-menu-stats (15,596, position 2.4), gas-refuel (15,490, 3.3), WAiNK (15,126, 2.9), ammu-nation
+  (7,053), car-customization (4,967), fence (4,722, 0 clicks). The editorial report's "no page targets how to slap"
+  is a tool miss: the fighting page does.
+- Earlier export (Dec 7–13, 10,007 impressions, 24 clicks), still true:
 - **Most impressions come from Google's AI answers (AI Mode / AI Overviews), not blue links.** Proof: hundreds of
   follow-up questions at position 1–2 that only make sense in a chat ("i'm in chapter 3", "show me a map", "it's not
   letting me register", "can you show it to me on the map?", "fammi vedere in mappa", "trimitemi o poza", "ja, bitte"),
@@ -188,6 +203,21 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
   confirmed/reported label and the no-spoiler rule.
 
 ## Done
+
+- 2026-12-20 review (deep angle: readers on phones): **stale "Updated" dates fixed** in src/build.mjs: an old
+  exact-time stamp (`updatedAt`) beat the newer `updated` date, so 10 pages (gas-refuel, pause-menu-stats,
+  wanted-level, release-date-time, editions, mission-failed, activities, best-settings, physical-copy, pre-load)
+  showed "Updated Nov 19" in the quick answer and byline after tonight's cleanup, and sent the old date as
+  `dateModified` and sitemap `lastmod`; the newer of the two now wins everywhere (byline, quick answer, schema,
+  sitemap, RSS). **404 page** no longer a dead end: "or it hasn't been published yet" removed, mentions merged pages
+  and shows the six most-read guides. Gameplay and News section blurbs no longer promise "every claim labeled
+  confirmed or reported" / "clear labels on anything unconfirmed" (content/categories.json). magazines-styles now
+  explains the 79 Styles (28 hair and makeup magazines + 17 tattoo magazines + 34 watches) and links tattoo studios
+  (tattoo-studios linked to it for tattoo magazines it never mentioned). Accuracy audit: impound-lot (Scooter Bros
+  from Chapter 2, fee range, lot count disagreement disclosed), challenges-list (80, 50 for One Last Thing, 70 for
+  100%; one outlet says 80), magazines-styles (13 Jason / 15 Lucia; 27 + 7 Book Swaps; the tattoo gap above): no
+  errors; characters and vehicles-named-so-far checked against our own pages only. Policies read directly; counts:
+  126 live, 6 thin, 2 overlapping, 94 pages with reported boxes, 98 with own pictures (77.8%).
 
 - 2026-12-19 review: patch-notes re-checked (Push Square, Insider Gaming: December 8 is still the latest update; Rockstar
   Support still returns errors) and its "as of" dates moved from December 16 to December 20. 100% checklist now links
