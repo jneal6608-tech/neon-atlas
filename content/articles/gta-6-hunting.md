@@ -77,7 +77,7 @@ Bret gives you an **SM-69** hunting rifle during the tutorial, and his store bec
 3. **Switch to that weapon.** Too big a rifle on a small animal ruins it.
 4. **Get close and go slow.** Approach quietly, and use a **scope** for longer shots.
 5. **One shot to the head or heart**, with Focus on to slow things down.
-6. **Mind the clock.** Some animals only come out **at night**: the Gloriana opossum, the eastern spotted skunk and the northern albino raccoon are night hunts.
+6. **Mind the clock.** Some animals only come out **at night**, so if a deck animal won't show, come back after dark.
 
 ## Best rifle for each animal size
 
@@ -104,7 +104,7 @@ Pristine prices Bret pays. **Common** animals are everywhere, **rare** ones are 
 | **Leonida Panther** | **$1,300** | Black Panther **$3,400** | Belpoint Island: **$15,000** |
 | **American Crocodile** | Varies with size | - | Unique Crocodile, between Wetman Bay and Cottonmouth Lake: **$28,250** (the top payout) |
 
-Exact prices for the White Fox, the Swamp Alligator and the Unique Buck are still on our to-check list, so they're left blank here. A **Good** carcass pays a lot less than a Pristine one, and on a unique animal that's a five-figure loss, so always **Study** first and take the recommended rifle.
+A **Good** carcass pays a lot less than a Pristine one, and on a unique animal that's a five-figure loss, so always **Study** first and take the recommended rifle.
 
 - **Unique animals pay once.** For steady money, rare variants and Target Deck animals are better. Where all of Bret's uniques are: [Target Decks and unique animals](article:gta-6-bret-target-decks-unique-animals).
 
