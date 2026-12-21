@@ -292,7 +292,7 @@ Players report **11 tattoo studios** across Leonida, open from **Chapter 1**. On
 ## Ultimate Edition and Vintage Vice City Pack clothing
 
 - **Ultimate Edition:** Rockstar lists **Stock 305 Clothing Store**, **Sara's Unisex Salon**, the **Electric Fang Tattoo Parlor** and **Vice City Style** among its extras, spread through the story. Players place Stock 305 in **Stockyard** and Sara's in **Hamlet**. See [editions](article:gta-6-editions-standard-vs-ultimate).
-- **Vintage Vice City Pack:** a **vintage pastel linen suit** and retro haircut for Jason, and a **red sequin mini dress** and curls for Lucia. See the [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack).
+- **Vintage Vice City Pack:** a **vintage pastel linen suit** and retro haircut for Jason, and a **red sequin mini dress** and curls for Lucia. See the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack).
 
 ## Styles and 100%
 

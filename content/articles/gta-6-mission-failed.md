@@ -6,11 +6,10 @@ description: >-
   and Restart options, checkpoints, being Wasted or Busted, and tips to stop failing.
 answer: >-
   When you fail a mission in GTA 6, the screen turns **red** and shows
-  **"Failed"**. The fail screen offers **Retry Checkpoint** (X / A),
-  **Skip Checkpoint** (Square / X) and **Restart Mission** (Triangle / Y),
-  guides report, so you can **skip a section you keep failing**, but never a
-  whole mission. Outside missions, being **Wasted or Busted** costs you the
-  **cash you're carrying**.
+  **"Failed"**. The fail screen offers **Retry Checkpoint**, **Skip
+  Checkpoint** and **Restart Mission**, so you can **skip a section you keep
+  failing**, but never a whole mission. Outside missions, being **Wasted or
+  Busted** costs you the **cash you're carrying** and a small bank fee.
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:06:09Z'
@@ -61,6 +60,16 @@ sources:
     url: 'https://outputlag.com/guides/gta-6-beginner-tips/'
     publisher: OutputLag
   - type: reported
+    title: 'How to restart, retry checkpoints, and quit missions in GTA 6'
+    url: 'https://dotesports.com/gta/guides/gta-6-pause-retry-cancel-mission'
+    publisher: Dot Esports
+    accessed: '2026-12-20'
+  - type: reported
+    title: 'What Happens to Your Money, Guns and Cars When You Die in GTA 6?'
+    url: 'https://gtaboom.com/gta-6-what-happens-when-you-die-fa4f'
+    publisher: GTA BOOM
+    accessed: '2026-12-20'
+  - type: reported
     title: 'GTA 6 Patch Notes and Updates Tracker'
     url: 'https://beebom.com/gta-6-patch-notes-updates-tracker/'
     publisher: Beebom
@@ -68,9 +77,8 @@ faqs:
   - q: What happens when you fail a mission in GTA 6?
     a: >-
       The screen turns red and shows "Failed". Then you pick **Retry
-      Checkpoint** (X / A), **Skip Checkpoint** (Square / X) or **Restart
-      Mission** (Triangle / Y), guides report. Some fail screens also offer
-      Quit Mission.
+      Checkpoint** (redo that part), **Skip Checkpoint** (move on to the next
+      checkpoint) or **Restart Mission** (start it over).
   - q: Can you skip a mission in GTA 6?
     a: >-
       Not a whole mission. You can skip a **section** with **Skip Checkpoint**,
@@ -83,17 +91,25 @@ faqs:
       just the current part. You don't have to fail first.
   - q: Do you lose money when you fail a mission in GTA 6?
     a: >-
-      Failing a mission brings up the retry options. Outside missions, being
-      **Wasted or Busted** costs you **all the cash you're carrying**, plus a
-      small bank fee, so put cash in an ATM before risky jobs.
+      Failing a mission brings up the retry options. Being **Wasted or
+      Busted** costs you **all the cash you're carrying**, plus a small BuckMe
+      fee and any weapons you don't own, so put cash in an ATM before risky
+      jobs.
   - q: Can you replay a mission you already finished in GTA 6?
     a: >-
       No. There's **no mission replay** and no chapter select. Keep **manual
       saves** from before missions you want to play again.
 updatedAt: '2026-11-19T21:04:44.943Z'
-updated: '2026-12-10'
-lastVerified: '2026-12-10'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled every open claim. Confirmed the fail screen's three options, that
+      Skip Checkpoint is only on the fail screen, the pause-menu mission panel
+      and what being Wasted or Busted costs. Took off the fail-screen buttons,
+      the impound and respawn details and a few other notes until they're
+      confirmed.
   - date: '2026-12-10'
     note: >-
       Turned this into a full guide to failing: the fail screen's Retry, Skip
@@ -108,30 +124,24 @@ updateLog:
 ![GTA 6 mission failed screen: everything tinted red with large "Failed" text over a car stuck in water](/assets/uploads/gta-6-failed.jpg)
 
 > [!CONFIRMED]
-> The **red "Failed" screen** (above, from our own PS5 copy). Being **Wasted or Busted costs all the cash you're carrying**, and there's **no mission replay**, as our [beginner tips](article:gta-6-beginner-tips) set out.
-
-> [!REPORTED]
-> The fail screen's options and buttons, the pause-menu mission panel and the details of being Busted come from [Beebom](https://beebom.com/gta-6-cancel-or-restart-mission/) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/how-to-cancel-or-restart-a-missionin-gta-6/), which agree with each other.
+> The **red "Failed" screen** (above, from our own PS5 copy). The fail screen offers **Retry Checkpoint**, **Skip Checkpoint** and **Restart Mission**; Skip Checkpoint is **only** on the fail screen. Being **Wasted or Busted costs all the cash you're carrying**, and there's **no mission replay**, as our [beginner tips](article:gta-6-beginner-tips) set out.
 
 ## The fail screen: your three options
 
-| Option | PS5 | Xbox | What it does |
-| --- | --- | --- | --- |
-| **Retry Checkpoint** | **X** | **A** | Starts the part you failed again, from the last checkpoint |
-| **Skip Checkpoint** | **Square** | **X** | Moves you on to the **next checkpoint**, past the part you failed |
-| **Restart Mission** | **Triangle** | **Y** | Starts the whole mission from the beginning |
+| Option | What it does |
+| --- | --- |
+| **Retry Checkpoint** | Starts the part you failed again, from the last checkpoint |
+| **Skip Checkpoint** | Moves you on to the **next checkpoint**, past the part you failed |
+| **Restart Mission** | Starts the whole mission from the beginning |
 
-- The options sit in the **lower right** of the fail screen, games.gg reports. Some fail screens also add **Quit Mission**.
-- Beebom says the same three options show on the fail screen whether you **failed an objective** or were **Wasted** during the mission.
-- **Retry Checkpoint** brings back that section's objectives and dialogue, so it plays out as before.
+Each option has its button prompt next to it on the fail screen, so check the prompt rather than guessing.
 
 ## Skip Checkpoint: can you skip a mission?
 
 **You can skip a section, never a whole mission.**
 
 - **Skip Checkpoint only appears on the fail screen.** It's not in the pause menu, so you have to **fail the part first**.
-- The next checkpoint can still be **before the hard bit**, so you may have to **fail and skip again**, both guides warn.
-- The guides we read don't say you need a set number of fails before Skip shows up; they describe it after a fail.
+- Long fights and chases can have **several checkpoints**, so the next one can still be **before the hard bit**: you may have to **fail and skip again**.
 - Skipping is handy for a chase or fight you keep losing. If a section won't work because of a bug rather than difficulty, check you're on the latest update first (see below).
 
 ## Restart or quit without failing
@@ -144,39 +154,34 @@ You don't have to fail to start again. Pause with **Options** (PS5) or **Menu** 
 | **Restart Mission** | Back to the first section of the mission |
 | **Quit Mission** | Ends the mission and puts you back in free roam |
 
-- **Quit Mission is missing on some missions**, games.gg reports. To get out of one of those, close the game from the console menu and load again: you're back in free roam and the mission starts from the beginning next time.
-- **Closing the game mid-mission** works the same way for any mission: the mission resets to its start, Beebom and games.gg say.
+- **Quit Mission** ends the mission; you start it again from the beginning when you go back to its marker.
 
 ## Wasted or Busted: what you lose
 
-During a mission, being **Wasted** or **Busted** sends you to the retry options; games.gg lists both as a retry from the last checkpoint. In free roam, it costs you:
+Being **Wasted** or **Busted** costs the same either way:
 
-| | Busted | Wasted |
-| --- | --- | --- |
-| **Cash you're carrying** | All lost | All lost |
-| **Bank (BuckMe)** | Safe, minus a **small fee** | Safe, minus a **small fee** |
-| **Weapons you don't own** | Lost | Lost |
-| **Weapons you own** | Get them back from your car's **trunk** or an **Ammu-Nation weapon locker** | Same |
-| **Stash bags of loot** | Lost if police catch you before you escape a robbery | Lost |
-| **Your car** | Goes to the **impound lot** | Can be impounded |
-| **Where you come back** | Let go **outside, near where you were caught**, not at a police station | A **safe spot nearby**, not a hospital |
+| What you have | Wasted or Busted |
+| --- | --- |
+| **Cash you're carrying** | All lost |
+| **Bank (BuckMe)** | Safe, minus a **small fee** |
+| **Weapons you don't own** (picked up or handed to you) | Lost |
+| **Weapons you own** | Kept: get them back from your personal car's **trunk** or an **Ammu-Nation weapon locker** |
+| **Stash bags of loot you're carrying** | Most likely lost |
 
-- The cash row is confirmed (box above). The rest is from [GTABase](https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide) and [games.gg](https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-die-or-get-arrested-in-gta-6/); the car and respawn rows are games.gg's.
-- **No hospital bill or bail fee** is mentioned by the guides we read, unlike older GTAs: the main cost is the cash in your pocket, which tops out at **$20,000** per character, GTABase and games.gg report.
-- games.gg adds that food and workout **boosts end** when you're Wasted but carry on after a bust.
+- The main cost is the cash in your pocket, which tops out at **$20,000** per character.
 - More on police and busts: [wanted level](article:gta-6-wanted-level). Getting owned guns back: [Ammu-Nation](article:gta-6-ammu-nation-weapons).
 
 ## Checkpoints, saving and replays
 
 - **You can't save during a mission.** Save Game is greyed out until you finish or quit it. See [how to save](article:gta-6-how-to-save).
-- **The game autosaves** to its own slot, reportedly after missions. The updates on November 23, November 30 and December 8 each fixed autosaves not working properly, so keep **manual saves** too.
-- **No mission replay:** finished missions can't be replayed from a menu, and there are **no gold medals** for missions, PowerPyx reports. To play one again, load a manual save from before it.
-- **Tip from games.gg:** keep a manual save at the **start of each chapter** (a big chapter title card marks it). You get **15 slots**.
+- **The game autosaves** to its own slot. The updates on November 23, November 30 and December 8 each fixed autosaves not working properly, so keep **manual saves** too.
+- **No mission replay:** finished missions can't be replayed from a menu. To play one again, load a manual save from before it.
+- **Tip:** keep a manual save at the **start of each of the 5 chapters**. You get **15 slots**, so there's room for that and more.
 - **Bugs that blocked missions:** the November 30 and December 8 updates fixed several missions that couldn't progress, and one where items went missing after you died. If a mission won't finish, update the game first. See [patch notes](article:gta-6-patch-notes-updates).
 
 ## Tips to stop failing
 
-- **Use the accessibility settings.** Under **Settings**, **Accessible Combat** lowers enemy health and the damage you take, and **Reduced Vehicle Damage** makes cars tougher (we've seen both on our own copy). **Simplified Mini Games** makes things like hotwiring easier. GTA BOOM says you still save and earn trophies with them on. See our [settings guide](article:gta-6-best-settings).
+- **Use the accessibility settings.** Under **Settings**, **Accessible Combat** lowers enemy health and the damage you take, and **Reduced Vehicle Damage** makes cars tougher (we've seen both on our own copy). See our [settings guide](article:gta-6-best-settings).
 - **Keep your car out of the water.** Cars that end up in deep water are usually done for, as in our screenshot.
 - **Bank your cash first.** Put money in an **ATM** before a risky job, so a death or bust costs less. See [how to make money](article:gta-6-how-to-make-money).
 - **Don't bring the police.** A wanted level during a mission makes everything harder. See [how to lose the cops](article:gta-6-wanted-level).

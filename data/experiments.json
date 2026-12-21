@@ -113,6 +113,346 @@
    "checkAfter": "2027-01-01",
    "result": null,
    "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-rob-stores-stick-ups",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-rob-stores-stick-ups/",
+   "kind": "merge",
+   "change": "merged thin page gta-6-payday-loans-robbery into this page (old page 301s here)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 14,
+    "impressions": 1295,
+    "ctr": "1.08%",
+    "position": 7.98
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": "old page baseline: {\"range\": \"2026-11-15..2026-12-18\", \"clicks\": 0, \"impressions\": 92, \"ctr\": \"0.00%\", \"position\": 21.78}"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-golf",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-golf/",
+   "kind": "merge",
+   "change": "merged thin page gta-6-mini-golf into this page (old page 301s here)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 58,
+    "ctr": "0.00%",
+    "position": 17.79
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": "old page baseline: {\"range\": \"2026-11-15..2026-12-18\", \"clicks\": 0, \"impressions\": 86, \"ctr\": \"0.00%\", \"position\": 18.51}"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-editions-standard-vs-ultimate",
+   "url": "https://neonatlasguide.com/guides/gta-6-editions-standard-vs-ultimate/",
+   "kind": "merge",
+   "change": "merged thin page gta-6-pre-order-bonus-vintage-vice-city-pack into this page (old page 301s here)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 1533,
+    "ctr": "0.07%",
+    "position": 11.95
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": "old page baseline: {\"range\": \"2026-11-15..2026-12-18\", \"clicks\": 0, \"impressions\": 13, \"ctr\": \"0.00%\", \"position\": 6.23}"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-golf",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-golf/",
+   "kind": "title+description+answer",
+   "change": "title/seoTitle → \"GTA 6 Golf & Mini Golf: 5 Courses and How to Play\"; description and answer cover all 5 courses and mini golf",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 58,
+    "ctr": "0.00%",
+    "position": 17.79
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": "merged with mini golf"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-hunting",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-hunting/",
+   "kind": "description",
+   "change": "description: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 15,
+    "impressions": 2002,
+    "ctr": "0.75%",
+    "position": 8.62
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-mission-failed",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-mission-failed/",
+   "kind": "answer",
+   "change": "answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 14,
+    "impressions": 2246,
+    "ctr": "0.62%",
+    "position": 7.59
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-rob-stores-stick-ups",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-rob-stores-stick-ups/",
+   "kind": "description+answer",
+   "change": "description+answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 14,
+    "impressions": 1295,
+    "ctr": "1.08%",
+    "position": 7.98
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-waink-app-car-scanner",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-waink-app-car-scanner/",
+   "kind": "description+answer",
+   "change": "description+answer (title experiment from 12-18 still running): reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 13,
+    "impressions": 15126,
+    "ctr": "0.09%",
+    "position": 2.94
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-phone-while-driving",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-phone-while-driving/",
+   "kind": "description+answer",
+   "change": "description+answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 11,
+    "impressions": 4039,
+    "ctr": "0.27%",
+    "position": 3.87
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-kraken",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-kraken/",
+   "kind": "description+answer",
+   "change": "description+answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 11,
+    "impressions": 1751,
+    "ctr": "0.63%",
+    "position": 8.43
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-gas-refuel",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-gas-refuel/",
+   "kind": "answer",
+   "change": "answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 9,
+    "impressions": 15490,
+    "ctr": "0.06%",
+    "position": 3.28
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-wanted-level",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-wanted-level/",
+   "kind": "description+answer",
+   "change": "description+answer (title experiment from 12-18 still running): reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 2,
+    "impressions": 2816,
+    "ctr": "0.07%",
+    "position": 3.15
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-editions-standard-vs-ultimate",
+   "url": "https://neonatlasguide.com/guides/gta-6-editions-standard-vs-ultimate/",
+   "kind": "description+answer",
+   "change": "description+answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 1533,
+    "ctr": "0.07%",
+    "position": 11.95
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-ammu-nation-weapons",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-ammu-nation-weapons/",
+   "kind": "description+answer",
+   "change": "description+answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 4,
+    "impressions": 7053,
+    "ctr": "0.06%",
+    "position": 4.37
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-beginner-tips",
+   "url": "https://neonatlasguide.com/guides/gta-6-beginner-tips/",
+   "kind": "answer",
+   "change": "answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 5,
+    "impressions": 106,
+    "ctr": "4.72%",
+    "position": 10.99
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-relationship-levels",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-relationship-levels/",
+   "kind": "answer",
+   "change": "answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 4,
+    "impressions": 475,
+    "ctr": "0.84%",
+    "position": 9.13
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-phone-apps",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-phone-apps/",
+   "kind": "answer",
+   "change": "answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 3,
+    "impressions": 4241,
+    "ctr": "0.07%",
+    "position": 2.1
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-activities-pool-basketball-gym",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-activities-pool-basketball-gym/",
+   "kind": "answer",
+   "change": "answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 3,
+    "impressions": 3966,
+    "ctr": "0.08%",
+    "position": 4.02
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-steal-fighter-jet",
+   "url": "https://neonatlasguide.com/vehicles/gta-6-steal-fighter-jet/",
+   "kind": "answer",
+   "change": "answer: reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 3,
+    "impressions": 661,
+    "ctr": "0.45%",
+    "position": 8.87
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "gta-6-easter-eggs",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-easter-eggs/",
+   "kind": "description+answer",
+   "change": "description+answer (Gliding Man section added): reported wording removed, confirmed facts only (cleanup night)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 20,
+    "ctr": "0.00%",
+    "position": 24.2
+   },
+   "checkAfter": "2027-01-03",
+   "result": null,
+   "note": ""
   }
  ]
 }

@@ -193,7 +193,7 @@ Each holds **one car** and comes with its own car, a **weapon locker** and a spo
 | Garage | Area | How you get it | Car |
 | --- | --- | --- | --- |
 | **Paradise Garage** | Northeastern Watson Bay, near Grassrivers | [Ultimate Edition](article:gta-6-editions-standard-vs-ultimate), from Chapter 2 | '67 Vapid Dominator Buggy |
-| **Shore Court Garage** | Shore Drive, Ocean Beach | [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack), from Chapter 3 | '55 Vapid Stanier |
+| **Shore Court Garage** | Shore Drive, Ocean Beach | [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack), from Chapter 3 | '55 Vapid Stanier |
 | **Caledonia Boulevard Garage** (GTA+ Crosstown Garage) | Crosstown, Vice City | An active **GTA+** membership, from Chapter 3 | GTA+ car |
 
 The GTA+ garage needs a paid membership: see [GTA+ and the free month](article:gta-6-free-month-gta-plus-redeem).

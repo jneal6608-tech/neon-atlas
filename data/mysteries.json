@@ -1,4 +1,288 @@
 {
- "note": "Internal research notes, never shown on the site until the owner says to publish (after the AdSense review request, January 2027). World mysteries and easter eggs in GTA VI: UFOs, cults, ghosts, hidden areas, unsolved things, weird places, references. NO story: nothing about plot, missions' story or characters' fates. Each item: id, name, kind (mystery | easter-egg | hidden-area), where (area + landmark), when (time of day, weather, chapter only if needed), how (what to do), what you see, videos [{id, channel, start, end, what it shows}], sources, confirmedBy (own-play | agreement: 3 videos/sites that clearly show it | none), status (lead | confirmed | debunked), forGuide (existing guide slug that should use the where/when detail), added, lastChecked.",
- "items": []
+ "note": "Research notes on GTA VI world mysteries and easter eggs: UFOs, cults, ghosts, hidden areas, unsolved things, weird places, references, viral claims. User rule 2026-12-20: CONFIRMED items are published now, as their own guide (only with 700+ words of confirmed detail) or as a section of an existing guide (forGuide); LEADS stay internal and are never shown on the site. NO story: nothing about plot, mission story or characters' fates. Each item: id, name, kind (mystery | easter-egg | hidden-area | viral-claim), where (area + landmark), when (time of day, weather, chapter only if needed), how, whatYouSee, videos [{id, channel, start, end, what}], sources, confirmedBy (own-play | agreement: 3 independent creators' unedited footage or sites agreeing on where and when | none), status (lead | confirmed | debunked), forGuide, added, lastChecked.",
+ "items": [
+  {
+   "id": "gliding-man-fire-towers",
+   "name": "The Gliding Man (Mount Kalaga fire towers)",
+   "kind": "mystery",
+   "where": "Mount Kalaga National Park, Lummox County: Switchback (east side), Kalaga (NE, above Kalaga Reservoir), Stone Hills (west of the peak; logbook in the shed at its foot), Moreau (north, burned forest by Mac Alister Gold Mine).",
+   "when": "Logbooks any time. Moreau radio at night, from about 10 PM, building toward 3 AM.",
+   "how": "Read the logbooks at Switchback and Kalaga, take the door code from the note on the board in the Stone Hills cabin and read the logbook in the shed (it locks for good once you leave), then wait by the radio on the burned Moreau platform at night.",
+   "whatYouSee": "Ranger logbooks (June 7-16) about lights and voices over Moreau and a gliding figure; the Stone Hills shed door turns to a red KEEP OUT!! sign; eerie static from the Moreau radio at night. Unsolved, no reward, not on the 100% list.",
+   "videos": [
+    {
+     "id": "_P7Nz-586Ik",
+     "channel": "toaster",
+     "start": "0:11",
+     "end": "0:58",
+     "what": "Switchback tower logbook"
+    },
+    {
+     "id": "_P7Nz-586Ik",
+     "channel": "toaster",
+     "start": "0:59",
+     "end": "1:36",
+     "what": "Stone Hills tower, board code and shed logbook"
+    },
+    {
+     "id": "_P7Nz-586Ik",
+     "channel": "toaster",
+     "start": "1:37",
+     "end": "1:59",
+     "what": "Kalaga tower logbook"
+    },
+    {
+     "id": "_P7Nz-586Ik",
+     "channel": "toaster",
+     "start": "2:22",
+     "end": "2:48",
+     "what": "Moreau tower at night: radio static, then the cave below with a meteorite prompt"
+    }
+   ],
+   "sources": [
+    "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far",
+    "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg",
+    "https://esports.ru/gta-6/guides/gta-6-zagadka-gliding-man/",
+    "https://www.youtube.com/watch?v=_P7Nz-586Ik",
+    "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/ (403 to our reader; not used)"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Shed code: 69185 (NoobFeed, esports.ru, video board) vs 6985 (Gfinity), kept off the page. Moreau radio start 10 PM (Gfinity) vs 10:15 PM (Prodigy Gamers). Chime after the third logbook (Prodigy only).",
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "kalaga-abduction-phone",
+   "name": "Abduction phone video and burned silhouette (Mount Kalaga)",
+   "kind": "mystery",
+   "where": "Disputed: a camp on the south-east trail of Mount Kalaga with an abandoned bike and a white phone (esports.ru) vs a barn south-east of Mount Kalaga (Gfinity, NoobFeed). A locked shed at the south corner of Kalaga Reservoir with a UFO photo (NoobFeed).",
+   "when": "Around midnight if the video will not play (esports.ru).",
+   "how": "Find the phone and play the video.",
+   "whatYouSee": "A phone video of someone filmed as a UFO lifts them; a burned silhouette on the rock that matches the logbook drawings (esports.ru).",
+   "sources": [
+    "https://esports.ru/gta-6/guides/gta-6-zagadka-gliding-man/",
+    "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far",
+    "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "videos": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "mount-kalaga-meteorite-stone-circle",
+   "name": "Mount Kalaga meteorite crater and stone circle",
+   "kind": "easter-egg",
+   "where": "Disputed: summit of Mount Kalaga beside a ring of standing stones (Beebom); a small camp south-east down the slope (esports.ru); a cave under Moreau tower (toaster video 2:47).",
+   "when": "Any time.",
+   "how": "Walk up and pick up the meteorite.",
+   "whatYouSee": "A smoking crater with a meteorite you can pick up and sell.",
+   "videos": [
+    {
+     "id": "_P7Nz-586Ik",
+     "channel": "toaster",
+     "start": "2:40",
+     "end": "2:49",
+     "what": "Cave under Moreau with a METEORITE prompt"
+    }
+   ],
+   "sources": [
+    "https://beebom.com/gta-6-easter-eggs/",
+    "https://esports.ru/gta-6/guides/gta-6-zagadka-gliding-man/"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-collectibles",
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "woods-payphones",
+   "name": "Payphones in the woods that ring at night",
+   "kind": "mystery",
+   "where": "Woods near the Mount Kalaga towers (one YouTube comment, no spot given).",
+   "when": "Night.",
+   "how": "Walk toward a ringing payphone.",
+   "whatYouSee": "The phone stops ringing when you get close (claimed).",
+   "sources": [
+    "YouTube comment on _P7Nz-586Ik"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "videos": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "kalaga-ghost-girl",
+   "name": "Ghost girl on a foggy Mount Kalaga road",
+   "kind": "mystery",
+   "where": "A foggy road lit by a green streetlamp on Mount Kalaga (Prodigy Gamers).",
+   "when": "Night, fog.",
+   "how": "Drive the road.",
+   "whatYouSee": "A ghost that says \"Help me\" and distorts your radio; an achievement (claimed).",
+   "sources": [
+    "https://prodigygamers.com/2026/12/02/gta-6-gliding-man-mystery-full-firewatch-timeline-logbooks-theories/"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-ghost-ship-lighthouse",
+   "videos": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "belpoint-flamingo-island",
+   "name": "Belpoint island: flamingos, bodies and a beached yacht safe",
+   "kind": "hidden-area",
+   "where": "Belpoint island by Capri Sound (toaster).",
+   "when": "Any time.",
+   "how": "Boat out to the island; open the beached yacht safe.",
+   "whatYouSee": "Dead bodies, pink flamingos everywhere and a burning-flamingo hallucination; a phone video on the sand by a kayak; a beached yacht with a safe (code 731997 on screen; watch and cash inside); a survivor NPC in a cabin; a NILGEL shipping container. A comment says Bret's Purple Panther hunt leads there.",
+   "videos": [
+    {
+     "id": "YBs987Fjp6E",
+     "channel": "toaster",
+     "start": "0:55",
+     "end": "1:20",
+     "what": "Beached yacht safe and code"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=YBs987Fjp6E"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "giant-white-snake",
+   "name": "Giant white snake and 'Feed Dolores'",
+   "kind": "mystery",
+   "where": "Unknown swamp (Viceprint video gives no location).",
+   "when": "Unknown.",
+   "how": "Unknown.",
+   "whatYouSee": "A pet snake with a FEED DOLORES prompt; a giant white snake in a swamp that has swallowed a person; a phone with a video.",
+   "videos": [
+    {
+     "id": "SDu9JP1mBlk",
+     "channel": "Viceprint",
+     "start": "0:25",
+     "end": "0:45",
+     "what": "The giant white snake in the swamp"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=SDu9JP1mBlk"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "cursed-pool",
+   "name": "'La Piscina Maldita' (cursed pool)",
+   "kind": "viral-claim",
+   "where": "Not given.",
+   "when": "Not given.",
+   "how": "Not given.",
+   "whatYouSee": "A character slipping and sliding in a pool; looks like a physics glitch, not a planted secret.",
+   "videos": [
+    {
+     "id": "gXFRSn2WyjU",
+     "channel": "FAZZGTA",
+     "start": "0:00",
+     "end": "0:30",
+     "what": "The pool clip"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=gXFRSn2WyjU"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "kurt-cobain",
+   "name": "Kurt Cobain sighting",
+   "kind": "viral-claim",
+   "where": "Not given.",
+   "when": "Not given.",
+   "how": "Not given.",
+   "whatYouSee": "Looks like a staged fan skit, not a game secret.",
+   "sources": [
+    "https://www.youtube.com/watch?v=zVfHw0rnLSw"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "videos": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "rosebud-free-the-orca",
+   "name": "Rosebud / 'free the orca' secret mission",
+   "kind": "viral-claim",
+   "where": "Vice City Oceanarium (as shown).",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "The clip shows a PC keyboard prompt \"[F] GRAB\", but GTA VI is console-only, so it is not GTA VI footage (most likely a modded older game).",
+   "sources": [
+    "https://www.youtube.com/watch?v=v0zxTjl6dNE"
+   ],
+   "confirmedBy": "none",
+   "status": "debunked",
+   "forGuide": "",
+   "videos": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "ratman-suit",
+   "name": "Ratman suit",
+   "kind": "viral-claim",
+   "where": "-",
+   "when": "-",
+   "how": "Needs a third-party save editor.",
+   "whatYouSee": "Not obtainable through legitimate play. Never publish (coordinator instruction, 2026-12-20).",
+   "sources": [],
+   "confirmedBy": "none",
+   "status": "debunked",
+   "forGuide": "",
+   "videos": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "tmnt-sewer",
+   "name": "TMNT reference",
+   "kind": "easter-egg",
+   "where": "Unchecked (video fetch failed).",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "-",
+   "sources": [
+    "https://www.youtube.com/watch?v=0lg-G34y3MQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "videos": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  }
+ ]
 }

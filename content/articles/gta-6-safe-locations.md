@@ -115,7 +115,7 @@ Players report **sticky bombs** go on sale at Ammu-Nation **as you progress the 
 - **Collectible cards**: a few safes hold one. See [collectible cards](article:gta-6-collectible-cards).
 - **Luxury watches**: some safes are a watch's hiding spot. See [luxury watches](article:gta-6-luxury-watches).
 - **Unique weapons**, sometimes in the safe, more often next to it. See [free unique weapons](article:gta-6-free-unique-weapons).
-- **Marked bills** from banks and Payday Loans need cleaning first. See [bank vaults](article:gta-6-bank-vaults-armored-trucks) and [Payday Loans](article:gta-6-payday-loans-robbery).
+- **Marked bills** from banks and Payday Loans need cleaning first. See [bank vaults](article:gta-6-bank-vaults-armored-trucks) and [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores).
 
 ## Every safe we could source, by region
 
@@ -161,7 +161,7 @@ Grouped by the part of the map they're in. Area names are the ones the map sites
 | **Globe Oil Food Center** | Hamlet | - | Back office, on a filing cabinet; about **$529** |
 | **Ramon's Groceries** | Hamlet | - | Back office; about **$427** |
 | **Righto Cash & Carry** | Hamlet | none | Back office through **Staff Only**; about **$472**, no code |
-| **Payline Loans** | Hamlet | changes | Code hidden in highlighted numbers over the computers. See [Payday Loans](article:gta-6-payday-loans-robbery) |
+| **Payline Loans** | Hamlet | changes | Code hidden in highlighted numbers over the computers. See [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | **Quick Buck Loan** | Hamlet | changes | Back room, next to the Hamlet pawn shop |
 | **Warehouse deposit box** | Hamlet | - | Open the warehouse behind the store |
 | **Huck's Pump N Go** | Grayson | - | Office; one player found about **$800** |

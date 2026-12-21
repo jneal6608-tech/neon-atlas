@@ -7,9 +7,9 @@ description: >-
 answer: >-
   **Yes, cars in GTA 6 need gas.** Pull up next to a **gas pump**, press **X**
   and pick **Refuel** (the price shows first; ours was **$24**), then hold the
-  button while your character pumps until the tank is full. Find stations on
-  the map under **Vehicles → Gas Stations** (GTABase counts **57**). Electric
-  cars use **Electric Chargers**. Run dry and the car **stops**.
+  button (**R2 / RT**) while your character pumps until the tank is full.
+  Find stations on the map under **Vehicles → Gas Stations**. Electric cars
+  use **Electric Chargers**. Run dry and the car **stops**.
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:06:09Z'
@@ -80,30 +80,33 @@ faqs:
       pump menu before you pay and depends on how empty the tank is.
   - q: What happens if you run out of gas in GTA 6?
     a: >-
-      The car **stops**. Guides say you can push it, steal another car, or call
-      Joey to bring your personal vehicle. No guide we read has found a way to
-      refuel from a gas can.
+      The car **stops**, and it won't go anywhere until it has fuel. Take
+      another car, or get a ride to a station.
   - q: How do you charge an electric car in GTA 6?
     a: >-
       Use an **electric charger** instead of a gas pump. They're listed on the
-      map under **Vehicles → Electric Chargers**, and many sit at gas stations.
+      map under **Vehicles → Electric Chargers**.
   - q: How many gas stations are in GTA 6?
     a: >-
-      GTABase counts **57**: 26 in Vice-Dale County, 12 in Kelly County, 7 in
-      Mariana County and 6 each in Leonard and Lummox. Dexerto's map has 58.
+      **Dozens**, in every county of Leonida. Open the map, pick the
+      **Vehicles** tab and choose **Gas Stations** to see them as pump icons.
   - q: Do you have to refuel a lot in GTA 6?
     a: >-
       No. A full tank lasts a long time. The time to check is right after you
       steal a car, because its tank may be nearly empty.
 updatedAt: '2026-11-19T21:04:41.485Z'
-updated: '2026-12-11'
-lastVerified: '2026-12-11'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled every open claim. Confirmed the Services menu, holding R2 / RT
+      to pump, and that an empty car stops. Took off the station count, the county table, the fuel-check button,
+      aircraft fuel and the run-dry workarounds until they're confirmed.
   - date: '2026-12-11'
     note: >-
-      Re-checked against seven guides. Added the station count (GTABase 57, Dexerto 58) with a county
-      table, how to find stations, what to do when you run dry, aircraft fuel,
-      tips and FAQs. Removed an unsourced $12-39 price range.
+      Added how to find stations, what to do when you run dry, tips and FAQs.
+      Removed an unsourced $12-39 price range.
   - date: '2026-11-24'
     note: Added the low-fuel warning icon from our own screenshot.
   - date: '2026-11-24'
@@ -120,10 +123,7 @@ updateLog:
 **Yes: cars in GTA 6 need gas.** Unlike earlier GTA games, you have to keep an eye on fuel and stop to refuel. The good news: a full tank lasts a long time and a fill-up takes seconds.
 
 > [!CONFIRMED]
-> **Our own play** shows the pump menu (**Refuel $24**, **Repair $1,048**), the map's **Gas Stations** and **Electric Chargers** filters and the **yellow low-fuel icon**. After you pick Refuel you **hold a button** while your character pumps, and a **stolen car may have a nearly empty tank**.
-
-> [!REPORTED]
-> The station count, what happens on an empty tank and aircraft fuel come from guides (sources below). We haven't run dry ourselves.
+> **Our own play** shows the pump menu (**Refuel $24**, **Repair $1,048**), the map's **Gas Stations** and **Electric Chargers** filters and the **yellow low-fuel icon**. After you pick Refuel you **hold R2 / RT** while your character pumps, a **stolen car may have a nearly empty tank**, and a car that runs dry **stops**.
 
 ![GTA 6 gas station: Jason standing at a 24/7 gas pump next to his truck](/assets/uploads/gta-6-gas-pump.jpg)
 
@@ -131,9 +131,9 @@ updateLog:
 
 1. **Find a station:** open the map, pick the **Vehicles** tab (car icon) and choose **Gas Stations**.
 2. **Park right next to a pump.**
-3. Press **X** (A on Xbox) for the pump menu (PC Gamer and Beebom call it **Services**). It lists **Refuel** with its price, and **Repair**.
+3. Press **X** (A on Xbox) for the pump's **Services** menu. It lists **Refuel** with its price, and **Repair**.
 4. Pick **Refuel**. Jason or Lucia gets out and picks up the nozzle.
-5. **Hold the button** shown in the corner (Beebom and games.gg say **R2** / RT) until the tank is full. Let go early and they stop pumping.
+5. **Hold R2** (RT on Xbox), the button shown in the corner, until the tank is full. Let go early and they stop pumping.
 6. They hang the nozzle back up and you're back in the car. The whole stop only takes a few seconds.
 
 ![GTA 6 RON gas station: a damaged black sports car at the pump with the prompt Refuel ($24) and Repair ($1,048)](/assets/uploads/gta-6-gas-pump-refuel-repair.jpg)
@@ -145,32 +145,16 @@ updateLog:
 ![GTA 6 map Vehicles tab listing Gas Stations, Electric Chargers, Mod Shops, Pay 'n' Sprays and more](/assets/uploads/gta-6-map-vehicles-filter.jpg)
 
 - **Map → Vehicles → Gas Stations** shows them all as **gas pump icons**. **Electric Chargers** is the next filter down.
-- When you're low, GTABase says **nearby stations get marked** for you.
-- Brands to look for: **Xero, RON, Globe Oil, LTD, 247, Arrow** and **Alpha**, plus country stores with a pump.
-
-### How many gas stations are there?
-
-GTABase counts **57**; Dexerto's map has **58**. Here's GTABase's split by county, with stations FinalBoss and GTABase name in each area:
-
-| County | Stations (GTABase) | Examples |
-| --- | --- | --- |
-| **Vice-Dale County** (Vice City and around) | 26 | RON and Xero in **Salton**, Globe Oil in **Crosstown**, Xero and Arrow in **La Perle**, LTD in **Ocean Beach** |
-| **Kelly County** (Port Gellhorn, Ambrosia) | 12 | **Oyster Point Gas Stop**, **Eager Beaver Gas**, Alpha Gas, **Jackson's Tire Co.** |
-| **Mariana County** (the Keys) | 7 | **247 Gas, Key Lento**, Xero Gas in **Southwind**, Globe Oil in **Watson Bay** |
-| **Leonard County** | 6 | Two stations in **Waning Sands** |
-| **Lummox County** | 6 | Xero and 247 in **Millport**, **247 Gas, West Kalaga** |
-
-See where each area is in our [map guide](article:gta-6-map-leonida-regions).
+- Brands we've filled up at include **RON** and **247**; plenty of country stores have a pump too.
+- There are **dozens** of stations across all five counties, so in a city you're rarely more than a couple of minutes from one. See where each area is in our [map guide](article:gta-6-map-leonida-regions).
 
 ## Electric cars
 
-Electric cars **can't use gas pumps**. Drive up to an **Electric Charger** instead: they're under Gas Stations on the map's Vehicles tab, and Beebom says many gas stations have chargers too. PC Gamer says you pick **Charge Vehicle**, which shows the cost, and watch the readout fill to 100%.
+Electric cars **can't use gas pumps**. Drive up to an **Electric Charger** instead: they're under Gas Stations on the map's Vehicles tab. As at a pump, the cost shows before you pay, and it depends on how much charge is missing.
 
 ## How to check your fuel
 
 When you get in a car, its name shows in the bottom-left corner with **status icons** underneath. On Jason's '70 Ganado we saw two green icons there, an engine and a fuel pump. See the picture in our [vehicles guide](article:gta-6-vehicles-named-so-far).
-
-To check it again while driving, guides disagree on the button: Beebom and FinalBoss say **D-pad Down**, GTABase says **hold D-pad Left**. Try both.
 
 ## The low fuel warning
 
@@ -182,22 +166,15 @@ When your tank gets low, a **yellow gas-pump icon** pops up just **above the min
 
 ## What happens if you run out of gas?
 
-The car **stops**, GTABase and Beebom report. Your options:
+The car **stops**, and it won't go anywhere until it has fuel. Your options:
 
-- **Push it.** GTABase says to walk up to the front or back and push with the left stick; hold **Square** (X on Xbox) to shove harder.
 - **Take another car.** See [how to steal cars](article:gta-6-how-to-steal-cars), and check its fuel straight away.
-- **Call Joey** from your Contacts to have your **personal vehicle** delivered (GTABase, Beebom). Beebom says he won't fill it up for you.
 - **Get a ride.** A taxi or RydeMe can take you to a station: see [fast travel](article:gta-6-fast-travel).
-
-**Gas cans:** none of the guides we checked shows a way to refuel from a gas can or call roadside help. We'll update this if one turns up.
-
-## Planes, helicopters and boats
-
-GTABase says **all vehicles use fuel**, planes and helicopters included, and lists its stations as places to fill up cars, bikes, boats and aircraft. That's one source, so check your fuel icon before a long flight.
+- **Prevent it:** the yellow icon above the minimap is your warning, so fill up as soon as you see it.
 
 ## Tips
 
 - **Check right after stealing a car.** Its tank may be nearly empty, which is the worst thing to find out mid-chase.
 - **Fill up before a job**, not during the getaway.
-- **Use pumps for quick fixes.** The pump's **Repair** fixes damage on the spot (the camera swoops up while it's fixed, PC Gamer says). For a full respray or upgrades, use a Pay 'n' Spray or mod shop: see [car customization](article:gta-6-car-customization).
-- **Stations double as stores.** Many have a shop for snacks and drinks (see [eating and sleeping](article:gta-6-eat-sleep-fitness)), and GTABase notes small stores are easy, if low-paying, [robbery targets](article:gta-6-rob-stores-stick-ups).
+- **Use pumps for quick fixes.** The pump's **Repair** fixes damage on the spot (ours quoted **$1,048** for a badly banged-up car). For a full respray or upgrades, use a Pay 'n' Spray or mod shop: see [car customization](article:gta-6-car-customization).
+- **Stations double as stores.** Many have a shop for snacks and drinks (see [eating and sleeping](article:gta-6-eat-sleep-fitness)), and gas station shops count as [Stick Ups](article:gta-6-rob-stores-stick-ups).

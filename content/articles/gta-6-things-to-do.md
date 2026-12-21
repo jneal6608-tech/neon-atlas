@@ -48,7 +48,7 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Pool** | **17 tables** in bars; **7** have an opponent | Small stakes; beat **5 opponents** for 100% | [Pool and basketball](article:gta-6-activities-pool-basketball-gym) |
 | **Basketball hoops** | **100 hoops**, each with a ball next to it | Score at **90** for 100% | [Basketball hoops](article:gta-6-basketball-hoops) |
 | **Golf** | **Leaf Links** and **Mount Hailes**; both private, so slip past security | Just for fun (not in 100%) | [Golf](article:gta-6-golf) |
-| **Mini golf** | **3 courses**; **$10** for 9 holes or **$15** for 18 | Play **2 of 3** for 100% | [Mini golf](article:gta-6-mini-golf) |
+| **Mini golf** | **3 courses**; **$10** for 9 holes or **$15** for 18 | Play **2 of 3** for 100% | [Mini golf](article:gta-6-golf#mini-golf) |
 | **Video games** | **3** on the console at Jason's home, **1** on arcade machines | A trophy; start all **4** for 100% | [Video games](article:gta-6-arcade-video-games) |
 | **Shooting ranges** | **Griffin** (Balsero) and **Rodgers Ranch** (Port Gellhorn); **$5** pass | **42 golds** for a trophy, 100% and a range-only rifle | [Shooting ranges](article:gta-6-shooting-range) |
 | **Gym and workouts** | Free weights early; **8 gym memberships** to buy | Raise **Strength**, **Cardio** and **Focus** | [Gyms and stats](article:gta-6-gyms-strength-cardio-focus) |
@@ -89,7 +89,7 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | --- | --- | --- | --- |
 | **Stick-ups** | **Chapter 2**: aim at a store cashier | A few hundred to a couple of thousand dollars; **50 of 91** for 100% | [Stick-ups](article:gta-6-rob-stores-stick-ups) |
 | **Smash 'n' Grabs** | Pawn shops (**Chapter 2**), jewelry stores (**Chapter 3**) | About **$1,000–25,000** each | [Smash 'n' Grab](article:gta-6-smash-n-grab) |
-| **Payday Loans** | **7 stores**, from **Chapter 3** | About **$2,000–25,000** each | [Payday Loans](article:gta-6-payday-loans-robbery) |
+| **Payday Loans** | **7 stores**, from **Chapter 3** | About **$2,000–25,000** each | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | **Illegal Operations** | **39 gang hideouts**: Map → Robberies → Targets | Cash, safes and valuables | [Hideouts and safe codes](article:gta-6-illegal-operations-safe-codes) |
 | **Bank jobs** | **14 small banks** (Chapter 3) and **8 vaults** (Chapter 4) | Up to about **$205,000** from a vault | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 | **Car jobs** | **Moses** (Chapter 2) and **Randy** (Chapter 3) | Cash per car; high-end cars pay **$30,000+** | [Stealing cars](article:gta-6-how-to-steal-cars), [fences](article:gta-6-fence-stolen-goods) |

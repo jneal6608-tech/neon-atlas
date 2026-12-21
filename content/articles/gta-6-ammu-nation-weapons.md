@@ -3,17 +3,17 @@ title: 'GTA 6 Gun Stores: Weapons, Prices and Where to Buy'
 seoTitle: 'GTA 6 Ammu-Nation: Gun Prices and What to Buy'
 description: >-
   All 24 GTA 6 gun stores as a checklist, which 6 Expanded stores sell LMGs and
-  launchers, gun prices from the store menus, and how stock unlocks as you buy.
+  launchers, gun prices from the store menus, and why some guns start locked.
 answer: >-
   GTA 6 has **24 gun stores** (Ammu-Nation and independent dealers), and only
   the **6 Expanded** ones sell **LMGs and launchers**. Store prices: pistols from
-  **$550**, assault rifles **$1,250–$3,700**, sniper rifles **$950–$3,975**, and
-  launchers **$12,000–$16,000**. Stock **grows as you buy guns**, and some great
-  guns are **free** if you know where to look.
+  **$550**, the **Duke 556** assault rifle **$1,450**, the **Laird 350** sniper
+  rifle **$950**, and launchers **$12,000–$16,000**. Some guns start
+  **locked**, and some great guns are **free** if you know where to look.
 category: gameplay
 status: published
 publishedAt: '2026-11-23T23:48:23Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 ammu-nation
 publishDate: '2026-11-23'
 related:
@@ -93,19 +93,24 @@ faqs:
       stores. A free one is in an armory near Griffin Shooting Range.
   - q: Why can't I buy some guns at Ammu-Nation in GTA 6?
     a: >-
-      Many guns start **locked** and open up as you **buy other guns**. A few
-      show **Requires a bank account** until you open one, and LMGs and
-      launchers are only at **Expanded** stores.
+      Many guns start **locked**: highlight one to read its requirement. LMGs
+      and launchers are only at the 6 **Expanded** stores.
   - q: Which gun stores are Expanded in GTA 6?
     a: >-
       **Woodhatch** (Capri), **Big Shots** (Hamlet), **Phil's Ammu-Nation**
-      (Vice City), **Black Eagle** (Balsero), **Iron & Oak** (north Vice City)
-      and **Prestige Firearms** (Ocean Beach).
+      (Vice City), **Black Eagle** (north-west Vice City, by Griffin Shooting
+      Range), **Iron & Oak** (north Vice City) and **Prestige Firearms**
+      (Ocean Beach).
   - q: Can you get free guns in GTA 6?
     a: >-
       Yes. For example, the legendary **Assassin Nipper .38** silenced pistol is
       free in the Keys early on.
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled every open claim: store counties, stock types, Expanded store
+      areas and the launcher prices are stated plainly; prices and store areas
+      that aren't settled yet came off until they are.
   - date: '2026-12-09'
     note: 'From our own game: you can rob a gun store, but you can''t steal the guns.'
   - date: '2026-12-08'
@@ -121,22 +126,19 @@ updateLog:
     note: >-
       Added our own gun store screenshots: Iron & Oak, the gun locker and the
       buy menu.
-updated: '2026-12-09'
-lastVerified: '2026-12-08'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 ---
 **GTA 6 has 24 gun stores, but only 6 sell everything.** Here's every store, what each one stocks, what guns cost and how the shelves fill up, with no story spoilers.
 
 > [!CONFIRMED]
-> There are **24 gun stores**, and the **6 Expanded** ones are **Woodhatch, Big Shots, Phil's Ammu-Nation, Black Eagle, Iron & Oak and Prestige Firearms**. Hovering a store's map icon shows its stock type (**Limited, Standard, Hunting or Expanded**), and Expanded stores carry LMGs and launchers. Prices: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Laird 350 $950, Duke 556 $1,450**, and the **Hauners H-AT** rocket launcher is **$16,000**.
-
-> [!REPORTED]
-> Everything else comes from players reading the in-game store menus (sources below). Store areas come from games.gg and FinalBoss; Dexerto's map puts Black Eagle in a different county, so look around Balsero if you can't find it. Prices may change with patches, so check in the store before saving up.
+> There are **24 gun stores**, and the **6 Expanded** ones are **Woodhatch, Big Shots, Phil's Ammu-Nation, Black Eagle, Iron & Oak and Prestige Firearms**. Hovering a store's map icon shows its stock type (**Limited, Standard, Hunting or Expanded**), and Expanded stores carry LMGs and launchers. Prices: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Laird 350 $950, Duke 556 $1,450**, the **Hillinger Boomer** and **Deever Tech GLR40** grenade launchers **$12,000** and **$15,500**, and the **Hauners H-AT** rocket launcher **$16,000**. Prices can change with patches, so check in the store before saving up.
 
 ## Inside a gun store (our PS5)
 
 ![GTA 6 Iron & Oak gun store: Lucia at a gun locker with the prompts Manage Weapons and Loadout](/assets/uploads/gta-6-iron-oak-gun-store.jpg)
 
-The gun store we used was **Iron & Oak**, an Expanded store in north Vice City (guides put it in Stockyard). Its sign lists handguns, rifles, SMGs, shotguns, ammunition, clothing and accessories, and "buy, sell, trade". The **gun locker** lets you **Manage Weapons** (Triangle) or set your **Loadout** (L1).
+The gun store we used was **Iron & Oak**, an Expanded store in north Vice City. Its sign lists handguns, rifles, SMGs, shotguns, ammunition, clothing and accessories, and "buy, sell, trade". The **gun locker** lets you **Manage Weapons** (Triangle) or set your **Loadout** (L1).
 
 ![GTA 6 gun store menu: Girardi ES9 military pistol with a suppressor, its damage, accuracy, handling and range stats, and Refill Ammo and Modify options](/assets/uploads/gta-6-iron-oak-pistol-menu.jpg)
 
@@ -154,76 +156,68 @@ In the menu, each gun shows **Damage, Accuracy, Handling and Range**. You can **
 | **Hunting** | 2 | Hunting stock, like the **Wortham W-22** rifle |
 | **Limited** | 1 | The smallest range (Chuck's Tackle & Shot) |
 
-- Smaller stores still sell cheaper rifles: Dexerto lists the **Laird 350** sniper rifle at Chuck's Tackle & Shot, and the **W-22** is a Hunting store gun. Go Expanded for the big sniper rifles, LMGs and launchers.
-- The map's **Everyday, Premium, Hunting and Pawn** filters are shop types, not stock types: **Premium doesn't mean Expanded**, games.gg warns.
+- Go Expanded for the big sniper rifles, LMGs and launchers.
 - The small icons on a store's marker show extras: a **shirt** (clothes), a **weapon locker** (your full loadout) and a **fish** (fishing rods). **Not every store has a weapon locker.**
-- **Every store sells at least one unique weapon variant**, PowerPyx and games.gg report. For example, the **Mahi Nipper .38** is only at Chuck's Tackle & Shot (about $1,160). Small stores are worth a visit if you collect them.
+- Collecting unique weapons? See [free unique weapons](article:gta-6-free-unique-weapons).
 
 ## All 24 gun stores
 
 <!-- checklist -->
-| # | Store | County | Area (reported) | Stock |
+| # | Store | County | Area | Stock |
 | --- | --- | --- | --- | --- |
-| 1 | **Barrage Gun Supply** | Mariana | Southwind, the Keys, by Mile Zero Air Station | Standard |
+| 1 | **Barrage Gun Supply** | Mariana | | Standard |
 | 2 | **Chuck's Tackle & Shot** | Mariana | Key Lento | Limited |
-| 3 | **Guns Aplenty!** | Mariana | Watson Bay | Hunting |
-| 4 | **Richardson Hunting Supplies** | Mariana | North Mariana County (Standard, despite the name) | Standard |
+| 3 | **Guns Aplenty!** | Mariana | | Hunting |
+| 4 | **Richardson Hunting Supplies** | Mariana | | Standard (despite the name) |
 | 5 | **Woodhatch** | Mariana | Capri | **Expanded** |
 | 6 | **Big Shots** | Vice-Dale | Hamlet | **Expanded** |
 | 7 | **Hamlet Traders** | Vice-Dale | | Standard |
-| 8 | **Phil's Ammu-Nation** | Vice-Dale | Vice City (Southside) | **Expanded** |
-| 9 | **Tequesta Guns & Ammo** | Vice-Dale | Tequesta | Standard |
-| 10 | **Vice City Firearms** | Vice-Dale | Salton | Standard |
-| 11 | **Martez Empenos** | Vice-Dale | Little Cuba | Standard |
-| 12 | **Jackson Firearms** | Vice-Dale | South-east Balsero | Standard |
-| 13 | **Vice City Gun & Pawn** | Vice-Dale | Rockridge | Standard |
-| 14 | **Pawn & Gun (Crosstown)** | Vice-Dale | Crosstown | Standard |
-| 15 | **Quickscope** | Vice-Dale | Downtown, across from Kensinger Tower | Standard |
-| 16 | **Black Eagle** | Vice-Dale | Balsero, by Griffin Shooting Range | **Expanded** |
-| 17 | **Zenon's Pawn Shop** | Vice-Dale | La Perle | Standard |
-| 18 | **Iron & Oak** | Vice-Dale | Stockyard, north Vice City | **Expanded** |
+| 8 | **Phil's Ammu-Nation** | Vice-Dale | Vice City | **Expanded** |
+| 9 | **Tequesta Guns & Ammo** | Vice-Dale | | Standard |
+| 10 | **Vice City Firearms** | Vice-Dale | | Standard |
+| 11 | **Martez Empenos** | Vice-Dale | | Standard |
+| 12 | **Jackson Firearms** | Vice-Dale | | Standard |
+| 13 | **Vice City Gun & Pawn** | Vice-Dale | | Standard |
+| 14 | **Pawn & Gun (Crosstown)** | Vice-Dale | | Standard |
+| 15 | **Quickscope** | Vice-Dale | | Standard |
+| 16 | **Black Eagle** | Vice-Dale | North-west Vice City, by Griffin Shooting Range | **Expanded** |
+| 17 | **Zenon's Pawn Shop** | Vice-Dale | | Standard |
+| 18 | **Iron & Oak** | Vice-Dale | North Vice City | **Expanded** |
 | 19 | **Prestige Firearms** | Vice-Dale | Ocean Beach | **Expanded** |
 | 20 | **Tactical Outlet Guns** | Leonard | | Standard |
-| 21 | **Pawn & Gun (Port Gellhorn)** | Kelly | Port Gellhorn | Standard |
-| 22 | **Gellhorn Outfitters** | Kelly | Port Gellhorn | Standard |
-| 23 | **Biff's Gun Supply** | Kelly | Ambrosia, by Lake Leonida | Standard |
-| 24 | **Rusty Willis Jr. Hunting Supplies** | Lummox | North-west of Kalaga Reservoir | Hunting |
+| 21 | **Pawn & Gun (Port Gellhorn)** | Kelly | | Standard |
+| 22 | **Gellhorn Outfitters** | Kelly | | Standard |
+| 23 | **Biff's Gun Supply** | Kelly | | Standard |
+| 24 | **Rusty Willis Jr. Hunting Supplies** | Lummox | | Hunting |
 
 Five of the six Expanded stores are in **Vice-Dale County**, so Vice City and Hamlet are the places to shop for heavy weapons.
 
 ## How stock unlocks
 
-- **Stock grows as you buy.** Many guns show as **locked** at first and open up after you buy other guns from the shop, Dexerto and games.gg report. Your first visit isn't the store's full range.
-- **Bank account:** some guns, including the **Duke 556**, **Wortham W-14**, **Shrewsbury Drifter** and **Shrewsbury Hobo**, show **Requires a bank account** until you open one (see [the BuckMe bank](article:gta-6-buckme-bank)).
-- **LMGs** can show **sold out** early on, NoobFeed reports.
+- **Many guns start locked.** Your first visit isn't the store's full range.
+- If a gun is locked, **read the requirement** on that item before driving to another store.
 - **Shooting range rewards:** gold medals unlock range-only guns to buy, like the **Hillinger M306 TMR**. See [shooting ranges](article:gta-6-shooting-range).
-- If a gun is locked, **read the requirement** on that item before driving to another store, FinalBoss advises.
 
 ## Prices
 
-From the store menus (reported unless the box at the top says confirmed). Every standard gun is in our [full weapons list](article:gta-6-weapons-list). Not sure what to buy? Our [best guns guide](article:gta-6-best-guns) picks one per class.
+From the store menus. Every standard gun is in our [full weapons list](article:gta-6-weapons-list). Not sure what to buy? Our [best guns guide](article:gta-6-best-guns) picks one per class.
 
 | Weapon | Type | Price |
 | --- | --- | --- |
-| Brass Knuckles | Melee | $95 |
-| Combat Knife | Melee | $285 |
 | Scorpio Nipper .38 | Pistol | $550 |
-| Girardi ES9 | Pistol | $700 |
 | Fortune & Son Moreland 850 | Pump shotgun | $700 |
+| Fortune & Son Gorse 425 | Shotgun | $850 |
 | Fortune & Son Laird 350 | Sniper rifle | $950 |
 | Klose K17 | Pistol | $975 |
-| Kozlov KZ-59 | Assault rifle | $1,250 |
+| Shrewsbury Drifter | Double-barrel shotgun | $1,150 |
+| Shrewsbury Hobo | Sawed-off shotgun | $1,325 |
+| Wortham W-14 | Rifle | $1,400 |
 | Duke 556 | Assault rifle | $1,450 |
-| Vom Feuer VF5 | SMG | $2,325 |
-| Vom Feuer VF5C | SMG | $2,600 |
-| Vom Feuer VF-G1 | Assault rifle | $3,700 |
-| Fairview FF-50 | Sniper rifle | $3,975 |
-| ADB M350 | LMG | $10,000 |
 | Hillinger Boomer | Grenade launcher | $12,000 |
 | Deever Tech GLR40 | Grenade launcher | $15,500 |
 | Hauners H-AT | Rocket launcher | $16,000 |
 
-The counter also sells **body armor**, a **parachute bag** ($300), an **Ammo Pack** ($950, refills all standard ammo) and an **Explosives Pack** ($1,500, refills grenades and sticky bombs), games.gg reports. Packs go to your **vehicle's trunk**, GTABase says, so you can restock on the go.
+The counter also sells **body armor**, **parachutes** and ammunition.
 
 **Can you just rob one?** You can hold up the counter like any store, but in our own game **the guns can't be stolen**, so you still have to buy them. See [stick-ups](article:gta-6-rob-stores-stick-ups).
 

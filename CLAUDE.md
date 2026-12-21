@@ -40,7 +40,7 @@ This repository has two parts:
   (established gaming outlets or guide sites that clearly played the game themselves, not one outlet repeating
   another) say the same specific thing (same button, number, place or price), no trusted source contradicts it, nothing
   in our own play contradicts it, and Claude has checked it and judges it correct. Use `> [!CONFIRMED]` and state the fact plainly: **readers never see source counts or "confirmed by several outlets"** (user rule, 2026-12-15: "that's just for us to know"). Keep every agreeing source in the page's frontmatter `sources:` list and in data/corrections.json. If sources
-  disagree, or there are fewer than three, it stays in pending-claims.json, off the page. If later evidence contradicts it, downgrade and log it.
+  disagree, or there are fewer than three, it stays in pending-claims.json, off the page. If later evidence contradicts it, downgrade and log it. **If verified sources agree on something that contradicts the user's own play, go with the sources (user rule, 2026-12-21: "take their word over mine")**; note the conflict in pending-claims.json for the user to recheck.
 - **Match every screenshot the user sends to the checklist (user rule, 2026-12-15).** Work out which item each photo
   is on the user's screenshot checklist (https://claude.ai/artifact/TtqP3eTYf2v4VvxjiK3aKT), tick it there, use it
   where it fits, and tell the user what each photo counted as and what it is still missing.

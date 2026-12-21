@@ -1,22 +1,194 @@
 {
- "about": "One line per nightly run, written by the nightly task, so it can see its own output and pace (and the report can show the trend). new = new guides, deepened = old guides made more detailed, confirmed = claims upgraded to confirmed, corrections = facts fixed (also logged in data/corrections.json), shots = screenshots added to docs/SCREENSHOTS.md (null = not recorded).",
- "items": [
-  { "date": "2026-12-02", "pr": 61, "new": 3, "deepened": 1, "confirmed": 0, "corrections": 1, "shots": null },
-  { "date": "2026-12-03", "pr": 62, "new": 2, "deepened": 1, "confirmed": 0, "corrections": 0, "shots": null },
-  { "date": "2026-12-04", "pr": 64, "new": 2, "deepened": 1, "confirmed": 0, "corrections": 1, "shots": null },
-  { "date": "2026-12-05", "pr": 65, "new": 3, "deepened": 1, "confirmed": 1, "corrections": 1, "shots": null },
-  { "date": "2026-12-07", "pr": 68, "new": 7, "deepened": 8, "confirmed": 13, "corrections": 8, "shots": 23, "notes": "Ran helpers 2 at a time, saving after each item, after 4 at once ran out of usage on 12-06 and lost the night. KeenGamer, Dot Esports, GameSpot refuse the reader (403); many smaller guide hosts still blocked by the proxy; Game8 shows a sign-up wall. Rockstar Support down (502/503), so patch notes are reported. GTABase shows cheat codes as button icons. No outlet publishes per-tier shooting gold scores or measured car top speeds." },
-  { "date": "2026-12-08", "pr": 69, "new": 4, "deepened": 13, "confirmed": 28, "corrections": 22, "shots": 25, "notes": "Two waves of 2 helpers, each saving per item, worked again (no usage cut-off). Proxy refused powerpyx.com/gtabase.com without www (www works), plus alcasthq, mobalytics, metaforge, allthings.how; KeenGamer 403. Rockstar Support still 502, so the Dec 8 patch is reported. Next: per-bank street landmarks and AHOL street art have no full source yet; check Iron & Oak and gun-store robbing in our own game." },
-  { "date": "2026-12-09", "pr": 71, "new": 6, "deepened": 11, "confirmed": 28, "corrections": 10, "shots": 29, "notes": "Two waves of 2 helpers, saving per item, finished with no usage cut-off. PowerPyx was the only full list for the 100 hoops and 125 flamingos, so those locations stay reported. Proxy still refuses many small guide hosts (redbull, invenglobal, gameleap, gamertweak, metaforge and others); KeenGamer and Dot Esports 403. Rockstar Support still 502. A helper reused another guide's source photo for a cover: now checking covers against existing art every night." },
-  { "date": "2026-12-10", "pr": 72, "new": 4, "deepened": 10, "confirmed": 21, "corrections": 11, "shots": 26, "notes": "Ran 2 helpers at a time again (4 batches, no cut-off). Side jobs don't exist as repeatable odd jobs (no trusted guide lists any), so that slot produced nothing; pawn shops were already covered by smash-n-grab: check existing pages before assigning a fallback. Confirmed counts boxes, not codes: the cheats page alone now has 58 codes confirmed by several outlets. Rockstar Support still 502; proxy refused many more small hosts (gamerguides, vice, giga, kotaku, engadget, svg)." },
-  { "date": "2026-12-11", "pr": 73, "new": 4, "deepened": 8, "confirmed": 19, "corrections": 13, "shots": 23, "notes": "PR 72 was still waiting for a yes, so tonight branched from main and writers were told not to touch PR 72's pages; fixes for those pages went onto PR 72's branch instead. Two helpers picked the same official image (the switch-characters poster) for two covers: check md5 against tonight's other new covers too, not just live ones. No stock market and no side jobs exist (both checked). HowLongToBeat is blocked by the proxy." },
-  { "date": "2026-12-12", "pr": 74, "new": 7, "deepened": 8, "confirmed": 30, "corrections": 3, "shots": 24, "notes": "Two helpers in parallel, saving per item, no cut-off. News: GTA VI won Game of the Year at The Game Awards 2026 (8 awards), confirmed by VGC, Push Square, Insider Gaming and Pure Xbox. Two helper covers were re-saves of covers in open PRs #72/#73 (different md5, same picture): now checking source images, not just md5. Many live pages share identical covers on main (pre-existing); fix once #72/#73 merge. Proxy refused variety.com, rockstarintel.com, thegameawards.com, shacknews, techradar, gameinformer; GameSpot 403. Rockstar Support still 502." },
-  { "date": "2026-12-13", "pr": 75, "new": 5, "deepened": 11, "confirmed": 34, "corrections": 8, "shots": 23, "notes": "Fixed 43 duplicate covers: many live pages showed the same Rockstar picture in different crops (md5 checks missed them). Downloaded Rockstar's full media set (212 images) and gave each page its own; covers now checked with a perceptual hash plus a contact sheet. Writers picked two of the same new images as me: assign covers before helpers start, or tell them which are taken. 'Hidden packages' are not an official collectible (GTABase's 291 stash category). RydeMe settled as Chapter 1." },
-  { "date": "2026-12-14", "pr": 76, "new": 5, "deepened": 8, "confirmed": 21, "corrections": 7, "shots": 18, "notes": "PR 75 still waiting for a yes, so writers stayed off its pages. Covers pre-assigned to writers worked: no clashes. News: physical copy back in stock on the Rockstar Store ($79.99). No patch since Dec 8. Two official covers (Tenebrae Lux, Russo) are character portraits that don't match their topic: replace with own screenshots when available. Our stats page says 267 standout vehicles vs guides' 281: re-check in play." },
- { "date": "2026-12-15", "pr": 81, "new": 1, "deepened": 9, "confirmed": 20, "corrections": 11, "shots": 14, "notes": "AdSense priority: fewer new pages, more upgrades of thin pages, each with something of our own. The review agent made a screenshot cover that duplicated another page's cover: always dHash-check new covers against assets/*/art before committing. Google support pages are blocked from this session; policies were checked via search." },
- { "date": "2026-12-16", "pr": 82, "new": 1, "deepened": 9, "confirmed": 4, "corrections": 8, "shots": 8, "notes": "Upgrades targeted pages with nothing of our own: 86 of 133 pages (65%) now have our own picture, up from 59%. New AdSense risk found: sexually suggestive covers (cheats strip-club art first). Open network let writers reach official stores; the watcher now sees cookie-banner text, so expect one noisy night." },
- { "date": "2026-12-17", "pr": 83, "new": 0, "deepened": 10, "confirmed": 8, "corrections": 9, "shots": 9, "notes": "All 10 upgrades were pages with nothing of our own: 97 of 133 (73%) now have one. Writers reached for the owner's bikini random-event shot as a police picture: tell writers which own images are off-limits outside their page. Reviewer notes many pages reuse the same menu screenshot; topic screenshots are the next step." },
- { "date": "2026-12-18", "pr": 84, "new": 0, "deepened": 8, "confirmed": 21, "corrections": 10, "shots": 13, "notes": "All 8 upgrades gained an own element: 103 of 133 (77%) now have one. Stock pages (physical copy, editions) must be checked against the watcher the same night: writers wrote 'sold out' while the store had restocked. Writers should log their confirms as corrections entries in their report (they did tonight)." },
- { "date": "2026-12-19", "pr": 85, "new": 0, "deepened": 8, "confirmed": 23, "corrections": 16, "shots": 16, "notes": "Only 2 of 8 upgrades could use an existing screenshot; the rest got our own checklists, which don't count toward the own-picture tally. The screenshot list (306 open) is now the main AdSense lever. Writers still put story-job names in unlock lines: say the chapter instead." }
-]
+  "about": "One line per nightly run, written by the nightly task, so it can see its own output and pace (and the report can show the trend). new = new guides, deepened = old guides made more detailed, confirmed = claims upgraded to confirmed, corrections = facts fixed (also logged in data/corrections.json), shots = screenshots added to docs/SCREENSHOTS.md (null = not recorded).",
+  "items": [
+    {
+      "date": "2026-12-02",
+      "pr": 61,
+      "new": 3,
+      "deepened": 1,
+      "confirmed": 0,
+      "corrections": 1,
+      "shots": null
+    },
+    {
+      "date": "2026-12-03",
+      "pr": 62,
+      "new": 2,
+      "deepened": 1,
+      "confirmed": 0,
+      "corrections": 0,
+      "shots": null
+    },
+    {
+      "date": "2026-12-04",
+      "pr": 64,
+      "new": 2,
+      "deepened": 1,
+      "confirmed": 0,
+      "corrections": 1,
+      "shots": null
+    },
+    {
+      "date": "2026-12-05",
+      "pr": 65,
+      "new": 3,
+      "deepened": 1,
+      "confirmed": 1,
+      "corrections": 1,
+      "shots": null
+    },
+    {
+      "date": "2026-12-07",
+      "pr": 68,
+      "new": 7,
+      "deepened": 8,
+      "confirmed": 13,
+      "corrections": 8,
+      "shots": 23,
+      "notes": "Ran helpers 2 at a time, saving after each item, after 4 at once ran out of usage on 12-06 and lost the night. KeenGamer, Dot Esports, GameSpot refuse the reader (403); many smaller guide hosts still blocked by the proxy; Game8 shows a sign-up wall. Rockstar Support down (502/503), so patch notes are reported. GTABase shows cheat codes as button icons. No outlet publishes per-tier shooting gold scores or measured car top speeds."
+    },
+    {
+      "date": "2026-12-08",
+      "pr": 69,
+      "new": 4,
+      "deepened": 13,
+      "confirmed": 28,
+      "corrections": 22,
+      "shots": 25,
+      "notes": "Two waves of 2 helpers, each saving per item, worked again (no usage cut-off). Proxy refused powerpyx.com/gtabase.com without www (www works), plus alcasthq, mobalytics, metaforge, allthings.how; KeenGamer 403. Rockstar Support still 502, so the Dec 8 patch is reported. Next: per-bank street landmarks and AHOL street art have no full source yet; check Iron & Oak and gun-store robbing in our own game."
+    },
+    {
+      "date": "2026-12-09",
+      "pr": 71,
+      "new": 6,
+      "deepened": 11,
+      "confirmed": 28,
+      "corrections": 10,
+      "shots": 29,
+      "notes": "Two waves of 2 helpers, saving per item, finished with no usage cut-off. PowerPyx was the only full list for the 100 hoops and 125 flamingos, so those locations stay reported. Proxy still refuses many small guide hosts (redbull, invenglobal, gameleap, gamertweak, metaforge and others); KeenGamer and Dot Esports 403. Rockstar Support still 502. A helper reused another guide's source photo for a cover: now checking covers against existing art every night."
+    },
+    {
+      "date": "2026-12-10",
+      "pr": 72,
+      "new": 4,
+      "deepened": 10,
+      "confirmed": 21,
+      "corrections": 11,
+      "shots": 26,
+      "notes": "Ran 2 helpers at a time again (4 batches, no cut-off). Side jobs don't exist as repeatable odd jobs (no trusted guide lists any), so that slot produced nothing; pawn shops were already covered by smash-n-grab: check existing pages before assigning a fallback. Confirmed counts boxes, not codes: the cheats page alone now has 58 codes confirmed by several outlets. Rockstar Support still 502; proxy refused many more small hosts (gamerguides, vice, giga, kotaku, engadget, svg)."
+    },
+    {
+      "date": "2026-12-11",
+      "pr": 73,
+      "new": 4,
+      "deepened": 8,
+      "confirmed": 19,
+      "corrections": 13,
+      "shots": 23,
+      "notes": "PR 72 was still waiting for a yes, so tonight branched from main and writers were told not to touch PR 72's pages; fixes for those pages went onto PR 72's branch instead. Two helpers picked the same official image (the switch-characters poster) for two covers: check md5 against tonight's other new covers too, not just live ones. No stock market and no side jobs exist (both checked). HowLongToBeat is blocked by the proxy."
+    },
+    {
+      "date": "2026-12-12",
+      "pr": 74,
+      "new": 7,
+      "deepened": 8,
+      "confirmed": 30,
+      "corrections": 3,
+      "shots": 24,
+      "notes": "Two helpers in parallel, saving per item, no cut-off. News: GTA VI won Game of the Year at The Game Awards 2026 (8 awards), confirmed by VGC, Push Square, Insider Gaming and Pure Xbox. Two helper covers were re-saves of covers in open PRs #72/#73 (different md5, same picture): now checking source images, not just md5. Many live pages share identical covers on main (pre-existing); fix once #72/#73 merge. Proxy refused variety.com, rockstarintel.com, thegameawards.com, shacknews, techradar, gameinformer; GameSpot 403. Rockstar Support still 502."
+    },
+    {
+      "date": "2026-12-13",
+      "pr": 75,
+      "new": 5,
+      "deepened": 11,
+      "confirmed": 34,
+      "corrections": 8,
+      "shots": 23,
+      "notes": "Fixed 43 duplicate covers: many live pages showed the same Rockstar picture in different crops (md5 checks missed them). Downloaded Rockstar's full media set (212 images) and gave each page its own; covers now checked with a perceptual hash plus a contact sheet. Writers picked two of the same new images as me: assign covers before helpers start, or tell them which are taken. 'Hidden packages' are not an official collectible (GTABase's 291 stash category). RydeMe settled as Chapter 1."
+    },
+    {
+      "date": "2026-12-14",
+      "pr": 76,
+      "new": 5,
+      "deepened": 8,
+      "confirmed": 21,
+      "corrections": 7,
+      "shots": 18,
+      "notes": "PR 75 still waiting for a yes, so writers stayed off its pages. Covers pre-assigned to writers worked: no clashes. News: physical copy back in stock on the Rockstar Store ($79.99). No patch since Dec 8. Two official covers (Tenebrae Lux, Russo) are character portraits that don't match their topic: replace with own screenshots when available. Our stats page says 267 standout vehicles vs guides' 281: re-check in play."
+    },
+    {
+      "date": "2026-12-15",
+      "pr": 81,
+      "new": 1,
+      "deepened": 9,
+      "confirmed": 20,
+      "corrections": 11,
+      "shots": 14,
+      "notes": "AdSense priority: fewer new pages, more upgrades of thin pages, each with something of our own. The review agent made a screenshot cover that duplicated another page's cover: always dHash-check new covers against assets/*/art before committing. Google support pages are blocked from this session; policies were checked via search."
+    },
+    {
+      "date": "2026-12-16",
+      "pr": 82,
+      "new": 1,
+      "deepened": 9,
+      "confirmed": 4,
+      "corrections": 8,
+      "shots": 8,
+      "notes": "Upgrades targeted pages with nothing of our own: 86 of 133 pages (65%) now have our own picture, up from 59%. New AdSense risk found: sexually suggestive covers (cheats strip-club art first). Open network let writers reach official stores; the watcher now sees cookie-banner text, so expect one noisy night."
+    },
+    {
+      "date": "2026-12-17",
+      "pr": 83,
+      "new": 0,
+      "deepened": 10,
+      "confirmed": 8,
+      "corrections": 9,
+      "shots": 9,
+      "notes": "All 10 upgrades were pages with nothing of our own: 97 of 133 (73%) now have one. Writers reached for the owner's bikini random-event shot as a police picture: tell writers which own images are off-limits outside their page. Reviewer notes many pages reuse the same menu screenshot; topic screenshots are the next step."
+    },
+    {
+      "date": "2026-12-18",
+      "pr": 84,
+      "new": 0,
+      "deepened": 8,
+      "confirmed": 21,
+      "corrections": 10,
+      "shots": 13,
+      "notes": "All 8 upgrades gained an own element: 103 of 133 (77%) now have one. Stock pages (physical copy, editions) must be checked against the watcher the same night: writers wrote 'sold out' while the store had restocked. Writers should log their confirms as corrections entries in their report (they did tonight)."
+    },
+    {
+      "date": "2026-12-19",
+      "pr": 85,
+      "new": 0,
+      "deepened": 8,
+      "confirmed": 23,
+      "corrections": 16,
+      "shots": 16,
+      "notes": "Only 2 of 8 upgrades could use an existing screenshot; the rest got our own checklists, which don't count toward the own-picture tally. The screenshot list (306 open) is now the main AdSense lever. Writers still put story-job names in unlock lines: say the chapter instead."
+    },
+    {
+      "date": "2026-12-20",
+      "mode": "CLEANUP",
+      "new": 0,
+      "cleaned": 20,
+      "merged": 3,
+      "thinLeft": 6,
+      "confirmed": 52,
+      "corrections": 17,
+      "shots": 22,
+      "pendingPagesLeft": 94,
+      "mysteries": {
+        "added": 12,
+        "confirmed": 1,
+        "leads": 8,
+        "debunked": 2
+      },
+      "videoCalls": {
+        "searches": 12,
+        "watch": 16
+      },
+      "notes": "Cleanup night: 20 pages cleaned, 3 thin pages merged (payday loans into stick-ups, mini golf into golf, pre-order bonus into editions). Writer B did not count confirmed claims, so 52 is writer A only. Golf title overclaimed \"all 5\" while a possible third full course is pending: reworded to \"5 courses we verified\". 94 pages still carry reported wording."
+    }
+  ]
 }

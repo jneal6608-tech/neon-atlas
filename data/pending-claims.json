@@ -1,4 +1,1378 @@
 {
  "note": "Internal notes only, never shown on the site. Claims we have not confirmed yet (owner rule 2026-12-20). Each item: page, claim, sources, added, lastChecked, status (pending / confirmed-published / dropped).",
- "items": []
+ "items": [
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Throw a grabbed opponent: hold R2/RT, flick the left stick, press R2/RT again",
+   "sources": [
+    "Dexerto fighting-moves-combos",
+    "NinoMMO YouTube 01MZ6SMj2qY @2:00 (Jason only; Lucia has a judo throw)"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources; they disagree on who can do it"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Throwing someone into water or off a height counts as lethal",
+   "sources": [
+    "GTABase melee guide"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "On the Classic scheme, block and dodge move to Square / X",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "X/A blocks only at close range; further away it jumps",
+   "sources": [
+    "games.gg block guide",
+    "Shacknews controls"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Dropkick is Jason-only",
+   "sources": [
+    "Dexerto"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source; IGN shows only Lucia's version"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Disarm a gunman with the melee button up close; quick melee hit with a gun",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Tough opponents shove off grabs at full health, so soften them up first",
+   "sources": [
+    "GTABase",
+    "Game Rant"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Out of stamina, attacks get weaker; Strength makes you hit harder",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Further wrestling moves: clothesline, spinebuster, sleeper, running knee, Rock Bottom and others",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source's list"
+  },
+  {
+   "page": "gta-6-pause-menu-stats-progress",
+   "claim": "Progress > Story Recap has chapter tabs; the last tab with missions is your chapter",
+   "sources": [
+    "Nerds Chalk (older text)",
+    "allthings.how (search summary)"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Not seen on our own screen; no three sources"
+  },
+  {
+   "page": "gta-6-mission-failed",
+   "claim": "Fail-screen buttons: Retry X/A, Skip Square/X, Restart Triangle/Y",
+   "sources": [
+    "Beebom",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two readable sources; YouTube clips checked were mockups. One photo of our own fail screen would confirm it"
+  },
+  {
+   "page": "gta-6-mission-failed",
+   "claim": "Quit Mission is missing on some missions; closing the game mid-mission resets it",
+   "sources": [
+    "games.gg",
+    "Dot Esports"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-mission-failed",
+   "claim": "Busted: car impounded and released near where caught; Wasted: respawn at a safe spot nearby, no hospital fee",
+   "sources": [
+    "games.gg",
+    "GTA BOOM (impound only)"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Fewer than three on each detail"
+  },
+  {
+   "page": "gta-6-mission-failed",
+   "claim": "Food and workout boosts end when Wasted and carry on after a bust",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-mission-failed",
+   "claim": "No gold medals for missions",
+   "sources": [
+    "PowerPyx"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-mission-failed",
+   "claim": "Simplified Mini Games eases hotwiring; trophies still unlock with accessibility options on",
+   "sources": [
+    "GTA BOOM"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-hunting",
+   "claim": "Good-carcass prices (fox $260, boar $275, bear $480, panther $720, Unique Crocodile $16,250), Good pays about 57-58% of Pristine, extra rare variants (caiman $2,250, black bobcat $2,050, soot rabbit $1,800, mosaic duck $1,650, white tom $1,600, red iguana $1,550, blue iguana $1,200)",
+   "sources": [
+    "IGN Hunting wiki",
+    "ConsolePulse"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-hunting",
+   "claim": "Unique prices: White Fox $18,250, Swamp Alligator $13,750, Buck $11,250; Golf Course Alligator up to $25,000; Karkinos $20,250 (giant crab on a Wetman Bay island, north of Key Lento)",
+   "sources": [
+    "IGN",
+    "ConsolePulse",
+    "Beebom",
+    "GamesFuze"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "At most two sources per figure"
+  },
+  {
+   "page": "gta-6-hunting",
+   "claim": "Hunting areas per animal (e.g. fox: Gellhorn, Moreau, Pelican Valley)",
+   "sources": [
+    "Beebom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-hunting",
+   "claim": "Common prices: Nutria $320, whitetail deer $380-505, American crocodile $440-775",
+   "sources": [
+    "Beebom",
+    "IGN",
+    "ConsolePulse"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources each"
+  },
+  {
+   "page": "gta-6-hunting",
+   "claim": "Animals on Bret's current Target Deck pay extra",
+   "sources": [
+    "Dexerto"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-hunting",
+   "claim": "Bret's first Target Deck rewards a Wortham W-22",
+   "sources": [
+    "PowerPyx",
+    "Beebom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Game Rant says Mediator; sources disagree"
+  },
+  {
+   "page": "gta-6-hunting",
+   "claim": "Karin Contender has 6 storage slots; golf security turns hostile if they see a rifle",
+   "sources": [
+    "Game Rant",
+    "GamesFuze"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Register take: a couple hundred dollars (games.gg) vs up to a couple of thousand (GTABase)",
+   "sources": [
+    "games.gg",
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Sources disagree"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "A stick-up gives 1-2 stars",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Store counts: 72 convenience, 14 liquor, 21 fast food on the map (23 in Progress); 24 gun stores",
+   "sources": [
+    "PowerPyx"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Pawn shops unlock after Coffee Break (Ch 2); jewelry stores after Yasmani's Jewelry Jobs (Ch 3)",
+   "sources": [
+    "PowerPyx",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Take ranges: pawn/jewelry about $1,000-25,000, banks $5,000-45,000, vaults up to $205,000",
+   "sources": [
+    "PowerPyx"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Explosives on a safe damage the cash inside",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Returning to a store's heat area brings a faster response; robbing before restock limits the take",
+   "sources": [
+    "games.gg",
+    "Gfinity"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Pay 'n' Spray respray about $200",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Robbing as a couple improves Jason and Lucia's relationship",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Stick Ups appear as you uncover the map; hovering an icon shows an estimated take",
+   "sources": [
+    "PowerPyx",
+    "FinalBoss",
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Each detail has fewer than three"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "You can rob almost any store you walk into, marked or not",
+   "sources": [
+    "GTABase",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Payday payouts besides Little Cuba: Quick Buck Hamlet, Payline Loans 247, Southside, Rockridge, Quick Buck La Perle $5,000-15,000; Cash Flow $2,000-10,000; security levels",
+   "sources": [
+    "PowerPyx",
+    "AltChar"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Payday robbery details: white alarm panel, recorder in the security room, Snap Gun back doors, screwdriver small safes, explosives set off the alarm, a store counts only with counter and safe",
+   "sources": [
+    "PowerPyx",
+    "old payday page"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One or two sources each"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "Yasmani's Payday Loan jobs: pay $1,000 for a tip, he marks 2 stores; after two Payday robberies he sells $10,000 armored-truck tips",
+   "sources": [
+    "PowerPyx",
+    "AltChar"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source per detail"
+  },
+  {
+   "page": "gta-6-rob-stores-stick-ups",
+   "claim": "The Little Cuba robbery gives 3 stars and a helicopter; the trophy pops after a short delay",
+   "sources": [
+    "old payday page",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Fewer than three"
+  },
+  {
+   "page": "gta-6-waink-app-car-scanner",
+   "claim": "Check a car's details at the hood with L1/LB; the scan shows stats and condition",
+   "sources": [
+    "GTABase",
+    "GTA Boss (condition)"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-21",
+   "status": "pending",
+   "why": "One or two sources; a photo of our own scan prompt would settle it"
+  },
+  {
+   "page": "gta-6-waink-app-car-scanner",
+   "claim": "Scan note 'Moses would be interested'; Randy's icon by the price for Wish List cars",
+   "sources": [
+    "GTA Boss",
+    "VGC"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Fewer than three readable"
+  },
+  {
+   "page": "gta-6-waink-app-car-scanner",
+   "claim": "Advanced-tracker cars report your position only when you slow down; can be registered from Chapter 4",
+   "sources": [
+    "Beebom",
+    "old page"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-phone-while-driving",
+   "claim": "Answer a call with D-pad Up; hold Circle/B to hang up",
+   "sources": [
+    "Beebom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-phone-while-driving",
+   "claim": "Call Joey to repair or deliver your personal car; call Paradise Taxi from Contacts",
+   "sources": [
+    "Beebom",
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources (FinalBoss names Scooter Bros for delivery)"
+  },
+  {
+   "page": "gta-6-phone-while-driving",
+   "claim": "Camera: R2/RT takes a photo, R3 selfie, Up/Down zoom; Gallery holds 32 photos",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-phone-while-driving",
+   "claim": "Messages with a location add it to the map automatically; Reminders collects missed calls",
+   "sources": [
+    "games.gg",
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One or two sources"
+  },
+  {
+   "page": "gta-6-phone-while-driving",
+   "claim": "No fine or wanted level for using the phone while driving; partner drives you to a waypoint",
+   "sources": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "No source found"
+  },
+  {
+   "page": "gta-6-kraken",
+   "claim": "The kraken is on the second oval sand shape out from Catalan Bay beach",
+   "sources": [
+    "DualShockers"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-kraken",
+   "claim": "Scuba gear: dock behind Jason's house (Chapter 1), Kenton's charter boat in Key Lento; gear despawns on land; Gloriana Key docks have boats with scuba gear",
+   "sources": [
+    "DualShockers",
+    "NoobFeed"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "Number of gas stations (GTABase 57, split 26/12/7/6/6 by county; Dexerto 58)",
+   "sources": [
+    "GTABase",
+    "Dexerto"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Sources disagree"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "Check fuel with D-pad Down (Beebom, FinalBoss, games.gg) vs hold D-pad Left (GTABase)",
+   "sources": [
+    "Beebom",
+    "FinalBoss",
+    "games.gg",
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "A trusted source contradicts; our own check needed"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "Push an empty car (left stick, hold Square/X to shove); call Joey to deliver your car (he won't refuel it)",
+   "sources": [
+    "GTABase",
+    "games.gg",
+    "Beebom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources per detail"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "All vehicles, planes and helicopters included, use fuel; nearby stations get marked when you're low",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "EV charger menu option 'Charge Vehicle'; many gas stations have chargers",
+   "sources": [
+    "PC Gamer",
+    "Beebom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Grey stars = searching without visual contact",
+   "sources": [
+    "GamesRadar+",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources; GTABase's state list has no grey"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Per-level response details (first star, 5 stars, 6 stars needs tank/many police, military and air support; at 6 stars the hot area covers the map)",
+   "sources": [
+    "GamesRadar+",
+    "GTABase",
+    "games.gg",
+    "Beebom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "6 stars can't be lost the normal way; IAA Black Site bunker and Vice City portal workarounds",
+   "sources": [
+    "GTABase (two articles)"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One publisher"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Pointing a gun can get a crime reported",
+   "sources": [
+    "games.gg",
+    "Beebom (press preview)"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Blue chase bar and edge lights; red bar with a gap to keep centred; blue recognition meter over officers",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Hover a red map area to see the icons it remembers; if either partner is caught you're both Busted",
+   "sources": [
+    "GamesRadar+",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Long guns can't be hidden (trunk them); a full outfit change is needed; the vehicle icon clears the moment you get out",
+   "sources": [
+    "GTABase",
+    "games.gg",
+    "GTA BOOM",
+    "GamesRadar+"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One or two sources each"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Hiding and escape tips: duck in a parked car (hold Circle/B), vault cars, shoot tyres or helicopters, underpass vs helicopter, spike strips, player arrow shows if hidden",
+   "sources": [
+    "GTABase",
+    "games.gg",
+    "GTA BOOM"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Bloodstains and exploded dye packs get you recognised; an Ammu-Nation outfit (~$59) removes outfit heat",
+   "sources": [
+    "GTABase",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-wanted-level",
+   "claim": "Surrender with R1/RB (no Criminal Profile hit); struggle out of the cuffs; break an impounded car out to keep the trunk",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-100-percent-completion",
+   "claim": "100% takes about 200 hours",
+   "sources": [
+    "GTABase says 100-120 h"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "estimates conflict"
+  },
+  {
+   "page": "gta-6-collectibles",
+   "claim": "Kenton's 7 sets hold about 41 items",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-collectibles",
+   "claim": "317 safes / about 560 random events",
+   "sources": [
+    "GTABase map"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-collectibles",
+   "claim": "Meteorites and doubloons sell at pawn shops",
+   "sources": [
+    "GTA Boss",
+    "Beebom (meteorite)"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-collectibles",
+   "claim": "A sold card still counts toward its set",
+   "sources": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "unverified"
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Mod shops make you repair before modding",
+   "sources": [
+    "GTA Boss",
+    "Game8"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-beginner-tips",
+   "claim": "Shops take pocket cash only under about $1,000",
+   "sources": [
+    "GTABase",
+    "Gfinity"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-beginner-tips",
+   "claim": "Stash bags are lost on death",
+   "sources": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-beginner-tips",
+   "claim": "Money glitch patched December 8",
+   "sources": [
+    "GamesRadar+"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-beginner-tips",
+   "claim": "Focus shows doors white/red",
+   "sources": [],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-beginner-tips",
+   "claim": "Minimap shows doors and back rooms",
+   "sources": [
+    "VGC"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-ammu-nation-weapons",
+   "claim": "ES9 $700, KZ-59 $1,250, VF5 $2,325, VF5C $2,600, VF-G1 $3,700, FF-50 $3,975, Brass Knuckles $95, Combat Knife $285",
+   "sources": [
+    "GTA Boss",
+    "Dexerto"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-ammu-nation-weapons",
+   "claim": "M350 $10,000",
+   "sources": [
+    "Dexerto",
+    "NoobFeed"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-ammu-nation-weapons",
+   "claim": "Moreland $350",
+   "sources": [
+    "Heist Lounge"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "contradicts confirmed $700"
+  },
+  {
+   "page": "gta-6-ammu-nation-weapons",
+   "claim": "Parachute $300, Ammo Pack $950, Explosives Pack $1,500; packs go to the trunk",
+   "sources": [
+    "games.gg",
+    "GTABase (trunk)"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source each"
+  },
+  {
+   "page": "gta-6-ammu-nation-weapons",
+   "claim": "Areas of the 15 non-Expanded stores; Phil's Southside, Iron & Oak Stockyard, Black Eagle Balsero",
+   "sources": [
+    "games.gg",
+    "Ultimate Guide 6",
+    "FinalBoss"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "neighbourhoods disagree"
+  },
+  {
+   "page": "gta-6-ammu-nation-weapons",
+   "claim": "Stock opens as you buy; bank-account lock; LMGs sold out",
+   "sources": [
+    "Dexerto",
+    "games.gg",
+    "NoobFeed"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one or two sources each"
+  },
+  {
+   "page": "gta-6-ammu-nation-weapons",
+   "claim": "Every store has a unique variant; Mahi Nipper about $1,160 at Chuck's; Laird at Chuck's",
+   "sources": [
+    "PowerPyx",
+    "games.gg",
+    "Dexerto"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "under three sources each"
+  },
+  {
+   "page": "gta-6-ammu-nation-weapons",
+   "claim": "Premium filter isn't Expanded",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-relationship-levels",
+   "claim": "Drink clink; bottles don't work; Head Home prompt; couch scene; romantic scenes from level 3; Quick Buck La Perle repeat trick; no-kill boost",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-relationship-levels",
+   "claim": "Escaping police raises it; hurting the partner or police chases lower it; time apart lowers it; abandoning the partner lowers it",
+   "sources": [
+    "VGC",
+    "Insider Gaming",
+    "NoobFeed"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source each"
+  },
+  {
+   "page": "gta-6-relationship-levels",
+   "claim": "Old Goliath at Magnolia Rd & Sycamore Ave, Chapter 2, one time only, L2 inspect + Triangle carve, both characters needed",
+   "sources": [
+    "NoobFeed",
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "details differ"
+  },
+  {
+   "page": "gta-6-relationship-levels",
+   "claim": "Check-in by holding Right vs affection on L2",
+   "sources": [
+    "VGC",
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "conflict"
+  },
+  {
+   "page": "gta-6-phone-apps",
+   "claim": "Scooter Bros $100 base plus distance/repairs; $12,500 Premium for 3 free deliveries a day",
+   "sources": [
+    "GTA Boss",
+    "GTA Boom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-phone-apps",
+   "claim": "Camera 17 filters; Gallery 32 photos; Snapmatic Set Destination; 'currently unavailable' fixes",
+   "sources": [
+    "GTA Boss",
+    "TheClick"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "under three sources"
+  },
+  {
+   "page": "gta-6-phone-apps",
+   "claim": "No keypad; News about you; a dating app",
+   "sources": [
+    "GTA Boom",
+    "Beebom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source each"
+  },
+  {
+   "page": "gta-6-activities-pool-basketball-gym",
+   "claim": "Pool stake about $5; win $10, retry $5; Focus points",
+   "sources": [
+    "GTABase",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "conflict / one source"
+  },
+  {
+   "page": "gta-6-activities-pool-basketball-gym",
+   "claim": "8-ball map icon; left-stick flick shot; move the white ball",
+   "sources": [
+    "games.gg",
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source each"
+  },
+  {
+   "page": "gta-6-activities-pool-basketball-gym",
+   "claim": "Table positions at each venue; Rusty Anchor opponent not always present; list of the 10 solo tables",
+   "sources": [
+    "PowerPyx",
+    "FinalBoss",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "under three sources"
+  },
+  {
+   "page": "gta-6-activities-pool-basketball-gym",
+   "claim": "Tennis not playable",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-steal-fighter-jet",
+   "claim": "South-east jump counts as a stunt jump; gate spike strips; P-996 LAZER name",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-steal-fighter-jet",
+   "claim": "Wanted level reaches 6 stars",
+   "sources": [
+    "Sportskeeda"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source; our run peaked at 5"
+  },
+  {
+   "page": "gta-6-golf",
+   "claim": "Mini golf costs $10/$15 (or $15-$25)",
+   "sources": [
+    "GTABase",
+    "Insider Gaming"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "GTABase contradicts itself"
+  },
+  {
+   "page": "gta-6-golf",
+   "claim": "King Gator Cap and Frontier T-shirt rewards; Dino Golf Focus per hole; pars 42/43/38",
+   "sources": [
+    "GTABase",
+    "Insider Gaming"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two or fewer sources"
+  },
+  {
+   "page": "gta-6-golf",
+   "claim": "Three start spots; open from the start; Tallaloko third course",
+   "sources": [
+    "GameSpot",
+    "GTABase",
+    "TheGamer"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one or two sources each"
+  },
+  {
+   "page": "gta-6-golf",
+   "claim": "Maibatsu Caddy; club set and which club to use; tee stones and signs; strokes/par box; any order; ball tracked on map; golf anywhere",
+   "sources": [
+    "GTABase",
+    "TheGamer"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "under three sources"
+  },
+  {
+   "page": "gta-6-golf",
+   "claim": "D-pad club change; R1 rangefinder, R3 path, Triangle/X power",
+   "sources": [
+    "GTABase",
+    "TheGamer"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-golf",
+   "claim": "Defuse or fight guards; Leaf Links 9 vs 18 holes; white crocodile at Leaf Links; a separate Progress entry per course with best score",
+   "sources": [
+    "GTABase",
+    "PowerPyx"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source each or conflict"
+  },
+  {
+   "page": "gta-6-golf",
+   "claim": "King Gator county (Vice-Dale vs Kelly)",
+   "sources": [
+    "PowerPyx",
+    "Sportskeeda",
+    "Insider Gaming",
+    "Vandal"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "split two against two"
+  },
+  {
+   "page": "gta-6-editions-standard-vs-ultimate",
+   "claim": "VVC UK price £4.49",
+   "sources": [
+    "news outlets"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "not checked on the UK store"
+  },
+  {
+   "page": "gta-6-editions-standard-vs-ultimate",
+   "claim": "Collector's box $399.99",
+   "sources": [
+    "Push Square"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-editions-standard-vs-ultimate",
+   "claim": "Dominator Buggy garage at Paradise RV Park in Chapter 2; One-Eyed Willie's bash bars; Sara's Unisex Salon in Hamlet; Stock 305 and Electric Fang in Stockyard; PTT Youngin$ not needed for 100%",
+   "sources": [
+    "Wyman",
+    "GTA Boss"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source or mixed"
+  },
+  {
+   "page": "gta-6-editions-standard-vs-ultimate",
+   "claim": "Physical code-in-box in stock at the Rockstar Store",
+   "sources": [
+    "Rockstar Store page text"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "stock state not readable on 2026-12-21"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Vice City portal: play as Jason with Lucia left behind; the portal never appears for Lucia",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Portal resets on dying or getting caught",
+   "sources": [
+    "Dexerto",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Pull the switch left of the Reactor 2 gate; parachute in",
+   "sources": [
+    "NoobFeed",
+    "games.gg"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Tommy's bike name: Biker Angel vs American Glory",
+   "sources": [
+    "Dexerto",
+    "NoobFeed"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "conflict"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Vice Vinyl livery and a Kent Paul phone call after the portal",
+   "sources": [
+    "NoobFeed"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Cool Dog wallet exactly $1,218; the island isn't at a fixed spot; no trophy",
+   "sources": [
+    "Dexerto",
+    "Beebom"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source each"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "F&F car is the Maibatsu '97 Penumbra FF; sometimes appears later; snake in the trunk (Toy Story)",
+   "sources": [
+    "GamesFuze",
+    "Jalopnik",
+    "Insider Gaming"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source each"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Bigfoot also seen across Gambit Bay and south of Watson Bay; Kirk's flyer at a Hamlet bar",
+   "sources": [
+    "Beebom",
+    "Insider Gaming"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "under three sources"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "UFO: man shouting at the sky near Pitchpole Rd",
+   "sources": [
+    "Insider Gaming"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Stone Hills shed code 69185",
+   "sources": [
+    "NoobFeed",
+    "Esports.ru",
+    "toaster video"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "Gfinity writes 6985 (contradiction)"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Moreau radio starts at 10:15 PM; chime after the third logbook; Kalaga cabin has cash and a card",
+   "sources": [
+    "Prodigy Gamers",
+    "Esports.ru"
+   ],
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "status": "pending",
+   "why": "one source each"
+  }
+ ]
 }

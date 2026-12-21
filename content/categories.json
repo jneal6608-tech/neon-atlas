@@ -27,13 +27,13 @@
     {
       "slug": "gameplay",
       "name": "Gameplay",
-      "description": "How GTA VI's systems work: controls, money, wanted levels, fighting, hunting, fishing and side activities, with every claim labeled confirmed or reported.",
+      "description": "How GTA VI's systems work: controls, money, wanted levels, fighting, hunting, fishing and side activities, each with its sources and the date we last checked it.",
       "upcoming": []
     },
     {
       "slug": "news",
       "name": "News & Updates",
-      "description": "Official GTA VI announcements and updates from Rockstar, summarized with links to the source and clear labels on anything unconfirmed.",
+      "description": "GTA VI updates and patches from Rockstar, newest first, with what each one changed and a link to the source.",
       "upcoming": []
     }
   ]

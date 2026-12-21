@@ -70,6 +70,21 @@ sources:
     url: 'https://www.gfinityesports.com/article/gta-6-melee-combat-guide-how-to-attack-block'
     publisher: Gfinity
     accessed: '2026-12-18'
+  - type: video
+    title: 'GTA 6 - Body Slams, Triangle Chokes, and More - Advanced Combat Tech (suplex 2:18, flying triangle choke 3:02, Lucia flying kick 3:49)'
+    url: 'https://www.youtube.com/watch?v=aehtIQhE2Cg'
+    publisher: IGN
+    accessed: '2026-12-20'
+  - type: video
+    title: 'Every Hidden Fight Move in GTA 6 (suplex 4:49, flying triangle 5:40)'
+    url: 'https://www.youtube.com/watch?v=01MZ6SMj2qY'
+    publisher: NinoMMO
+    accessed: '2026-12-20'
+  - type: reported
+    title: 'GTA 6: Ten Pin trophy and achievement guide'
+    url: 'https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/'
+    publisher: VGC
+    accessed: '2026-12-20'
   - type: reported
     title: 'GTA 6 Guide: How to Unlock Ten Pin Achievement'
     url: 'https://games.gg/grand-theft-auto-vi/guides/how-to-unlock-ten-pin-achievement-in-gta-6/'
@@ -151,6 +166,14 @@ faqs:
       Yes: **hold X** on PS5 (**A** on Xbox) to block. **Tap** it just as a
       punch comes in to **dodge or parry** instead, then punch to counter.
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled every open claim. Confirmed and stated plainly: the Xbox weapon
+      wheel (LB) and sprint (click the left stick), Jason's German suplex,
+      Lucia's flying triangle choke, the running strike, the stamina cost of
+      fighting and the Ten Pin bike kick. Took off the throw, the Classic
+      block button, the out-of-range jump, the gun disarm and the lethal-throw
+      note until they're confirmed.
   - date: '2026-12-18'
     note: >-
       Re-checked every control against current guides. Lock-on (hold L2 / LT)
@@ -182,8 +205,8 @@ updateLog:
       play.
   - date: '2026-11-22'
     note: 'Added grabbing and headlock chokes, from our own play.'
-updated: '2026-12-18'
-lastVerified: '2026-12-18'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 ---
 **In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a special attack like a body slam.** Fighting is more than mashing punch, though: you can also **grab** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for each move.
 
@@ -262,16 +285,15 @@ When someone is **on the ground**, holding Square makes him **kick** them instea
 | Grab | **R2** | **RT** |
 | Hit while grabbing | **Square** | **X** |
 | Force them into a weaker hold (while grabbing) | **Hold Square** | **Hold X** |
-| Throw (reported) | Hold **R2**, flick the left stick, press **R2** again | Hold **RT**, flick the left stick, press **RT** again |
 | Stealth takedown | Sneak up behind, **R2**, then **mash Square** | Sneak up behind, **RT**, then **mash X** |
 | Choke (from a headlock) | **R2** to get the headlock, then **mash Square** | **RT**, then **mash X** |
 | Tackle | **Sprint (L3)**, then **Square** | **Sprint (click left stick)**, then **X** |
-| Kick someone from a bike (reported) | Ride alongside, press **Square** | Ride alongside, press **X** |
+| Kick someone from a bike | Ride alongside, press **Square** | Ride alongside, press **X** |
 
-These are the **Default** scheme. On **Classic**, the fight button moves to **Circle / B**, and GTABase says block and dodge move to **Square / X**. Check **Settings → Control Scheme** if your buttons don't match.
+These are the **Default** scheme. On **Classic**, the fight button moves to **Circle / B**. Check **Settings → Control Scheme** if your buttons don't match.
 
-> [!REPORTED]
-> **LB** for the weapon wheel and **clicking the left stick** to sprint on Xbox come from Dexerto and GTABase and sit in the same spot as the PS5 buttons we use, but we haven't checked them on an Xbox ourselves. The **throw** is only in Dexerto's list. games.gg adds that **Settings → Gameplay → Targeting** changes how lock-on works with guns, not in fist fights.
+> [!CONFIRMED]
+> On Xbox you hold **LB** for the weapon wheel and **click the left stick** to sprint: the same spots as **L1** and **L3** on our PS5.
 
 ## Get ready to fight
 
@@ -288,8 +310,6 @@ Time it right: press it too early or too late and you take the hit. On Xbox, it'
 
 **Blocking:** **hold** X / A to **block** punches instead of dodging them. Blocking is safer when you can't read the timing; dodging is what opens them up for a counter.
 
-**Jumping instead of blocking?** games.gg says X / A only blocks when you're **in close range**; further away it's still the jump button. Get close and **hold L2 / LT** to lock on first.
-
 ## Grab and choke
 
 **R2** is the **grab** button. What happens next depends on whether they see you coming:
@@ -298,11 +318,6 @@ Time it right: press it too early or too late and you take the hit. On Xbox, it'
 - **You catch them off guard** (best from **behind**): you get them in a **headlock**. Now **press Square repeatedly** to **choke** them.
 
 **Tip:** sneak up from behind for the choke. If they're facing you and ready to fight, expect a grab, not a headlock. On Xbox, grab is **RT** and you mash **X** to choke.
-
-### Throw someone
-
-> [!REPORTED]
-> Dexerto reports you can **throw** someone you've grabbed: **hold R2 / RT**, **flick the left stick** in a direction, then press **R2 / RT** again. Throwing someone into **water** or off a **height** counts as a **lethal** move, GTABase says. We haven't tested the throw ourselves yet.
 
 ## Tackle someone who runs
 
@@ -314,51 +329,44 @@ If someone runs away from a fight:
 
 ## Wrestling moves and takedowns
 
-GTA 6 has a hidden set of wrestling moves. There are no button prompts for most of them: they come from a **grab** (R2 / RT) plus the **left stick** direction and the fight button, or from a **running strike**.
-
-> [!REPORTED]
-> From GTABase, Dexerto and Game Rant. Several moves are reportedly **Jason only** or **Lucia only**. We've tested the grab, headlock choke and tackle ourselves, not the rest.
+GTA 6 has a hidden set of wrestling moves. There are no button prompts for most of them: they come from a **grab** (R2 / RT) plus the **left stick** direction and the fight button, or from a **running strike**. Some belong to one character: the **German suplex is Jason's** and the **flying triangle choke is Lucia's**.
 
 | Move | Who | How (PS5 / Xbox) |
 | --- | --- | --- |
 | **Stealth takedown** | Both | Sneak up behind someone who hasn't seen you, **R2 / RT**, then **mash Square / X** |
 | **Spear** (running tackle) | Both | Sprint (**click L3** / left stick) at them and press or hold **Square / X** as you arrive |
-| **Dropkick** | Jason | Run (push the stick forward without clicking it) and press **Square / X** as you reach them |
-| **Flying kick** | Lucia | Same as the dropkick: run and press **Square / X** |
+| **Running strike** | Both | Run at them and press **Square / X** as you reach them. Lucia's comes out as a **flying kick** |
 | **German suplex** | Jason | Grab from **behind**, hold **Square / X** briefly and let go, then **pull the left stick back** and press **Square / X** again |
 | **Flying triangle choke** | Lucia | Grab from the **front**, pull the left stick **down**, tap **Square / X**, then mash it |
 
-- **The suplex is all timing.** Game Rant says that if you keep holding or mashing Square / X through the grab, you just choke them instead. Let go between the two presses.
-- **Grab from behind or from the front** for different moves. GTABase lists more it has seen, including a **body slam**, **clothesline**, **spinebuster**, **sleeper** and **running knee**.
-- **Soften them up first.** Tough opponents shove you off if you grab them at full health, so land a couple of punches before you try a wrestling move.
+- **The suplex is all timing.** Treat it as two presses: hold Square / X just long enough to get the rear hold, **let go**, then pull the stick back and press it again.
+- **Grab from behind or from the front** for different moves: the suplex needs you behind them, the triangle choke in front of them.
 
 ## Stamina and Strength
 
-- **Fighting uses stamina.** When it runs out, your attacks get weaker until it recovers, GTABase says, and Gfinity says blocking uses it too. Back off for a moment if you're out of breath.
-- **Cardio** raises your max stamina and **Strength** raises your max health, and players report Strength makes you hit harder. Train both: see [Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
+- **Fighting uses stamina.** Punches, heavy attacks, blocks and grabs all drain it, so back off for a moment between exchanges if you're out of breath.
+- **Cardio** raises your max stamina and **Strength** raises your max health. Train both: see [Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
 - **Heal mid-fight** by stepping away first: using a healing item takes a second. See [healing](article:gta-6-healing-body-armor).
 
 ## Lethal or non-lethal?
 
 - **Fists are usually non-lethal**, which keeps your **Criminal Profile** cleaner than a gunfight. See [Criminal Profile](article:gta-6-criminal-profile).
-- **Throwing someone into water or off a height** counts as **lethal**, GTABase says.
 - **Fighting in public draws police.** Watch your [wanted level](article:gta-6-wanted-level).
 
 ## Melee weapons
 
 - The same buttons work with a **melee weapon** in your hand: **Square / X** to swing, **hold** for a heavy attack.
 - You carry **one melee weapon** at a time. The standard set has **9**, including the **baseball bat**, **brass knuckles**, **knife**, **hammer**, **golf club** and **wrench**. Full list and prices: [GTA 6 weapons list](article:gta-6-weapons-list).
-- **Up close with a gun**, the fight button does a quick melee hit, and GTABase says you can **disarm** a gunman by pressing it when you're right next to them.
 
 ## Fighting trophies, challenges and cheats
 
 | Goal | What to do | How |
 | --- | --- | --- |
-| **Ten Pin** (hidden trophy) | "Bowl 'em over with a melee drive-by": kick **10 people from a bike within 60 seconds** | Get any **bicycle, scooter or motorcycle**, ride onto the sand at **Vice Beach** (lots of people, no traffic) and press **Square / X** as you pass each person. Shoreline Marina, with bike and scooter rentals opposite, also works. Running people over doesn't count: it has to be a kick |
+| **Ten Pin** (hidden trophy) | "Bowl 'em over with a melee drive-by": kick **10 people from a bike within 60 seconds** | Get any **bicycle, scooter or motorcycle**, ride onto the sand at **Vice Beach** (lots of people, no traffic) and press **Square / X** as you pass each person. Running people over doesn't count: it has to be a kick |
 | **Melee Combat** (challenge) | **5 melee knockouts or kills in a row** without dying | Fists or a melee weapon. Pick fights one at a time and dodge, then counter. See [all 80 challenges](article:gta-6-challenges-list) |
 | **Attack Force** (cheat) | Punches and bullets send people flying | Unlocks after the story. See [cheats](article:gta-6-cheats) |
 
-The Ten Pin method comes from games.gg and Insider Gaming, which agree on the bike kick, the 10 people and the 60 seconds. More trophies: [trophy list](article:gta-6-trophy-list).
+More trophies: [trophy list](article:gta-6-trophy-list).
 
 ## Tips
 

@@ -116,7 +116,7 @@ faqs:
 | Challenge | What to do |
 | --- | --- |
 | Basketball Rookie | Score at 3 different hoops in one day |
-| Golf Rookie | Play 18 holes at King Gator or Frontier Adventure Golf in under 30 minutes, 3 under par or better. See [mini golf](article:gta-6-mini-golf) |
+| Golf Rookie | Play 18 holes at King Gator or Frontier Adventure Golf in under 30 minutes, 3 under par or better. See [mini golf](article:gta-6-golf#mini-golf) |
 | Basketball Streak | Make 10 shots in a row within 2 minutes |
 | Pool Streak | Win pool at 3 different places in one day without losing or quitting |
 | Basketball Tour | Score a basket in every county |

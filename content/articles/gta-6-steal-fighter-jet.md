@@ -7,13 +7,13 @@ answer: >-
   Keys. Get in by jumping the fence at the **southeast stunt jump** (or force
   the **main gate**), **run to a parked jet** on the runway in the northern
   half of the base and take off. Our jet had **missiles** and a **machine
-  gun**. Expect a **4 or 5 star wanted level** and **fighter jets** chasing
-  you, guides report.
+  gun**. On our run the wanted level climbed to **5 stars**, and the military
+  sends **two fighter jets** after you.
 category: vehicles
 status: published
 featured: true
 publishedAt: '2026-11-22T23:52:19Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 fighter jet
 publishDate: '2026-11-22'
 related:
@@ -78,17 +78,23 @@ faqs:
   - q: Can you steal a fighter jet in GTA 6?
     a: >-
       Yes. We did it: get into Mile Zero Air Station, run to a parked jet and
-      take off. Players report you can do it as early as **Chapter 1**.
+      take off. You can do it as early as **Chapter 1**, once free roam opens.
   - q: What weapons does the fighter jet have in GTA 6?
     a: >-
       Ours had **missiles** (the weapon wheel calls them **Missile Turret
       Jet**) and a **machine gun**. Switch between them on the weapon wheel.
   - q: What wanted level do you get for stealing a jet in GTA 6?
     a: >-
-      Guides disagree: PowerPyx and FinalBoss say taking a jet gives an
-      instant **4 stars**, while games.gg and Sportskeeda say **5**. Either
-      way, the military sends **fighter jets** after you.
+      On our own run it went to **4 stars** while we were still on the ground
+      and then **5 stars** before take-off. The military also sends **two
+      fighter jets** after you.
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled the wanted level from our own video (4 stars, then 5 before
+      take-off), confirmed the two chasing jets and when you can first go;
+      the gate, stunt jump and jet name details came off until they are
+      settled.
   - date: '2026-12-09'
     note: >-
       Re-checked against more guides. Fixed the weapon names (a machine gun
@@ -99,18 +105,15 @@ updateLog:
       the November 30 and December 8 updates didn't change any of this.
   - date: '2026-11-24'
     note: New cover from our own screenshot of the jets on the runway.
-updated: '2026-12-09'
-lastVerified: '2026-12-09'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 ---
 **Yes, you can steal a fighter jet in GTA 6,** and we did it on our own PS5. Here's where the base is, how to get in, how to fly the jet and what it can do. No story spoilers.
 
 {{ourvideo:BQGdLu0MlC0|Stealing a Fighter Jet in GTA 6 (PS5)}}
 
 > [!CONFIRMED]
-> The base location, the parked jets and their weapons are from our own play (video above). The easiest way in is **the southeast fence jump**, and the **jets park on the runway in the northern half of the base**.
-
-> [!REPORTED]
-> The wanted level, when you can first go, and the jet's controls come from players' guides (sources below). Guides **disagree on the stars**: see below.
+> The base location, the parked jets, their weapons and the wanted level (**5 stars** on our run) are from our own play (video above). The easiest way in is **the southeast fence jump**, the **jets park on the runway in the northern half of the base**, you can go as early as **Chapter 1**, and the military sends **two fighter jets** after you.
 
 ## Where the military base is
 
@@ -118,14 +121,14 @@ lastVerified: '2026-12-09'
 
 ![GTA 6 map showing Mile Zero Air Station next to Southwind in the Keys, with the military base's restricted zone outlined](/assets/uploads/gta-6-mile-zero-air-station-map.jpg)
 
-Set it as your destination on the map, then drive down the Keys on Route 1 from Key Lento. Players report you can go as early as **Chapter 1**, after Jason's first mission; no mission is needed.
+Set it as your destination on the map, then drive down the Keys on Route 1 from Key Lento. You can go as early as **Chapter 1**, once free roam opens; no mission is needed.
 
 ## How to steal the jet
 
 1. **Save first.** If the run goes wrong, you'll want to retry.
 2. **Get in.** Two ways:
-   - **Southeast stunt jump (easiest):** a **dirt mound** by the **southeast** fence. Drive over it at speed in any car to clear the fence. games.gg says it counts as one of the [stunt jumps](article:gta-6-stunt-jumps).
-   - **Main gate:** you can ram through, but games.gg warns of **spike strips**, lots of soldiers and possibly **tanks**. Burst tires make the rest of the run harder.
+   - **Southeast stunt jump (easiest):** a **dirt mound** by the **southeast** fence. Drive over it at speed in any car to clear the fence. More jumps: [stunt jumps](article:gta-6-stunt-jumps).
+   - **Main gate:** you can ram through, but it's the most heavily guarded way in.
 3. **Head for the runway.** The jets sit in a row on the **main runway** in the **northern half** of the base. Don't stop to fight: soldiers and armored vehicles respond fast.
 4. **Get in** the nearest jet (**Triangle / Y**). They're **unlocked**.
 5. **Take off straight away.** Incoming fire can **destroy the jet on the ground**.
@@ -134,7 +137,7 @@ Set it as your destination on the map, then drive down the Keys on Route 1 from 
 
 ![GTA 6 Mile Zero Air Station: fighter jets with missiles on the runway beside a hangar, with a shot-up Mariana County Sheriff car and a 2-star wanted level](/assets/uploads/gta-6-mile-zero-fighter-jets.jpg)
 
-The jets sit parked in a row outside the hangars, missiles and all. games.gg calls the model the **P-996 LAZER**. If you crash or lose it, you'll have to come back for another.
+The jets sit parked in a row outside the hangars, missiles and all. If you crash or lose it, you'll have to come back for another.
 
 ## The jet's weapons
 
@@ -149,7 +152,7 @@ Firing isn't needed to escape, and attacking more targets keeps the heat on.
 
 ## Flying the jet
 
-The jet uses the normal plane controls, GTABase and games.gg report:
+The jet uses the normal plane controls:
 
 | Action | PS5 | Xbox |
 | --- | --- | --- |
@@ -165,18 +168,18 @@ More on flying and landing: [planes and helicopters](article:gta-6-planes-helico
 
 ## Wanted level and escaping
 
-- **Guides disagree on the stars.** PowerPyx and FinalBoss say taking a jet gives an instant **4 stars**; games.gg and Sportskeeda say **5**, and Sportskeeda warns it can climb to **6**. You'll be wanted the moment you cross into the base either way (ours showed 2 stars while we were on the runway by the jets).
-- **Fighter jets come after you.** PowerPyx and FinalBoss say **two**. If you hear a **missile lock** warning, bank hard.
+- **Expect 5 stars.** On our run the stars climbed fast while we were still on the ground: **1**, then **3**, then **4**, and **5** before take-off (the screenshot above shows 2 stars as we reached the jets).
+- **Two fighter jets come after you.** If you hear a **missile lock** warning, bank hard.
 - **Watch for "Engine damaged"** and get away from the fight rather than turning back.
 - **Fly low and far** from the base, leave the restricted airspace when warned, then follow our [wanted level guide](article:gta-6-wanted-level) to lose the heat.
 
 ## After the updates
 
-The **November 30** and **December 8** patches both fixed wanted levels that went up or down when they shouldn't, but their notes don't mention the base or its jets. FinalBoss's guide, updated on December 1, describes the same theft. See [patch notes](article:gta-6-patch-notes-updates).
+The **November 30** and **December 8** patches both fixed wanted levels that went up or down when they shouldn't, but their notes don't mention the base or its jets. See [patch notes](article:gta-6-patch-notes-updates).
 
 ## More vehicles
 
-- A **tank** waits at the same base: FinalBoss says taking one gives **3 stars** and the **Challenging Tank** trophy. There's also a [hidden bunker tank](article:gta-6-secret-bunker-tank).
+- A **tank** waits in the southern part of the same base: taking one gives **3 stars** and the **Challenging Tank** trophy. There's also a [hidden bunker tank](article:gta-6-secret-bunker-tank).
 - Cars you can take: [how to steal cars](article:gta-6-how-to-steal-cars).
 - A free purple supercar: [Waxman Island Emerus](article:gta-6-waxman-island-emerus).
 - The game's signature named vehicles: [vehicles guide](article:gta-6-vehicles-named-so-far).

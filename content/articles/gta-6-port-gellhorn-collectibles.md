@@ -216,7 +216,7 @@ Just south of town, GTABase also maps a jump at the **Gellhorn International Rac
 | **Port Gellhorn Station Garage** | Free garage from **Chapter 2**. See [garages](article:gta-6-garages-properties) |
 | **Pawn & Gun**, **Gellhorn Outfitters** | Gun stores. See [gun stores](article:gta-6-ammu-nation-weapons) |
 | **Avery Pawn**, **Buck's Jewelry & Pawn** | Robbable. See [smash and grab](article:gta-6-smash-n-grab) |
-| **Cash Flow** | Payday Loans robbery, from **Chapter 3**. See [Payday Loans](article:gta-6-payday-loans-robbery) |
+| **Cash Flow** | Payday Loans robbery, from **Chapter 3**. See [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | **Freedom Tattoo**, **Pearl House Hair Salon**, **WHS** | Tattoos, hair and clothes. See [tattoo studios](article:gta-6-tattoo-studios) |
 | **Pay 'n' Spray**, **Whisler Motorsport**, **Dirt Merchants**, **Wasteland Off-Road** | Respray and mod shops. See [mod shops](article:gta-6-pay-n-spray-mod-shops) |
 | **Kingpin Bowling** | You can't bowl, but it's a hideout (above) |

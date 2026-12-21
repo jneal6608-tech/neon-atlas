@@ -123,7 +123,7 @@ Tick them off as you go. This is our own index: each trophy points to the Neon A
 | Hot Together | Bronze | [wanted level](article:gta-6-wanted-level) |
 | Dime on the Dollar | Bronze | [fences](article:gta-6-fence-stolen-goods) |
 | Actions Speak Louder | Bronze | [Criminal Profile](article:gta-6-criminal-profile) |
-| Bad Luck, I Guess | Bronze | [Payday Loans](article:gta-6-payday-loans-robbery) |
+| Bad Luck, I Guess | Bronze | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | Little Boxes | Bronze | [every garage and price](article:gta-6-garages-properties) |
 | On the Spot | Bronze | [Pay 'n' Sprays](article:gta-6-pay-n-spray-mod-shops) |
 | Treat Yo Self | Bronze | Any shop counts; guns, car mods and tattoos add up fastest |
@@ -188,7 +188,7 @@ Each of these is a hidden **Bronze** that pops when you finish a side character'
 | **Hot Together** | Bronze | With your partner, get a **4-star** wanted level and escape. See [wanted level](article:gta-6-wanted-level) |
 | **Dime on the Dollar** | Bronze | Launder **$250,000** of marked bills through fences. See [fences](article:gta-6-fence-stolen-goods) |
 | **Actions Speak Louder** (hidden) | Bronze | Do **500 things** that change your **Criminal Profile**. See [Criminal Profile](article:gta-6-criminal-profile) |
-| **Bad Luck, I Guess** (hidden) | Bronze | As **Lucia alone**, rob the **Little Cuba** Payday Loans store and escape **on foot** (no vehicles). See [Payday Loans](article:gta-6-payday-loans-robbery) |
+| **Bad Luck, I Guess** (hidden) | Bronze | As **Lucia alone**, rob the **Little Cuba** Payday Loans store and escape **on foot** (no vehicles). See [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 
 ## Vehicles, money and combat
 
