@@ -101,7 +101,7 @@ updateLog:
   - date: '2026-12-20'
     note: >-
       Settled every open claim. Confirmed the Services menu, holding R2 / RT
-      to pump, and that an empty car stops. Took off the station count , the county table, the fuel-check button,
+      to pump, and that an empty car stops. Took off the station count, the county table, the fuel-check button,
       aircraft fuel and the run-dry workarounds until they're confirmed.
   - date: '2026-12-11'
     note: >-
