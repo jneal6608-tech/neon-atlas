@@ -39,8 +39,11 @@ const ART = (name) => (fs.existsSync(path.join(ROOT, `assets/ours/art/${name}.jp
 const IS_OFFICIAL = (p) => !!p && p.startsWith("/assets/official/");
 const IS_OURS = (p) => !!p && p.startsWith("/assets/ours/");
 const fmtDateTime = (iso) => new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York", timeZoneName: "short" });
-const modOf = (a) => a.updatedAt || a.updated;
-const fmtMod = (a) => (a.updatedAt ? fmtDateTime(a.updatedAt) : fmtDate(a.updated));
+// The exact-time stamp (updatedAt, set by `npm run ship`) wins only when it is not older than the plain `updated`
+// date: nightly edits bump `updated` without restamping, and an old updatedAt then showed a stale date to readers,
+// in dateModified and in the sitemap's lastmod.
+const modOf = (a) => (a.updatedAt && String(a.updatedAt).slice(0, 10) >= String(a.updated) ? a.updatedAt : a.updated);
+const fmtMod = (a) => (modOf(a) === a.updatedAt ? fmtDateTime(a.updatedAt) : fmtDate(a.updated));
 const LIVEFEED = (() => { try { return readJSON("data/live.json").entries.slice().sort((x, y) => String(y.time).localeCompare(String(x.time))); } catch { return []; } })();
 const LIVE_URL = "/news/gta-6-launch-live/";
 const THEORIES_URL = "/theories/";
@@ -62,7 +65,7 @@ const SITE_UPDATED = (() => {
     { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim() || null;
   } catch { /* not a git checkout: fall back to the dates in the content */ }
   const stamp = (d) => (String(d).length > 10 ? Date.parse(d) : Date.parse(d + "T12:00:00Z"));
-  const dates = [lastCommit, LIVEFEED[0]?.time, THEORIES.updated, ...LIVE.map((a) => a.updatedAt || a.updated)]
+  const dates = [lastCommit, LIVEFEED[0]?.time, THEORIES.updated, ...LIVE.map((a) => modOf(a))]
     .filter((d) => d && !Number.isNaN(stamp(d)) && stamp(d) <= NOW.getTime() + 60_000);
   return dates.sort((a, b) => stamp(b) - stamp(a))[0] || null;
 })();
@@ -683,8 +686,9 @@ function contactForm() {
 }
 
 // ---------- 404 ----------
-write("/404.html", layout({ url: "/404.html", title: "Page not found", description: "This page doesn't exist or hasn't been published yet. Search the Neon Atlas GTA VI guide or start from the homepage.", noindex: true,
-  body: `<div class="wrap narrow"><header class="page-head"><h1>Page not found</h1><p class="dek">That page doesn't exist, or it hasn't been published yet.</p></header><p><a href="${linker("/404.html")("/")}">Go to the homepage</a> or <a href="${linker("/404.html")("/search/")}">search the guide</a>.</p></div>` }));
+// A dead end loses the reader: the 404 also offers the most-read guides.
+write("/404.html", layout({ url: "/404.html", title: "Page not found", description: "This page doesn't exist. Search the Neon Atlas GTA VI guide or start from the homepage.", noindex: true,
+  body: `<div class="wrap narrow"><header class="page-head"><h1>Page not found</h1><p class="dek">That page doesn't exist. Some older pages were merged into bigger guides, so try a search.</p></header><p><a href="${linker("/404.html")("/")}">Go to the homepage</a> or <a href="${linker("/404.html")("/search/")}">search the guide</a>.</p><h2 class="section-h">Most-read guides</h2><div class="grid cards compact">${byRank(LIVE.filter((a) => a.featured)).slice(0, 6).map((a) => card(a, "/404.html")).join("")}</div></div>` }));
 
 // ---------- sitemap, robots, feed, headers ----------
 {
@@ -707,7 +711,7 @@ write("/404.html", layout({ url: "/404.html", title: "Page not found", descripti
   fs.writeFileSync(path.join(DIST, "llms.txt"), `# ${cfg.name}\n\n> ${cfg.tagline}. Independent and unofficial (not affiliated with Rockstar Games or Take-Two). Every page labels each claim as confirmed (by Rockstar, our own play, or three or more independent outlets that agree), reported (not yet confirmed) or unconfirmed, lists its sources, and shows when it was last updated and verified.\n\nGTA VI release: ${fmtDate(cfg.launchDate)} on PlayStation 5 and Xbox Series X|S.\n${LIVEFEED.length ? `\nLatest live update (${fmtLiveTime(LIVEFEED[0].time)}): ${strip(LIVEFEED[0].text)}\n- [Launch live updates](${abs(LIVE_URL)})\n` : ""}\n${byCat.map(([c, l]) => `## ${c.name}\n\n${l.map((a) => `- [${a.title}](${abs(a.url)}): ${strip(a.answer || a.description)} (updated ${fmtMod(a)}; ${CONFIDENCE[a.confidence].label.toLowerCase()})`).join("\n")}`).join("\n\n")}${THEORIES.items.length ? `\n\n## Fan theories (speculation, not facts)\n\n${THEORIES.items.map((t) => `- [${t.title}](${abs(THEORIES_URL)}#${t.id}): ${t.summary} Status: ${THEORY_STATUS[t.status][0].toLowerCase()}.`).join("\n")}` : ""}\n\n## Full text\n\n- [llms-full.txt](${abs("/llms-full.txt")}): every article's answer and body in plain text\n`);
   fs.writeFileSync(path.join(DIST, "llms-full.txt"), LIVE.map((a) => `# ${a.title}\nURL: ${abs(a.url)}\nUpdated: ${fmtMod(a)} · Facts verified: ${fmtDate(a.lastVerified)} · Confidence: ${CONFIDENCE[a.confidence].label}\n\nQuick answer: ${strip(a.answer || a.description)}\n\n${strip(a.body.replace(/^\{\{.*\}\}$/gm, "").replace(/<!--[\s\S]*?-->/g, "")).trim()}\n\nSources:\n${a.sources.map((x) => `- ${x.title}: ${x.url}`).join("\n")}`).join("\n\n---\n\n") + "\n");
   if (cfg.indexNowKey) fs.writeFileSync(path.join(DIST, `${cfg.indexNowKey}.txt`), cfg.indexNowKey);
-  const feedItems = LIVE.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${abs(a.url)}</link><guid>${abs(a.url)}</guid><pubDate>${new Date(a.updatedAt || a.updated + "T12:00:00Z").toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join("");
+  const feedItems = LIVE.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${abs(a.url)}</link><guid>${abs(a.url)}</guid><pubDate>${new Date(modOf(a) === a.updatedAt ? a.updatedAt : a.updated + "T12:00:00Z").toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join("");
   fs.writeFileSync(path.join(DIST, "feed.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(cfg.name)}</title><link>${abs("/")}</link><atom:link href="${abs("/feed.xml")}" rel="self" type="application/rss+xml"/><lastBuildDate>${NOW.toUTCString()}</lastBuildDate><description>${esc(cfg.tagline)}</description><language>${cfg.language}</language>${feedItems}</channel></rss>\n`);
   // Redirects (Cloudflare static assets): the empty Missions section was removed on 2026-12-15.
   const retiredLines = RETIRED.map((r) => { const to = r.to.startsWith("/") ? r.to : liveBy[r.to]?.url; return to ? `${r.from.replace(/\/$/, "")} ${to} 301\n${r.from} ${to} 301\n` : ""; }).join("");
