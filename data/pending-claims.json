@@ -446,13 +446,13 @@
   },
   {
    "page": "gta-6-waink-app-car-scanner",
-   "claim": "Hold R1/RB to scan; check a car's details at the hood with L1/LB; the scan shows stats and condition",
+   "claim": "Check a car's details at the hood with L1/LB; the scan shows stats and condition",
    "sources": [
     "GTABase",
     "GTA Boss (condition)"
    ],
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20",
+   "lastChecked": "2026-12-21",
    "status": "pending",
    "why": "One or two sources; a photo of our own scan prompt would settle it"
   },

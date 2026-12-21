@@ -2266,6 +2266,19 @@
     "Dexerto or NoobFeed (they disagree)"
    ],
    "rightSources": []
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-waink-app-car-scanner",
+   "claim": "WAiNK scan button",
+   "was": "scan button taken off (pending, two sources)",
+   "now": "R1 / RB scans",
+   "how": "own-play",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "GTA Boss"
+   ]
   }
  ]
 }

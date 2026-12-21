@@ -218,7 +218,7 @@ Aim at the cashier and the prompts appear: **Triangle: Cash** to take the regist
 
 1. **Park a getaway car** outside and put on a **mask**, hat or glasses **before** you go in, so cameras and witnesses can't pick out your face. See [where to buy masks](article:gta-6-masks). You can rob as Jason, as Lucia or as both.
 2. Walk in and **aim at the cashier** (L2).
-3. Press **Triangle** for the cash, and **pick up every stack** before you leave.
+3. Press **Triangle** for the cash, and **pick up every stack** (also **Triangle**) before you leave.
 4. Keep your aim on them while you're inside.
 5. **Safe (optional):** some stores have one. See below.
 6. **Get out fast**, lose the police and leave the red heat area on the map.

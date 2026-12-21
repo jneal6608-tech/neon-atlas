@@ -2,7 +2,7 @@
 title: "GTA 6 Waink App: Scan Cars for Locks, Alarms and Trackers"
 seoTitle: "What Does the Waink App Do in GTA 6? How to Scan Cars"
 description: "How GTA 6's WAiNK app scans cars: every line on the scan card (access, alarm, tracker, sell value, register cost), how to scan, and the trophies and 100% it counts for."
-answer: "Hold **Up** on the D-pad to open **WAiNK**, get close and point the phone at a car to scan it. The card shows the car's name, **Access** (Locked or Key Cloner), **Security** (Alarmed), **Tracker** (None, Standard or Advanced), its **Sell Value** and **Cost to Register**. Scanning **100 different vehicles** earns the **Whip It Good** trophy, and scanned cars count toward the **200 of 277** base models for 100%."
+answer: "Hold **Up** on the D-pad to open **WAiNK**, get close, point the phone at a car and press **R1 / RB** to scan it. The card shows the car's name, **Access** (Locked or Key Cloner), **Security** (Alarmed), **Tracker** (None, Standard or Advanced), its **Sell Value** and **Cost to Register**. Scanning **100 different vehicles** earns the **Whip It Good** trophy, and scanned cars count toward the **200 of 277** base models for 100%."
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:08:19Z'
@@ -22,7 +22,7 @@ sources:
   - { type: reported, title: "GTA 6: All Randy's Wish List car locations", url: "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/", publisher: "VGC" }
 faqs:
   - { q: "What is the Waink app in GTA 6?", a: "It's a phone app you use to scan parked cars. The scan tells you if a car is **locked**, **alarmed** or has a **tracker** before you try to take it." }
-  - { q: "How do you open the Waink app in GTA 6?", a: "Hold **Up** on the D-pad to open WAiNK, get close and point the phone at a car to scan it. Press **R3** to flick between cars you've scanned." }
+  - { q: "How do you open the Waink app in GTA 6?", a: "Hold **Up** on the D-pad to open WAiNK, get close, point the phone at a car and press **R1 / RB** to scan it. Press **R3** to flick between cars you've scanned." }
   - { q: "How do you open a locked car you scanned in GTA 6?", a: "Use the **Slim Jim** (it unlocks as you progress the story) or smash the window. Only **keyless** cars (the scan shows **Access: Key Cloner**) need the **key cloner**, which you get in **Chapter 3**. See our car stealing guide." }
   - { q: "What does Tracker mean on a GTA 6 car scan?", a: "It shows whether the car has a tracker: **None**, **Standard** or **Advanced**. Ours said **None**. Standard-tracker cars can be registered at a Pay 'n' Spray from **Chapter 3**; advanced ones report the car's position to the police." }
   - { q: "Does scanning cars count for 100% in GTA 6?", a: "Yes. A scanned (or driven) car is added to your vehicle list, and 100% needs **200 of the 277** base model vehicles. Scanning **100 different vehicles** also unlocks the **Whip It Good** trophy." }
@@ -58,7 +58,7 @@ Press **R3** to switch between scanned cars (the dots above the panel), and **Ci
 ## How to scan
 
 1. **Hold Up** on the D-pad to bring up WAiNK. The default controls list **Waink App** on the D-pad: see our [controls guide](article:gta-6-controls-ps5-xbox).
-2. **Point the phone** at a car and follow the scan prompt. You need to be fairly close; if nothing comes up, move nearer and aim again.
+2. **Point the phone** at a car and press **R1 / RB** to scan it. You need to be fairly close; if nothing comes up, move nearer and aim again.
 3. **Read the card**, then decide: take it, sell it, keep it or walk away.
 
 ## Every line on the scan card
