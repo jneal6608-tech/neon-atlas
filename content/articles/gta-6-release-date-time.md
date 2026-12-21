@@ -98,7 +98,7 @@ updateLog:
 | Editions | **Standard** (digital or code in box) and **Ultimate** (digital only) | [Editions](article:gta-6-editions-standard-vs-ultimate) |
 | Price (US) | Standard **$79.99**, Ultimate **$99.99** | [Editions](article:gta-6-editions-standard-vs-ultimate) |
 | Physical copy | A download code in the box, **no disc** | [Physical copy](article:gta-6-physical-copy-no-disc) |
-| Vintage Vice City Pack | Free for purchases before **November 20**, now a paid add-on | [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack) |
+| Vintage Vice City Pack | Free for purchases before **November 20**, now a paid add-on | [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack) |
 | GTA+ | A free month for PlayStation Store or Microsoft Store orders made before **November 20** | [Redeem GTA+](article:gta-6-free-month-gta-plus-redeem) |
 | Age | Minimum age **17** on the US store | [Age rating](article:gta-6-age-rating-parents-guide) |
 | Setting | **Vice City** and the state of **Leonida** | [Map](article:gta-6-map-leonida-regions) |
@@ -113,7 +113,7 @@ updateLog:
 - **Digital:** PlayStation Store or Microsoft Store. It's about a **212 GB** download: see [how to download GTA 6](article:gta-6-pre-load-guide).
 - **Physical:** the box holds a **download code, not a disc**, so you still download the whole game. See [what's in the physical box](article:gta-6-physical-copy-no-disc).
 - **Editions:** Standard or Ultimate. See [editions](article:gta-6-editions-standard-vs-ultimate).
-- **Vintage Vice City Pack:** free for purchases before **November 20**; it's now a paid add-on. See the [Vintage Vice City Pack guide](article:gta-6-pre-order-bonus-vintage-vice-city-pack).
+- **Vintage Vice City Pack:** free for purchases before **November 20**; it's now a paid add-on. See the [Vintage Vice City Pack guide](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack).
 
 ## Just started?
 

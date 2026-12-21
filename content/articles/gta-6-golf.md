@@ -1,8 +1,8 @@
 ---
-title: "GTA 6 Golf and Mini Golf: All 5 Courses, How to Play and 100%"
-seoTitle: "GTA 6 Golf & Mini Golf: All 5 Courses and How to Play"
-description: "Every golf course in GTA 6: the two private clubs (Leaf Links and Mount Hailes) you sneak into, the three mini golf courses (one free), the controls and what 100% needs."
-answer: "GTA 6 has **five golf courses**: two full-size private clubs, **Leaf Links** (north of Vice Beach) and **Mount Hailes Country Club** (Waning Sands, Leonard County), and three **mini golf** courses: **King Gator Adventure Golf**, **Frontier Adventure Golf** and the free, abandoned **Dino Golf Challenge**. At the private clubs you **slip in past security** and take clubs and a ball from a **golf cart**; aim with **L2 / LT** and **hold R2 / RT** to swing. For **100%** you only need **any 2 of the 3 mini golf courses**; full golf doesn't count."
+title: "GTA 6 Golf and Mini Golf: 5 Courses, How to Play and 100%"
+seoTitle: "GTA 6 Golf & Mini Golf: 5 Courses and How to Play"
+description: "GTA 6 golf: the two private clubs (Leaf Links and Mount Hailes) you sneak into, the three mini golf courses (one free), the controls and what 100% needs."
+answer: "We verified **five golf courses** in GTA 6: two full-size private clubs, **Leaf Links** (north of Vice Beach) and **Mount Hailes Country Club** (Waning Sands, Leonard County), and three **mini golf** courses: **King Gator Adventure Golf**, **Frontier Adventure Golf** and the free, abandoned **Dino Golf Challenge**. At the private clubs you **slip in past security** and take clubs and a ball from a **golf cart**; aim with **L2 / LT** and **hold R2 / RT** to swing. For **100%** you only need **any 2 of the 3 mini golf courses**; full golf doesn't count."
 category: gameplay
 status: published
 publishedAt: '2026-12-07T23:53:00Z'
@@ -43,7 +43,7 @@ updateLog:
 > [!CONFIRMED]
 > There are **2 full-size courses** (**Leaf Links** and **Mount Hailes Country Club**, both **private clubs with security guards**) and **3 mini golf courses** (**King Gator**, **Frontier** and the free **Dino Golf Challenge**), each with **18 holes**. For **100%** you need **any 2 of the 3 mini golf courses**, Dino Golf included. Our Frontier screenshot and its putting prompt are from our own PS5.
 
-## All 5 golf courses
+## The 5 golf courses
 
 <!-- checklist -->
 | Course | Type | Where | Cost |

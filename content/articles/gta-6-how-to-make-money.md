@@ -126,7 +126,7 @@ Roughly ranked by what a typical job pays. "Opens" is when it unlocks as you pro
 | 3 | **Small banks** (drawer + safe) | **$5,000–45,000** | **Chapter 3** | [Bank jobs](article:gta-6-bank-vaults-armored-trucks) |
 | 4 | **Randy's high-end cars** | **$30,000+** per car | **Chapter 3** | [Fastest cars](article:gta-6-fastest-cars) |
 | 5 | **Jewelry stores and pawn shops** (Smash 'n' Grabs) | **$10,000–25,000** for jewelry stores | Pawn shops **Chapter 2**, jewelry **Chapter 3** | [Smash 'n' Grab](article:gta-6-smash-n-grab) |
-| 6 | **Payday Loans** | About **$2,000–25,000** | **Chapter 3** | [Payday Loans](article:gta-6-payday-loans-robbery) |
+| 6 | **Payday Loans** | About **$2,000–25,000** | **Chapter 3** | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | 7 | **Air-drop delivery jobs** (plane) | **$10,000–20,000** per run | **Chapter 4** (Jason only) | |
 | 8 | **Robbing other criminals** | **$1,000–15,000** | Any time | [Random events](article:gta-6-random-events) |
 | 9 | **Demolition derby** wins (Ambrosia Raceway) | Unclear: fan sites quote about **$1,900–3,150** or **$3,800–6,300** per win; check the race card | Not stated by guides | [Demolition derby](article:gta-6-demolition-derby) |
@@ -182,7 +182,7 @@ Your numbers will differ with how you play. Check your own at **Progress → Sta
 
 - **Jewelry stores** (and pawn shops from Chapter 2): crack the safe, smash the cases, sell to a fence. Use the back door. See [Smash 'n' Grab](article:gta-6-smash-n-grab).
 - **Randy's wish list:** high-end cars that pay **$30,000+**. Deliver them undamaged. Want to keep one instead? Register it: see [fastest cars](article:gta-6-fastest-cars).
-- **Small banks and Payday Loans:** marked bills you sell to a fence once you have the Dye Pack Jammer. See [bank jobs](article:gta-6-bank-vaults-armored-trucks) and [Payday Loans](article:gta-6-payday-loans-robbery).
+- **Small banks and Payday Loans:** marked bills you sell to a fence once you have the Dye Pack Jammer. See [bank jobs](article:gta-6-bank-vaults-armored-trucks) and [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores).
 
 ## Chapter 4: bank vaults
 

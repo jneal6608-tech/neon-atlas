@@ -40,7 +40,7 @@ lastVerified: '2026-11-22'
 | Ganado Retro Build | Ultimate Edition | See the note on Jason's Ganado below |
 | Jason's Safehouse Vehicles | Ultimate Edition | Rockstar doesn't list the individual vehicles |
 | Classic Car Collection | Ultimate Edition | Wyman's five rebuilt classics, a side job: see [Wyman's cars](article:gta-6-wymans-cars) |
-| '55 Vapid Stanier Sedan (and Garage) | Vintage Vice City Pack | Now a paid add-on: see [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack) |
+| '55 Vapid Stanier Sedan (and Garage) | Vintage Vice City Pack | Now a paid add-on: see [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack) |
 
 The year prefixes ('95, '67, '55) are part of Rockstar's names. What each edition includes beyond vehicles is in the [editions guide](article:gta-6-editions-standard-vs-ultimate).
 

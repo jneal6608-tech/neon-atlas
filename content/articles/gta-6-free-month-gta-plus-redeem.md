@@ -47,7 +47,7 @@ faqs:
 | **Digitally** on **PlayStation Store**, before November 20, 2026 | **Yes**: redeem by **March 31, 2027** |
 | **Digitally** on **Microsoft Store**, before November 20, 2026 | **Yes**: redeem within **180 days** of your purchase |
 | Digitally **on or after** November 20, 2026 | No: the offer window has closed |
-| **Boxed copy** (a download code in a box) | No. You got the [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack) instead |
+| **Boxed copy** (a download code in a box) | No. You got the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack) instead |
 | Refunded and bought again | No second month, games.gg reports |
 
 Both the **Standard** and **Ultimate** editions counted. It's **one month per platform account**, and only the account that bought the game can redeem it. See [editions compared](article:gta-6-editions-standard-vs-ultimate).
@@ -121,4 +121,4 @@ You can also cancel from the PlayStation or Microsoft account websites. GTABase 
 
 ## Didn't qualify?
 
-You can still pay for GTA+ monthly from PlayStation Store or Microsoft Store. The other pre-order bonus, the Vintage Vice City Pack, is sold separately now: see the [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack).
+You can still pay for GTA+ monthly from PlayStation Store or Microsoft Store. The other pre-order bonus, the Vintage Vice City Pack, is sold separately now: see the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack).

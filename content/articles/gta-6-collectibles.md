@@ -174,7 +174,7 @@ These aren't pick-ups, but they sit on the same **100% Completion** list (pause 
 | **Smash 'n' Grabs** | **35** | **34** | [Smash 'n' Grabs](article:gta-6-smash-n-grab) |
 | **Stick-ups** | **91** | **50** | [Robbing stores](article:gta-6-rob-stores-stick-ups) |
 | **Bank jobs** | **22** | **All 22** | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
-| **Payday Loan jobs** | **7** | **All 7** | [Payday Loans](article:gta-6-payday-loans-robbery) |
+| **Payday Loan jobs** | **7** | **All 7** | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | **Bank vaults** | **8** | **All 8** | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 
 The same list also asks for gold medals in **10 of the 13** Race Challenges. There are also fencing targets (sell **$100,000** of narcotics, **$100,000** of jewelry, **$250,000** of marked bills and **$200,000** of vehicles) and **100 optional tasks**. Full list: [100% checklist](article:gta-6-100-percent-completion).

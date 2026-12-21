@@ -161,7 +161,7 @@ Up in **Mount Kalaga National Park** in Lummox County, in the far north of Leoni
 
 {{theirvideo:_P7Nz-586Ik@2:22-2:48|The burned Moreau tower at night: the radio static on the top platform, then the cave below it|toaster}}
 
-**What's still open.** Nobody has found a step after the Moreau radio, and there's no prize at the end. Go for the atmosphere: on a foggy night up there it's the creepiest place in Leonida. The aliens are one theory for the gliding figure; the alien side quest itself is in our [UFO and alien quest guide](article:gta-6-ufo-aliens).
+**What's still open.** Nobody has found a step after the Moreau radio, and there's no prize at the end. Go for the atmosphere: on a foggy night up there it's the creepiest place in Leonida. The game's alien side quest is a separate thing: see our [UFO and alien quest guide](article:gta-6-ufo-aliens).
 
 ## More secrets
 

@@ -87,7 +87,7 @@ These are the ratings shown on the map, as PowerPyx lists them (Beebom and games
 | --- | --- | --- |
 | **Narcotics** | [Gang hideouts](article:gta-6-illegal-operations-safe-codes) (39 Illegal Operations), and the packages inside [cocaine flamingos](article:gta-6-cocaine-flamingos) | **Tyrone** |
 | **Jewelry** | Jewelry stores and pawn shops ([Smash 'n' Grabs](article:gta-6-smash-n-grab)), some [safes](article:gta-6-safe-locations) | **Yasmani** |
-| **Marked bills** | [Payday loans](article:gta-6-payday-loans-robbery), [banks, vaults and armored trucks](article:gta-6-bank-vaults-armored-trucks), towed ATMs | **Yasmani** |
+| **Marked bills** | [Payday loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores), [banks, vaults and armored trucks](article:gta-6-bank-vaults-armored-trucks), towed ATMs | **Yasmani** |
 | **Cars** | [Stolen cars](article:gta-6-how-to-steal-cars) | **Moses** (no tracker), **Randy** (wish list) or a **Pay 'n' Spray** (from Chapter 3). See [how to sell cars](article:gta-6-how-to-sell-cars) |
 
 ### Cocaine flamingo packages
@@ -123,7 +123,7 @@ How to take them: [how to steal cars](article:gta-6-how-to-steal-cars).
 
 - **In person:** **Tyrone** and **Yasmani** pay **cash on the spot**.
 - **Drop boxes:** at **Brian, Donnie and Dunk** you leave the loot in a container and you're **paid later**. Very early on the money turns up in the **mailbox outside Jason's home**; once your bank account unlocks (also in Chapter 1), it's a bank transfer.
-- **From your garage:** once **Yasmani** is a fence, you can leave loot at one of your [garages](article:gta-6-garages-properties) and pick which fence buys it. PC Gamer says this costs an **extra fee**. The Vintage Vice City Pack's Shore Court Garage includes a stash spot: see the [Vintage Vice City Pack](article:gta-6-pre-order-bonus-vintage-vice-city-pack).
+- **From your garage:** once **Yasmani** is a fence, you can leave loot at one of your [garages](article:gta-6-garages-properties) and pick which fence buys it. PC Gamer says this costs an **extra fee**. The Vintage Vice City Pack's Shore Court Garage includes a stash spot: see the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack).
 - **Send your partner:** put the bag in your personal car's **trunk**, hold **D-pad Right** for the partner menu and pick **Fence Goods**. It only shows when **Jason and Lucia are together**, and not every time. PC Gamer reports you get **a bit less** than selling it yourself.
 - **Not for fences:** hunted animals are sold elsewhere: see [where to sell animals](article:gta-6-hunting).
 

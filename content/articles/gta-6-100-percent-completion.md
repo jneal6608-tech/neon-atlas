@@ -58,7 +58,7 @@ So it opens once you **finish the main story**. Everything you do before then al
 | **Optional tasks** | **100** | Side jobs, Strangers & Freaks, car deliveries, Cal's [fishing](article:gta-6-fishing) challenges and [meditations](article:gta-6-meditation-spots) all count |
 | **Gang operations cleared** | **39 of 39** | [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
 | **Bank jobs fully completed** | **22 of 22** | [Banks and vaults](article:gta-6-bank-vaults-armored-trucks) |
-| **Payday loan jobs fully completed** | **7 of 7** | [Payday loans](article:gta-6-payday-loans-robbery) |
+| **Payday loan jobs fully completed** | **7 of 7** | [Payday loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | **Smash 'n' Grabs fully completed** | **34 of 35** | [Smash 'n' Grabs](article:gta-6-smash-n-grab) |
 | **Stick ups fully completed** | **50 of 91** | [Stick-ups](article:gta-6-rob-stores-stick-ups) |
 | **Narcotics fenced** | **$100,000** | [Fences](article:gta-6-fence-stolen-goods) |
