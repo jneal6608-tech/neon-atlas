@@ -230,7 +230,7 @@ You start in the Keys; the rest **unlock as you progress the story**. Safehouses
 
 - **Buy cheap first.** Mitchell Auto Center plus Persistence Road gives you two spaces for **$14,500**, less than 7th Avenue alone.
 - **Buy for location.** Pick garages near where you steal cars. Thompson Court sits right by one of the richest areas, handy for stealing expensive cars.
-- **Take the free ones first.** The three secret garages give you a car and a space each, worth more than any garage under $30,000.
+- **Take the free ones first.** The three secret garages give you a car and a space each for nothing.
 - **Wait for Gold if you can.** Going for Little Boxes? Reach BuckMe Gold first and save $40,000.
 - **Story garages are big.** The two Chapter 5 garages add five spaces between them, so don't overspend late in the story.
 - The cars worth keeping: [standout vehicles](article:gta-6-standout-vehicles) and [fastest cars](article:gta-6-fastest-cars). Trophy list: [Little Boxes and the rest](article:gta-6-trophy-list).
