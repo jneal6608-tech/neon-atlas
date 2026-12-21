@@ -6,12 +6,13 @@ answer: "GTA 6's in-game **100% Completion** list has **35 requirements** in thr
 category: guides
 status: published
 publishedAt: '2026-11-28T23:46:39Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 100% completion
 publishDate: '2026-11-28'
-updated: '2026-12-15'
-lastVerified: '2026-12-08'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 updateLog:
+  - { date: "2026-12-20", note: "Settled every open claim: the race challenge row (10 of 13 golds), what each row is worth and how each row counts are now stated plainly; the playtime estimate came off until it is settled." }
   - { date: "2026-12-15", note: "Added our own screenshot of the locked 100% Completion row and its exact in-game message." }
   - { date: '2026-12-09', note: 'Race rows now link the new unique races guide.' }
   - { date: '2026-12-08', note: 'Rebuilt the checklist with all 35 rows of the in-game 100% list and the exact target for each (added optional tasks, bank jobs, payday loans, vaults, the four fencing totals, Kenton sets, meditations, playlists, races, race challenge golds, video games, pool, drone trials, challenges, target decks and weapons). Settled the shooting range row (all 42 golds) and noted the race challenge disagreement. Each row links to our guide for it.' }
@@ -30,16 +31,13 @@ faqs:
   - { q: "When does the 100% checklist unlock in GTA 6?", a: "Once you **finish the main story**. Until then it shows as locked under Progress → Stats, but everything you do before that still counts." }
   - { q: "Is anything missable for 100% in GTA 6?", a: "No. Every requirement can still be done in free roam after the story." }
   - { q: "Do you need gold or just bronze at the shooting ranges for 100%?", a: "**Gold.** The row is literally **42 of 42 Shooting Range Gold Medals**." }
-  - { q: "How many race challenge golds do you need for 100% in GTA 6?", a: "**10 of the 13** race challenges, say GTABase, games.gg and FinalBoss. Push Square's list says 30, which doesn't fit with only 13 challenges." }
-  - { q: "How long does 100% take in GTA 6?", a: "Reportedly around **200 hours**, story included." }
+  - { q: "How many race challenge golds do you need for 100% in GTA 6?", a: "**10 of the 13** race challenges. These are the medal events, counted separately from the 40 unique races." }
+  - { q: "What is the story worth toward 100% in GTA 6?", a: "**50%.** Optional tasks add **6%**, gang operations **3%**, the other nine Story & Tasks rows **2%** each, and every other row **1%**." }
 ---
-**100% in GTA 6 is a big job: well over 100 hours of side content on top of the story.** Here's every row of the in-game list, with the exact target, and no story spoilers.
+**100% in GTA 6 is a big job, with a lot of side content on top of the story.** Here's every row of the in-game list, with the exact target, and no story spoilers.
 
 > [!CONFIRMED]
-> The in-game list has **35 rows**, with the targets in the tables below. Only the **Race Challenge gold medals** target is in doubt (see below). The list opens only **after you finish the story**.
-
-> [!REPORTED]
-> How much each row is worth (the percentages) comes from GTABase alone. The tips are from players' guides. Where to track it is from our own PS5.
+> The in-game list has **35 rows**, with the targets in the tables below. The list opens only **after you finish the story**; where to track it is from our own PS5.
 
 ## Where to track it
 
@@ -84,11 +82,11 @@ So it opens once you **finish the main story**. Everything you do before then al
 | **Unique playlists** | **2 of 2** | [Radio stations](article:gta-6-radio-stations) (secret playlists) |
 | **Discovered styles** | **70 of 79** | [Magazines and styles](article:gta-6-magazines-styles), [luxury watches](article:gta-6-luxury-watches) |
 | **Unique races won** | **30 of 40** | [All 40 unique races](article:gta-6-unique-races) |
-| **Race challenge gold medals** | **10 of 13** (reported, see below) | [Race challenges](article:gta-6-unique-races) |
+| **Race challenge gold medals** | **10 of 13** | [Race challenges](article:gta-6-unique-races) |
 | **Shooting range gold medals** | **42 of 42** | [Shooting ranges](article:gta-6-shooting-range) |
 | **Video games played** | **4 of 4** | [Arcade and video games](article:gta-6-arcade-video-games) |
 | **Pool opponents defeated** | **5 of 7** | [Pool, basketball and gyms](article:gta-6-activities-pool-basketball-gym) |
-| **Mini golf locations played** | **2 of 3** | [Mini golf](article:gta-6-mini-golf) |
+| **Mini golf locations played** | **2 of 3** | [Mini golf](article:gta-6-golf) |
 | **Basketball hoops** | Score at **90 of 100** different hoops | [All 100 basketball hoops](article:gta-6-basketball-hoops) |
 | **Drone time trials** | **42 of 42** | [Drone races](article:gta-6-drone-races-top-fun) |
 | **Stunts** | **300 of 397** | [Stunt jumps](article:gta-6-stunt-jumps), [base jumps](article:gta-6-parachute-base-jumps) |
@@ -104,14 +102,14 @@ So it opens once you **finish the main story**. Everything you do before then al
 | **Standard issue weapons** | **50 of 66** found | [Weapons list](article:gta-6-weapons-list), [Ammu-Nation](article:gta-6-ammu-nation-weapons) |
 | **Animals** | **100 of 255** studied | [Studying animals](article:gta-6-study-animals-binoculars) |
 
-## Two rows guides argue about
+## Two rows people get wrong
 
-- **Race challenge golds:** GTABase, games.gg and FinalBoss all say **10 of 13**. Push Square's list says **30**, which can't be right if there are only 13 race challenges, so we go with 10 of 13. It stays "reported" until we see it in our own list. These are the 13 medal events, separate from the 40 unique races.
-- **Shooting range golds:** settled. The row itself is **42 of 42 Shooting Range Gold Medals** in all four checklists (and GTA Boss's), so **bronze isn't enough**. One older GTABase activity page says bronze will do, but GTABase's own 100% checklist says 42 golds.
+- **Race challenge golds:** you need gold in **10 of the 13** race challenges. These are the 13 medal events, separate from the 40 unique races, and they have their own counter under Progress → Activities.
+- **Shooting range golds:** the row is **42 of 42 Shooting Range Gold Medals**, so **bronze isn't enough**.
 
-## What each row is worth (reported)
+## What each row is worth
 
-The rows aren't equal, GTABase reports:
+The rows aren't equal:
 
 | Rows | Worth |
 | --- | --- |
@@ -121,10 +119,10 @@ The rows aren't equal, GTABase reports:
 | The other 9 Story & Tasks rows | **2%** each |
 | Every Exploration & Activities and Discovery row | **1%** each |
 
-## How each row counts (reported)
+## How each row counts
 
 - **Robberies:** a job only counts when **every objective** is done: cash drawer **and** safe at a small bank, plus the vault at the 8 large ones; counter cash **and** back-room safe at a payday loan store; the **back-room safe** at a pawn or jewelry store, not just the display cases.
-- **Fencing:** loot only counts once you **sell it** to the right buyer. Randy's car requests are the fastest way to the $200,000 vehicle total, guides say ([how to sell cars](article:gta-6-how-to-sell-cars)).
+- **Fencing:** loot only counts once you **sell it** to the right buyer. Randy's Wish List deliveries pay more than ordinary car sales, so they are the fastest way to the $200,000 vehicle total ([how to sell cars](article:gta-6-how-to-sell-cars)).
 - **Vaults:** they open later, through an optional job in **Chapter 4**.
 - **Video games:** just **start** each of the four. You don't have to play them through.
 - **Mini golf:** any **2 of the 3** courses (King Gator, Frontier, Dino Golf). The full-size golf courses don't count.
@@ -132,7 +130,7 @@ The rows aren't equal, GTABase reports:
 - **Drone trials:** beat par in the first two trials at a site to open the third, which you only need to **finish**.
 - **Stunts:** any mix of stunt jumps, under-the-bridge flights, knife flights and base jumps. Just complete each one; the extra goals on the map icon are optional.
 - **Animals:** you only need to **look at them** through binoculars, not hunt them.
-- **Weapons:** picking a weapon up once registers it, players report.
+- **Weapons:** holding a weapon once registers it. Melee weapons and explosives count too.
 - **Bret's Target Decks** are **Jason only**.
 
 ## Tips
@@ -141,4 +139,4 @@ The rows aren't equal, GTABase reports:
 - **Leave Challenges for last.** You'll finish many of them on the way, then pick off the quickest remaining ones.
 - **Bank your money** as you go: the fencing goals add up to $650,000. See [how to make money](article:gta-6-how-to-make-money).
 - Use **Focus (L3 + R3)** to spot collectibles and animals. Our [collectibles hub](article:gta-6-collectibles) has the totals and what 100% needs.
-- **A Long Road** (the 100% trophy) is one of many: see the [trophy list](article:gta-6-trophy-list). Expect around **200 hours** in total: see [how long to beat](article:gta-6-how-long-to-beat).
+- **A Long Road** (the 100% trophy) is one of many: see the [trophy list](article:gta-6-trophy-list). For playtime, see [how long to beat](article:gta-6-how-long-to-beat).

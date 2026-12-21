@@ -10,7 +10,7 @@ targetQuery: gta 6 free gta+ redeem
 publishDate: 2026-11-15
 updated: '2026-12-15'
 lastVerified: '2026-12-15'
-related: [gta-6-pre-order-bonus-vintage-vice-city-pack, gta-6-editions-standard-vs-ultimate, gta-6-garages-properties]
+related: [gta-6-editions-standard-vs-ultimate, gta-6-garages-properties, gta-6-release-date-time]
 updateLog:
   - { date: '2026-12-15', note: "Rewritten for players now the game is out: the purchase window has closed, so the page now covers who can still redeem, the steps on PS5 and Xbox (including from the in-game Store), what GTA+ adds in GTA 6, how to switch on GTA+ Boosts, how to cancel, and a table of Xbox deadlines by purchase date." }
 sources:

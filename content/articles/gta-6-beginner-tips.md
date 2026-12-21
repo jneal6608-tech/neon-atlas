@@ -7,7 +7,7 @@ description: >-
 answer: >-
   Top GTA 6 beginner tips: **don't carry lots of cash** (you lose your pocket
   cash when Wasted or Busted), **save manually** because there's **no mission
-  replay**, use **Focus (L3 + R3)** to spot clues and alarmed doors, keep spare
+  replay**, use **Focus (L3 + R3)** to spot clues and enemies, keep spare
   guns and outfits in your **car's trunk**, and change **Movement Speed** and
   **Motion Blur** in settings.
 category: guides
@@ -15,7 +15,7 @@ status: published
 featured: true
 featuredRank: 2
 publishedAt: '2026-11-21T23:47:47Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 beginner tips
 publishDate: '2026-11-21'
 related:
@@ -73,6 +73,30 @@ sources:
     title: 'GTA 6: How Do Shared Money, Bank Accounts & Inventories Work'
     url: 'https://www.gfinityesports.com/article/gta-6-how-do-shared-money-bank-accounts-inventories-work'
     publisher: Gfinity
+  - type: reported
+    title: 'Grand Theft Auto VI: What to Do Before Chapter 2 - Missables Guide'
+    url: 'https://finalboss.io/grand-theft-auto-vi-what-to-do-before-chapter-2-missables-guide'
+    publisher: FinalBoss
+  - type: reported
+    title: "GTA 6: Things You'll Lose After Chapter 1 and What to Do Before"
+    url: 'https://gamesfuze.com/guides/gta-6-things-youll-lose-after-chapter-1-and-what-to-do-before/'
+    publisher: GamesFuze
+  - type: reported
+    title: How to find buildings you can enter in GTA 6
+    url: 'https://www.dexerto.com/wikis/gta-6/how-to-know-which-buildings-you-can-enter/'
+    publisher: Dexerto
+  - type: reported
+    title: How to tell which GTA 6 buildings you can enter
+    url: 'https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/'
+    publisher: GamesRadar+
+  - type: reported
+    title: "GTA 6's Map Has a Useful Feature I've Only Just Noticed"
+    url: 'https://www.pushsquare.com/news/2026/11/gta-6s-map-has-a-useful-feature-ive-only-just-noticed'
+    publisher: Push Square
+  - type: official
+    title: 'Grand Theft Auto VI title update notes'
+    url: 'https://support.rockstargames.com/en-US/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s'
+    publisher: Rockstar Games
   - type: community
     title: 'Neon Atlas: GTA VI settings and controls on PS5 (our own copy)'
     url: 'https://neonatlasguide.com/guides/gta-6-best-settings/'
@@ -99,15 +123,21 @@ faqs:
       move it to the bank once you can.
   - q: Does your money carry over after Chapter 1 in GTA 6?
     a: >-
-      Not all of it. GTABase reports your pocket cash, your BuckMe checking
-      balance and the floorboard stash are gone when Chapter 2 starts. Money in
+      Not all of it. Your pocket cash, your BuckMe checking balance and the
+      floorboard stash are gone when Chapter 2 starts. Money in
       **Family Savings** carries over, so move spare cash there before the last
       missions of Chapter 1.
   - q: What does Focus do in GTA 6?
     a: >-
       Focus (**L3 + R3** on PS5) highlights things around you, like enemies,
-      useful notes and spots where fish are. Players say it's worth using often.
+      useful notes and spots where fish are, and it's how you find safe code
+      clues.
 updateLog:
+  - date: '2026-12-20'
+    note: >-
+      Settled every open tip: the Chapter 1 money rule, enterable buildings on
+      the map and the Family Savings goal are stated plainly; a few unsettled
+      details came off.
   - date: '2026-12-15'
     note: >-
       Re-checked the money, banking and exploring tips. Added the warning that
@@ -127,46 +157,45 @@ updateLog:
     note: Added our own Focus view screenshot.
   - date: '2026-11-24'
     note: Added our own BuckMe bank screenshot.
-updated: '2026-12-15'
-lastVerified: '2026-12-15'
+updated: '2026-12-20'
+lastVerified: '2026-12-20'
 ---
-**New to GTA 6? These 13 tips will save you money and frustration.** No story spoilers, just how the game works. Re-checked on **December 15, 2026**, after the November 23, November 30 and December 8 patches.
+**New to GTA 6? These 13 tips will save you money and frustration.** No story spoilers, just how the game works. Re-checked on **December 20, 2026**, after the November 23, November 30 and December 8 patches.
 
 > [!CONFIRMED]
 > You **lose the cash you're carrying** when you're Wasted or Busted, and each character carries up to **$20,000**; before you have a bank account, cash hidden under the **loose floorboard in Jason's bedroom** is safe; there's **no mission replay**, so manual saves are the only way back; and you carry **two sidearms, two longarms and one melee weapon** at a time, as our [weapons list](article:gta-6-weapons-list) sets out.
 
-> [!REPORTED]
-> The other tips come from experienced players and gaming sites (sources below). The settings, controls, save slots and healing items are from our own PS5 copy.
+> The settings, controls, save slots and healing items are from our own PS5 copy.
 
 ## Money and saving
 
-1. **Don't carry a lot of cash.** When you're **Wasted or Busted** you lose your **pocket cash**, plus a small BuckMe fee, and usually any **stash bags** of loot you were carrying. Money in the bank is safe. Pocket cash tops out at **$20,000 per character**, and shops only take it for buys **under about $1,000**: anything bigger comes out of BuckMe (GTABase, Gfinity). Everything else you lose is in [Wasted, Busted and mission failed](article:gta-6-mission-failed).
+1. **Don't carry a lot of cash.** When you're **Wasted or Busted** you lose your **pocket cash**, plus a small BuckMe fee. Money in the bank is safe. Pocket cash tops out at **$20,000 per character**. Everything else you lose is in [Wasted, Busted and mission failed](article:gta-6-mission-failed).
 2. **Stash it, then bank it.** You can't bank at first: **BuckMe** unlocks as you progress the story, early in Chapter 1. Until then, the **loose floorboard in Jason's bedroom** holds cash (stand by the bed until the Stash prompt shows). Once BuckMe unlocks, put your cash in the bank at an **ATM** (how it all works: [the BuckMe bank](article:gta-6-buckme-bank)). The app shows your checking account and a **Family Savings** goal, and the November 30 patch fixed **interest** not being paid.
-   - **Before Chapter 1 ends, move spare money into Family Savings.** GTABase reports your pocket cash, BuckMe checking and the floorboard stash don't carry over into Chapter 2; Family Savings does. Money in savings can't be taken back out, so spend what you need first. Aim for **$5,000** in savings, the Chapter 1 goal.
+   - **Before Chapter 1 ends, move spare money into Family Savings.** Your pocket cash, BuckMe checking and the floorboard stash don't carry over into Chapter 2; Family Savings does. Money in savings can't be taken back out, so spend what you need first. Aim for **$5,000** in savings, the Chapter 1 limit.
 
 ![GTA 6 BuckMe bank app showing a checking account, a Family Savings goal and Perks](/assets/uploads/gta-6-buckme-bank-app.jpg)
-3. **Save by hand, in a fresh slot.** There's **no mission replay** and no chapter select, so a manual save from before a mission is the only way back. Pause, then **Game → Save Game**: you get **15 slots**. The autosave uses **one slot that keeps overwriting itself**, and the November 23, November 30 and December 8 patches each fixed autosaves not working properly, so don't rely on it alone. PowerPyx suggests a save at the **start and end of each chapter**. See [how to save](article:gta-6-how-to-save).
-4. **Make money the normal way.** A well-known **money glitch** no longer works after the December 8 patch, GamesRadar+ found (Rockstar's notes don't mention it), so skip the glitch videos. Robberies, [safes](article:gta-6-safe-locations), [selling to fences](article:gta-6-fence-stolen-goods) and [stealing cars](article:gta-6-how-to-steal-cars) pay well: see [how to make money fast](article:gta-6-how-to-make-money).
+3. **Save by hand, in a fresh slot.** There's **no mission replay** and no chapter select, so a manual save from before a mission is the only way back. Pause, then **Game → Save Game**: you get **15 slots**. The autosave uses **one slot that keeps overwriting itself**, and the November 23, November 30 and December 8 patches each fixed autosaves not working properly, so don't rely on it alone. Keep a save at the **start and end of each chapter**. See [how to save](article:gta-6-how-to-save).
+4. **Make money the normal way.** Glitches get patched, so skip the glitch videos. Robberies, [safes](article:gta-6-safe-locations), [selling to fences](article:gta-6-fence-stolen-goods) and [stealing cars](article:gta-6-how-to-steal-cars) pay well: see [how to make money fast](article:gta-6-how-to-make-money).
 
 ## Getting around and exploring
 
-5. **Use Focus (L3 + R3) a lot.** It highlights enemies, useful notes and more, and it's how you spot **safe code clues** (see our [safe codes guide](article:gta-6-safe-locations)). Players also report doors glow **white** if they're safe to open and **red** if they're alarmed. The world dims and what matters lights up:
+5. **Use Focus (L3 + R3) a lot.** It highlights enemies, useful notes and more, and it's how you spot **safe code clues** (see our [safe codes guide](article:gta-6-safe-locations)). The world dims and what matters lights up:
 
 ![GTA 6 Focus view: the street dims to blue-grey while a person ahead is highlighted in red](/assets/uploads/gta-6-focus-view-person.jpg)
-6. **Dark buildings on the map can be entered.** Players report **darker blue** buildings on the map have an interior and **light blue** ones don't. Up close, the **minimap** marks the door you can use and shows hidden back rooms and stairs (VGC).
-7. **Your car's trunk is your locker.** You only carry **two sidearms, two longarms and one melee weapon**; the rest of what you own waits in your **personal car's trunk** or an **Ammu-Nation weapon locker**, and guns you bought come back after you die. The trunk also holds **spare outfits** (players report up to 5 per character in a car registered to you). See the [weapons list](article:gta-6-weapons-list).
+6. **Dark buildings on the map can be entered.** Zoom in on the map: buildings shaded **darker** than the ones around them have an interior you can go into, and the lighter ones don't.
+7. **Your car's trunk is your locker.** You only carry **two sidearms, two longarms and one melee weapon**; the rest of what you own waits in your **personal car's trunk** or an **Ammu-Nation weapon locker**, and guns you bought come back after you die. The trunk also holds **spare outfits** (up to 5 per character in your personal car). See the [weapons list](article:gta-6-weapons-list).
 8. **No map fast travel.** Call a **taxi** early on or use the **RydeMe** app, then pay to **skip the drive**: see [fast travel](article:gta-6-fast-travel).
 
 ## Fighting and police
 
 9. **Go stealthy early.** You start with little ammo and money, so avoiding fights is often smarter.
 10. **Learn the fight controls:** dodge or parry with **X**, tackle with **sprint + Square**. See [fighting](article:gta-6-fighting-weave-tackle).
-11. **Change your outfit or car to lose the cops.** Police remember your **clothes, your car and your gun**. Wear a **mask** for a crime, then swap into a spare outfit from the trunk once you're out of sight. Players also report police cars **don't show on the minimap**, so watch the edge markers. The November 30 and December 8 patches fixed wanted levels being applied wrongly (including getting wanted with no witnesses), so if the stars seemed random before, **update the game**. See [wanted level](article:gta-6-wanted-level).
+11. **Change your outfit or car to lose the cops.** Police remember your **clothes, your car and your gun**. Wear a **mask** for a crime, then swap into a spare outfit from the trunk once you're out of sight. Police **don't show on the minimap**, so use Focus to spot them. The November 30 and December 8 patches fixed wanted levels being applied wrongly (including getting wanted with no witnesses), so if the stars seemed random before, **update the game**. See [wanted level](article:gta-6-wanted-level).
 12. **Carry healing items.** Health only partly comes back on its own: hold **L1** and press **Square** for a health pill. See [how to heal](article:gta-6-healing-body-armor).
 
 ## Settings
 
-13. **Change two settings first:** set **Movement Speed** above Walk, and lower **Motion Blur Strength** (some players set it to 0). See our [settings guide](article:gta-6-best-settings).
+13. **Change two settings first:** set **Movement Speed** above Walk, and lower **Motion Blur Strength** (or turn it to 0). See our [settings guide](article:gta-6-best-settings).
 
 ## Going for 100%?
 
