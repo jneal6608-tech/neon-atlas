@@ -550,7 +550,7 @@ ${upcoming}</div>`;
   const featured = byRank(LIVE.filter((a) => a.featured)).slice(0, 6);
   const latest = LIVE.slice(0, 6);
   const catCounts = CATS.map((c) => ({ ...c, n: LIVE.filter((a) => a.category === c.slug).length }));
-  const catArt = { guides: "gta-6-pre-load-guide-card", characters: "char-lucia-caminos", locations: "region-leonida-keys", vehicles: "gta-6-vehicles-named-so-far-card", gameplay: "region-port-gellhorn", news: "gta-6-launch-week-everything-confirmed-card" };
+  const catArt = { guides: "gta-6-pre-load-guide-card", characters: "char-lucia-caminos", locations: "region-leonida-keys", vehicles: "gta-6-how-to-steal-cars-card", gameplay: "region-port-gellhorn", news: "gta-6-launch-week-everything-confirmed-card" };
   // fan theories mixed in between sections as you scroll (hottest first, debunked ones stay on /theories/)
   const tBreak = (i) => (THEORY_OPEN[i] ? theoryFeature(THEORY_OPEN[i], url) : "");
   const trailers = LIVE.find((a) => a.slug === "gta-6-trailers"), quiz = liveBy["gta-6-character-quiz"], map = liveBy["gta-6-map-leonida-regions"], chars = liveBy["gta-6-characters"];

@@ -107,7 +107,7 @@ updateLog:
   - { date: '2026-12-21', note: "Settled the open claims: the flying, bicycle, swimming and parachute buttons are confirmed, and flipping a car is L3 / LS, then hold Square / X. Added a Default vs Classic table and the five controls to learn first. Tricks we couldn't confirm came off." }
   - date: '2026-12-12'
     note: >-
-      Re-checked every button against GTABase, Beebom, games.gg and FinalBoss.
+      Re-checked the buttons on this page.
       Added Xbox buttons, aiming, driving, flying, bicycle, swimming and
       parachute controls, the Classic and Left-Handed schemes, and 20 hidden
       controls (leave the engine running, duck in a car, first-person look,
