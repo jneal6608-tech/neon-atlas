@@ -192,9 +192,10 @@ Open the map's **Robberies** or **Vehicles** tab and look under **Drop-offs**: o
 | Car | Cost to register | Tracker |
 | --- | --- | --- |
 | **Your first car with Moses** | **Free** | None |
-| **Black Widow Emerus** | **$29,900** | None |
+| **Purple Drank Emerus** | **$29,900** | None |
 | **Pegassi Vitello** (Dante's) | **$43,750** | Advanced |
 | **Andrew Node's Thrax** | **$70,000** | None |
+| **Granforma Zorrusso** | **$87,400** | Advanced |
 | **Truffade Thrax** | **$100,000** (the most expensive) | Advanced |
 
 **Our tip:** the free one is worth the same whatever you bring, so don't spend it on a junker. Scan a few untracked cars and take Moses the one with the highest **Cost to Register**.

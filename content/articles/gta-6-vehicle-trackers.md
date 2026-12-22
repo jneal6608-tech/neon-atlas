@@ -103,10 +103,10 @@ Some examples. More cars and where to find them: [fastest cars](article:gta-6-fa
 
 | Car | Tracker | Cost to register |
 | --- | --- | --- |
-| **Black Widow Emerus** | None | **$29,900** |
+| **Purple Drank Emerus** | None | **$29,900** |
 | **Andrew Node's Thrax** | None | **$70,000** |
-| **Status RSX** | Advanced | **$40,650** |
 | **Dante's Vitello** | Advanced | **$43,750** |
+| **Granforma Zorrusso** | Advanced | **$87,400** |
 | **Truffade Thrax** | Advanced | **$100,000** |
 
 You also need a free space to keep it. See [garages and properties](article:gta-6-garages-properties) and [how to keep a car you take](article:gta-6-how-to-steal-cars#keeping-a-car-you-take).

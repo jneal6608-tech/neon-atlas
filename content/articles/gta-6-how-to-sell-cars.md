@@ -99,7 +99,6 @@ That's handy when your garages are full: sell an old car from the list instead o
 - **Boats, planes and helicopters:** there's no buyer for them. See [boats and jet skis](article:gta-6-boats-jet-skis) and [planes and helicopters](article:gta-6-planes-helicopters).
 - **Advanced-tracker cars, early on:** until Randy's **Mamba GT** job, only Randy buys them, and only the models on his Wish List.
 - **Any tracked car at Moses.**
-- **Edition and GTA+ bonus cars**, such as the '55 Vapid Stanier: they're yours to drive, not to sell.
 - **Cars stolen right next to Moses's shop:** he turns them away. Take one from a few streets away.
 - **Standouts you'll miss:** one-off **Standout** cars (their own names, unique parts) can be sold, but they don't come back. See [standout vehicles](article:gta-6-standout-vehicles).
 
@@ -136,19 +135,29 @@ Here's what fencing earned on **Lucia's** stats page in our own game, after **17
 
 ## Best cars to sell
 
-Sell value is for a car in top condition. The last column shows why these are better sold than kept.
+Sell value is for a car in top condition.
 
-| Car | Sell value | Cost to register | Tracker | Who buys it |
-| --- | --- | --- | --- | --- |
-| **Purple Drank Emerus** (Standout) | **$30,000 to $33,000** | $29,900 | None | Moses or a Pay 'n' Spray. It's at **Chatfield Storage & Logistics**, **Waxman Island**: see [free supercar](article:gta-6-waxman-island-emerus) |
-| **Granforma Zorrusso** | **$21,250** | $87,400 | Advanced | Randy: his first Wish List car |
-| **Pegassi Vitello** | **$17,150** | $43,750 | Advanced | Randy: villa garage in **Waning Sands** |
-| **Grotti Itali RSX** | **$16,600** | $40,650 | Advanced | Randy: **Status Auto Imports**, Bayside |
-| **Pegassi Tempesta** | **$16,300** | $38,750 | Advanced | Randy |
-| **Buckingham Jubilee** | **$15,650** | $34,900 | Advanced | Randy: **Status Auto Imports**, Bayside |
-| **Pegassi Toros** | **$13,250** | $29,900 | Advanced | Randy: outside **Pegassi Residences**, Tequesta |
+| Car | Sell value | Tracker | Who buys it |
+| --- | --- | --- | --- |
+| **Purple Drank Emerus** (Standout) | **$30,000 to $33,000** | None | Moses or a Pay 'n' Spray. It's at **Chatfield Storage & Logistics**, **Waxman Island**: see [free supercar](article:gta-6-waxman-island-emerus) |
+| **Granforma Zorrusso** | **$21,250** | Advanced | Randy: his first Wish List car |
+| **Pegassi Vitello** | **$17,150** | Advanced | Randy: villa garage in **Waning Sands** |
+| **Grotti Itali RSX** | **$16,600** | Advanced | Randy: **Status Auto Imports**, Bayside |
+| **Pegassi Tempesta** | **$16,300** | Advanced | Randy |
+| **Buckingham Jubilee** | **$15,650** | Advanced | Randy: **Status Auto Imports**, Bayside |
+| **Pegassi Toros** | **$13,250** | Advanced | Randy: outside **Pegassi Residences**, Tequesta |
 
-Notice the gap: every Wish List car here costs **more than twice** its sell value to register. The Emerus is the exception, and it's one of a kind: selling it gets you the cash once, while keeping it gets you one of the fastest cars in the game. Where to find the rest: [Randy's Wish List](article:gta-6-randys-wish-list).
+### Sell it or keep it?
+
+Compare the two prices on the WAiNK card. Keeping a car costs far more than you'd think:
+
+| Car | You get if you sell | You pay to keep it | Our verdict |
+| --- | --- | --- | --- |
+| **Purple Drank Emerus** | $30,000 to $33,000 | $29,900 | **Keep it.** It's one of a kind, and one of the fastest cars in the game |
+| **Pegassi Vitello** | $17,150 | $43,750 | **Sell it.** You'd pay over twice what it's worth |
+| **Granforma Zorrusso** | $21,250 | $87,400 | **Sell it.** Four times its value to keep |
+
+Where to find the Wish List cars: [Randy's Wish List](article:gta-6-randys-wish-list).
 
 ## Tips
 
