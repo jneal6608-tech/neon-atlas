@@ -240,6 +240,7 @@ tbody tr:nth-child(even) { background: rgba(255, 255, 255, .02); }
   .table-wrap.cards tr { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 12px; padding: 6px 0; background: var(--bg-2); }
   .table-wrap.cards td { border: 0; padding: 6px 14px; }
   .table-wrap.cards td[data-label]::before { content: attr(data-label); display: block; font: 800 .7rem/1.3 var(--font); text-transform: uppercase; letter-spacing: .06em; color: var(--gold); margin-bottom: 2px; }
+  .table-wrap.cards td:empty { display: none; }
   .table-wrap.cards td.ck-col { width: auto; padding-bottom: 0; }
 }
 /* FAQ hub: one question per guide, linking to its answer */
@@ -363,6 +364,7 @@ mark { background: rgba(255, 201, 77, .3); color: inherit; border-radius: 3px; p
   .hero { min-height: 0; }
   .hero-inner { padding: 44px 16px 48px; }
   .hero-search { flex-direction: column; }
+  .hero-search button { justify-content: center; }
   .cd-unit { min-width: 52px; } .cd-unit b { font-size: 1.9rem; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }

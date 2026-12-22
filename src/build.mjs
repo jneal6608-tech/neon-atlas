@@ -84,6 +84,20 @@ const OFFICIAL = (kind, slug) => (fs.existsSync(path.join(ROOT, `assets/official
 const ver = (p) => crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, p))).digest("hex").slice(0, 10);
 const ASSET_V = { css: ver("assets/styles.css"), js: ver("assets/site.js") };
 const abs = (p) => cfg.url.replace(/\/$/, "") + p;
+// Pixel size of one of our JPEG or PNG files, read from its header (null for anything else).
+function imageSize(src) {
+  const file = path.join(ROOT, src.replace(/^\//, ""));
+  if (/^https?:/.test(src) || !fs.existsSync(file)) return null;
+  const b = fs.readFileSync(file);
+  if (b.length > 24 && b.readUInt32BE(0) === 0x89504e47) return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+  if (b[0] !== 0xff || b[1] !== 0xd8) return null;
+  for (let i = 2; i + 9 < b.length && b[i] === 0xff;) {
+    const m = b[i + 1];
+    if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return { w: b.readUInt16BE(i + 7), h: b.readUInt16BE(i + 5) };
+    i += 2 + b.readUInt16BE(i + 2);
+  }
+  return null;
+}
 const fmtDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
 // Links: root-relative in production; relative with explicit index.html in preview builds.
@@ -163,7 +177,8 @@ function renderMarkdown(md, fromUrl, ctxName) {
       },
       image({ href: src, text }) {
         if (!text) warnings.push(`${ctxName}: image without alt text (${src})`);
-        return `<img src="${esc(src)}" alt="${esc(text)}" loading="lazy" decoding="async">`;
+        const dim = imageSize(src); // width/height reserve the space, so text (and later ads) don't jump as pictures load
+        return `<img src="${esc(src)}" alt="${esc(text)}"${dim ? ` width="${dim.w}" height="${dim.h}"` : ""} loading="lazy" decoding="async">`;
       },
     },
   });
@@ -174,7 +189,7 @@ function renderMarkdown(md, fromUrl, ctxName) {
   html = html.replace(/<div class="table-wrap([^"]*)"([^>]*)><table>([\s\S]*?)<\/table>/g, (all, cls, attrs, inner) => {
     const heads = [...((inner.match(/<thead>([\s\S]*?)<\/thead>/) || [])[1] || "").matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => m[1].replace(/<[^>]+>/g, "").trim());
     if (heads.length < 3) return all;
-    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => { let i = 0; return "<tr>" + cells.replace(/<td(?=[\s>])/g, () => `<td data-label="${esc(heads[i++] || "")}"`) + "</tr>"; });
+    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => { let i = 0; return "<tr>" + cells.replace(/<td(?=[\s>])/g, () => `<td data-label="${(heads[i++] || "").replace(/"/g, "&quot;")}"`) + "</tr>"; });
     return `<div class="table-wrap cards${cls}"${attrs}><table>${body}</table>`;
   });
   // Spoilers: a click-to-reveal box. The text stays in the page (search engines still read it), it's just hidden until opened.

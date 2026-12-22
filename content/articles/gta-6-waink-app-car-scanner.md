@@ -6,7 +6,7 @@ answer: "Hold **Up** on the D-pad to open **WAiNK**, get close, point the phone 
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:08:19Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 waink app
 publishDate: '2026-11-19'
 related: [gta-6-all-cars-list, gta-6-how-to-steal-cars, gta-6-vehicle-trackers]

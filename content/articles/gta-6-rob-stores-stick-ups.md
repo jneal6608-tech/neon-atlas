@@ -15,7 +15,7 @@ status: published
 featured: true
 featuredRank: 5
 publishedAt: '2026-11-22T22:16:25Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 rob stores
 publishDate: '2026-11-22'
 related:

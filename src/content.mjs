@@ -60,10 +60,11 @@ export function loadArticles() {
       featuredRank: Number.isFinite(Number(data.featuredRank)) ? Number(data.featuredRank) : 99, // lower shows first in Start here / Popular
       image: data.image || "",
       imageAlt: data.imageAlt || "",
-      sources: data.sources || [],
+      // an unquoted YAML date arrives as a Date object: keep every date as plain YYYY-MM-DD text
+      sources: (data.sources || []).map((x) => (x.accessed ? { ...x, accessed: iso(toDate(x.accessed)) } : x)),
       faqs: data.faqs || [],
       related: data.related || [],
-      updateLog: data.updateLog || [],
+      updateLog: (data.updateLog || []).map((x) => (x.date ? { ...x, date: iso(toDate(x.date)) } : x)),
       answer: data.answer || "",
       updatedAt: data.updatedAt ? new Date(data.updatedAt).toISOString() : null,
       publishedAt: data.publishedAt ? new Date(data.publishedAt).toISOString() : null,
