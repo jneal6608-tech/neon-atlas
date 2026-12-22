@@ -16,13 +16,14 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 standard vs ultimate edition
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-20'
-lastVerified: '2026-12-20'
+updated: '2026-12-21'
+lastVerified: '2026-12-21'
 related:
   - gta-6-physical-copy-no-disc
   - gta-6-garages-properties
   - gta-6-free-month-gta-plus-redeem
 sources:
+  - { type: community, title: "Neon Atlas: GTA VI on PS5, Jason's '70 Ganado, our own screenshot", url: "https://neonatlasguide.com/assets/uploads/gta-6-vapid-70-ganado.jpg", publisher: "Neon Atlas", accessed: 2026-12-21 }
   - type: official
     title: 'Grand Theft Auto VI: Choose Your Edition'
     url: 'https://www.rockstargames.com/VI/editions'
@@ -81,6 +82,11 @@ sources:
     publisher: Dot Esports
     accessed: '2026-12-04'
 faqs:
+  - q: Where is the Shitzu Squalo in GTA 6?
+    a: >-
+      At a canal dock in **Washington Beach**, near the Y Hotel, from
+      **Chapter 4**. It's a speedboat that only comes with the **Ultimate
+      Edition**.
   - q: What's the difference between GTA 6 Standard and Ultimate Edition?
     a: >-
       Both have the full game. Ultimate costs **$20 more** and adds bonus
@@ -138,6 +144,7 @@ faqs:
       box holds a download code, not a disc.
 updatedAt: '2026-11-20T23:21:41.481Z'
 updateLog:
+  - { date: '2026-12-21', note: "Added how you get each edition vehicle, with where and when (from our old named vehicles page, now part of this one)." }
   - { date: '2026-12-20', note: 'Merged our Vintage Vice City Pack guide into this page as its own section (what it includes, how to claim or buy it). Re-checked the Xbox store on December 21: Standard $79.99, Ultimate $99.99, the upgrade $20.00 and the pack $4.99 are unchanged. Settled the open claims on the Ultimate items; a few unsettled store locations came off until they are settled.' }
   - { date: '2026-12-18', note: 'Re-checked the Xbox and PlayStation stores: Ultimate $99.99, the upgrade $20.00 and the Vintage Vice City Pack $4.99 are unchanged. Added our own PS5 photo of the Vintage Vice City Pack contents and how it relates to the editions, fixed the collector''s box name (The Goodtime State – Vice City Collection) and listed what''s in it.' }
   - { date: '2026-12-16', note: 'Re-checked prices and contents on the Rockstar Store, PlayStation Store and Xbox store: Standard $79.99, Ultimate $99.99 and the Ultimate upgrade $20.00 (now confirmed on the Xbox store), and the 16 Ultimate items are unchanged. The boxed (code-in-box) version is sold out on the Rockstar Store. Added our own table of what the extra $20 gets you, item by item.' }
@@ -197,9 +204,26 @@ These are the item names exactly as Rockstar lists them. They **don't all unlock
 - '95 Grotti Cheetah (a supercar: see the [cars list](article:gta-6-all-cars-list))
 - '67 Vapid Dominator Buggy (it starts Wyman's car hunt: see [Wyman's cars](article:gta-6-wymans-cars))
 - Shitzu Squalo (a pink and blue speedboat at the **Washington Beach** dock from **Chapter 4**: see [boats](article:gta-6-boats-jet-skis))
-- Ganado Retro Build
+- Ganado Retro Build (a Vapid Ganado pickup)
 - Jason's Safehouse Vehicles
 - Classic Car Collection (Wyman's five rebuilt cars: see [Wyman's cars](article:gta-6-wymans-cars))
+
+### How you get each edition vehicle
+
+<!-- checklist -->
+| Vehicle | Comes with | Where and when |
+| --- | --- | --- |
+| **'67 Vapid Dominator Buggy** | Ultimate | **Paradise Garage**, Paradise RV Park, northeastern **Watson Bay**, in **Chapter 2** |
+| **Shitzu Squalo** | Ultimate | Canal dock at **Washington Beach**, near the Y Hotel, from **Chapter 4** |
+| **Classic Car Collection** | Ultimate | Five wrecks to find and tow for Wyman, from **Chapter 2**: [all five](article:gta-6-wymans-cars) |
+| **'95 Grotti Cheetah**, **Ganado Retro Build**, **Jason's Safehouse Vehicles** | Ultimate | Added as you progress the story |
+| **'55 Vapid Stanier** | Vintage Vice City Pack | **Shore Court Garage**, Shore Drive, **Ocean Beach**, from **Chapter 3** |
+
+**No Ultimate Edition?** You can still win a **'95 Grotti Cheetah** in a one-off livery by photographing the five [1010 murals](article:gta-6-1010-murals), and its garage comes with it.
+
+![Jason's '70 Vapid Ganado pickup truck driving at night in GTA 6, with the in-game vehicle name shown in the corner](/assets/uploads/gta-6-vapid-70-ganado.jpg)
+
+*Our own screenshot: the '70 Vapid Ganado, Jason's pickup early in the story. The Ganado Retro Build is a separate Ultimate item.*
 
 **Weapons**
 - Hawk & Little Morgan Revolvers

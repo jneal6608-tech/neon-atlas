@@ -18,7 +18,7 @@ publishDate: '2026-11-22'
 related:
   - gta-6-car-customization
   - gta-6-how-to-make-money
-  - gta-6-vehicles-named-so-far
+  - gta-6-how-to-steal-cars
 sources:
   - type: reported
     title: Waxman Island Robbery Opportunity Guide in GTA 6
