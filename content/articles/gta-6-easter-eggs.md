@@ -13,7 +13,7 @@ updated: '2026-12-21'
 lastVerified: '2026-12-21'
 updateLog:
   - { date: '2026-12-21', note: 'Added the musical road on Interstate 297 with a clip of the tune, and the glowing meteorites with the Mount Kalaga crater. Added both to the checklist.' }
-  - { date: '2026-12-20', note: 'Added the Gliding Man fire tower mystery on Mount Kalaga with a night route, the three logbooks, the one-time shed and the Moreau radio. Re-checked the rest: kept only details that several guides agree on, named the substation areas they agree on, and took out the bike name, the Toy Story snake and other single-source details.' }
+  - { date: '2026-12-20', note: 'Added the Gliding Man fire tower mystery on Mount Kalaga with a night route, the three logbooks, the one-time shed and the Moreau radio. Re-checked the rest: kept only confirmed details, named the substation areas they agree on, and took out the bike name, the Toy Story snake and other single-source details.' }
   - { date: '2026-12-19', note: 'Re-checked every easter egg. Added a tick-off list of the five, the 12 substations in order with the area and button for each, and our own photo of the Vintage Vice City Pack text that names Tommy Vercetti. Softened the claim that the portal never appears for Lucia (we could not confirm it), named the dog (Cool Dog), and added the Bigfoot knock-out scene and the snake in the Fast & Furious car.' }
   - { date: '2026-12-14', note: 'The UFO is the start of a three-part alien quest: it gives the The Truth Is Out There trophy and, once finished, permanent Health, Stamina and Focus boosts (we had said no reward). Linked our new UFO, Ghost Ship and Tenebrae Lux guides.' }
 related: [gta-6-kraken, gta-6-secret-bunker-tank, gta-6-pets-dogs]

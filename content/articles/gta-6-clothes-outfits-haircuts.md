@@ -115,7 +115,7 @@ updateLog:
     note: >-
       Re-checked everything and made it a full guide: all 67 clothing stores by
       type (a checklist), the 17 shoe stores, all 18 hair salons with areas,
-      outfit slots (guides say 10 or 15), trunk outfits and accessories, the free
+      outfit slots, trunk outfits and accessories, the free
       Peewees cap and T-shirt, magazine styles, Ultimate Edition and Vintage
       Vice City Pack clothing, how Styles count for 100%, and the November 30
       wardrobe fix.
