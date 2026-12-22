@@ -6,12 +6,13 @@ answer: "**Yes, you can fly in GTA 6, and there's no pilot license to earn.** Th
 category: vehicles
 status: published
 publishedAt: '2026-11-26T23:47:45Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 planes
 publishDate: '2026-11-26'
-updated: '2026-12-14'
-lastVerified: '2026-12-14'
+updated: '2026-12-21'
+lastVerified: '2026-12-21'
 updateLog:
+  - { date: '2026-12-21', note: 'Settled every spot: named the Boundary Road airstrip and Rockridge Hospital, added pads and strips in the north, and dropped details we could not confirm.' }
   - { date: '2026-12-09', note: 'Rebuilt as a full guide: a checklist of the helipads, airstrips, airport and dock where guides find aircraft, plane and helicopter controls for PS5 and Xbox, landing tips, fuel, parachutes, and which planes you can keep. Re-checked the Southwind helicopter, the airport and the no-license detail against more guides.' }
   - { date: '2026-12-12', note: "Linked the new map fog guide." }
   - { date: '2026-12-14', note: 'Re-checked the key facts: the throttle, slow-down and landing-gear buttons are now confirmed. Added the list of aircraft models guides have found, named the Bottcher Duster at the Key Lento strip, and added that the Lapwing Mallard can also be spawned with a cheat after the story.' }
@@ -29,27 +30,29 @@ sources:
   - { type: reported, title: "All Airport and Airstrip Locations in GTA 6", url: "https://www.dexerto.com/wikis/gta-6/airport-and-airstrip-locations/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6 Planes, Helicopters and Boats: How to Get and Fly Them", url: "https://gamertagmythras.com/blog/gta-6/gta-6-planes-helicopters-boats", publisher: "Gamertag Mythras" }
   - { type: reported, title: "GTA 6 Helicopters and Planes: Where to Find Them", url: "https://portalvicecity.com/en/guides/gta-6-helicopters-and-planes-where-to-find-them-and-take-off/", publisher: "Portal Vice City" }
+  - { type: reported, title: "GTA 6 Helicopter & Plane Locations", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", publisher: "PowerPyx" }
+  - { type: reported, title: "GTA 6 Planes and Helicopters: All Locations and Fighter Jet", url: "https://alcasthq.com/gta-6-planes-helicopters/", publisher: "AlcastHQ" }
+  - { type: reported, title: "GTA 6 Aircraft Guide: All Plane, Jet, and Helicopter Locations", url: "https://dotesports.com/gta/guides/all-types-of-aircraft-in-gta-6-planes-jets-choppers", publisher: "Dot Esports" }
 faqs:
   - { q: "Can you fly planes in GTA 6?", a: "Yes. You first fly early in the story (Chapter 1), and after that you can take planes and helicopters you find around Leonida." }
-  - { q: "Do you need a pilot license in GTA 6?", a: "No. None of the guides we've read mentions a flight school or license: you can fly any aircraft you can get into." }
-  - { q: "Where is the easiest helicopter in GTA 6?", a: "On the dock at **Sherwin Boatworks in Southwind**, in the Keys, about 2.5 miles southwest of Jason's house. Guides also point to a private helipad **east of Hamlet**." }
+  - { q: "Do you need a pilot license in GTA 6?", a: "No. There's no flight school and no license: you can fly any aircraft you can get into." }
+  - { q: "Where is the easiest helicopter in GTA 6?", a: "On the dock at **Sherwin Boatworks in Southwind**, in the Keys, southwest of Jason's house. It's a **Buckingham Maverick**, it's unlocked, and nobody guards it." }
   - { q: "How do you fly a plane in GTA 6?", a: "Hold **R2 / RT** to build speed, ease the **left stick** back to climb, and use **Square / X** and **Circle / B** to swing the nose. Hold **L2 / LT** to slow down and press **L3** for the landing gear." }
-  - { q: "Can you own a plane in GTA 6?", a: "Not by buying one. Planes you take don't become yours, guides say. The exception guides report is **Kyle's Mallard**, which you get free use of after his side jobs and which stays marked on your map." }
-  - { q: "Do you get a parachute when you fly in GTA 6?", a: "GTABase and Beebom say one comes automatically when you're in an aircraft, but games.gg advises getting one before you board. Check your weapon wheel before you jump." }
+  - { q: "Can you own a plane in GTA 6?", a: "You can't buy or register one. The exception is **Kyle's Mallard**, a plane you get free use of after **Kyle McKittrick's** side jobs in Kelly County." }
+  - { q: "Where is the closest plane to Jason's house in GTA 6?", a: "A **Bottcher Duster** crop duster at the small airstrip on **Boundary Road** (Southpoint Airfield), just north of his house in Key Lento." }
 ---
-**Yes, you can fly in GTA 6, and you don't need a license.** Here's where guides find planes and helicopters, the controls, how to land, and what you can keep, with no story spoilers.
+**Yes, you can fly in GTA 6, and you don't need a license.** Here's where to find planes and helicopters, the controls, how to land, and what you can keep, with no story spoilers.
 
 > [!CONFIRMED]
-> The basic plane controls: **hold R2 / RT** for throttle, **hold L2 / LT** to slow down and **L3** (left stick click) for the **landing gear**. Stealing a fighter jet at **Mile Zero Air Station** is from our own play.
+> The basic plane controls: **hold R2 / RT** for throttle, **hold L2 / LT** to slow down and **L3** (left stick click) for the **landing gear**. No license, no unlock. Stealing a fighter jet at **Mile Zero Air Station** is from our own play.
 
-> [!REPORTED]
-> Stealing a fighter jet is from our own play. Aircraft spots come from players' guides (sources below), and **parked aircraft don't always spawn**: if a pad is empty, check the next one. The Southwind seaplanes and helicopter are the best-backed spot (PC Gamer and games.gg give the same directions).
+**Parked aircraft don't always spawn.** If a pad is empty, go to the next one on the list or come back later.
 
 ![GTA 6 Mile Zero Air Station: fighter jets with missiles parked outside a hangar](/assets/uploads/gta-6-mile-zero-fighter-jets.jpg)
 
 ## Do you need a pilot license?
 
-**No.** None of the guides we've read mentions a flight school or a license, and nothing has to be unlocked first. You first fly **early in the story (Chapter 1)**. After that, anything you can get into, you can fly.
+**No.** There's no flight school or license, and nothing has to be unlocked first. You first fly **early in the story (Chapter 1)**. After that, anything you can get into, you can fly.
 
 ## Where to find aircraft
 
@@ -60,9 +63,8 @@ faqs:
 | --- | --- | --- |
 | **Mammoth Dodo seaplanes** | **Southwind**, Leonida Keys (Mariana County) | Turn off Route 1 at the **Sherwin Boatworks / Chicki's Tiki Bar** sign. Face the water: the small **hangar** on your right has a few Dodos, with more moored off the dock. Nobody guards it |
 | **Buckingham Maverick helicopter** | **Southwind** | Same parking lot: look straight east through the **open gate** to the dock |
-| **Helicopter** | **East of Hamlet**, Vice-Dale County | A private helipad inside a **guarded compound**. games.gg says to climb the side fence instead of using the gate |
-| **Prop plane** (a **Bottcher Duster** crop duster, games.gg says) | **Key Lento** | The airstrip near Jason's house (FinalBoss and games.gg) |
-| **Prop plane** | West of the Mariana swamps | A backup strip, FinalBoss says |
+| **Helicopter** | **East of Hamlet**, Vice-Dale County | A private helipad inside a **guarded compound**. The guards shoot, so get in and take off quickly |
+| **Bottcher Duster** (crop duster) | **Key Lento** | The small **Southpoint Airfield** on **Boundary Road**, just north of Jason's house. Good for clearing map fog, because its fuel lasts a long time |
 
 **Getting to Southwind:** from Jason's house in Key Lento, drive about **2.5 miles southwest** on the **Sunbelt Highway (Route 1)**, through Abismo Key and over two long bridges. As the road bends north into Southwind, turn right where the concrete barrier ends. Southwind sits right next to the military base, so don't take the wrong turn.
 
@@ -72,7 +74,7 @@ faqs:
 | Aircraft | Area | Where exactly |
 | --- | --- | --- |
 | **Helicopters** | **Central Vice City** skyscrapers | Zoom in on the map for **H** markers. Go into the lobby and take the **elevator** to the roof |
-| **Helicopter** | **Hospital**, Vice-Dale County | Climb the **ladder** to the roof helipad (games.gg) |
+| **Helicopter** | **Rockridge Hospital**, Vice City | Climb the **outside ladder** to the roof helipad. It isn't always there |
 | **Helicopter** | **Ocean Beach** | A beachfront **hotel roof** helipad |
 | **Helicopter and a plane** | **Flamingo Island**, north Vice City | Around the landing area on the north of the island |
 
@@ -81,19 +83,21 @@ faqs:
 <!-- checklist -->
 | Aircraft | Area | Where exactly |
 | --- | --- | --- |
-| **Plane or helicopter** | **South of Port Gellhorn**, Kelly County | The airstrip south of town |
-| **Small two-seat planes** | **Wild Hog Point**, western Kelly County | Parked in the open on the coast west of Port Gellhorn, between Borrachero Sound and Draper Bay. Taking one doesn't normally bring the police, games.gg says |
-| **Helicopter** | **Far north** (northern Ambrosia) | A helipad near the top of the map |
-| **Passenger jets** | **Vice City International Airport**, southwest Vice-Dale County | By the gates and airside. **Restricted:** the entrance or a fence brings the police |
+| **Plane and a helicopter** | **South of Port Gellhorn**, Kelly County | The airstrip south of town, with a helipad beside the runway |
+| **Small plane** | **Northern Kelly County** | The airstrip in the north of the county |
+| **Small two-seat planes** | **Wild Hog Point**, western Kelly County | Parked in the open on the coast west of Port Gellhorn, between Borrachero Sound and Draper Bay. Nobody guards them |
+| **Helicopter** | **North of Ambrosia**, Kelly County | A quiet helipad on the north side of town |
+| **Helicopter** | **Far north of Lummox County** | A remote pad near the top of the map |
+| **Passenger jets** | **Vice City International Airport**, western Vice-Dale County | By the gates and airside. **Restricted:** the jets are tracked, and flying off in one brings fighter jets after you |
 | **Fighter jets** (and helicopters) | **Mile Zero Air Station**, by Southwind | **Guarded military base.** See our [fighter jet guide](article:gta-6-steal-fighter-jet) |
 
-Dexerto's map also marks airfields in **Ambrosia**, **Kelly County**, **Lummox County** and **Port Gellhorn**, and side jobs use the **Sundown Private Airfield** (Leonard County, west of Waning Sands), **Avery Allen & Co. Aviation Services** (north Kelly County, east of Manifest Canyon) and the **Southpoint Airfield** (Mariana County). Guides don't say what's parked at each in free roam, so treat them as places worth a look.
+**Our pick for a first flight** is Southwind: a seaplane and a helicopter side by side, no guards, and open water in front of you if the take-off goes wrong.
 
 **Airport trophy:** stealing a passenger jet from a gate and flying about 1 km away is the hidden **Catch Me If You Can** trophy. See the [trophy list](article:gta-6-trophy-list).
 
 ## Aircraft you can fly
 
-PowerPyx counts **16 aircraft** among the game's base models (planes and helicopters together), and standout versions exist too, like the **Atlantic Volatus** in a hangar at the airport (see [standout vehicles](article:gta-6-standout-vehicles)). The models guides list ([Dexerto](https://www.dexerto.com/wikis/gta-6/airport-and-airstrip-locations/)):
+These are the models you'll come across. One-off versions with their own paint exist too, like the **Atlantic Volatus** in a hangar at the airport: see [standout vehicles](article:gta-6-standout-vehicles).
 
 <!-- checklist -->
 | Planes | Helicopters |
@@ -103,14 +107,14 @@ PowerPyx counts **16 aircraft** among the game's base models (planes and helicop
 | **Bottcher O15A** | **Buckingham Swift** |
 | **Lapwing 300-H** | **Buckingham Volatus** |
 | **Lapwing Mallard** | **Nagasaki Sea Sparrow** |
-| **Lapwing Mammatus** | |
-| **Lapwing Streamer 216-C** | |
+| **Lapwing Mammatus** | **Bottcher Buzzard** (military) |
+| **Lapwing Streamer 216-C** | **Hauners Cargobob** (military) |
 
-Plus the **passenger jets** at the airport and the **fighter jets** at Mile Zero. Scanning or flying each one counts toward the base-model vehicles on the [100% list](article:gta-6-100-percent-completion).
+Plus the **passenger jets** at the airport and the **Hauners P-996 Lazer** fighter jets at Mile Zero. Scanning or flying each one counts toward the base-model vehicles on the [100% list](article:gta-6-100-percent-completion).
 
 ## Plane controls (PS5 / Xbox)
 
-GTABase and games.gg list the same default layout. Preview it in game under **Settings → Control Scheme → Aircraft**. See all [controls](article:gta-6-controls-ps5-xbox).
+This is the default layout. Preview it in game under **Settings → Control Scheme → Aircraft**. See all [controls](article:gta-6-controls-ps5-xbox).
 
 | Action | PS5 | Xbox |
 | --- | --- | --- |
@@ -124,8 +128,6 @@ GTABase and games.gg list the same default layout. Preview it in game under **Se
 | **Pick a weapon** (armed aircraft) | Hold L1 | Hold LB |
 | **Fire** | R1 | RB |
 
-If climbing feels backwards, there's a separate **Aircraft Movement** invert option in the controller settings, games.gg says. While you fly, the minimap turns into a **flight display** with your altitude.
-
 ## Helicopter controls
 
 | Action | PS5 | Xbox |
@@ -134,7 +136,7 @@ If climbing feels backwards, there's a separate **Aircraft Movement** invert opt
 | **Descend** | Hold **L2** | Hold **LT** |
 | **Turn** | Square / Circle | X / B |
 
-Let go of everything and a helicopter **hovers** on its own (GTABase). That makes rooftop landings much easier than in a plane.
+A helicopter can stop in mid-air and come straight down, which makes rooftop landings far easier than in a plane.
 
 ## Taking off and landing
 
@@ -147,17 +149,17 @@ Let go of everything and a helicopter **hovers** on its own (GTABase). That make
 
 ## Fuel
 
-Planes use fuel, FinalBoss reports. Turn on the **fuel gauge** in the UI settings and check it with **D-pad Down**. When it turns **yellow**, land at the nearest strip. Long flights are the fastest way to clear the map fog for **The Goodtime State** trophy; see the [map guide](article:gta-6-map-leonida-regions). For the best route, see [how to reveal the full map](article:gta-6-reveal-full-map).
+Aircraft **burn fuel**, so plan where you'll come down before you're running on empty, and swap to another plane at the next airstrip. Long flights are the fastest way to clear the map fog for **The Goodtime State** trophy; see the [map guide](article:gta-6-map-leonida-regions). For the best route, see [how to reveal the full map](article:gta-6-reveal-full-map).
 
 ## Parachutes
 
-**GTABase** and **Beebom** say you get a parachute automatically in an aircraft, so you can bail out. **games.gg** says to get one before you board. Guides disagree, so check your weapon wheel before you jump. Base jumps and skydiving: [parachutes and base jumps](article:gta-6-parachute-base-jumps).
+**Check your weapon wheel for a parachute before you jump out.** It takes a second and it's the difference between a soft landing and a reload. Where to jump and how to land: [parachutes and base jumps](article:gta-6-parachute-base-jumps).
 
 ## Can you own a plane or helicopter?
 
-- **No buying.** We haven't seen any guide describe buying an aircraft or a hangar.
-- **Taken aircraft aren't yours.** Planes you take from an airstrip don't register as your personal plane, games.gg says. For cars and boats you can keep, see [garages and properties](article:gta-6-garages-properties).
-- **The exception: Kyle's Mallard.** Finish Kyle McKittrick's side jobs (his farm is in east Kelly County) and you get free use of his plane. It **stays marked on the map** wherever you leave it, games.gg reports.
+- **No buying.** There's no aircraft store and no hangar to store one in.
+- **Taken aircraft aren't yours.** You can't register a plane or helicopter, so when you leave it, it's gone. For cars and boats you can keep, see [garages and properties](article:gta-6-garages-properties).
+- **The exception: Kyle's Mallard.** Finish Kyle McKittrick's side jobs (his farm is in east Kelly County) and you get free use of his plane. The first job comes from the **Pilot Wanted** flyer at the **Starlet Motel**, from **Chapter 2**: see [Strangers and Freaks](article:gta-6-strangers-and-freaks).
 - **After the story:** the **Lapwing Mallard** is also one of the [cheats](article:gta-6-cheats) you can unlock.
 
 ## Tips
