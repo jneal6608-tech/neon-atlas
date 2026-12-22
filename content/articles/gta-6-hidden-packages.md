@@ -11,7 +11,6 @@ targetQuery: gta 6 hidden packages
 publishDate: '2026-12-13'
 related: [gta-6-fence-stolen-goods, gta-6-safe-locations, gta-6-cocaine-flamingos]
 sources:
-  - { type: reported, title: "All GTA 6 Hidden Package Locations (325) | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=hidden-packages", publisher: "GTABase" }
   - { type: reported, title: "How To Make Money In GTA 6: Full Money-Making Guide", url: "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide", publisher: "GTABase" }
   - { type: reported, title: "Best Early Money Spots in GTA 6", url: "https://beebom.com/gta-6-best-money-spots/", publisher: "Beebom" }
   - { type: community, title: "Neon Atlas: Progress → Collections and Lucia's Time & Money stats on our PS5 (our own screenshots)", url: "https://neonatlasguide.com/guides/gta-6-collectible-cards/", publisher: "Neon Atlas", accessed: 2026-12-15 }

@@ -26,8 +26,8 @@ react to ranking swings.
 
 **Fix (we can do it)**
 - **Unverified wording:** 74 of 123 pages carry a `[!REPORTED]`/`[!UNCONFIRMED]` box and 59 say "players report / guides
-  say / reportedly" (was 94 and 73). The "Confirmed + reported" badge is on those 74 pages (was 105). At ~10 pages a
-  night that takes about 8 nights, past Dec 28. Proposal 2.
+  say / reportedly" (was 94 and 73). The "Confirmed + reported" badge is on those 74 pages (was 105). At 20 pages a
+  night that takes about 4 more nights, done around Dec 25. Proposal 2.
 - **Own pictures: 96 of 123 pages (78%).** Without: arcade, bret-target-decks, character-quiz, cocaine-flamingos,
   demolition-derby, drone-races, fishing, free-month-gta-plus, ghost-ship-lighthouse, hunting, kraken, luxury-watches,
   magazines-styles, no-flusher-tags, parachute-base-jumps, patch-notes, physical-copy-no-disc, pre-load-guide,
@@ -57,7 +57,7 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
    video, plus one line of what our play showed. First: kraken (1,751 impressions), hunting (2,002),
    strangers-and-freaks, stunt-jumps, cocaine-flamingos, luxury-watches, patch-notes (the console's version screen),
    tattoo-studios, no-flusher-tags, shooting-range. (High, needs screenshots.)
-2. **Finish removing "Reported" before Dec 28.** (a) Clean ~15 pages a night instead of 10. (b) Set the badge
+2. **Finish removing "Reported" before Dec 28.** (a) Cleanup already runs at 20 pages a night: keep it there. (b) Set the badge
    automatically from the page (no reported box = "Confirmed"). (c) **NEW:** every outside source is tagged with a
    yellow **REPORTED** label under a note saying it's reporting "we could not check", even on fully confirmed pages
    (fence shows 12); call them "Guide" or "Outlet" and drop that sentence. (d) Shorten the home page's "How to read our
