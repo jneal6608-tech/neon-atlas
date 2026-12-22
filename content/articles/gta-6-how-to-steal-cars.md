@@ -198,7 +198,7 @@ Open the map's **Robberies** or **Vehicles** tab and look under **Drop-offs**: o
 | **Granforma Zorrusso** | **$87,400** | Advanced |
 | **Truffade Thrax** | **$100,000** (the most expensive) | Advanced |
 
-**Our tip:** the free one is worth the same whatever you bring, so don't spend it on a junker. Scan a few untracked cars and take Moses the one with the highest **Cost to Register**.
+**Our tip:** the first registration is free whatever you bring, so don't spend it on a junker. Scan a few untracked cars and take Moses the one with the highest **Cost to Register**.
 
 ### What you can and can't own
 

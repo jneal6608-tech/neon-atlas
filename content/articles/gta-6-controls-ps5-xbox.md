@@ -262,7 +262,7 @@ Flying tips are in [planes and helicopters](article:gta-6-planes-helicopters), a
 | **Melee** | **Square / X** | **Circle / B** |
 | **Crouch** | **Circle / B** | **L3 / LS** |
 
-**Our pick:** stay on **Default** if this is your first GTA, because every on-screen tip and most guides use it. Pick **Classic** if your hands still remember GTA V.
+**Our pick:** stay on **Default** if this is your first GTA, because the button prompts in walkthroughs almost always assume it. Pick **Classic** if your hands still remember GTA V.
 
 ## Control settings
 

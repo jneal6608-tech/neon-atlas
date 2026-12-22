@@ -33,7 +33,7 @@ faqs:
   - { q: "How many cars can you sell per day in GTA 6?", a: "A Pay 'n' Spray buys **three** stolen cars per in-game day. Moses needs a break after each sale and has a daily limit too, so spread your cars between buyers." }
   - { q: "Can you sell boats, planes or helicopters in GTA 6?", a: "No. Nobody in the game buys boats or aircraft. You can sell **cars** and **motorcycles**." }
   - { q: "Where does the money from selling a car go?", a: "Into your **BuckMe** bank account, not your pocket cash. The Pay 'n' Spray sell screen shows the amount next to the BuckMe icon." }
-  - { q: "Which car sells for the most in GTA 6?", a: "The **Purple Drank Emerus** on **Waxman Island** sells for **$30,000 to $33,000**, depending on its condition, and has no tracker. On Randy's Wish List the **Granforma Zorrusso** pays the most: **$21,250** plus a clean-car bonus." }
+  - { q: "Which car sells for the most in GTA 6?", a: "The **Purple Drank Emerus** on **Waxman Island** sells for **$30,000 to $33,000**, depending on its condition, and has no tracker. On Randy's Wish List, a clean **Pegassi Vitello** is worth **$17,150** plus a bonus." }
 updated: '2026-12-21'
 lastVerified: '2026-12-21'
 updateLog:
@@ -130,7 +130,7 @@ Here's what fencing earned on **Lucia's** stats page in our own game, after **17
 **Cars made under 2% of her fencing money.** Her jewelry fencing alone brought in about **21 times** what her cars did. Cars are still worth doing, for three reasons:
 
 - **Early money.** In **Chapter 2**, before the Vice City fences and big robberies open, Moses is one of the few steady earners. See [how to make money](article:gta-6-how-to-make-money).
-- **Randy's list pays real money.** Wish List cars pay up to **$21,250** each, plus a clean-car bonus, and finishing it pays **$25,000** more and unlocks advanced-tracker sales.
+- **Randy's list pays real money.** Wish List cars like the Vitello (**$17,150**) pay far more than everyday ones, plus a clean-car bonus, and finishing it pays **$25,000** more and unlocks advanced-tracker sales.
 - **100% needs it.** The [100% checklist](article:gta-6-100-percent-completion) has a **Vehicles fenced: $200,000** row. At our pace that's a long way off, so it pays to sell the expensive cars, not junkers.
 
 ## Best cars to sell
@@ -140,7 +140,6 @@ Sell value is for a car in top condition.
 | Car | Sell value | Tracker | Who buys it |
 | --- | --- | --- | --- |
 | **Purple Drank Emerus** (Standout) | **$30,000 to $33,000** | None | Moses or a Pay 'n' Spray. It's at **Chatfield Storage & Logistics**, **Waxman Island**: see [free supercar](article:gta-6-waxman-island-emerus) |
-| **Granforma Zorrusso** | **$21,250** | Advanced | Randy: his first Wish List car |
 | **Pegassi Vitello** | **$17,150** | Advanced | Randy: villa garage in **Waning Sands** |
 | **Grotti Itali RSX** | **$16,600** | Advanced | Randy: **Status Auto Imports**, Bayside |
 | **Pegassi Tempesta** | **$16,300** | Advanced | Randy |
@@ -155,7 +154,6 @@ Compare the two prices on the WAiNK card. Keeping a car costs far more than you'
 | --- | --- | --- | --- |
 | **Purple Drank Emerus** | $30,000 to $33,000 | $29,900 | **Keep it.** It's one of a kind, and one of the fastest cars in the game |
 | **Pegassi Vitello** | $17,150 | $43,750 | **Sell it.** You'd pay over twice what it's worth |
-| **Granforma Zorrusso** | $21,250 | $87,400 | **Sell it.** Four times its value to keep |
 
 Where to find the Wish List cars: [Randy's Wish List](article:gta-6-randys-wish-list).
 

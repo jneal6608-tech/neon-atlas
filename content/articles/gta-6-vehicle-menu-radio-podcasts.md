@@ -92,7 +92,7 @@ Tap D-pad Left for an indicator; **hold** it for the menu.
 | **Rob a shop with a getaway car ready** | **Double-tap Triangle / Y** so the engine keeps running |
 | **Load stolen goods quickly** | Open the **Trunk** from the menu before you get out |
 | **Listen for sirens** | **Double-tap D-pad Left** to cut the radio |
-| **Stop for fuel or a phone call** | **Hazard lights**: menu only |
+| **Stop for fuel or a phone call** | **Hazard lights**, in the menu's Vehicle tab |
 
  More buttons: [controls](article:gta-6-controls-ps5-xbox), [nitrous](article:gta-6-nitrous-boost) and [fuel](article:gta-6-gas-refuel).
 

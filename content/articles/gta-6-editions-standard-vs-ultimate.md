@@ -204,7 +204,7 @@ These are the item names exactly as Rockstar lists them. They **don't all unlock
 - '95 Grotti Cheetah (a supercar: see the [cars list](article:gta-6-all-cars-list))
 - '67 Vapid Dominator Buggy (it starts Wyman's car hunt: see [Wyman's cars](article:gta-6-wymans-cars))
 - Shitzu Squalo (a pink and blue speedboat at the **Washington Beach** dock from **Chapter 4**: see [boats](article:gta-6-boats-jet-skis))
-- Ganado Retro Build (a Vapid Ganado pickup)
+- Ganado Retro Build
 - Jason's Safehouse Vehicles
 - Classic Car Collection (Wyman's five rebuilt cars: see [Wyman's cars](article:gta-6-wymans-cars))
 
@@ -215,7 +215,7 @@ These are the item names exactly as Rockstar lists them. They **don't all unlock
 | --- | --- | --- |
 | **'67 Vapid Dominator Buggy** | Ultimate | **Paradise Garage**, Paradise RV Park, northeastern **Watson Bay**, in **Chapter 2** |
 | **Shitzu Squalo** | Ultimate | Canal dock at **Washington Beach**, near the Y Hotel, from **Chapter 4** |
-| **Classic Car Collection** | Ultimate | Five wrecks to find and tow for Wyman, from **Chapter 2**: [all five](article:gta-6-wymans-cars) |
+| **Classic Car Collection** | Ultimate | Wyman's side job: scan wrecks and he rebuilds five classics, from **Chapter 2**: [all five](article:gta-6-wymans-cars) |
 | **'95 Grotti Cheetah**, **Ganado Retro Build**, **Jason's Safehouse Vehicles** | Ultimate | Added as you progress the story |
 | **'55 Vapid Stanier** | Vintage Vice City Pack | **Shore Court Garage**, Shore Drive, **Ocean Beach**, from **Chapter 3** |
 
@@ -223,7 +223,7 @@ These are the item names exactly as Rockstar lists them. They **don't all unlock
 
 ![Jason's '70 Vapid Ganado pickup truck driving at night in GTA 6, with the in-game vehicle name shown in the corner](/assets/uploads/gta-6-vapid-70-ganado.jpg)
 
-*Our own screenshot: the '70 Vapid Ganado, Jason's pickup early in the story. The Ganado Retro Build is a separate Ultimate item.*
+*Our own screenshot: the '70 Vapid Ganado, Jason's pickup early in the story. The Ultimate Edition's Ganado Retro Build carries the same model name.*
 
 **Weapons**
 - Hawk & Little Morgan Revolvers
