@@ -161,7 +161,7 @@ Details and the fake "PC download" warning are in [is GTA 6 on PC?](article:is-g
 
 The second date held. GTA VI arrived a little over **13 years** after GTA V, which came out on September 17, 2013.
 
-**What time did it unlock?** At **midnight local time** on November 19. The exception was the US PlayStation Store, which unlocked at midnight **Eastern**, so players on the West Coast could start at **9 PM Pacific on November 18**.
+**What time did it unlock?** At **midnight local time** on November 19. The US PlayStation Store listing used one time for the whole country, midnight **Eastern**, which is **9 PM Pacific on November 18**.
 
 ## Updates since launch
 
