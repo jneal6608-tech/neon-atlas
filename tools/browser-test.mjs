@@ -11,7 +11,7 @@ import { ROOT } from "../src/content.mjs";
 
 const require = createRequire(import.meta.url);
 const axeSource = fs.readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
-const PORT = 4417, BASE = `http://localhost:${PORT}`;
+const PORT = Number(process.env.TEST_PORT) || 4417, BASE = `http://localhost:${PORT}`;
 const sm = fs.readFileSync(path.join(ROOT, "dist/sitemap.xml"), "utf8");
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, "site.config.json"), "utf8")).url.replace(/\/$/, "");
 const urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(site, "")).concat(["/search/?q=pre-load", "/404.html"]);
@@ -26,7 +26,9 @@ const timings = [];
 
 for (const vp of [{ name: "desktop", width: 1366, height: 900 }, { name: "phone", width: 390, height: 844, isMobile: true, hasTouch: true }]) {
   const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: vp.isMobile, hasTouch: vp.hasTouch });
-  for (const u of urls) {
+  const queue = [...urls];
+  // four pages at a time: same checks on every page, about a quarter of the wait
+  await Promise.all(Array.from({ length: 4 }, async () => { for (let u; (u = queue.shift()); ) {
     const page = await ctx.newPage();
     const errs = [];
     // "Failed to load resource" console lines carry no URL; failed requests are checked (with URLs) via requestfailed.
@@ -46,7 +48,7 @@ for (const vp of [{ name: "desktop", width: 1366, height: 900 }, { name: "phone"
     for (const v of axe) fail(`${vp.name} ${u}`, "a11y " + v);
     for (const e of errs) fail(`${vp.name} ${u}`, e);
     await page.close();
-  }
+  } }));
   await ctx.close();
 }
 
@@ -98,6 +100,11 @@ await p.click(".checklist .ck >> nth=0");
 if (!/^1 of /.test((await p.textContent(".check-count")).trim())) fail("checklist", "tick did not update the count");
 await p.reload(); await p.waitForSelector(".checklist .ck");
 if (!(await p.isChecked(".checklist .ck >> nth=0"))) fail("checklist", "tick was not remembered after reload");
+if (!/^1 of \d+ ticked/.test((await p.textContent(".check-total")).trim())) fail("checklist", "page total did not count the tick");
+await p.click(".check-hide");
+if (await p.isVisible(".checklist tr.found >> nth=0")) fail("checklist", "Hide found left a found row showing");
+await p.click(".check-hide");
+if (!(await p.isVisible(".checklist tr.found >> nth=0"))) fail("checklist", "Show found did not bring the row back");
 await p.click(".check-clear");
 if (!/^0 of /.test((await p.textContent(".check-count")).trim())) fail("checklist", "Clear ticks did not reset the count");
 // contact form validation + mailto fallback

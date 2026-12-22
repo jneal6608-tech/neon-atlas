@@ -305,7 +305,7 @@ Bring an **automatic weapon** for the second visit: more drones come at you. Tip
 | **Check in with Kenton** | His shop, after at least 3 sets | More sites marked |
 | **Maritime Dispute** | His shop, Chapter 3 | **This Was No Boat Accident** trophy |
 
-Every site: [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
+Every site: [shipwreck treasure](article:gta-6-scuba-gear-diving).
 
 ### Cal
 

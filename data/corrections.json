@@ -2279,6 +2279,528 @@
     "GTABase",
     "GTA Boss"
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-eat-sleep-fitness",
+   "claim": "Sleep wake-up times",
+   "was": "morning, midday, evening or around midnight (one source)",
+   "now": "7:00 AM, 12:30 PM, 6:00 PM, 12:01 AM",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "Gamer Tweak",
+    "PowerPyx",
+    "FinalBoss"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-eat-sleep-fitness",
+   "claim": "In-game day length",
+   "was": "about 2h24m (reported)",
+   "now": "2 hours 24 minutes, 6 real minutes per in-game hour",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "games.gg",
+    "FinalBoss"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-eat-sleep-fitness",
+   "claim": "Heart icons on food",
+   "was": "pink/orange meaning from one source",
+   "now": "pink restores to max, orange boosts above max",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "GamesFuze",
+    "KeenGamer"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-garages-properties",
+   "claim": "Domestic Timbers garage",
+   "was": "Balsero or Salton, Chapter 3 onward, reported",
+   "now": "Balsero, Chapter 4, after Randy's list and follow-up jobs, with Raul's Tempesta registered",
+   "how": "agreement",
+   "wrongSources": [
+    "one garage list (Salton)"
+   ],
+   "rightSources": [
+    "Push Square",
+    "GTA Boss",
+    "GTABase",
+    "AlcastHQ"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-garages-properties",
+   "claim": "Del Rio Boulevard Garage code 92665 and free Growler",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTA Boss",
+    "games.gg",
+    "Dexerto",
+    "PC Gamer",
+    "AlcastHQ",
+    "own play"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-garages-properties",
+   "claim": "Southside Storage, code 1010",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GamesRadar+",
+    "PowerPyx",
+    "GTABase",
+    "AlcastHQ"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-garages-properties",
+   "claim": "Five safehouses",
+   "was": "reported from one source",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Beebom",
+    "games.gg",
+    "iGeeksBlog",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-garages-properties",
+   "claim": "Boats can be stored",
+   "was": "guides disagree",
+   "now": "boats can't be registered or kept",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "Dot Esports",
+    "games.gg",
+    "Esports.gg"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-healing-body-armor",
+   "claim": "Zombix price and carry limits",
+   "was": "sold at stores, no price or limit",
+   "now": "$15; carry 5 Zombix and 3 adrenaline; adrenaline isn't sold",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PlayDay",
+    "GamesFuze",
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-healing-body-armor",
+   "claim": "Regeneration stops at the white line",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "GamesFuze",
+    "PlayNews",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-save",
+   "claim": "Where the autosave goes",
+   "was": "guides disagree",
+   "now": "its own slot, separate from the 15",
+   "how": "agreement",
+   "wrongSources": [
+    "VGC"
+   ],
+   "rightSources": [
+    "GTABase",
+    "GTA Boss",
+    "Dexerto",
+    "Beebom",
+    "Mobalytics",
+    "Dot Esports"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-save",
+   "claim": "Loading an older save",
+   "was": "reported to overwrite the autosave",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTA Boss",
+    "Dexerto",
+    "Mobalytics"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-fence-stolen-goods",
+   "claim": "Moses refuses cars stolen near his garage",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "games.gg",
+    "MeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-fence-stolen-goods",
+   "claim": "Repairing before Randy",
+   "was": "gas station 'just north' of the showroom",
+   "now": "gas station across the road from the showroom",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "games.gg",
+    "Eurogamer"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-fence-stolen-goods",
+   "claim": "Pay ratings per fence",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "Beebom",
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-steal-cars",
+   "claim": "Pay 'n' Spray sales limit",
+   "was": "daily limit, three per one source",
+   "now": "three stolen cars per in-game day",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PC Gamer",
+    "Game8",
+    "games.gg",
+    "MeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-steal-cars",
+   "claim": "Advanced trackers can be registered",
+   "was": "one source places it in Chapter 4",
+   "now": "Chapter 4, after the Mamba GT delivery",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom table (Chapter 3)"
+   ],
+   "rightSources": [
+    "GTABase",
+    "Game Rant",
+    "Gfinity",
+    "Insider Gaming"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-steal-cars",
+   "claim": "First registration",
+   "was": "reportedly free",
+   "now": "free with Moses",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "games.gg",
+    "GTA Boss",
+    "MeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-steal-cars",
+   "claim": "You can't buy cars",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "MeowDB",
+    "GTA Boss",
+    "Esports.gg"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-steal-cars",
+   "claim": "Highest registration fee",
+   "was": "reportedly up to $100,000",
+   "now": "$100,000 for the Truffade Thrax",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "games.gg",
+    "MeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-vehicle-menu-radio-podcasts",
+   "claim": "Quick controls while driving",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "Beebom",
+    "GTABase",
+    "PC Gamer",
+    "Gfinity",
+    "Push Square",
+    "GTA Boom"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-vehicle-trackers",
+   "claim": "When advanced trackers can be removed",
+   "was": "Chapter 4 per most guides, Chapter 3 per one",
+   "now": "Chapter 4",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "GTABase",
+    "Game Rant",
+    "Gfinity",
+    "Insider Gaming"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-vehicle-trackers",
+   "claim": "What a standard tracker does",
+   "was": "guides disagree",
+   "now": "alerts the police when the car stops",
+   "how": "agreement",
+   "wrongSources": [
+    "Gfinity"
+   ],
+   "rightSources": [
+    "GTABase",
+    "Beebom",
+    "Insider Gaming",
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-sell-cars",
+   "claim": "Moses and standard trackers",
+   "was": "guides disagree",
+   "now": "Moses never takes a tracked car",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "GTA Boss",
+    "games.gg",
+    "Beebom",
+    "PowerPyx",
+    "MeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-sell-cars",
+   "claim": "Boats and aircraft can't be sold",
+   "was": "one source",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "Esports.gg",
+    "MeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-controls-ps5-xbox",
+   "claim": "Flip an overturned vehicle",
+   "was": "guides differ on the steps",
+   "now": "L3 / LS, then hold Square / X",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "Beebom",
+    "GTA Boom",
+    "Gfinity"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-controls-ps5-xbox",
+   "claim": "Aircraft, bicycle, swimming and parachute buttons",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "Beebom",
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-controls-ps5-xbox",
+   "claim": "Let your partner drive",
+   "was": "two sources",
+   "now": "hold D-pad right, then X / A",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "Beebom",
+    "Push Square"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-map-leonida-regions",
+   "claim": "Size of the map",
+   "was": "Rockstar has not confirmed an official map size",
+   "now": "Rockstar says it is about twice the size of GTA 5's map",
+   "how": "rockstar",
+   "wrongSources": [
+    "GTABase (1.7x)"
+   ],
+   "rightSources": [
+    "Dexerto",
+    "Beebom",
+    "Insider Gaming",
+    "IBTimes UK"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-missables",
+   "claim": "Magazines found in Key Lento",
+   "was": "Passion B.C., Lethal by Design, Ashes of Glory",
+   "now": "Ashes of Glory, Lethal By Design, Orca: A Whole Different Animal, Body Copy, Off the Hook",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Playday",
+    "Skycoach",
+    "U7BUY",
+    "Stealthy Gaming (Body Copy)"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-scuba-gear-diving",
+   "claim": "Whether Ocio is one of Kenton's sets",
+   "was": "Open question",
+   "now": "No: 7 sets, 41 items; Ocio is not a set",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTA Boss",
+    "NoobFeed",
+    "Map Master",
+    "NeonLightsMedia"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-random-events",
+   "claim": "Do random events repeat",
+   "was": "Some do",
+   "now": "Interactive events happen once: finish one and it does not return. Drive past = short cooldown, watch and leave = longer",
+   "how": "rockstar",
+   "wrongSources": [],
+   "rightSources": [
+    "Steven Messinger (Rockstar) to Destructoid, via Timesaver",
+    "GIGA",
+    "NeonLightsMedia"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-random-events",
+   "claim": "How many random events there are",
+   "was": "555 spots",
+   "now": "Over 1,000 encounters; close to 500 ambient events across 12,500 spots",
+   "how": "rockstar",
+   "wrongSources": [
+    "GTABase pin count"
+   ],
+   "rightSources": [
+    "Dan Van Zant and Steven Messinger (Rockstar), via Timesaver",
+    "GIGA",
+    "NeonLightsMedia"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-hidden-packages",
+   "claim": "Hidden packages by area",
+   "was": "325 hidden packages listed by area",
+   "now": "No hidden packages collectible exists; page lists four agreed stashes instead",
+   "how": "own-play",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "Own Progress screen",
+    "games.gg"
+   ]
   }
  ]
 }

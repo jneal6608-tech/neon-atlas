@@ -9,7 +9,7 @@ publishedAt: '2026-12-08T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 underwater discoveries
 publishDate: '2026-12-08'
-related: [gta-6-scuba-gear-diving, gta-6-shipwreck-treasure-kenton, gta-6-collectibles]
+related: [gta-6-scuba-gear-diving, gta-6-collectibles]
 sources:
   - { type: reported, title: "All 33 Underwater Discovery Locations in GTA 6 | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=underwater", publisher: "GTABase" }
   - { type: reported, title: "GTA 6: All 33 Underwater Discoveries & Locations Guide", url: "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide", publisher: "Gfinity" }
@@ -39,7 +39,7 @@ faqs:
 - **Scuba gear.** It unlocks as you progress the story, in **Chapter 1**, when **Kenton** of the **Island Dreams** dive shop in **Key Lento** starts giving you dive jobs. You put it on at the back of a boat that carries it. See [scuba gear](article:gta-6-scuba-gear-diving).
 - **A boat.** Kenton's own dive boat, the **Huntress**, sits at his shop, and players report it can **anchor** and use **autopilot**. Any fast boat or dinghy works for hopping between sites. See [boats and jet skis](article:gta-6-boats-jet-skis).
 - **A speargun.** Kenton's first job also hands you the **Arras Bullhead** speargun, players report. You'll want it for sharks.
-- The **metal detector** isn't needed for discoveries, only for [Kenton's treasure](article:gta-6-shipwreck-treasure-kenton).
+- The **metal detector** isn't needed for discoveries, only for [Kenton's treasure](article:gta-6-scuba-gear-diving).
 
 ## How a discovery counts
 
@@ -125,7 +125,7 @@ That's **33**: 6 Kenton wrecks, 13 other wrecks and aircraft, 5 Burg facilities,
 
 ## Kenton's treasure is a separate list
 
-Six of the discoveries are **Kenton's wrecks**, so you'll tick those off while treasure hunting. But his **treasure sets** are their own collection (**5 of 7** sets for 100%), and games.gg reports the **Belpoint Strait** treasure site **isn't a discovery** at all: it has no wreck. All the set items are in our [shipwreck treasure guide](article:gta-6-shipwreck-treasure-kenton).
+Six of the discoveries are **Kenton's wrecks**, so you'll tick those off while treasure hunting. But his **treasure sets** are their own collection (**5 of 7** sets for 100%), and games.gg reports the **Belpoint Strait** treasure site **isn't a discovery** at all: it has no wreck. All the set items are in our [shipwreck treasure guide](article:gta-6-scuba-gear-diving).
 
 ## 100%, challenges and rewards (reported)
 

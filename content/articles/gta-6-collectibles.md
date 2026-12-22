@@ -141,7 +141,7 @@ lastVerified: '2026-12-20'
 | **Magazines, books and comics** | **34** (27 reads + 7 Book Swaps) | **30** | [Magazines and styles](article:gta-6-magazines-styles) |
 | **Underwater discoveries** | **33** | **All 33** | [Underwater discoveries](article:gta-6-underwater-discoveries), [scuba diving](article:gta-6-scuba-gear-diving) |
 | **Meditations** | **18** | **15** | [Meditation spots](article:gta-6-meditation-spots) |
-| **Kenton's treasure sets** | **7** sets | **5** sets | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| **Kenton's treasure sets** | **7** sets | **5** sets | [Shipwreck treasure](article:gta-6-scuba-gear-diving) |
 | **Secret radio playlists** | **2** (unlocked by scanning posters) | **Both** | [Radio stations](article:gta-6-radio-stations) |
 | **AHOL street art** | **112** | Not on the list | [WAiNK scan locations](article:gta-6-waink-scan-locations) |
 | **1010 murals** | **5** (photographed with the phone camera) | Not on the list | [1010 murals](article:gta-6-1010-murals) |
@@ -202,5 +202,5 @@ The same list also asks for gold medals in **10 of the 13** Race Challenges. The
 - **Collect as you play the story.** Every 100% target can still be reached after the story. Our location guides note any single item that moves or locks, with chapter numbers.
 - **Use Focus (L3 + R3)** to spot collectibles and animals nearby.
 - **Keep WAiNK handy** (hold **D-pad Up**): it scans landmarks, tags, billboards, street art, style magazines and cars. See the [WAiNK car scanner](article:gta-6-waink-app-car-scanner).
-- **Hand Kenton's finds back to him** to move his treasure sets on; see [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
+- **Hand Kenton's finds back to him** to move his treasure sets on; see [shipwreck treasure](article:gta-6-scuba-gear-diving).
 - **Collectibles add a lot of time:** see [how long to beat GTA 6](article:gta-6-how-long-to-beat). The regions are in our [map guide](article:gta-6-map-leonida-regions).

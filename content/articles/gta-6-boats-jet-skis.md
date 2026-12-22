@@ -114,7 +114,7 @@ GTA Boss also marks a marina at **Watson Bay** (Mariana County) that isn't on GT
 | --- | --- | --- |
 | **Jet ski** | Seashark Hydroblast, Seashark Azure | Speed and fun. GTABase ranks the **Seashark Hydroblast** top of all boats |
 | **Speedboat** | Dingus Como, Shitzu Squalo | Crossing open water fast, reaching islands |
-| **Dive boat** | Kenton's Sea Enchantress, Rugger Fortune | [Scuba diving](article:gta-6-scuba-gear-diving), [Kenton's treasure](article:gta-6-shipwreck-treasure-kenton) and [underwater discoveries](article:gta-6-underwater-discoveries): they carry scuba gear |
+| **Dive boat** | Kenton's Sea Enchantress, Rugger Fortune | [Scuba diving](article:gta-6-scuba-gear-diving), [Kenton's treasure](article:gta-6-scuba-gear-diving) and [underwater discoveries](article:gta-6-underwater-discoveries): they carry scuba gear |
 | **Fishing boat** | Jason's boat | [Fishing](article:gta-6-fishing) trips around the Keys |
 | **Airboat** | Airgator Airboat 09 | Swamps and shallow water in Grassrivers |
 | **Yacht** | Big yachts at Leaf Links | Showing off. Needs the key cloner |
@@ -181,7 +181,7 @@ Boats use the same buttons as a car, games.gg reports:
 
 ## Can you buy, keep or register a boat?
 
-- **Buy:** no. There's **no boat shop** in Leonida. See [can you buy cars](article:gta-6-can-you-buy-cars).
+- **Buy:** no. There's **no boat shop** in Leonida. You own things by stealing and registering them, and boats can't be registered (below).
 - **Register:** no. Unlike cars, you **can't register** a boat at Pay 'n' Spray or with Moses, so it has no tracker and isn't kept as yours.
 - **Store:** guides disagree. GTABase lists **Washington Beach Marina** as a free marina property where you can store boats; games.gg and Dot Esports say a parked boat may simply be gone when you come back. Until we test it, remember where you left yours. More in our [garages guide](article:gta-6-garages-properties).
 
