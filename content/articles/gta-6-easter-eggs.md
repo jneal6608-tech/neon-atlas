@@ -1,17 +1,18 @@
 ---
 title: "GTA 6 Easter Eggs: Tommy Vercetti's Outfit, the Jet Ski Dog and More"
 seoTitle: "GTA 6 Easter Eggs: Vice City Portal & Jet Ski Dog"
-description: "GTA 6 easter eggs: the Vice City portal and Tommy's shirt, the Jet Ski Dog's $1,200, a Fast & Furious car, Bigfoot, the UFO and the Gliding Man towers."
-answer: "Five of GTA 6's best easter eggs: a **portal to the 2002 Vice City** that unlocks **Tommy Vercetti's Hawaiian shirt and a motorbike** (start at the radio tower in **Key Lento**), **Cool Dog**, the jet-ski dog in **Gambit Bay** who leads you to about **$1,200**, a **Fast & Furious tribute car** in a **Vespucci Island** villa garage, **Bigfoot** by **Cottonmouth Lake**, a **UFO** at night in **Kelly County** from Chapter 2, and the unsolved **Gliding Man** mystery at four fire towers on **Mount Kalaga**."
+description: "GTA 6 easter eggs: the Vice City portal and Tommy's shirt, the Jet Ski Dog's $1,200, the musical road, a Fast & Furious car, Bigfoot, the UFO and more."
+answer: "GTA 6's best easter eggs: a **portal to the 2002 Vice City** that unlocks **Tommy Vercetti's Hawaiian shirt and a motorbike** (start at the radio tower in **Key Lento**), **Cool Dog**, the jet-ski dog in **Gambit Bay** who leads you to about **$1,200**, a **Fast & Furious tribute car** in a **Vespucci Island** villa garage, **Bigfoot** by **Cottonmouth Lake**, a **UFO** at night in **Kelly County** from Chapter 2, the **musical road** on **Interstate 297** by Millport that plays the GTA III theme, **glowing meteorites** you can sell, and the unsolved **Gliding Man** mystery at four fire towers on **Mount Kalaga**."
 category: gameplay
 status: published
 publishedAt: '2026-12-03T23:59:30Z'
 confidence: confirmed
 targetQuery: gta 6 easter eggs
 publishDate: '2026-12-03'
-updated: '2026-12-20'
-lastVerified: '2026-12-20'
+updated: '2026-12-21'
+lastVerified: '2026-12-21'
 updateLog:
+  - { date: '2026-12-21', note: 'Added the musical road on Interstate 297 with a clip of the tune, and the glowing meteorites with the Mount Kalaga crater. Added both to the checklist.' }
   - { date: '2026-12-20', note: 'Added the Gliding Man fire tower mystery on Mount Kalaga with a night route, the three logbooks, the one-time shed and the Moreau radio. Re-checked the rest: kept only details that several guides agree on, named the substation areas they agree on, and took out the bike name, the Toy Story snake and other single-source details.' }
   - { date: '2026-12-19', note: 'Re-checked every easter egg. Added a tick-off list of the five, the 12 substations in order with the area and button for each, and our own photo of the Vintage Vice City Pack text that names Tommy Vercetti. Softened the claim that the portal never appears for Lucia (we could not confirm it), named the dog (Cool Dog), and added the Bigfoot knock-out scene and the snake in the Fast & Furious car.' }
   - { date: '2026-12-14', note: 'The UFO is the start of a three-part alien quest: it gives the The Truth Is Out There trophy and, once finished, permanent Health, Stamina and Focus boosts (we had said no reward). Linked our new UFO, Ghost Ship and Tenebrae Lux guides.' }
@@ -42,15 +43,24 @@ sources:
   - { type: reported, title: "How to Find Watchtower Gliding Man Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", publisher: "NoobFeed" }
   - { type: reported, title: "Gliding Man in GTA 6: shed code, logbooks and radio", url: "https://esports.ru/gta-6/guides/gta-6-zagadka-gliding-man/", publisher: "Esports.ru" }
   - { type: reported, title: "GTA 6's Biggest Unsolved Mystery (gameplay video)", url: "https://www.youtube.com/watch?v=_P7Nz-586Ik", publisher: "toaster" }
+  - { type: reported, title: "How to find the GTA 6 musical road", url: "https://www.u7buy.com/blog/gta-6-musical-road/", publisher: "U7BUY" }
+  - { type: reported, title: "GTA 6 musical road (gameplay video)", url: "https://www.youtube.com/watch?v=u8BoPZq8XaU", publisher: "The Easter Egg Hunter" }
+  - { type: reported, title: "GTA 6 musical road (gameplay video)", url: "https://www.youtube.com/watch?v=2UtD-91Xh7s", publisher: "DarkViperAU" }
+  - { type: reported, title: "GTA 6 musical road location (gameplay video)", url: "https://www.youtube.com/watch?v=hWhARJTxVqU", publisher: "Postmode" }
+  - { type: reported, title: "GTA 6 Meteorite Locations", url: "https://theclick.gg/gta-6-meteorite-locations", publisher: "TheClick" }
+  - { type: reported, title: "GTA 6 Mount Kalaga: location, collectibles and mystery", url: "https://gamingpromax.com/gta-6-mount-kalaga-location-collectibles-mystery/", publisher: "GamingProMax" }
+  - { type: reported, title: "GTA 6 Meteorite guide", url: "https://mapmaster.io/games/grand-theft-auto-6/guides/Meteorite", publisher: "Map Master" }
+  - { type: reported, title: "GTA 6 Meteorites: Where to Find and Sell", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-meteorites-where-to-find-and-sell/", publisher: "games.gg" }
 faqs:
   - { q: "How do you get Tommy Vercetti's outfit in GTA 6?", a: "Switch on the radio tower in **Key Lento**, activate all **12 LPL substations** in order, then go to **Reactor 2** at the T.H. Power Station east of Hamlet between **7 PM and 6 AM**. A portal takes you to the 2002 Vice City, and you come back with his **Hawaiian shirt** and a **motorbike**." }
   - { q: "Is the Vintage Vice City Pack the same as the Tommy Vercetti easter egg?", a: "No. The pack is a paid add-on whose **weapon pattern** is inspired by Tommy Vercetti's palm tree shirt. The easter egg is free and gives you the shirt itself and a bike." }
   - { q: "Where is the jet ski dog in GTA 6?", a: "Take a boat into **Gambit Bay**, jump in and swim away from it. After a few minutes **Cool Dog** rides up on a jet ski; stay on and he takes you to an island where a dog digs up a wallet with about **$1,200**." }
   - { q: "Is Bigfoot in GTA 6?", a: "Yes. Leonida's Bigfoot, the **Skunk Ape**, shows up by the road at **Cottonmouth Lake**, south of Hamlet, from **Chapter 1**." }
+  - { q: "Where is the musical road in GTA 6?", a: "On **Interstate 297** just south of **Millport**, by **Exit 1** and the Kelly County Fireworks billboard. Put your wheels on the rumble strips beside the central divider and they play the **Grand Theft Auto III** theme." }
   - { q: "What is the Gliding Man in GTA 6?", a: "An unsolved mystery at **four fire towers** around **Mount Kalaga** in Lummox County. Three towers hold **logbooks** about lights, radio voices and a gliding figure over **Moreau Tower**, which burned down. At night Moreau's **radio** plays static. There is no reward and it isn't on the 100% list." }
   - { q: "Is there a UFO in GTA 6?", a: "Yes. From **Chapter 2**, look at night on the back roads of **Kelly County** near Port Gellhorn for a car with its doors open and lights flashing. It starts a three-part alien quest." }
 ---
-**Rockstar hid some great secrets in Leonida, and a couple of them give you real rewards.** Here are five of the best open-world easter eggs, plus the biggest unsolved mystery on the map, with where they are and how to trigger them, and no story spoilers.
+**Rockstar hid some great secrets in Leonida, and a couple of them give you real rewards.** Here are seven of the best open-world easter eggs, plus the biggest unsolved mystery on the map, with where they are and how to trigger them, and no story spoilers.
 
 > [!CONFIRMED]
 > - **Vice City portal:** it starts at the **Badger R&D radio tower** in **Key Lento**. You then activate **12 LPL substations** in a fixed order (their painted letters spell **LIFE IS PASSING ME BY**, a GTA Vice City cheat), get a text reading **"U-235 REACTOR2 19-06"**, and go to **Reactor 2** at the **T.H. Power Station** east of Hamlet between **7 PM and 6 AM**. The portal leads to the **Malibu Club** from the 2002 game, and you come back with **Tommy Vercetti's Hawaiian shirt** and a **motorbike**.
@@ -58,6 +68,8 @@ faqs:
 > - **Fast & Furious car:** a green tribute to Paul Walker's Eclipse sits in a **villa garage on Vespucci Island**, free to take as soon as you can explore.
 > - **Bigfoot:** the **Skunk Ape** appears by the road at **Cottonmouth Lake**, south of Hamlet, from **Chapter 1**. It runs off and leaves a wooden effigy that knocks you out for a short scene.
 > - **UFO:** from **Chapter 2**, at **night**, on the back roads of **Kelly County**; it starts a three-part alien quest with the **The Truth Is Out There** trophy and permanent stat boosts.
+> - **Musical road:** the rumble strips beside the central divider of **Interstate 297**, by **Exit 1** just south of **Millport**, play the **GTA III** theme when you drive on them.
+> - **Meteorites:** glowing purple rocks lie around Leonida. The easiest is in a smoking crater at **Hillside Campsite** on **Mount Kalaga**, and each one sells for about **$50**.
 > - **Gliding Man:** four fire towers around **Mount Kalaga** in Lummox County. Three hold logbooks, one shed opens only once, and the burned **Moreau Tower** has a radio that plays static at night. It is unsolved and gives no reward.
 
 Easter eggs can be finicky: if one doesn't trigger, try a different time of day or reload.
@@ -72,6 +84,8 @@ Easter eggs can be finicky: if one doesn't trigger, try a different time of day 
 | **Fast & Furious car** | Villa garage, **Vespucci Island** | As soon as you can explore | A free tribute car |
 | **Bigfoot** (Skunk Ape) | Road by **Cottonmouth Lake**, south of Hamlet | From **Chapter 1** | A short scene; leads into Kirk's Skunk Ape jobs |
 | **UFO** | Back roads of **Kelly County** near Port Gellhorn | **Night**, from **Chapter 2** | Trophy, then permanent Health, Stamina and Focus boosts |
+| **Musical road** | Interstate 297, Exit 1, just south of **Millport** | Any time | None: it plays the GTA III theme |
+| **Mount Kalaga meteorite** | Smoking crater at **Hillside Campsite**, south-west of Dawson Dam | Any time; the glow is easiest to spot at **night** | A meteorite worth about **$50** |
 | **Gliding Man** | Four fire towers around **Mount Kalaga**, Lummox County | Logbooks any time; Moreau radio at **night** | None: an unsolved mystery |
 
 ## Vice City portal: Tommy Vercetti's shirt and bike
@@ -138,6 +152,29 @@ The sighting ties into **Kirk's** Skunk Ape side jobs: see [Strangers and Freaks
 
 From **Chapter 2**, drive the **back roads of Kelly County** near Port Gellhorn at **night**. A car with its **doors open and lights flashing** marks the spot (your own lights flicker as you get close). Follow the trail of belongings into the woods and head for the **bright light**. It unlocks the hidden **The Truth Is Out There** trophy and starts a **three-part alien quest** that ends with **permanent Health, Stamina and Focus boosts**. Every step, the code and the base are in our [UFO and alien quest guide](article:gta-6-ufo-aliens).
 
+## The musical road: Interstate 297 by Millport
+
+Part of the highway plays a tune. The rumble strips on **Interstate 297** are cut so that your tyres hum the **Grand Theft Auto III theme**, the same jingle Claude's pager plays in that game.
+
+1. Head for **Millport** in northern Leonida and set a marker on **Exit 1**, the Millport turn-off on **I-297**, just south of town. The sign lists **628 West, Millport and Moreau**.
+2. Look for the **"WE GOT IT!"** billboard for **Kelly County Fireworks**. The musical strips are right by it.
+3. Move to the **inner lane, next to the central divider**, and turn your **radio off**.
+4. Put your wheels on the **rumble strips** beside the yellow line and keep a steady speed until the tune ends.
+
+{{theirvideo:u8BoPZq8XaU@1:40-1:55|The rumble strips on Interstate 297 playing the GTA III theme|The Easter Egg Hunter}}
+
+If the notes come out jumbled, turn round and run the strips the other way, watching for oncoming traffic. Bikes and small cars make it easier to stay on the line. There's no reward or trophy for it, but it's right on the way if you're heading up to Mount Kalaga for the two secrets below.
+
+## Glowing meteorites and the Mount Kalaga crater
+
+Leonida has **meteorites** you can pick up: rocks that glow purple-pink, much easier to see after dark. They aren't a quest. Each one is a separate find, there's no in-game counter for them, and they don't count toward 100%.
+
+**The one to see first** is the crash site at **Hillside Campsite**, on the slope **south-west of Dawson Dam** in **Mount Kalaga National Park**. Look for **purple smoke** rising over a crater next to wrecked tents, walk up to the rock and press **Triangle / Y** to take it. It's separate from the stone circle at the mountain's summit.
+
+**The best cluster** is at **Selkie Hole** in **Emerald Springs**: **five meteorites** in a flooded cave. You need [scuba gear](article:gta-6-scuba-gear-diving) for that one.
+
+**What they're worth:** about **$50 each**. Sell them at a **pawn shop**, under Collectible Items, or to **Kenton** in Key Lento once his shop buys from you. That's pocket change, so grab them when you pass one rather than making a trip of it.
+
 ## The Gliding Man: an unsolved mystery on Mount Kalaga
 
 Up in **Mount Kalaga National Park** in Lummox County, in the far north of Leonida, four old **fire lookout towers** tell a story through the logbooks their rangers left behind. Nobody has found an ending or a reward yet, and it isn't on the 100% list, but it's the mystery players keep going back to. It is a side secret with no story spoilers, and you can do it whenever you can reach the mountain.
@@ -159,7 +196,7 @@ Up in **Mount Kalaga National Park** in Lummox County, in the far north of Leoni
 3. Climb **Stone Hills**, read the code off the note on the board, then go down and open the shed. **Read everything before you step out**: the door changes to a red **KEEP OUT!!** sign and won't open again, even with the right code.
 4. Get to **Moreau** after dark and wait on the top platform by the radio. From about **10 PM** it starts playing strange static, and the noise builds the closer the clock gets to **3 AM**, the hour of the fire in the logbooks. If nothing plays, try another night.
 
-{{theirvideo:_P7Nz-586Ik@2:22-2:48|The burned Moreau tower at night: the radio static on the top platform, then the cave below it|toaster}}
+**What Moreau looks like at night:** the tower is a blackened metal frame with open sky above it. Climb to the top platform, stand next to the radio and turn your own car radio and music off so you can hear the static build. There's a cave in the rock below the tower as well, with a **meteorite** inside to pick up.
 
 **What's still open.** Nobody has found a step after the Moreau radio, and there's no prize at the end. Go for the atmosphere: on a foggy night up there it's the creepiest place in Leonida. The game's alien side quest is a separate thing: see our [UFO and alien quest guide](article:gta-6-ufo-aliens).
 
