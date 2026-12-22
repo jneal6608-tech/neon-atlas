@@ -191,7 +191,7 @@ Grouped by the part of the map they're in. Area names are the ones the map sites
 | **Watson Bay Safe House** (hideout) | Watson Bay | **1819** | Last line of an email on the **kitchen computer** |
 | **Marina warehouse** | Watson Bay | 0135 | Upstairs office; one map only |
 | **Wrecked ship** | Watson Bay | - | One player reports **0521** |
-| **Reinforced safe on a boat** | Watson Bay | - | Opens after Kenton's jobs. See [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| **Reinforced safe on a boat** | Watson Bay | - | Opens after Kenton's jobs. See [shipwreck treasure](article:gta-6-scuba-gear-diving) |
 | **Belpoint shipwreck** | Belpoint | 731997 or 4242 | Guides disagree: check **behind the painting**. A **watch** is inside; see [luxury watches](article:gta-6-luxury-watches) |
 | **Southwind gas station** | Southwind | changes | About **$458**; players say you can just break it open |
 

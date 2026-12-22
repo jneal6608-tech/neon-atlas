@@ -15,7 +15,7 @@ status: published
 featured: true
 featuredRank: 5
 publishedAt: '2026-11-22T22:16:25Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 rob stores
 publishDate: '2026-11-22'
 related:
@@ -294,5 +294,5 @@ See the [trophy list](article:gta-6-trophy-list).
 
 - **Bank your cash** after a robbery: you lose the cash you carry if you die or get busted, and you can only carry **$20,000** per character. See [beginner tips](article:gta-6-beginner-tips).
 - A **silenced pistol** makes it less likely the cops come running: get one free early with our [Assassin Nipper guide](article:gta-6-silenced-pistol-assassin-nipper).
-- Keep a **spare outfit** in your trunk and change once you're clear. A [Pay 'n' Spray](article:gta-6-can-you-buy-cars) respray makes a car police know unrecognisable.
+- Keep a **spare outfit** in your trunk and change once you're clear. A [Pay 'n' Spray](article:gta-6-pay-n-spray-mod-shops) respray makes a car police know unrecognisable.
 - Loot from bigger jobs needs a buyer: [where to sell stolen goods](article:gta-6-fence-stolen-goods). More money ideas: [how to make money](article:gta-6-how-to-make-money).

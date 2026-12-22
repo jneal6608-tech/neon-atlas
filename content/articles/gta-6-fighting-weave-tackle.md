@@ -17,7 +17,7 @@ status: published
 featured: true
 featuredRank: 1
 publishedAt: '2026-11-19T21:21:11Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: how to fight in gta 6
 publishDate: '2026-11-19'
 related:

@@ -6,7 +6,7 @@ answer: "**Yes.** Press **D-pad Up** while driving and the phone comes up in a *
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:13:55Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 phone while driving
 publishDate: '2026-11-19'
 related: [gta-6-phone-apps, gta-6-first-person-mode, gta-6-waink-app-car-scanner]

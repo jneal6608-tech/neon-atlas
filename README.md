@@ -73,7 +73,7 @@ Only **published** and **needs-updating** appear on the site; *needs-updating* s
 - Label claims with callouts: `> [!CONFIRMED]`, `> [!REPORTED]`, `> [!UNCONFIRMED]`, `> [!PREDICTED]`, `> [!NOTE]`, `> [!WARNING]`.
 - **Confirmed** means Rockstar said it, our own play showed it, or it is *confirmed by agreement*: three or more independent trusted outlets that played the game report the same specific detail, none contradicts it, and we've checked it (list them all in the frontmatter `sources:`; the page just states the fact, with no source count). Anything less stays **reported**.
 - **Spoilers (rule): every story spoiler goes in a `> [!SPOILER]` box**, which stays hidden until the reader clicks "View spoiler". Write `> [!SPOILER]` on its own line, then the spoiler text, every line starting with `> `. Keep spoilers out of titles, descriptions, quick answers, headings, images and thumbnails. A FAQ whose answer is a spoiler ends its question with "(spoilers)". `npm run check` fails if a spoiler is only behind a "Spoilers" warning.
-- Every published article needs `sources`, `lastVerified` and a `confidence` label.
+- Every published article needs `sources`, `lastVerified`. The title badge is worked out from the page: an open reported or unconfirmed claim makes it "Confirmed + reported", none makes it "Confirmed".
 
 ## Images and engagement features
 

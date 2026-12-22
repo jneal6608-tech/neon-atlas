@@ -6,7 +6,7 @@ answer: "Hunting **unlocks in Chapter 2** through a side mission as you progress
 category: gameplay
 status: published
 publishedAt: '2026-11-22T23:47:22Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 hunting
 publishDate: '2026-11-22'
 updated: '2026-12-20'
