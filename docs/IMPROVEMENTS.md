@@ -27,15 +27,14 @@ react to ranking swings.
 **Fix (we can do it)**
 - **Unverified wording:** 74 of 123 pages carry a `[!REPORTED]`/`[!UNCONFIRMED]` box and 59 say "players report / guides
   say / reportedly" (was 94 and 73). The "Confirmed + reported" badge is on those 74 pages (was 105). At 20 pages a
-  night that takes about 4 more nights, done around Dec 25. Proposal 2.
+  night that takes about 4 more nights, done around Dec 25.
 - **Own pictures: 96 of 123 pages (78%).** Without: arcade, bret-target-decks, character-quiz, cocaine-flamingos,
   demolition-derby, drone-races, fishing, free-month-gta-plus, ghost-ship-lighthouse, hunting, kraken, luxury-watches,
   magazines-styles, no-flusher-tags, parachute-base-jumps, patch-notes, physical-copy-no-disc, pre-load-guide,
   president-russo, secret-bunker-tank, shooting-range, stealth-whistle-tag, strangers-and-freaks, stunt-jumps,
   tattoo-studios, ufo-aliens, wymans-cars. Proposal 1.
-- **Near-empty sections:** News shows 1 card, Characters 2. Proposal 3.
-- **Short pages the thin tool exempts:** first-10-minutes (194 words + our video), character-quiz. Proposal 8.
-- Privacy page dated Nov 15 (proposal 9); "Live" with a red dot reads as launch week (proposal 10).
+- **Short pages the thin tool exempts:** first-10-minutes (194 words + our video), character-quiz.
+- Privacy page dated Nov 15 (proposal 5); "Live" with a red dot reads as launch week (proposal 6).
 
 **Needs me (only the user can do it)**
 - Screenshots for the 27 pages above (one cover + one inline each). Still frames may come **only from our own videos**,
@@ -57,50 +56,35 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
    video, plus one line of what our play showed. First: kraken (1,751 impressions), hunting (2,002),
    strangers-and-freaks, stunt-jumps, cocaine-flamingos, luxury-watches, patch-notes (the console's version screen),
    tattoo-studios, no-flusher-tags, shooting-range. (High, needs screenshots.)
-2. **Finish removing "Reported" before Dec 28.** (a) Cleanup already runs at 20 pages a night: keep it there. (b) Set the badge
-   automatically from the page (no reported box = "Confirmed"). (c) **NEW:** every outside source is tagged with a
-   yellow **REPORTED** label under a note saying it's reporting "we could not check", even on fully confirmed pages
-   (fence shows 12); call them "Guide" or "Outlet" and drop that sentence. (d) Shorten the home page's "How to read our
-   labels" box: it lists Unconfirmed, Prediction and Fan theory, and "three or more independent trusted outlets", which
-   the "readers never see source counts" rule rules out. (High, small.)
-3. **Fix the near-empty News and Characters sections.** List the live updates page as a News card, or fold News into
-   "Latest". Give Characters the relationship-levels, how-to-switch and strangers-and-freaks guides. (High for the
-   review, small.)
-4. **NEW: Group the big category pages.** Gameplay is 64 equal cards in one list, **31,900 px** on a phone (about 38
-   screens). Add topic groups (Money, Police, Fighting & weapons, Activities, Secrets, Phone & menus) with jump chips on
-   top and compact picture-left rows on phones. (High for browsing, medium.)
-5. **Compact table cards on phones.** Each row is a ~250–320 px card with the tick box and "#" on lines of their own:
-   stunt-jumps is 52,800 px, easter-eggs 27,800, and the 7 fences take almost 2,000. Put tick + name on one line, small
-   values side by side, and add "Hide found" and a page-wide total. (High, small.)
-6. **Next step before the sources on phones.** Move "Up next" above Sources, or fold Sources into a
+2. **Next step before the sources on phones.** Move "Up next" above Sources, or fold Sources into a
    `<details>` that stays in the HTML; show 3 compact related cards, not 6 big ones. (Medium-high, small.)
-7. **NEW: Don't show the same picture twice.** On about 35 pages the first inline picture is the cover again (fence,
+3. **NEW: Don't show the same picture twice.** On about 35 pages the first inline picture is the cover again (fence,
    random-events, wanted-level, how-to-steal-cars, healing). Use a second shot, or show the cover only. Also
    hidden-packages leads with Rockstar art although it has our own Collections screenshot. (Medium-high, small.)
-8. **Thin and overlapping leftovers:** merge nitrous-boost into fastest-cars and secret-bunker-tank into
+4. **Thin and overlapping leftovers:** merge nitrous-boost into fastest-cars and secret-bunker-tank into
    president-russo-conspiracy; give first-10-minutes a spoiler-free "what the opening teaches you" and character-quiz a
    short paragraph on each character. (Medium-high, small.)
-9. **Privacy page refresh** (user's wording call): "Cloudflare" not "Cloudflare Pages"; checklist ticks (browser only),
+5. **Privacy page refresh** (user's wording call): "Cloudflare" not "Cloudflare Pages"; checklist ticks (browser only),
    the theory-vote cookie, click-to-load YouTube; the form opens your email app; name the consent message; new date.
    (Medium, tiny.)
-10. **Retire the "launch" framing of the live page:** nav "Live" → "Latest", same URL. The home "Latest updates" box is
+6. **Retire the "launch" framing of the live page:** nav "Live" → "Latest", same URL. The home "Latest updates" box is
     three notes about boxed-copy stock: show guide changes and patches there instead. (Medium, small.)
-11. **Cross-page completion tracker.** The 100% checklist reads the ticks people make on each collectible page and shows
+7. **Cross-page completion tracker.** The 100% checklist reads the ticks people make on each collectible page and shows
     "Stunt jumps 37/130" with a "continue" link. No account, no server. (Medium-high for returning visitors, medium.)
-12. **Lighter covers on phones.** Covers average ~250 KB and go to every screen; the 800 px `-card` file exists. Add
+8. **Lighter covers on phones.** Covers average ~250 KB and go to every screen; the 800 px `-card` file exists. Add
     `srcset`/`sizes`. (Medium, tiny.)
-13. **Empty search page:** show 8 popular questions as chips; rank title and answer matches above body matches.
+9. **Empty search page:** show 8 popular questions as chips; rank title and answer matches above body matches.
     (Medium, small.)
-14. **NEW: Tighter page tops on phones.** The breadcrumb repeats the title over 2 lines, and some quick answers are
+10. **NEW: Tighter page tops on phones.** The breadcrumb repeats the title over 2 lines, and some quick answers are
     paragraphs (easter-eggs lists 8 things). Hide the last crumb on phones; keep quick answers near 50 words, which AI
     answers also quote more cleanly. (Medium, small.)
-15. **"Which page do I want" lines in overlapping clusters:** weapons (free-unique-weapons ↔ weapons-list 50%), stats,
+11. **"Which page do I want" lines in overlapping clusters:** weapons (free-unique-weapons ↔ weapons-list 50%), stats,
     selling, money. One sentence near the top of each. (Medium, small.)
-16. **Sharper covers** for radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle, healing-body-armor,
+12. **Sharper covers** for radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle, healing-body-armor,
     photo-studio, from the same sets. Drop it if "Keep covers" covers these too. (Medium, small.)
-17. **Ad slot plan for after approval:** first slot after the first section (never between title and quick answer), one
+13. **Ad slot plan for after approval:** first slot after the first section (never between title and quick answer), one
     at article end, sidebar on desktop only, never inside a checklist. (Medium, small.)
-18. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
+14. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
 
 ### What Search Console says (read this before acting on CTR)
 - **New export (Nov 15 – Dec 18, imported 2026-12-20): 41,501 impressions, 386 clicks.** The fighting page is the
@@ -170,6 +154,14 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
   confirmed/reported label and the no-spoiler rule.
 
 ## Done
+
+- 2026-12-22 (owner's yes, PR 94): source tags say what a source is (Official, Platform holder, Our own play, Video, Game
+  site) instead of "Reported"; the title badge follows the page itself (any open claim = "Confirmed + reported", none =
+  "Confirmed"); home labels box cut to the two we use, with no source counts. News lists 8 cards and Characters 10
+  (`extra` in content/categories.json; pages keep their own address). Gameplay and Guides are in topic groups with jump
+  chips (`groups`; **add every new guide to a group**, or it lands in "More") and compact rows on phones. Table cards on
+  phones are compact (stunt-jumps 52,800 → about 29,400 px), with a page-wide count and "Hide found". Browser tests check
+  four pages at a time.
 
 - 2026-12-21 review (deep angle: interface and visuals): **"accessed Invalid Date"** no longer shows in source lists
   (189 times on 66 pages) or update histories (4 pages); phone table labels no longer show code like "What&#39;s there"

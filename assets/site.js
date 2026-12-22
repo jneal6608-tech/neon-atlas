@@ -21,6 +21,21 @@
     const KEY = "na-found:" + location.pathname;
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch { saved = {}; }
+    // Page-wide total and "Hide found", above the first list
+    const pageBar = document.createElement("p");
+    pageBar.className = "check-bar check-page";
+    pageBar.innerHTML = '<span class="check-total"></span> <button type="button" class="check-hide" aria-pressed="false">Hide found</button>';
+    const hideBtn = pageBar.querySelector(".check-hide");
+    hideBtn.addEventListener("click", () => {
+      const on = document.body.classList.toggle("hide-found");
+      hideBtn.setAttribute("aria-pressed", String(on));
+      hideBtn.textContent = on ? "Show found" : "Hide found";
+    });
+    const updateTotal = () => {
+      const all = document.querySelectorAll(".table-wrap.checklist tbody tr").length, n = document.querySelectorAll(".table-wrap.checklist tr.found").length;
+      pageBar.querySelector(".check-total").textContent = `${n} of ${all} ticked on this page`;
+    };
+    lists[0].before(pageBar);
     const save = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { /* private mode: ticks last until reload */ } };
     lists.forEach((wrap, ti) => {
       const table = wrap.querySelector("table");
@@ -36,6 +51,7 @@
         const n = rows.filter((r) => r.classList.contains("found")).length;
         count.textContent = `${n} of ${rows.length} found`;
         bar.classList.toggle("done", n === rows.length);
+        updateTotal();
       };
       rows.forEach((tr) => {
         const label = [...tr.cells].slice(0, 2).map((c) => c.textContent.trim()).join(" · ");
