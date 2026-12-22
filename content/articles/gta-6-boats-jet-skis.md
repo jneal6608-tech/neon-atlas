@@ -114,7 +114,7 @@ GTA Boss also marks a marina at **Watson Bay** (Mariana County) that isn't on GT
 | --- | --- | --- |
 | **Jet ski** | Seashark Hydroblast, Seashark Azure | Speed and fun. GTABase ranks the **Seashark Hydroblast** top of all boats |
 | **Speedboat** | Dingus Como, Shitzu Squalo | Crossing open water fast, reaching islands |
-| **Dive boat** | Kenton's Sea Enchantress, Rugger Fortune | [Scuba diving](article:gta-6-scuba-gear-diving), [Kenton's treasure](article:gta-6-shipwreck-treasure-kenton) and [underwater discoveries](article:gta-6-underwater-discoveries): they carry scuba gear |
+| **Dive boat** | Kenton's Sea Enchantress, Rugger Fortune | [Scuba diving](article:gta-6-scuba-gear-diving), [Kenton's treasure](article:gta-6-scuba-gear-diving) and [underwater discoveries](article:gta-6-underwater-discoveries): they carry scuba gear |
 | **Fishing boat** | Jason's boat | [Fishing](article:gta-6-fishing) trips around the Keys |
 | **Airboat** | Airgator Airboat 09 | Swamps and shallow water in Grassrivers |
 | **Yacht** | Big yachts at Leaf Links | Showing off. Needs the key cloner |

@@ -132,7 +132,7 @@ Roughly ranked by what a typical job pays. "Opens" is when it unlocks as you pro
 | 9 | **Demolition derby** wins (Ambrosia Raceway) | Unclear: fan sites quote about **$1,900–3,150** or **$3,800–6,300** per win; check the race card | Not stated by guides | [Demolition derby](article:gta-6-demolition-derby) |
 | 10 | **Hunting** for Bret | Hundreds to a few thousand; rare animals far more | **Chapter 2** | [Hunting](article:gta-6-hunting) |
 | 11 | **Stolen cars to Moses** | **$1,000–4,000** | **Chapter 2** | [How to steal cars](article:gta-6-how-to-steal-cars) |
-| 12 | **Sunken treasure** | About **$200–2,600** per find (Dexerto) | **Chapter 1** | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| 12 | **Sunken treasure** | About **$200–2,600** per find (Dexerto) | **Chapter 1** | [Shipwreck treasure](article:gta-6-scuba-gear-diving) |
 | 13 | **Store stick-ups** | A couple hundred to a couple of thousand | **Chapter 2** | [Stick-ups](article:gta-6-rob-stores-stick-ups) |
 | 14 | **Safes** you find around the map | Varies | Any time | [Safe locations](article:gta-6-safe-locations) |
 
@@ -167,7 +167,7 @@ Your numbers will differ with how you play. Check your own at **Progress → Sta
 ## Early game (Chapters 1-2)
 
 - **Gang hideouts:** clear a gang's stash spot, crack the safe and sell the goods to a fence. Some pay five figures, Dexerto reports. Codes are in our [safe codes guide](article:gta-6-illegal-operations-safe-codes).
-- **Sunken treasure:** an early side job lets you dive wrecks for valuables and sell them. No shootouts, no police. See [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
+- **Sunken treasure:** an early side job lets you dive wrecks for valuables and sell them. No shootouts, no police. See [shipwreck treasure](article:gta-6-scuba-gear-diving).
 - **Rob other criminals:** if you hear alarms, sirens or gunshots, take down the crooks and grab their bags before the police do. Bring your partner to carry more.
 - **Small jobs add up:** [stick-ups](article:gta-6-rob-stores-stick-ups) from Chapter 2, plus side jobs that pay into your bank (below).
 
