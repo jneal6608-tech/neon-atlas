@@ -31,7 +31,7 @@ faqs:
   - { q: "What is the collectible that replaced hidden packages in GTA 6?", a: "**Cocaine Flamingos** are the closest thing: there are **125**, and the game counts them for you." }
 updateLog:
   - { date: '2026-12-21', note: 'Rebuilt around the stashes we can stand behind: four early ones with their codes and steps. Removed the long area lists, which we could not confirm.' }
-  - { date: '2026-12-17', note: 'GTABase now lists 325 hidden packages (was 291) and no longer files mailboxes under them, so we re-sorted its list. Added our own Progress screenshots: the four Collections tabs (none for hidden packages) and the fencing totals your stash loot adds to.' }
+  - { date: '2026-12-17', note: 'Added our own Progress screenshots: the four Collections tabs (none for hidden packages) and the fencing totals your stash loot adds to.' }
 updated: '2026-12-21'
 lastVerified: '2026-12-21'
 ---
