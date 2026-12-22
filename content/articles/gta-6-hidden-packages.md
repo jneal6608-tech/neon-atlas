@@ -42,7 +42,7 @@ They're separate from GTA 6's real collectibles:
 
 - **Cocaine Flamingos** (125) have their own counter under **Progress → Collections → Exploration**, players report. See [Cocaine Flamingos](article:gta-6-cocaine-flamingos).
 - **Safes** have codes and their own map layer. See [safe locations](article:gta-6-safe-locations).
-- **Kenton's treasures** are dive hunts. See [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
+- **Kenton's treasures** are dive hunts. See [shipwreck treasure](article:gta-6-scuba-gear-diving).
 - **Collectible cards** and **luxury watches** count for 100%. See [cards](article:gta-6-collectible-cards) and [watches](article:gta-6-luxury-watches).
 
 ![GTA 6 Progress, Collections screen on the Collectible Cards tab, with the tabs Kenton's Treasures, Collectible Cards, WAiNK Locations and Exploration along the top](/assets/uploads/gta-6-progress-collections-cards.jpg)

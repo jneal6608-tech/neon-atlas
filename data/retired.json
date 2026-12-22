@@ -7,6 +7,7 @@
   { "slug": "gta-6-trailers", "from": "/news/gta-6-trailers/", "to": "gta-6-release-date-time", "date": "2026-12-20", "why": "Pre-launch page with almost no searches now the game is out." },
   { "slug": "gta-6-game-awards-2026-game-of-the-year", "from": "/news/gta-6-game-awards-2026-game-of-the-year/", "to": "/news/gta-6-launch-live/", "date": "2026-12-20", "why": "One-off news with almost no searches; the result stays in the live updates." },
   { "slug": "gta-6-mini-golf", "from": "/gameplay/gta-6-mini-golf/", "to": "gta-6-golf", "date": "2026-12-20", "why": "Thin page merged into the golf guide as its Mini golf section (almost no searches; same topic)." },
-  { "slug": "gta-6-pre-order-bonus-vintage-vice-city-pack", "from": "/guides/gta-6-pre-order-bonus-vintage-vice-city-pack/", "to": "gta-6-editions-standard-vs-ultimate", "date": "2026-12-20", "why": "Thin page merged into the editions guide as its pre-order bonus section (almost no searches; same buying question)." }
+  { "slug": "gta-6-pre-order-bonus-vintage-vice-city-pack", "from": "/guides/gta-6-pre-order-bonus-vintage-vice-city-pack/", "to": "gta-6-editions-standard-vs-ultimate", "date": "2026-12-20", "why": "Thin page merged into the editions guide as its pre-order bonus section (almost no searches; same buying question)." },
+  { "slug": "gta-6-shipwreck-treasure-kenton", "from": "/gameplay/gta-6-shipwreck-treasure-kenton/", "to": "gta-6-scuba-gear-diving", "date": "2026-12-21", "why": "Merged into the scuba guide: same topic, and nobody dives for treasure without the scuba gear steps." }
 ]
 }

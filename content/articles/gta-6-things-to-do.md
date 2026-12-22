@@ -66,7 +66,7 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Bret's Target Decks** | **15 hunting lists** from Bret | **8 unique animals** pay about **$11,000–28,000** each | [Target decks](article:gta-6-bret-target-decks-unique-animals) |
 | **Studying animals** | Binoculars from the loadout wheel | **255 species**; **100** for 100% | [Studying animals](article:gta-6-study-animals-binoculars) |
 | **Scuba diving** | Gear unlocks in **Chapter 1**; equip it from a boat | Reach wrecks and secrets | [Scuba gear](article:gta-6-scuba-gear-diving) |
-| **Shipwreck treasure** | **Kenton**'s dive shop in Key Lento, **Chapter 1** | **7 treasure sets**; **5** for 100% | [Kenton's treasure](article:gta-6-shipwreck-treasure-kenton) |
+| **Shipwreck treasure** | **Kenton**'s dive shop in Key Lento, **Chapter 1** | **7 treasure sets**; **5** for 100% | [Kenton's treasure](article:gta-6-scuba-gear-diving) |
 | **Underwater Discoveries** | Wrecks, reefs and planes, mostly in the Keys | All **33** for 100% | [Underwater discoveries](article:gta-6-underwater-discoveries) |
 | **The kraken** | Sea floor off Vice City | An easter egg to see | [Kraken](article:gta-6-kraken) |
 

@@ -232,14 +232,14 @@ Most of the game's **33** underwater discoveries are off this island. You need [
 | **Sunken Fighter Plane** | Aircraft | Northeast, off southern Vice-Dale |
 | **Sailboat Wreck** | Wreck | East of northern Key Lento, near the Vice-Dale border |
 
-The Kenton wrecks hold his treasure sets: see [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton).
+The Kenton wrecks hold his treasure sets: see [shipwreck treasure](article:gta-6-scuba-gear-diving).
 
 ## Shops and places to know
 
 | Place | What it's for |
 | --- | --- |
 | **Chuck's Tackle & Shot** | Your first gun store: guns, fishing lures and your first **mask**. See [gun stores](article:gta-6-ammu-nation-weapons) and [masks](article:gta-6-masks) |
-| **Kenton's Island Dreams** | Dive jobs and treasure hunts. See [shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
+| **Kenton's Island Dreams** | Dive jobs and treasure hunts. See [shipwreck treasure](article:gta-6-scuba-gear-diving) |
 | **The Wonder Whale**, **Billie's Key Lento Gift Shop**, **Key Lento Kahuna** | Souvenir and swimwear clothes |
 | **Nifty Threads Island Wear** | Thrift clothes. See [clothes](article:gta-6-clothes-outfits-haircuts) |
 | **Barnacle Beauties** | Hair salon |
