@@ -71,7 +71,7 @@ So don't loiter. Either join in or keep driving. If an encounter gives you a cho
 | **Cool Dog** | Open water in **Gambit Bay** | Swim away from your boat and wait for the jet ski | About **$1,200**. See [easter eggs](article:gta-6-easter-eggs) |
 | **Smoking plane** | Several places, including the **Shoeless Keys** | Follow the black smoke to the wreck | About **$1,000** of cocaine |
 | **Burning boat** | Out at sea | Go to the explosion and pick up the packages floating there | Several packs of cocaine |
-| **Sahara van crash** | On the road | Pull the driver out of his car, then agree to be his **witness** | A few thousand dollars |
+| **Sahara truck crash** | On the road | Pull the driver out of his car, then agree to be his **witness** | A few thousand dollars |
 | **Alan's missing wife** | **Key Lento** | Drive him round the bars, starting with **La Medusa**, until you find her | **$300** |
 | **Armored truck** | **Vice City**, from **Chapter 3** | Blow the **rear doors** with a sticky bomb | Marked bills. See [armored trucks](article:gta-6-bank-vaults-armored-trucks) |
 

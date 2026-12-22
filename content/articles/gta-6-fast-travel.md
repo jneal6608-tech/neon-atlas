@@ -164,7 +164,7 @@ Once you're in a taxi or RydeMe car, you get three choices:
 | Choice | Button | Cost | What it does |
 | --- | --- | --- | --- |
 | **Ride along** | - | The fare only | Real-time drive to your destination |
-| **Hurry Up** | Circle (B) | **$5** each time | The driver speeds up a little. It doesn't save much |
+| **Hurry Up** | On-screen prompt | **$5** each time | The driver speeds up a little. It doesn't save much |
 | **Skip Journey** | **Triangle** (Y) | **$100** + fare | You arrive almost at once |
 
 **How to do it:** hold **L2** (**LT** on Xbox) to focus on the driver, then press **Triangle** (**Y**) when the prompt shows.
