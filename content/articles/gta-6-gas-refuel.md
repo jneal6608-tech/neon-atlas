@@ -13,7 +13,7 @@ answer: >-
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:06:09Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 gas
 publishDate: '2026-11-19'
 related:

@@ -46,6 +46,8 @@ for (const a of loadArticles()) if (["published", "needs-updating"].includes(a.s
 let links = 0;
 for (const [u, h] of pages) {
   const f = u || "/";
+  if (/Invalid Date/.test(h)) err(f, 'shows "Invalid Date" (a date in the front matter could not be read)');
+  if (/data-label="[^"]*&amp;(#\d+|amp|quot|lt|gt);/.test(h)) err(f, "a table column name is escaped twice (phone readers see code like &#39;)");
   const title = h.match(/<title>([^<]*)<\/title>/)?.[1];
   if (!title) err(f, "missing <title>"); else if (title.length > 70 && u !== "/") warn(f, `title is ${title.length} chars (Google shows ~60)`);
   const desc = h.match(/<meta name="description" content="([^"]*)"/)?.[1];
