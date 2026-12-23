@@ -106,7 +106,7 @@ Stay in the **Big Pine bunker** after you open the vehicle bay.
 | **4** | Lab | Answer the lab's **red phone**, then switch to the **present** with the clock |
 | **4** | Ruined lab (present) | Aim at the **photo of your character** on the wall: hold **L2 / LT**, then **R2 / RT** until the screen edges turn **red**. Look down and take the **Duke 1922** pistol |
 | **5** | Control room (past) | Switch back to the past and pick **Break the Cycle** on the computer |
-| **5** | Red doors at reception | Go through. The target runs as soon as they see you, so use **Focus** and aim for the head. Leave by the **red door** at the end |
+| **5** | Red doors at reception | Go through and finish the last part (have **Focus** ready). Leave by the **red door** at the end |
 
 **Collect your pistol:** when you wake up back in the bunker, **don't leave yet**. The **Brainwasher 1922** is by the **TV** in the brainwashing room.
 
