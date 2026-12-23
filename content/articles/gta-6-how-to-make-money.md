@@ -194,7 +194,7 @@ Your numbers will differ with how you play. Check your own at **Progress → Sta
 
 The biggest single payday. A vault only opens when an **armored truck** delivers cash, and you get **4 stars** straight away. Full guide: [bank vaults](article:gta-6-bank-vaults-armored-trucks).
 
-**Prefer something legal-ish?** Jason's plane delivery jobs for Pilot Pete pay up to **$20,000** a run for dropping packages against the clock. Miss drops or damage the plane and you earn less.
+**Prefer flying?** Jason's plane delivery jobs for Pilot Pete pay up to **$20,000** a run for dropping packages against the clock. Miss drops or damage the plane and you earn less.
 
 **Not a shooter?** Win a [demolition derby](article:gta-6-demolition-derby) at Ambrosia Raceway for **$3,800** or **$6,300**. You use a rental, you can enter again as often as you like, and you win by being the last car still moving.
 
