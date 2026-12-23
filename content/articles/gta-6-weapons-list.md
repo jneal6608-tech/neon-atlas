@@ -38,7 +38,7 @@ faqs:
   - { q: "Where do you buy a rocket launcher in GTA 6?", a: "At one of the **6 Expanded Ammu-Nation** stores. The **Hauners H-AT** costs **$16,000**. There's also a free one: see our free unique weapons guide." }
   - { q: "Why are some guns locked at Ammu-Nation?", a: "Stores start with a smaller range and add more as you **buy guns**. A few, like the **Duke 556**, show **Requires a bank account** until you have one, and the **Hillinger M306 TMR** needs gold at every shooting range course." }
 updateLog:
-  - { date: '2026-12-22', note: 'Every price re-checked against four price lists. Added a best-value table, explained why our Guns tab shows 52 and not 53, and removed prices we could not confirm.' }
+  - { date: '2026-12-22', note: 'Every price re-checked against four price lists. Added a table of the cheapest gun in each class, explained why our Guns tab shows 52 and not 53, and removed prices we could not confirm.' }
   - { date: "2026-12-15", note: "Added our own Progress → Weapons screenshot: the Guns tab lists 52 entries on our copy (guides count 53); title no longer says every gun." }
 updated: '2026-12-22'
 lastVerified: '2026-12-22'
@@ -46,7 +46,7 @@ lastVerified: '2026-12-22'
 **GTA 6 has 66 standard weapons, and you only need 50 of them for 100%.** This page is the full list by class, with prices and unlocks. For the special named guns you can pick up for nothing, see [free unique weapons](article:gta-6-free-unique-weapons). No story spoilers.
 
 > [!CONFIRMED]
-> The **Standard Issue Weapons** goal for 100% is **50 of 66**, holding a weapon once registers it, and melee weapons and explosives count. You carry **two sidearms, two longarms and one melee weapon**, plus explosives. The prices below are the ones the store menus show. The most-bought: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Gorse 425 $850, Shrewsbury Drifter $1,150, Shrewsbury Hobo $1,325, Fortune & Son Laird 350 $950, Wortham W-14 $1,400, Duke 556 $1,450**. The **Hauners H-AT** rocket launcher costs **$16,000** at Expanded stores.
+> The **Standard Issue Weapons** goal for 100% is **50 of 66**, holding a weapon once registers it, and melee weapons and explosives count. You carry **two sidearms, two longarms and one melee weapon**, plus explosives. The prices below are the ones the store menus show. Good early buys: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Gorse 425 $850, Shrewsbury Drifter $1,150, Shrewsbury Hobo $1,325, Fortune & Son Laird 350 $950, Wortham W-14 $1,400, Duke 556 $1,450**. The **Hauners H-AT** rocket launcher costs **$16,000** at Expanded stores.
 
 ## How weapons work
 
@@ -79,9 +79,9 @@ The **Hawk & Little Morgan** revolver is an **Ultimate Edition** extra, so Stand
 
 In the tables, **"Most stores"** means even the smallest shop, **Chuck's Tackle & Shot** in Key Lento, stocks it. **"Expanded"** means you're sure to find it at the 6 biggest stores, such as **Big Shots** in Hamlet; smaller stores may not have it.
 
-### Best value by price
+### Cheapest gun in each class
 
-Our pick of the list, by what you get for the money. These are the cheapest gun in each class, so you can cover every slot early.
+Buy these first if you want to cover every slot early without spending much.
 
 | Class | Cheapest | Price |
 | --- | --- | --- |
