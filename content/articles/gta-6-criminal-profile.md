@@ -22,10 +22,10 @@ sources:
   - { type: reported, title: "GTA 6 Criminal Profile system explained", url: "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6 Criminal Profile Icons Explained: All Criminal Ratings and How They Work", url: "https://beebom.com/gta-6-criminal-profile-explained/", publisher: "Beebom" }
   - { type: reported, title: "How Do Criminal Profiles Work in GTA 6? Professional to Irredeemable, Explained", url: "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/", publisher: "Insider Gaming" }
-  - { type: reported, title: "GTA 6 Criminal Profile Guide", url: "https://www.powerpyx.com/?p=370526", publisher: "PowerPyx" }
-  - { type: reported, title: "GTA 6 Criminal Profile Guide", url: "https://clutchpoints.com/gaming/gta-6-criminal-profile-guide", publisher: "ClutchPoints" }
-  - { type: reported, title: "GTA 6 Criminal Profile", url: "https://meowdb.com/gta6/criminal-profile", publisher: "MeowDB" }
-  - { type: reported, title: "GTA 6 Criminal Profile levels explained", url: "https://www.redbull.com/gb-en/gta-6-criminal-profile-levels-explained", publisher: "Red Bull" }
+  - { type: reported, title: "GTA 6 Criminal Profile Explained", url: "https://www.powerpyx.com/?p=370526", publisher: "PowerPyx" }
+  - { type: reported, title: "GTA 6 Criminal Profile Guide - all profiles, explained", url: "https://clutchpoints.com/gaming/gta-6-criminal-profile-guide", publisher: "ClutchPoints" }
+  - { type: reported, title: "GTA 6 Criminal Profile Levels and How to Lower It", url: "https://meowdb.com/gta6/criminal-profile", publisher: "MeowDB" }
+  - { type: reported, title: "GTA 6: How your Criminal Profile affects gameplay", url: "https://www.redbull.com/gb-en/gta-6-criminal-profile-levels-explained", publisher: "Red Bull" }
   - { type: reported, title: "GTA 6 Trophy Guide & Achievements List (PS5 & Xbox Series X|S)", url: "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", publisher: "GTABase" }
 faqs:
   - { q: "What are the Criminal Profile levels in GTA 6?", a: "Five: **Professional, Hardened, Violent, Psycho** and **Irredeemable**, from cleanest to most violent." }
@@ -72,7 +72,7 @@ From cleanest to most violent. "Focus" is what refills your Focus meter at that 
 | **Psycho** | Extreme violence: killing defenseless civilians, lots of cops, pets or other vulnerable animals | **Headshots** | **No** | Yes, until the icon breaks |
 | **Irredeemable** | Carrying on the Psycho behavior after the icon starts to crack | **No Focus bonus** | **No** | **No: permanent** |
 
-The icon is your only gauge: the game never shows a number or a bar for how close you are to the next level.
+A single rampage can drop you fast, while climbing back takes a run of careful jobs.
 
 ## What counts, and what doesn't
 
@@ -107,7 +107,7 @@ Every level except Irredeemable can climb back toward **Professional**. What hel
 
 ### A quick recovery plan
 
-If you're Violent or Psycho and want your Focus style and your surrender option back:
+If you're Violent or Psycho and want to climb back:
 
 1. **Lose any wanted level** first, by hiding rather than shooting.
 2. **Put the loud guns away.** Carry a [silenced pistol](article:gta-6-silenced-pistol-assassin-nipper) and a melee weapon.
@@ -132,4 +132,4 @@ Before it locks in, your **Psycho icon cracks** and time slows for a moment so y
 
 ## The trophy
 
-**Actions Speak Louder** (hidden, Bronze) asks for **500 actions** that change your Criminal Profile. It adds up as you play, so you don't need to go out of your way for it. See the [trophy list](article:gta-6-trophy-list).
+**Actions Speak Louder** (hidden, Bronze) asks for **500 actions** that change your Criminal Profile. See the [trophy list](article:gta-6-trophy-list).
