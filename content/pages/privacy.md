@@ -1,14 +1,14 @@
 ---
 title: Privacy Policy
 description: What Neon Atlas collects when you visit (server logs, analytics and advertising cookies, messages you send), why, and how to opt out or ask for deletion.
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 This policy explains what {{siteName}} collects when you visit, and why. If anything here changes, the date above changes too.
 
 ## What we collect
 
 - **Server logs.** Our host, Cloudflare, processes standard request data such as IP address, browser type and the page requested, to deliver and protect the site.
-- **Analytics.** We use Google Tag Manager to load Google Analytics 4, to understand which pages are useful: pages viewed, approximate location (country/city), device type, how you reached us, and on-site events such as searches and reading an article to the end. Google Analytics uses cookies or similar technologies. We don't use it to identify you.
+- **Analytics.** We use Google Tag Manager to load Google Analytics 4, to understand which pages are useful: pages viewed, approximate location (country/city), device type, how you reached us, and on-site events such as searches and reading an article to the end. Google Analytics uses cookies or similar technologies. In the European Economic Area, the UK and Switzerland, Analytics cookies stay off unless you accept them in the consent message; until then Google may still receive basic signals without cookies, such as that a page was viewed. We don't use Analytics to identify you.
 - **Messages you send us.** The contact form opens your own email app with the message filled in, so nothing reaches us until you press send. We receive what you write, your email address and any other details you include, and use them only to reply and improve the site.
 
 ## What stays in your browser
@@ -23,7 +23,7 @@ This policy explains what {{siteName}} collects when you visit, and why. If anyt
 
 ## Advertising
 
-We use Google AdSense, and its code loads on our pages. Third-party vendors, including Google, may use cookies to serve ads based on your visits to this and other websites. You can opt out of personalized advertising at [Google Ads Settings](https://adssettings.google.com/) or learn more at [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). Visitors in the European Economic Area, the UK and Switzerland are shown a Google consent message about advertising cookies, where they can accept or refuse. Visitors in US states with privacy laws are shown a message with their opt-out choices.
+We use Google AdSense, and its code loads on our pages. Third-party vendors, including Google, may use cookies to serve ads based on your visits to this and other websites. You can opt out of personalized advertising at [Google Ads Settings](https://adssettings.google.com/) or learn more at [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). Visitors in the European Economic Area, the UK and Switzerland are shown a Google consent message about advertising and analytics cookies, where they can accept or refuse. Visitors in US states with privacy laws are shown a message with their opt-out choices.
 
 ## Your choices
 

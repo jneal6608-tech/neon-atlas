@@ -218,6 +218,11 @@ const NAV = [
 ];
 const LOGO = `<svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 8.5 21.5 22h-3l-1.2-3.2h-2.6L13.5 22h-3zm0 5.2-.9 2.7h1.8z" fill="currentColor"/></svg>`;
 
+// Google consent mode: must run before Tag Manager, gtag and AdSense. Visitors in the EEA, UK and Switzerland start with
+// analytics and ad cookies off; Google's consent message (AdSense > Privacy & messaging, consent mode turned on there)
+// sends the "update" when they choose. No default elsewhere, so other visitors are measured as before.
+const CONSENT_REGIONS = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH".split(" ");
+const CONSENT_DEFAULT = `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:${JSON.stringify(CONSENT_REGIONS)},wait_for_update:500});</script>`;
 function layout({ url, title, description, body, jsonld = [], ogType = "website", noindex = false, image, imageAlt, bodyClass = "", published, modified, pageTitle }) {
   const href = linker(url);
   const canonical = abs(url);
@@ -263,6 +268,7 @@ ${cfg.searchConsole.googleSiteVerification ? `<meta name="google-site-verificati
 <link rel="stylesheet" href="${href("/assets/styles.css")}?v=${ASSET_V.css}">
 ${url === "/" && ART("home-hero") ? `<link rel="preload" as="image" href="${href(ART("home-hero"))}" fetchpriority="high">` : ""}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
+${gtm || ga || ads ? CONSENT_DEFAULT : ""}
 ${gtm ? `<!-- Google Tag Manager -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtm}');</script>` : ""}
 ${ga ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(ga)}"></script>

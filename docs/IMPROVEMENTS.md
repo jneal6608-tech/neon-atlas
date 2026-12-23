@@ -80,8 +80,6 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
     at article end, sidebar on desktop only, never inside a checklist. (Medium, small.)
 11. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
 12. **Home "Latest updates" box:** its notes are about boxed-copy stock; show guide changes and patches there. (Low, small.)
-13. **Consent Mode for Analytics:** Tag Manager loads for everyone, and the page sets no consent default, so Analytics may start
-   before a European visitor answers. Set analytics and ad storage to denied by default there. (Medium, small; owner's yes.)
 
 ### What Search Console says (read this before acting on CTR)
 - **New export (Nov 15 – Dec 18, imported 2026-12-20): 41,501 impressions, 386 clicks.** The fighting page is the
@@ -153,6 +151,10 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 
 ## Done
 
+- 2026-12-23 (owner's yes): Google consent mode. Visitors in the EEA, UK and Switzerland start with analytics and ad
+  cookies off (CONSENT_DEFAULT in src/build.mjs; tools/check.mjs enforces it before any Google tag). **Owner step:** turn
+  on both consent mode checkboxes in AdSense > Privacy & messaging > European regulations > Settings, or a visitor's
+  "accept" never reaches Analytics.
 - 2026-12-22 (owner's yes, PR 95): Locations lists 11 pages and Vehicles has topic groups; the privacy page is up to date;
   "Up next" sits above Sources; the menu says "Latest" instead of "Live" and the "out now" box is gone (same address).
 
