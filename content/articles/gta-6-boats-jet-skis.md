@@ -25,6 +25,7 @@ sources:
   - { type: reported, title: "Washington Beach Marina | GTA 6 Properties & Garages", url: "https://www.gtabase.com/properties/gta-6/washington-beach-marina", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 Best Boats List: Stats Ranking", url: "https://www.gtabase.com/gta-6/vehicles/best-boats/", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 Map: Marinas", url: "https://www.gtaboss.gg/gta-6/map/marinas-vice-beach-marina-2", publisher: "GTA Boss" }
+  - { type: reported, title: "GTA 6 Marinas: locations on the map", url: "https://libertycity.net/map/gta6/marinas/", publisher: "LibertyCity.net" }
   - { type: reported, title: "All Marina Locations in GTA 6", url: "https://www.dexerto.com/wikis/gta-6/marina-locations/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6: How to Ride Jet Ski in Jason's House", url: "https://gamerant.com/gta-6-jet-ski-jason-house/", publisher: "Game Rant" }
   - { type: reported, title: "Secret Underwater Research Facility Location in Grand Theft Auto 6", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-underwater-research-facility-location/", publisher: "games.gg" }
@@ -93,6 +94,12 @@ These marinas have boats moored at them. Leonida has more, and they all show on 
 | **Buckskin Marina** | Buckskin Swamp, Kelly County | Airboats and swamp fishing |
 | **Vice Beach Marina** | Ocean Beach, Vice Beach | Speedboats and open water |
 | **Washington Beach Marina** | Washington Beach, Vice Beach | The Ultimate Edition Squalo is docked nearby |
+| **Dalton Island Marina** | Dalton Island, Vice Beach | Trips into the Atlantic |
+| **Flamingo Island Boat Ramp** | Flamingo Island, Vice Beach | Small boats between the bay islands |
+| **Gloriana Key Marina** | Gloriana Key, off Vice City's south coast | Reaching the [kraken](article:gta-6-kraken) |
+| **Salty Seagull** | Gloriana Key | A second choice on the same island |
+| **Shoreline Marina** | Shoreline, Vice City | Boats near downtown |
+| **Waning Sands Marina** | Waning Sands, Leonard County | Reaching [Sharktooth Island](article:gta-6-president-russo-conspiracy) |
 | **Bayside Marina** | Bayside, Vice City | Boats on the city side of the bay |
 | **Peacock Bay Marina** | Peacock Bay, Vice City | Boats close to downtown |
 

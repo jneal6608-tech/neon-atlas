@@ -75,8 +75,6 @@ Don't like spinning the stick? Change the reeling control under **Settings → G
 | **Large Saltwater** | Open sea | **$125** | Sold out until **Chapter 3** or later |
 | **Candy Cane** | Lake Leonida | Free (found) | Tackle box on a workbench in a white garage at the **Anti Sugar Residence**, **southwest of Ambrosia**. Go in through the side door. The only lure the **Candy Fish** takes |
 
-Those are the standard shop prices. If you see a lower one, a discount is active on your save.
-
 Rule of thumb: **freshwater lures in lakes and rivers, saltwater lures on the coast and at sea**. Each lure attracts different fish, so switch lures if nothing bites.
 
 ## All 35 fish
