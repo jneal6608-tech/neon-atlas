@@ -217,6 +217,33 @@
         "watch": 10
       },
       "notes": "confirmed counts settled claims logged as corrections (28 writer A, 6 writer B). GTABase pin counts and member-made lists cannot be confirmed: hidden-packages lost its 325-pin list and was rebuilt around four agreed stashes. Writer A needed no video at all, so give more of the YouTube budget to the mystery writer."
+    },
+    {
+      "date": "2026-12-22",
+      "pr": 95,
+      "mode": "CLEANUP",
+      "new": 1,
+      "deepened": 2,
+      "confirmed": null,
+      "corrections": 22,
+      "shots": 26,
+      "measured": 0,
+      "cleaned": 20,
+      "reverified": 0,
+      "merged": 2,
+      "thinLeft": 0,
+      "pendingLeft": 52,
+      "mysteries": {
+        "added": 15,
+        "confirmed": 2,
+        "leads": 10,
+        "debunked": 3
+      },
+      "videoCalls": {
+        "searches": 14,
+        "watch": 16
+      },
+      "notes": "Writers kept no count of confirmed claims: ask for a running tally. Cross-page conflicts (Randy's payouts, a style listed for the wrong character) only showed in the site review, so search the other pages for a number whenever one is corrected. Re-check update 1.004 nightly: the myths and patch notes pages both say it isn't out."
     }
   ]
 }
