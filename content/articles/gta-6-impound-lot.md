@@ -87,7 +87,7 @@ The **Scooter Bros** app unlocks in **Chapter 2**, once you meet **Moses**. It's
 
 - **Price:** about **$12,500**. Buy it in the app.
 - **What you get:** **3 free uses per in-game day**.
-- **Is it worth it?** At $550–700 a time, you'd need to pay for about **18 to 23 pickups** before Premium costs less. It makes sense late in the game, when money is no longer tight and you call cars often.
+- **Is it worth it?** At $550–700 a time, Premium costs the same as about **18 to 23 paid pickups**. It makes sense late in the game, when money is no longer tight and you call cars often.
 
 ## Way 2: break your car out (free)
 

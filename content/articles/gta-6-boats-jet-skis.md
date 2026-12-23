@@ -167,10 +167,9 @@ Boats use the same buttons as a car:
 | Brake / reverse | Hold **L2** | Hold **LT** |
 | Get off | **Triangle** | **Y** |
 
-### Anchor and auto-drive
+### Anchor
 
 - **Anchor:** hold **Left** on the D-pad, open the **Vehicle** tab, pick **Anchor** and press **X** (A on Xbox). Do it again to raise it. The boat stays put while you fish or dive. See the [vehicle menu](article:gta-6-vehicle-menu-radio-podcasts).
-- **Auto-drive:** set a waypoint on open water and turn on auto-drive like in a car. The boat finds its own way. If the waypoint is on land, it stops where the water ends.
 
 ## Can you buy, keep or register a boat?
 
