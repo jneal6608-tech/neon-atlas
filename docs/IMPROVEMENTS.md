@@ -8,7 +8,7 @@ and AI search, get the exact answer, keep browsing, and see ads.
 
 Verdict: **closer, not yet** (review request planned Dec 28–29). **122 live pages, 0 thin** (was 1), 14 worth a look,
 2 overlapping pairs (weapons-list with free-unique-weapons 50% and best-guns 38%). What a reviewer still notices:
-"reported" labels on 52 pages, 23 pages with no picture of our own, and a Locations section with 3 pages. Policies read
+"reported" labels on 52 pages and 23 pages with no picture of our own. Policies read
 again tonight, **nothing new since Dec 21**: Program policies last updated Aug 4, 2026; newest change-log entry is still
 the AdSense for Search merge (Jan 17, 2027), which doesn't touch us; same 17 spam-policy sections; the site-approval page
 still asks for "unique, original, and relevant" pages. The January 2027 core update (from Dec 16) shows no end date:
@@ -34,9 +34,8 @@ don't react to ranking swings.
   no-flusher-tags, parachute-base-jumps, patch-notes, physical-copy-no-disc, pre-load-guide, president-russo,
   shooting-range, stealth-whistle-tag, strangers-and-freaks, stunt-jumps, tattoo-studios, ufo-aliens, wymans-cars.
   Proposal 1.
-- **Locations has 3 pages** (proposal 2). **Short pages the thin tool exempts:** first-10-minutes (194 words + our
+- **Short pages the thin tool exempts:** first-10-minutes (194 words + our
   video), character-quiz.
-- Privacy page dated Nov 15 (proposal 3); "Live" with a red dot reads as launch week (proposal 5).
 
 **Needs me (only the user can do it)**
 - Screenshots for the 23 pages above (one cover + one inline each). Still frames may come **only from our own videos**,
@@ -58,41 +57,31 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
    video, plus one line of what our play showed. First: kraken (1,751 impressions), strangers-and-freaks, stunt-jumps,
    cocaine-flamingos, luxury-watches, magazines-styles, patch-notes (the console's version screen), tattoo-studios,
    no-flusher-tags, shooting-range. (High, needs screenshots.)
-2. **NEW: Fill Locations, group Vehicles.** Locations lists 3 pages. Add the place-based guides with `extra` (as on
-   Characters): reveal-full-map, waink-scan-locations, safe-locations, garages-properties, 1010-murals, meditation-spots,
-   underwater-discoveries, trains-buses-ferries. Give Vehicles the topic groups Gameplay and Guides have. (High for the
-   AdSense review, tiny.)
-3. **Privacy page refresh** (user's wording call): "Cloudflare" not "Cloudflare Pages"; checklist ticks (browser only),
-   the theory-vote cookie, click-to-load YouTube; the form opens your email app; name the consent message; new date.
-   (Medium-high before the review, tiny.)
-4. **Next step before the sources on phones.** "Up next" sits about two thirds down the page, after a Sources block about
-   1,100 px tall (strangers-and-freaks 4,400), then about 5,000 px of large cards follow. Move "Up next" above Sources, or
-   fold Sources into a `<details>` that stays in the HTML; show 3 compact related cards. (Medium-high, small.)
-5. **Retire the "launch" framing of the live page:** nav "Live" → "Latest", drop the "GTA VI is out now" box, same URL.
-   The home "Latest updates" box is three notes about boxed-copy stock: show guide changes and patches there instead.
-   (Medium, small.)
-6. **Cross-page completion tracker.** The 100% checklist reads the ticks people make on each collectible page and shows
+2. **Cross-page completion tracker.** The 100% checklist reads the ticks people make on each collectible page and shows
    "Stunt jumps 37/130" with a "continue" link. Ticks survive a return visit, but "Hide found" resets and the 100% page
    shows none of them. Remember "Hide found" too. No account, no server. (Medium-high for returning visitors, medium.)
-7. **Don't show the same picture twice.** On about 35 pages the first inline picture is the cover again (fence,
+3. **Don't show the same picture twice.** On about 35 pages the first inline picture is the cover again (fence,
    random-events, wanted-level, how-to-steal-cars, healing). Use a second shot, or show the cover only. Also
    hidden-packages leads with Rockstar art although it has our own Collections screenshot. (Medium, small.)
-8. **Tighter page tops on phones.** The breadcrumb repeats the title over 2 lines: hide the last crumb. Quick answers run
+4. **Tighter page tops on phones.** The breadcrumb repeats the title over 2 lines: hide the last crumb. Quick answers run
    62 words at the median and over 70 on about 25 pages (random-events, stunt-jumps, strangers-and-freaks,
    planes-helicopters, fishing first): aim for 50, which AI answers also quote more cleanly. (Medium, small.)
-9. **Better search:** "collectors box" returns the fighting page first ("box" matches "Xbox") and "throw" misses it. Match
+5. **Better search:** "collectors box" returns the fighting page first ("box" matches "Xbox") and "throw" misses it. Match
    whole words or word starts, rank title and answer above body, and show 8 popular questions when empty. (Medium, small.)
-10. **Lighter covers on phones.** Covers average about 200 KB and go to every screen; the 800 px `-card` file exists. Add
+6. **Lighter covers on phones.** Covers average about 200 KB and go to every screen; the 800 px `-card` file exists. Add
     `srcset`/`sizes`. (Medium, tiny.)
-11. **"Which page do I want" lines in overlapping clusters:** weapons (free-unique-weapons ↔ weapons-list ↔ best-guns),
+7. **"Which page do I want" lines in overlapping clusters:** weapons (free-unique-weapons ↔ weapons-list ↔ best-guns),
     stats, selling, money. One sentence near the top of each. (Medium, small.)
-12. **Short pages:** give first-10-minutes a spoiler-free "what the opening teaches you" and character-quiz a short
+8. **Short pages:** give first-10-minutes a spoiler-free "what the opening teaches you" and character-quiz a short
     paragraph on each character. (Medium, small.)
-13. **Sharper covers** for radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle, healing-body-armor,
+9. **Sharper covers** for radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle, healing-body-armor,
     photo-studio, from the same sets. Drop it if "Keep covers" covers these too. (Medium, small.)
-14. **Ad slot plan for after approval:** first slot after the first section (never between title and quick answer), one
+10. **Ad slot plan for after approval:** first slot after the first section (never between title and quick answer), one
     at article end, sidebar on desktop only, never inside a checklist. (Medium, small.)
-15. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
+11. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
+12. **Home "Latest updates" box:** its notes are about boxed-copy stock; show guide changes and patches there. (Low, small.)
+13. **Consent Mode for Analytics:** Tag Manager loads for everyone, and the page sets no consent default, so Analytics may start
+   before a European visitor answers. Set analytics and ad storage to denied by default there. (Medium, small; owner's yes.)
 
 ### What Search Console says (read this before acting on CTR)
 - **New export (Nov 15 – Dec 18, imported 2026-12-20): 41,501 impressions, 386 clicks.** The fighting page is the
@@ -163,6 +152,9 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
   confirmed/reported label and the no-spoiler rule.
 
 ## Done
+
+- 2026-12-22 (owner's yes, PR 95): Locations lists 11 pages and Vehicles has topic groups; the privacy page is up to date;
+  "Up next" sits above Sources; the menu says "Latest" instead of "Live" and the "out now" box is gone (same address).
 
 - 2026-12-22 (owner's yes, PR 94): source tags say what a source is (Official, Platform holder, Our own play, Video, Game
   site) instead of "Reported"; the title badge follows the page itself (any open claim = "Confirmed + reported", none =

@@ -94,14 +94,76 @@
     {
       "slug": "locations",
       "name": "Locations",
-      "description": "The GTA VI map of Leonida, area by area: its regions and towns, and the collectibles to find in each one.",
-      "upcoming": []
+      "description": "The GTA VI map of Leonida, area by area: its regions and towns, how to get around, safes and safehouses, and the collectibles to find in each place.",
+      "upcoming": [],
+      "extra": [
+        "gta-6-reveal-full-map",
+        "gta-6-waink-scan-locations",
+        "gta-6-safe-locations",
+        "gta-6-garages-properties",
+        "gta-6-1010-murals",
+        "gta-6-meditation-spots",
+        "gta-6-underwater-discoveries",
+        "gta-6-trains-buses-ferries"
+      ]
     },
     {
       "slug": "vehicles",
       "name": "Vehicles",
       "description": "GTA VI cars, bikes, boats and aircraft: lists by class, the fastest rides, where to find rare ones, trackers, selling and customization.",
-      "upcoming": []
+      "upcoming": [],
+      "groups": [
+        {
+          "name": "Fastest and rarest cars",
+          "slugs": [
+            "gta-6-fastest-cars",
+            "gta-6-standout-vehicles",
+            "gta-6-waxman-island-emerus",
+            "gta-6-wymans-cars"
+          ]
+        },
+        {
+          "name": "Stealing and selling",
+          "slugs": [
+            "gta-6-how-to-steal-cars",
+            "gta-6-how-to-sell-cars",
+            "gta-6-randys-wish-list",
+            "gta-6-vehicle-trackers",
+            "gta-6-waink-app-car-scanner",
+            "gta-6-impound-lot"
+          ]
+        },
+        {
+          "name": "Repairs and upgrades",
+          "slugs": [
+            "gta-6-pay-n-spray-mod-shops",
+            "gta-6-car-customization",
+            "gta-6-gas-refuel"
+          ]
+        },
+        {
+          "name": "Bikes, boats and aircraft",
+          "slugs": [
+            "gta-6-motorcycles",
+            "gta-6-boats-jet-skis",
+            "gta-6-planes-helicopters",
+            "gta-6-steal-fighter-jet"
+          ]
+        },
+        {
+          "name": "Full lists",
+          "slugs": [
+            "gta-6-all-cars-list",
+            "gta-6-police-emergency-vehicles"
+          ]
+        }
+      ],
+      "extra": [
+        "gta-6-how-to-steal-cars",
+        "gta-6-how-to-sell-cars",
+        "gta-6-waink-app-car-scanner",
+        "gta-6-gas-refuel"
+      ]
     },
     {
       "slug": "gameplay",
