@@ -7,8 +7,8 @@ description: >-
 answer: >-
   Early on, **loot gang hideouts** (Chapter 1) and **sell stolen cars to
   Moses** from **Chapter 2** (about **$1,000+** each). **Chapter 3** opens
-  **jewelry stores** (**$10,000–25,000**) and **Randy's high-end cars**
-  (**$30,000+**). The biggest money is **bank vaults**, up to about
+  **jewelry stores** (**$10,000–25,000**) and **Randy's Wish List cars**
+  (up to about **$20,000** each). The biggest money is **bank vaults**, up to about
   **$200,000** each, near the end of **Chapter 4**. **Bank your cash** so you
   don't lose it.
 category: gameplay
@@ -77,8 +77,8 @@ faqs:
   - q: What is the best way to make money in GTA 6?
     a: >-
       **Bank vaults**, near the end of **Chapter 4**: up to about **$200,000**
-      each. Before that, **Randy's high-end cars** (**$30,000+**) and
-      **jewelry stores** (**$10,000–25,000**) from Chapter 3.
+      each. Before that, **jewelry stores** (**$10,000–25,000**) and **Randy's
+      Wish List cars** (up to about **$20,000** each) from Chapter 3.
   - q: Do you lose money when you die in GTA 6?
     a: >-
       You lose the **cash you're carrying** (and most stash bags) if you're
@@ -99,7 +99,7 @@ faqs:
       Yes, but only after you **finish the story**, and nothing from a cheat
       session is kept, because cheats turn off saving and trophies.
 updateLog:
-  - { date: '2026-12-22', note: 'Every payout is now confirmed or removed. Added the demolition derby prizes and the plane delivery payout, and a which-method-next table by chapter.' }
+  - { date: '2026-12-22', note: 'Every payout is now confirmed or removed. Added the demolition derby prizes and the plane delivery payout, and a which-method-next table by chapter. Fixed what Randy pays for Wish List cars: $3,150 to $20,200 each.' }
   - { date: '2026-12-18', note: 'Re-checked the payouts. Added where our own money came from (Lucia''s Progress Stats: robbery loot about 95%, cars under 2%), with the screenshot and two FAQs. Bank vault top payout corrected to about $200,000 (guides give $200,000 to $205,000).' }
   - { date: '2026-12-09', note: 'Demolition derby payout marked unclear (fan sites disagree by half) and linked the new derby guide.' }
   - date: '2026-11-24'
@@ -119,7 +119,7 @@ lastVerified: '2026-12-22'
 **Short on cash in GTA 6? Here's what pays, ranked, and when each method opens up.** We've kept it to features only, with no story spoilers: unlocks are given as chapter numbers.
 
 > [!CONFIRMED]
-> **Moses** buys stolen cars from **Chapter 2** for about **$1,000 or more** each, with a **short cooldown** after each sale. **Chapter 3** opens **jewelry stores** at **$10,000–25,000** and **Randy's high-end cars** at **$30,000+**. **Bank vaults**, the biggest single payday, open near the end of **Chapter 4** and give an instant **4-star** wanted level.
+> **Moses** buys stolen cars from **Chapter 2** for about **$1,000 or more** each, with a **short cooldown** after each sale. **Chapter 3** opens **jewelry stores** at **$10,000–25,000** and **Randy's Wish List cars** at about **$3,000–20,000** each. **Bank vaults**, the biggest single payday, open near the end of **Chapter 4** and give an instant **4-star** wanted level.
 
 ## Best money methods ranked
 
@@ -130,9 +130,9 @@ Roughly ranked by what a typical job pays. "Opens" is when it unlocks as you pro
 | 1 | **Bank vaults** | Up to about **$200,000** per vault, in marked bills | Late **Chapter 4** | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 | 2 | **Gang hideouts** (Illegal Operations) | A few thousand to **tens of thousands** of dollars | **Chapter 1** (more in Chapter 2) | [Illegal Operations and safe codes](article:gta-6-illegal-operations-safe-codes) |
 | 3 | **Small banks** (drawer + safe) | **$5,000–45,000** | **Chapter 3** | [Bank jobs](article:gta-6-bank-vaults-armored-trucks) |
-| 4 | **Randy's high-end cars** | **$30,000+** per car | **Chapter 3** | [Fastest cars](article:gta-6-fastest-cars) |
-| 5 | **Jewelry stores and pawn shops** (Smash 'n' Grabs) | **$10,000–25,000** for jewelry stores | Pawn shops **Chapter 2**, jewelry **Chapter 3** | [Smash 'n' Grab](article:gta-6-smash-n-grab) |
-| 6 | **Payday Loans** | Up to about **$25,000** at the best one | **Chapter 3** | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
+| 4 | **Jewelry stores and pawn shops** (Smash 'n' Grabs) | **$10,000–25,000** for jewelry stores | Pawn shops **Chapter 2**, jewelry **Chapter 3** | [Smash 'n' Grab](article:gta-6-smash-n-grab) |
+| 5 | **Payday Loans** | Up to about **$25,000** at the best one | **Chapter 3** | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
+| 6 | **Randy's Wish List cars** | **$3,150–20,200** per car, plus a clean-car bonus | **Chapter 3** | [Randy's Wish List](article:gta-6-randys-wish-list) |
 | 7 | **Air-drop delivery jobs** (plane) | Up to **$20,000** per run | **Chapter 4** (Jason only) | [Planes](article:gta-6-planes-helicopters) |
 | 8 | **Robbing other criminals** | Whatever is in their bags: often more than an early robbery | Any time | [Random events](article:gta-6-random-events) |
 | 9 | **Demolition derby** wins (Ambrosia Raceway) | **$3,800** on the Oval, **$6,300** on the Figure 8 | Once you find the track | [Demolition derby](article:gta-6-demolition-derby) |
@@ -187,7 +187,7 @@ Your numbers will differ with how you play. Check your own at **Progress → Sta
 ## Chapter 3: bigger scores
 
 - **Jewelry stores** (and pawn shops from Chapter 2): crack the safe, smash the cases, sell to a fence. Use the back door. See [Smash 'n' Grab](article:gta-6-smash-n-grab).
-- **Randy's wish list:** high-end cars that pay **$30,000+**. Deliver them undamaged. Want to keep one instead? Register it: see [fastest cars](article:gta-6-fastest-cars).
+- **[Randy's Wish List](article:gta-6-randys-wish-list):** each car pays from **$3,150** (Banshee) to **$20,200** (Furia or Baller ST-D). Damage cuts the price and a clean car earns a bonus. The one-off [Purple Drank Emerus](article:gta-6-waxman-island-emerus) isn't on the list, but sells for about **$30,000**. Want to keep one instead? Register it: see [fastest cars](article:gta-6-fastest-cars).
 - **Small banks and Payday Loans:** marked bills you sell to a fence once you have the Dye Pack Jammer. See [bank jobs](article:gta-6-bank-vaults-armored-trucks) and [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores).
 
 ## Chapter 4: bank vaults and plane jobs

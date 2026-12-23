@@ -2,7 +2,7 @@
 title: "GTA 6 Easter Eggs: Tommy Vercetti's Outfit, the Jet Ski Dog and More"
 seoTitle: "GTA 6 Easter Eggs: Vice City Portal & Jet Ski Dog"
 description: "GTA 6 easter eggs: the Vice City portal and Tommy's shirt, the Jet Ski Dog's $1,200, the musical road, a Fast & Furious car, Bigfoot, the UFO and more."
-answer: "GTA 6's best easter eggs: a **portal to the 2002 Vice City** that unlocks **Tommy Vercetti's Hawaiian shirt and a motorbike** (start at the radio tower in **Key Lento**), **Cool Dog**, the jet-ski dog in **Gambit Bay** who leads you to about **$1,200**, a **Fast & Furious tribute car** in a **Vespucci Island** villa garage, **Bigfoot** by **Cottonmouth Lake**, a **UFO** at night in **Kelly County** from Chapter 2, the **musical road** on **Interstate 297** by Millport that plays the GTA III theme, **glowing meteorites** you can sell, and the unsolved **Gliding Man** mystery at four fire towers on **Mount Kalaga**."
+answer: "The best GTA 6 easter egg is the **portal to the 2002 Vice City**, which unlocks **Tommy Vercetti's Hawaiian shirt and a motorbike**: start at the radio tower in **Key Lento**. Also worth finding: **Cool Dog** on his jet ski in **Gambit Bay** (about **$1,200**), **Bigfoot** by **Cottonmouth Lake**, a **UFO** at night in **Kelly County**, and the **musical road** on **Interstate 297**."
 category: gameplay
 status: published
 publishedAt: '2026-12-03T23:59:30Z'

@@ -35,8 +35,9 @@ faqs:
   - { q: "Are there stunt jumps in Key Lento?", a: "Yes, **three**: one at the Schlott Construction site and one at each end of the Key Lento bridge, players report." }
   - { q: "Where is the luxury watch in Key Lento?", a: "The **Novak Laurent Alcazar** is in a house at the north end of **Dolphin Dr**, next to the house by the Corsair Key bridge. Most guides put it upstairs in a bedroom by the window." }
 updateLog:
+  - { date: '2026-12-22', note: "Fixed the Red Braided Cornrows style: it's Jason's, not Lucia's. Settled where Off the Hook is." }
   - { date: '2026-12-17', note: 'Re-checked the watch and stunt jumps against more guides (both now confirmed), noted where guides describe the watch room and the bridge jumps differently, and added our own map and collectible card screenshots.' }
-updated: '2026-12-17'
+updated: '2026-12-22'
 lastVerified: '2026-12-17'
 ---
 **Key Lento is the first place you can explore in GTA 6, and it's packed with collectibles.** This guide walks the island from **The Rusty Anchor** in the north down to the **southwest tip**, landmark by landmark, so you can clear it in one sweep. No story spoilers.
@@ -101,7 +102,7 @@ Start at **The Rusty Anchor** in the northwest corner and work southwest. Each t
 | 10 | Watch: **Novak Laurent Alcazar** | The **party house** next door: take the outside stairs up, first bedroom on the left, on the table by the window. games.gg says the party house has a **green walrus statue** out front; GTA Boss puts the watch on the **chest of drawers** under the window, in the bedroom with a pop-art poster |
 | 11 | Magazine: **Pêche** | Same bedroom |
 | 12 | Card: **Lionel Taber** (Los Santos Pounders) | Upstairs toilet of the same house, on the closed lid |
-| 13 | Style magazine: **Red Braided Cornrows** (Lucia) | The round, fenced-off building south of the party house, across from Lookout Ln: climb to the top and scan the magazine on the floor |
+| 13 | Style magazine: **Red Braided Cornrows Top Knot** (Jason) | The round, fenced-off building south of the party house, across from Lookout Ln: climb to the top and scan the magazine on the floor |
 | 14 | **Basketball hoop** | Small housing estate further south: in front of the garage of the house with **swordfish** decorations. The ball is in the garage |
 | 15 | **Book Swap**: Killer Prom | Two houses on, on the tortoise-shaped shelf by the road |
 | 16 | **Basketball hoop** | East side of Dolphin Dr, above a garage |
@@ -125,7 +126,7 @@ Clear this before **Chapter 1** ends. These copies of the reads won't be there a
 | 24 | Magazine: **Off the Hook** | Workshop under the house |
 | 25 | **Meditation** spot | At the house; it's the one meditation you can miss. See [meditation spots](article:gta-6-meditation-spots) |
 
-**Guides differ on Off the Hook:** Push Square and GTA Boss put this copy in the workshop under Jason's house, while an older source in our [magazines guide](article:gta-6-magazines-styles) placed it on a boat in the small marina. GTA Boss also maps a second Key Lento copy at **Billie's Key Lento Gift Shop**. Our magazines guide also lists **Passion B.C.** among Key Lento's Chapter 1 copies; Push Square's route doesn't mention it, so look around the house for it too.
+**Off the Hook** is on the workbench in the shed under Jason's house. If you miss any of the five reads here, other copies turn up later: see [magazines and styles](article:gta-6-magazines-styles).
 
 The **JoySystem** under the living-room TV runs **Tenebrae Lux** and two other games: see [video games](article:gta-6-arcade-video-games).
 
