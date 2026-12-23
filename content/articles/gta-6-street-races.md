@@ -6,12 +6,13 @@ answer: "Street racing **unlocks in Chapter 3** as you progress the story: a gro
 category: gameplay
 status: published
 publishedAt: '2026-11-27T23:47:54Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 street races
 publishDate: '2026-11-27'
-updated: '2026-12-15'
-lastVerified: '2026-12-09'
+updated: '2026-12-22'
+lastVerified: '2026-12-22'
 updateLog:
+  - { date: '2026-12-22', note: 'Added the three rental cars with prices and ratings, the rating limit for the first meet, what second place pays and a profit table. Corrected the first race maths: the rental price already includes the buy-in.' }
   - { date: "2026-12-15", note: "Added a race start (cover) and the results screen from our own play." }
   - { date: '2026-12-09', note: 'Rebuilt as our racing hub: all 6 racing groups and where they are, race types, Race Challenges, how buy-ins, rentals and payouts work, car upgrades, tips, and trophy and 100% needs. Re-checked every claim: the Chapter 3 unlock, Salton start and $3,000 first prize are now confirmed. Removed the line saying bikes cannot enter, which we could not verify. Linked our new unique races and demolition derby guides.' }
 related: [gta-6-unique-races, gta-6-demolition-derby, gta-6-car-customization]
@@ -26,27 +27,27 @@ sources:
   - { type: reported, title: "GTA 6 Street Races: How to Unlock Racing With Yago", url: "https://www.gamerfuzion.com/gta-6-street-races-how-to-unlock-racing-yago/", publisher: "GamerFuzion" }
   - { type: reported, title: "GTA 6: How to Join the Hit 'n' Run VC Street Races", url: "https://howtovideogame.com/gta-6-hit-n-run-street-races/", publisher: "How To Video Game" }
   - { type: reported, title: "GTA 6 Street Races: How to Unlock Them", url: "https://happygamer.com/gta-6-street-races-how-to-unlock-178644/", publisher: "HappyGamer" }
+  - { type: reported, title: "GTA 6 Racing Guide: Every Race Location and What It Pays", url: "https://www.neonlightsmedia.com/blog/gta-6-racing-guide", publisher: "NeonLightsMedia" }
+  - { type: community, title: "GTA 6 - Join a Street Race | Yago's Side Mission | Part 1 (race menu, buy-in and second-place prize on screen)", url: "https://www.youtube.com/watch?v=5x6w7MkoQWU", publisher: "WeeGrind (YouTube)" }
+  - { type: community, title: "Neon Atlas: GTA VI Rialto Run race and results on our PS5 (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-street-races/", publisher: "Neon Atlas", accessed: 2026-12-15 }
 faqs:
   - { q: "When do street races unlock in GTA 6?", a: "In **Chapter 3**, as you progress the story. A few minutes after a story mission, you're added to a racing group chat and a **Join a Street Race** marker appears in **Salton**, Vice City." }
-  - { q: "How much do street races pay in GTA 6?", a: "Your first race pays **$3,000** for first place, and less for lower places. Each race card shows its **max payout** before you pay in." }
-  - { q: "Do you need your own car for street races in GTA 6?", a: "No. You can **rent** one at the meet: for the first race, three cars cost **$600–$900**, and the dearest is fastest. Your own car works if it fits the race's **rating**, which saves the rental fee." }
+  - { q: "How much do street races pay in GTA 6?", a: "Your first race pays **$3,000** for first place and **$1,500** for second. Each race card shows its **max payout** before you pay in." }
+  - { q: "Do you need your own car for street races in GTA 6?", a: "No. You can **rent** one at the meet: for the first race, three cars cost **$600–$900** with the buy-in included, and the dearest is fastest. Your own car works if its **rating** is **500–780**, and then you only pay the **$300** buy-in." }
   - { q: "How many races are in GTA 6?", a: "**40 unique races** in **6 racing groups**, plus **13 Race Challenges** and **42 drone time trials**, which are separate lists." }
-  - { q: "Can you bet on races in GTA 6?", a: "We haven't found any guide that reports side bets. The money you put in is the **buy-in** and any **rental fee**; the prize depends on where you finish." }
+  - { q: "What car rating do you need for the first street race in GTA 6?", a: "**500 to 780** at the Salton meet. A car outside that range is rejected, but you can rent one that fits on the spot." }
   - { q: "Do street races count for 100% in GTA 6?", a: "Yes. 100% needs **30 of the 40** unique races won, and **gold in 10 of the 13** Race Challenges." }
 ---
 **Street racing opens in Chapter 3, and after that GTA 6 has 40 races to win across Leonida.** This page is how racing works; for every race by name, see our [unique races guide](article:gta-6-unique-races). No story spoilers.
 
 > [!CONFIRMED]
-> **Street racing unlocks in Chapter 3 with a race in Salton, and first place in that race pays $3,000.**
-
-> [!REPORTED]
-> The rest is from guides by people playing the game (sources below). The buy-in figure comes from guides we couldn't re-read this time, so treat it as a rough guide.
+> **Street racing unlocks in Chapter 3 with a race in Salton.** First place pays **$3,000**. Entering costs **$300** in your own car, or **$600–$900** in a rental with the buy-in included.
 
 ## How street racing unlocks
 
 1. Play the story to **Chapter 3**. A few minutes after one of its early missions, a contact adds you to the **Hit 'N Run VC** racing group chat.
 2. An optional job, **Join a Street Race**, appears on your map in **Salton**, Vice City.
-3. Go there and talk to the organizer. The first race is **Shoreline**.
+3. Go there and talk to **Santiago**, the organizer, then browse the races. The first one is **Shoreline**.
 4. **Finish it** and the other Hit 'N Run VC meets open up around Vice City.
 
 Two other racing groups need an unlock too: the **Thrillbilly Mud Club** opens in **Chapter 2** as you progress the story, and **Gellhorn International Raceway** opens after you play its **introduction** event. The rest just appear when you drive near them. Full details: [unique races](article:gta-6-unique-races).
@@ -77,32 +78,38 @@ Every race by name, with checklists: [unique races](article:gta-6-unique-races).
 
 1. **Talk to the organizer** and browse the races on offer.
 2. Read the **race card**: it shows the **buy-in**, the **rental price**, the **rating** range your vehicle must fit, and the **max payout**.
-3. **Pay the buy-in.** Players report about **$300** for the first street race.
-4. **Pick a vehicle.** Use your own if its rating fits, or **rent** one. For the first race there are **three rentals** at **$600–$900**, and the dearest one has the best stats.
+3. **Pick a vehicle.** Use your own if its rating fits, or **rent** one of the cars on offer.
+4. **Pay to start.** With your own car you pay the **buy-in**: **$300** for the first street race. A rental's price **already includes the buy-in**.
 5. **Race** through the checkpoints. A **GO!** banner starts it, and the corner shows your **position** and a **timer**. **Where you finish decides the prize**: first place pays most.
 6. **Results:** a table lists every racer's **best lap** and **race time**. Ours on the **Rialto Run** had **6** racers and took about three and a half minutes.
 
-**Bets:** we haven't found any guide reporting side bets on races. The only money in is the buy-in and any rental.
+Winnings go straight into your [BuckMe](article:gta-6-buckme-bank) balance, not your pocket.
 
-## What races pay
+## The first race: which car, and what you make
 
-| Race | Prize for 1st |
-| --- | --- |
-| **Shoreline** (first street race, Salton) | **$3,000** |
-| Every other race | Shown as the **max payout** on its race card |
+The Salton meet takes cars with a street rating of **500 to 780**. If yours doesn't fit, these are the three rentals for **Shoreline**:
 
-Renting the $900 car and winning still leaves you about **$1,800** up on the first race. Prizes for the other races aren't listed by the trusted guides we checked, and fan sites disagree, so we don't quote them. Racing is a steady earner, not a fast one: see [how to make money](article:gta-6-how-to-make-money) for bigger paydays.
+| Car | Rating | Price to start | Profit if you win | Profit if you're 2nd |
+| --- | --- | --- | --- | --- |
+| **Dinka Chavos XS** | **717** | $900 | **$2,100** | $600 |
+| **Dinka Sugoi** | 688 | $800 | **$2,200** | $700 |
+| **Vapid Dominator** | 685 | $600 | **$2,400** | $900 |
+| **Your own car** (rated 500–780) | Yours | $300 | **$2,700** | $1,200 |
+
+First place pays **$3,000** and second **$1,500**. The Chavos XS is the fastest of the three by a clear margin, so it's the safe pick if you just want the win. If you already own a car that fits, take that: it's the cheapest way in.
+
+Every other race shows its prize as the **max payout** on its race card, and the buy-in rises with it: about a **tenth** of the top prize. Racing is a steady earner, not a fast one: see [how to make money](article:gta-6-how-to-make-money) for bigger paydays.
 
 ## Upgrade your car
 
 - **Mod shop:** Performance parts (engine, transmission, boost) raise your car's stats. The **Performance** tab shows **Speed, Acceleration, Handling, Strength** and the overall **Rating**, so you can see whether it fits a race. See [car customization](article:gta-6-car-customization).
-- **Nitrous:** buy **Nitrous Boost** under **Performance → Boost**, then **hold L3** (PS5) or **LS** (Xbox) while accelerating. See [nitrous](article:gta-6-nitrous-boost).
-- **Faster cars:** see the [fastest cars](article:gta-6-fastest-cars) and [standout vehicles](article:gta-6-standout-vehicles). Keep the rating cap in mind: a car that's too good won't be allowed in a low-rated race.
+- **Nitrous:** buy **Nitrous Boost** under **Performance → Boost**, then **hold L3** (PS5) or **LS** (Xbox) while accelerating. See [how nitrous works](article:gta-6-fastest-cars#nitrous).
+- **Faster cars:** see the [fastest cars](article:gta-6-fastest-cars) and [standout vehicles](article:gta-6-standout-vehicles). Keep the rating cap in mind: a car that's too good won't be allowed in a low-rated race, so check the rating again after every mod shop visit.
 - **Fuel:** top up before a long drive to a venue. See [how to get gas](article:gta-6-gas-refuel).
 
 ## Tips to win
 
-- **Rent the best car** if yours doesn't fit or you're unsure. On the first race, the extra $300 for the top rental is worth it.
+- **Rent the best car** if yours doesn't fit or you're unsure. On the first race, the extra $300 for the top rental buys you a much higher rating.
 - **Save nitrous for straights**: race starts, highways and long bridges.
 - **Clean lines beat speed.** Brake before corners rather than in them, and avoid traffic and walls.
 - **Do a venue in one sitting.** Each race you play opens the next one there.
