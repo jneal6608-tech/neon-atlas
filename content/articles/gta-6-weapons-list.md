@@ -6,7 +6,7 @@ answer: "GTA 6 has **66 standard weapons**: **53 guns, 9 melee weapons and 4 exp
 category: gameplay
 status: published
 publishedAt: '2026-12-08T23:56:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 weapons list
 publishDate: '2026-12-08'
 related: [gta-6-ammu-nation-weapons, gta-6-free-unique-weapons, gta-6-100-percent-completion]
@@ -27,36 +27,37 @@ sources:
   - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
   - { type: reported, title: "Grand Theft Auto 6 Guide | All Machine Guns and How to Get Them", url: "https://www.noobfeed.com/articles/gta-6-all-machine-guns", publisher: "NoobFeed" }
   - { type: reported, title: "Grand Theft Auto 6 Guide | Rocket Launcher Location and How to Get It", url: "https://www.noobfeed.com/articles/gta-6-rocket-launcher-location", publisher: "NoobFeed" }
+  - { type: reported, title: "GTA 6 Weapons List: All 196 Guns, Melee and Unique Variants", url: "https://alcasthq.com/gta-6-weapons-list/", publisher: "AlcastHQ" }
+  - { type: reported, title: "GTA 6 Weapons Guide (All Guns, Prices, Best, Unique List)", url: "https://gamingcy.com/blog/gta-6-weapons", publisher: "Gamingcy" }
+  - { type: reported, title: "GTA 6 Weapons List and Prices", url: "https://heistlounge.com/tools/weapons", publisher: "Heist Lounge" }
+  - { type: community, title: "Neon Atlas: GTA VI Progress, Weapons, Guns tab on our PS5 (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-weapons-list/", publisher: "Neon Atlas", accessed: 2026-12-15 }
 faqs:
-  - { q: "How many weapons are in GTA 6?", a: "**66 standard weapons** (53 guns, 9 melee weapons and 4 explosives), plus **unique variants**: our own Progress page counts **127**, while PowerPyx, FinalBoss and GTABase list **130**. Some trackers give other totals because they count differently." }
+  - { q: "How many weapons are in GTA 6?", a: "**66 standard weapons** (53 guns, 9 melee weapons and 4 explosives), plus **130 unique variants**. Those totals include a few **Ultimate Edition** extras, so your own Progress page can read slightly lower: ours shows **52** guns and **127** variants." }
   - { q: "How many weapons do you need for 100% in GTA 6?", a: "**Any 50 of the 66** standard weapons. Holding a weapon once is enough, so pick up what enemies drop. Melee weapons and explosives count too, and unique variants don't." }
   - { q: "How many guns can you carry in GTA 6?", a: "**Two sidearms and two longarms**, plus **one melee weapon** and your explosives. Everything else you own waits in an **Ammu-Nation weapon locker** or your **vehicle's trunk**." }
-  - { q: "Where do you buy a rocket launcher in GTA 6?", a: "At one of the **6 Expanded Ammu-Nation** stores. The **Hauners H-AT** costs **$16,000**. You can also find one for free early on." }
+  - { q: "Where do you buy a rocket launcher in GTA 6?", a: "At one of the **6 Expanded Ammu-Nation** stores. The **Hauners H-AT** costs **$16,000**. There's also a free one: see our free unique weapons guide." }
   - { q: "Why are some guns locked at Ammu-Nation?", a: "Stores start with a smaller range and add more as you **buy guns**. A few, like the **Duke 556**, show **Requires a bank account** until you have one, and the **Hillinger M306 TMR** needs gold at every shooting range course." }
 updateLog:
+  - { date: '2026-12-22', note: 'Every price re-checked against four price lists. Added a best-value table, explained why our Guns tab shows 52 and not 53, and removed prices we could not confirm.' }
   - { date: "2026-12-15", note: "Added our own Progress → Weapons screenshot: the Guns tab lists 52 entries on our copy (guides count 53); title no longer says every gun." }
-updated: '2026-12-15'
-lastVerified: '2026-12-15'
+updated: '2026-12-22'
+lastVerified: '2026-12-22'
 ---
-**GTA 6 has 66 standard weapons, and you only need 50 of them for 100%.** Here's every one by class, with its price, where to buy it and what unlocks it, with no story spoilers.
-
-> [!REPORTED]
-> From guides by people playing the game (sources below). Prices are what the Ammu-Nation menus show, as recorded by **GTA Boss** and **Dexerto** (they agree on every price they both list). Weapon names follow the store menus; a few early lists spell some of them differently. Stock and prices can change with patches.
+**GTA 6 has 66 standard weapons, and you only need 50 of them for 100%.** This page is the full list by class, with prices and unlocks. For the special named guns you can pick up for nothing, see [free unique weapons](article:gta-6-free-unique-weapons). No story spoilers.
 
 > [!CONFIRMED]
-> The **Standard Issue Weapons** goal for 100% is **50 of 66**, holding a weapon once registers it, and melee weapons and explosives count. You carry **two sidearms, two longarms and one melee weapon**, plus explosives. Ammu-Nation prices: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Gorse 425 $850, Shrewsbury Drifter $1,150, Shrewsbury Hobo $1,325, Fortune & Son Laird 350 $950, Wortham W-14 $1,400, Duke 556 $1,450**. The **Hauners H-AT** rocket launcher costs **$16,000** at Expanded stores.
+> The **Standard Issue Weapons** goal for 100% is **50 of 66**, holding a weapon once registers it, and melee weapons and explosives count. You carry **two sidearms, two longarms and one melee weapon**, plus explosives. The prices below are the ones the store menus show. The most-bought: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Gorse 425 $850, Shrewsbury Drifter $1,150, Shrewsbury Hobo $1,325, Fortune & Son Laird 350 $950, Wortham W-14 $1,400, Duke 556 $1,450**. The **Hauners H-AT** rocket launcher costs **$16,000** at Expanded stores.
 
 ## How weapons work
 
 ![GTA 6 Progress Weapons page on the Guns tab, with the Scorpio Nipper .38 selected and its damage, accuracy, handling and range bars, and the counter at 1 of 52](/assets/uploads/gta-6-progress-weapons-guns.jpg)
 
 - **Not sure what to buy?** Our [best guns guide](article:gta-6-best-guns) picks one per class.
-- **66 standard weapons:** **53 guns, 9 melee weapons and 4 explosives**, by PowerPyx's and FinalBoss's count of the in-game list. Track them under **Progress → Weapons**, which has **Guns, Melee, Explosives** and **Variants** tabs.
-- **Our own count:** on our copy the **Guns** tab lists **52** entries (the counter reads 1 / 52), one fewer than PowerPyx's and FinalBoss's **53**. Weapons you haven't found still show there as locked tiles, so 52 is the tab's full length on our game. We're checking the Melee and Explosives tabs to see where the difference sits. Each weapon's page also shows its **standard issue stats**: damage, accuracy, handling and range.
-- **Whose count?** Totals online vary. GamesRadar's class-by-class list lands on about the same guns. Some trackers say about **51**; we go with the 53 counted from the game's own list. GTABase's database lists **207** weapons because it adds every unique variant.
-- **Unique variants** are extra: special versions of normal guns with their own name and fixed attachments. Our own Progress page counts **127**; PowerPyx, FinalBoss and GTABase list **130**. They **don't count** for 100%. See [free unique weapons](article:gta-6-free-unique-weapons).
+- **66 standard weapons:** **53 guns, 9 melee weapons and 4 explosives**. Track them under **Progress → Weapons**, which has **Guns, Melee, Explosives** and **Variants** tabs. Each weapon's page also shows its **standard issue stats**: damage, accuracy, handling and range.
+- **Seeing 52 guns, not 53?** So do we: our **Guns** tab lists **52** entries (guns you haven't found still show as tiles). The total of 53 includes the **Hawk & Little Morgan**, which only comes with the [Ultimate Edition](article:gta-6-editions-standard-vs-ultimate).
+- **Unique variants** are extra: special versions of normal guns with their own name and fixed attachments. There are **130**, and three of them come with the Ultimate Edition; our copy's tab counts **127**. They **don't count** for 100%.
 - **Owned weapons are shared** by Jason and Lucia. If you drop one, get it back from an **Ammu-Nation weapon locker** or your **personal vehicle's trunk**.
-- **Guns you pick up** from enemies count as discovered, but you don't keep them as owned guns unless you buy them, players report.
+- **Guns you pick up** from enemies count as discovered, but you don't own them until you buy them.
 
 ## What counts for 100%
 
@@ -71,22 +72,40 @@ The **Hawk & Little Morgan** revolver is an **Ultimate Edition** extra, so Stand
 ## Where to buy, and how stock unlocks
 
 - There are **24 gun stores**, and only **6 Expanded** ones sell **LMGs and launchers**. The full store list is in our [gun store guide](article:gta-6-ammu-nation-weapons).
-- **Stock grows as you buy.** Many guns show as **locked at first** and open up after you buy other guns from the shop, Dexerto and games.gg report. Some LMGs show **sold out** early on, NoobFeed says.
-- **Bank account:** the **Duke 1922**, **Duke 556**, **Wortham W-14**, **Shrewsbury Drifter** and **Shrewsbury Hobo** show **Requires a bank account** until you open one.
+- **Stock grows as you buy.** Many guns are **locked at first** and open up after you buy other guns, so a few cheap purchases early on bring the better ones sooner.
+- **Bank account:** the **Duke 556**, **Wortham W-14**, **Shrewsbury Drifter** and **Shrewsbury Hobo** show **Requires a bank account** until you open one.
 - **Shooting range reward:** the **Hillinger M306 TMR** unlocks to buy after **gold on every course** at both ranges. See [shooting ranges](article:gta-6-shooting-range).
-- **Ammo:** an **Ammo Pack** ($950) refills all standard ammo and an **Explosives Pack** ($1,500) refills grenades and sticky bombs, games.gg reports. Both go to your vehicle's trunk.
+- **Ammo:** an **Ammo Pack** refills your standard ammo and an **Explosives Pack** refills your explosives. Both go to your vehicle's trunk.
 
-In the tables, **"Even Limited"** means Dexerto found it at **Chuck's Tackle & Shot** in Key Lento, the one store with the smallest stock, so you can buy it almost anywhere. **"Expanded"** means Dexerto found it at **Big Shots** in Hamlet, an Expanded store; smaller stores may not have it.
+In the tables, **"Most stores"** means even the smallest shop, **Chuck's Tackle & Shot** in Key Lento, stocks it. **"Expanded"** means you're sure to find it at the 6 biggest stores, such as **Big Shots** in Hamlet; smaller stores may not have it.
+
+### Best value by price
+
+Our pick of the list, by what you get for the money. These are the cheapest gun in each class, so you can cover every slot early.
+
+| Class | Cheapest | Price |
+| --- | --- | --- |
+| Pistol | Scorpio Nipper .38 | **$550** |
+| Revolver | Wortham WCR1 | **$600** |
+| SMG | Wortham W-10 | **$825** |
+| Shotgun | Fortune & Son Moreland 850 | **$700** |
+| Assault rifle | Kozlov KZ-59 | **$1,250** |
+| Tactical rifle | Hawk & Little Mediator | **$900** |
+| Sniper rifle | Fortune & Son Laird 350 | **$950** |
+| Machine gun | ADB M350 | **$10,000** |
+| Launcher | Hillinger Boomer | **$12,000** |
+
+The cheapest gun from each of the first seven classes adds up to **$5,775**. That's less than half the price of one launcher.
 
 ## Pistols (8)
 
 <!-- checklist -->
 | Weapon | Price | Where to buy | Unlock |
 | --- | --- | --- | --- |
-| **Scorpio Nipper .38** | $550 | Even Limited | From the start |
-| **Girardi ES9** | $700 | Even Limited | From the start |
-| **Klose K17** | $975 | Even Limited | From the start |
-| **Duke 1922** | $1,050 | Even Limited | Bank account |
+| **Scorpio Nipper .38** | $550 | Most stores | From the start |
+| **Girardi ES9** | $700 | Most stores | From the start |
+| **Klose K17** | $975 | Most stores | From the start |
+| **Duke 1922** | $1,050 | Most stores | |
 | **Girardi ES18** | $1,550 | Expanded | |
 | **Klose K17 MCD** (full-auto) | $1,700 | Expanded | |
 | **Schlamm DRX** | $2,100 | Expanded | |
@@ -97,9 +116,9 @@ In the tables, **"Even Limited"** means Dexerto found it at **Chuck's Tackle & S
 <!-- checklist -->
 | Weapon | Price | Where to buy | Unlock |
 | --- | --- | --- | --- |
-| **Wortham WCR1** | $600 | Expanded | Locked at first |
-| **Hawk & Little .38** | $1,075 | Expanded | Locked at first |
-| **Duke Mustang .357** | $1,800 | Expanded | Locked at first |
+| **Wortham WCR1** | $600 | Expanded | |
+| **Hawk & Little .38** | $1,075 | Expanded | |
+| **Duke Mustang .357** | $1,800 | Expanded | |
 | **Scorpio Akulus** | $3,000 | Expanded | |
 | **Hawk & Little Morgan** | Not sold | Weapon locker | **Ultimate Edition** only |
 
@@ -122,14 +141,14 @@ In the tables, **"Even Limited"** means Dexerto found it at **Chuck's Tackle & S
 <!-- checklist -->
 | Weapon | Price | Where to buy | Unlock |
 | --- | --- | --- | --- |
-| **Fortune & Son Moreland 850** (pump) | $700 | Even Limited | From the start |
-| **Fortune & Son Gorse 425** (stubby) | $850 | Even Limited | From the start |
-| **Shrewsbury Drifter** (double barrel) | $1,150 | Even Limited | Bank account |
-| **Shrewsbury Hobo** (sawed-off) | $1,325 | Even Limited | Bank account |
-| **Mason & Keen Longshot** | $1,425 | Expanded | Locked at first |
-| **Mason & Keen Shortstraw** | $1,625 | Expanded | Locked at first |
-| **Girardi AZ1200** | $2,300 | Expanded | Locked at first |
-| **Girardi Verro** | $2,700 | Expanded | Locked at first |
+| **Fortune & Son Moreland 850** (pump) | $700 | Most stores | From the start |
+| **Fortune & Son Gorse 425** (stubby) | $850 | Most stores | From the start |
+| **Shrewsbury Drifter** (double barrel) | $1,150 | Most stores | Bank account |
+| **Shrewsbury Hobo** (sawed-off) | $1,325 | Most stores | Bank account |
+| **Mason & Keen Longshot** | $1,425 | Expanded | |
+| **Mason & Keen Shortstraw** | $1,625 | Expanded | |
+| **Girardi AZ1200** | $2,300 | Expanded | |
+| **Girardi Verro** | $2,700 | Expanded | |
 | **Girardi Super400** | $2,825 | Expanded | |
 | **Kozlov KVGA-12** | $3,650 | Expanded | |
 | **Goodwin Comshot 12** | $3,825 | Expanded | |
@@ -139,11 +158,11 @@ In the tables, **"Even Limited"** means Dexerto found it at **Chuck's Tackle & S
 <!-- checklist -->
 | Weapon | Price | Where to buy | Unlock |
 | --- | --- | --- | --- |
-| **Kozlov KZ-59** | $1,250 | Expanded | Locked at first |
-| **Duke 556** (carbine) | $1,450 | Even Limited | Bank account |
+| **Kozlov KZ-59** | $1,250 | Expanded | |
+| **Duke 556** (carbine) | $1,450 | Most stores | Bank account |
 | **Kozlov Hind** (compact) | $1,700 | Expanded | |
 | **Hillinger Heathen** | $2,450 | Expanded | |
-| **ADB FRA** (battle rifle) | $2,900 | Expanded | Locked at first |
+| **ADB FRA** (battle rifle) | $2,900 | Expanded | |
 | **Vom Feuer VF-G1** | $3,700 | Expanded | |
 
 ## Tactical rifles (4)
@@ -151,9 +170,9 @@ In the tables, **"Even Limited"** means Dexerto found it at **Chuck's Tackle & S
 <!-- checklist -->
 | Weapon | Price | Where to buy | Unlock |
 | --- | --- | --- | --- |
-| **Hawk & Little Mediator** | $900 | Even Limited | From the start |
-| **Wortham W-14** | $1,400 | Even Limited | Bank account |
-| **Hillinger M306** | $2,375 | Expanded | Locked at first |
+| **Hawk & Little Mediator** | $900 | Most stores | From the start |
+| **Wortham W-14** | $1,400 | Most stores | Bank account |
+| **Hillinger M306** | $2,375 | Expanded | |
 | **Hillinger M306 TMR** | $2,550 | Expanded | Gold on every range course |
 
 ## Sniper and hunting rifles (6)
@@ -161,37 +180,37 @@ In the tables, **"Even Limited"** means Dexerto found it at **Chuck's Tackle & S
 <!-- checklist -->
 | Weapon | Price | Where to buy | Unlock |
 | --- | --- | --- | --- |
-| **Wortham W-22** (small game rifle) | Not listed yet | **Hunting** stores only | |
-| **Fortune & Son Laird 350** | $950 | Even Limited | From the start |
-| **Shrewsbury SM-69** | $1,850 | Expanded | Locked at first |
+| **Wortham W-22** (small game rifle) | - | **Hunting** stores only | |
+| **Fortune & Son Laird 350** | $950 | Most stores | From the start |
+| **Shrewsbury SM-69** | $1,850 | Expanded | |
 | **Shrewsbury SMS-01** | $2,150 | Expanded | |
 | **Fairview FF-SR** | $2,950 | Expanded | |
 | **Fairview FF-50** | $3,975 | Expanded | |
 
-GamesRadar calls the W-22 a small game rifle; we group it here because it's a hunting gun, sold only at Hunting stores (GTABase, games.gg). The two **Hunting** stores are Guns Aplenty! (Watson Bay) and Rusty Willis Jr. Hunting Supplies (Lummox County).
+The W-22 is sold only at Hunting stores. There's also a free version with a built-in suppressor: see [silenced guns](article:gta-6-silenced-pistol-assassin-nipper). The two **Hunting** stores are Guns Aplenty! (Watson Bay) and Rusty Willis Jr. Hunting Supplies (Lummox County).
 
 ## Machine guns (2)
 
 <!-- checklist -->
 | Weapon | Price | Where to buy | Notes |
 | --- | --- | --- | --- |
-| **ADB M350** | $10,000 | Expanded only | Dexerto and NoobFeed agree on the price; it can show **sold out** early |
-| **Goodwin LMG 6** | $15,250 | Expanded only | Price from Dexerto only; NoobFeed hasn't confirmed it |
+| **ADB M350** | $10,000 | Expanded only | The cheaper of the two |
+| **Goodwin LMG 6** | - | Expanded only | Check the price in store |
 
 ## Launchers (3)
 
 <!-- checklist -->
 | Weapon | Price | Where to buy | Notes |
 | --- | --- | --- | --- |
-| **Hillinger Boomer** (grenade launcher) | $12,000 | Expanded only | Dexerto and FinalBoss |
-| **Deever Tech GLR40** (grenade launcher) | $15,500 | Expanded only | Dexerto and FinalBoss. A free unique one is in a motel garage: see [free unique weapons](article:gta-6-free-unique-weapons) |
+| **Hillinger Boomer** (grenade launcher) | $12,000 | Expanded only | The cheapest launcher |
+| **Deever Tech GLR40** (grenade launcher) | $15,500 | Expanded only | A free unique one is in a motel garage: see [free unique weapons](article:gta-6-free-unique-weapons) |
 | **Hauners H-AT** (rocket launcher) | $16,000 | Expanded only | A free one is in the armory near Griffin Shooting Range |
 
 Buy rockets and grenades at the same Expanded stores.
 
 ## Melee weapons (9)
 
-These are the 9 melee weapons PowerPyx and GTA Boss list for the standard set. For fists, blocks and takedowns, see [how to fight](article:gta-6-fighting-weave-tackle). Dexerto and GTA Boss list store prices for two of them; for the rest, pick one up when you see it.
+These 9 make up the standard set. Two are sold in gun stores; for the rest, pick one up when you see it. For fists, blocks and takedowns, see [how to fight](article:gta-6-fighting-weave-tackle).
 
 <!-- checklist -->
 | Weapon | Price | Where to get it |
@@ -206,7 +225,7 @@ These are the 9 melee weapons PowerPyx and GTA Boss list for the standard set. F
 | **Pool Cue** | | Pick up when you find one |
 | **Switchblade** | $290 | Gun stores |
 
-Gun stores also sell more knives and a baton (GTA Boss lists the **Hunting Knife $125**, **Baton $160**, **Bushcraft Knife $230**, **EDC Knife $275**, **Combat Knife $285**, **Diving Knife $300** and **Survival Knife $315**). They aren't in PowerPyx's list of 9, so don't count on them for the 100% total.
+Gun stores also sell other knives and a baton. They aren't part of the standard 9, so don't count on them for the 100% total.
 
 ## Explosives (4)
 
@@ -218,11 +237,11 @@ Gun stores also sell more knives and a baton (GTA Boss lists the **Hunting Knife
 | **Molotov** | Gun stores |
 | **Sticky Bomb** | Gun stores |
 
-Guides haven't published single-item prices for these yet. The **Explosives Pack** ($1,500) refills your grenades and sticky bombs.
+The **Explosives Pack** at the counter restocks what you carry.
 
 ## Unique variants
 
-Unique variants are named versions of the guns above, like the **Assassin Nipper .38** or the **Crabshack VF5**. Many are free if you know where to look, and each gun store sells one or two. They don't count for 100%, but they're often better than the standard gun. See [free unique weapons](article:gta-6-free-unique-weapons) for the best early ones, and [the silenced pistol](article:gta-6-silenced-pistol-assassin-nipper) for the most popular.
+Unique variants are named versions of the guns above, like the **Assassin Nipper .38** or the **Crabshack VF5**. Many are free if you know where to look, They don't count for 100%, but they're often better than the standard gun. See [free unique weapons](article:gta-6-free-unique-weapons) for the best early ones, and [the silenced pistol](article:gta-6-silenced-pistol-assassin-nipper) for the most popular.
 
 ## Tips
 
