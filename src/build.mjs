@@ -7,7 +7,7 @@ import { execFileSync } from "node:child_process";
 import { Marked } from "marked";
 import {
   ROOT, config, categories, loadArticles, loadPages, isLive, isScheduled, readJSON,
-  CONFIDENCE, SOURCE_TYPES, sourceKind, wordCount, slugify,
+  CONFIDENCE, SOURCE_TYPES, wordCount, slugify,
 } from "./content.mjs";
 
 const PREVIEW = process.env.PREVIEW === "1";
@@ -84,20 +84,6 @@ const OFFICIAL = (kind, slug) => (fs.existsSync(path.join(ROOT, `assets/official
 const ver = (p) => crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, p))).digest("hex").slice(0, 10);
 const ASSET_V = { css: ver("assets/styles.css"), js: ver("assets/site.js") };
 const abs = (p) => cfg.url.replace(/\/$/, "") + p;
-// Pixel size of one of our JPEG or PNG files, read from its header (null for anything else).
-function imageSize(src) {
-  const file = path.join(ROOT, src.replace(/^\//, ""));
-  if (/^https?:/.test(src) || !fs.existsSync(file)) return null;
-  const b = fs.readFileSync(file);
-  if (b.length > 24 && b.readUInt32BE(0) === 0x89504e47) return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
-  if (b[0] !== 0xff || b[1] !== 0xd8) return null;
-  for (let i = 2; i + 9 < b.length && b[i] === 0xff;) {
-    const m = b[i + 1];
-    if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return { w: b.readUInt16BE(i + 7), h: b.readUInt16BE(i + 5) };
-    i += 2 + b.readUInt16BE(i + 2);
-  }
-  return null;
-}
 const fmtDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
 // Links: root-relative in production; relative with explicit index.html in preview builds.
@@ -177,8 +163,7 @@ function renderMarkdown(md, fromUrl, ctxName) {
       },
       image({ href: src, text }) {
         if (!text) warnings.push(`${ctxName}: image without alt text (${src})`);
-        const dim = imageSize(src); // width/height reserve the space, so text (and later ads) don't jump as pictures load
-        return `<img src="${esc(src)}" alt="${esc(text)}"${dim ? ` width="${dim.w}" height="${dim.h}"` : ""} loading="lazy" decoding="async">`;
+        return `<img src="${esc(src)}" alt="${esc(text)}" loading="lazy" decoding="async">`;
       },
     },
   });
@@ -189,16 +174,7 @@ function renderMarkdown(md, fromUrl, ctxName) {
   html = html.replace(/<div class="table-wrap([^"]*)"([^>]*)><table>([\s\S]*?)<\/table>/g, (all, cls, attrs, inner) => {
     const heads = [...((inner.match(/<thead>([\s\S]*?)<\/thead>/) || [])[1] || "").matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => m[1].replace(/<[^>]+>/g, "").trim());
     if (heads.length < 3) return all;
-    const nameCol = heads[0] === "#" ? 1 : 0;
-    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => {
-      let i = 0;
-      // c-num "#", c-name the row's title, c-short a value that fits beside others on one line of the phone card
-      return "<tr>" + cells.replace(/<td((?:\s[^>]*)?)>([\s\S]*?)<\/td>/g, (_, at, inside) => {
-        const n = i++, text = inside.replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/g, "x").trim();
-        const c = n < nameCol ? "c-num" : n === nameCol ? "c-name" : text.length <= 24 ? "c-short" : "c-long";
-        return `<td class="${c}" data-label="${(heads[n] || "").replace(/"/g, "&quot;")}"${at}>${inside}</td>`;
-      }) + "</tr>";
-    });
+    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => { let i = 0; return "<tr>" + cells.replace(/<td(?=[\s>])/g, () => `<td data-label="${esc(heads[i++] || "")}"`) + "</tr>"; });
     return `<div class="table-wrap cards${cls}"${attrs}><table>${body}</table>`;
   });
   // Spoilers: a click-to-reveal box. The text stays in the page (search engines still read it), it's just hidden until opened.
@@ -325,15 +301,6 @@ function card(a, fromUrl) {
   return `<article class="card">${img ? `<img class="card-img" src="${href(img)}" alt="" width="800" height="450" loading="lazy" decoding="async">` : ""}<div class="card-body"><p class="card-meta"><a class="card-cat" href="${href("/" + a.category + "/")}">${esc(catBy[a.category].name)}</a> ${badge(a.confidence)}</p>
 <h3><a href="${href(a.url)}">${esc(a.title)}</a></h3><p>${esc(a.description)}</p><p class="card-date">Updated <time datetime="${a.updated}">${fmtDate(a.updated)}</time></p></div></article>`;
 }
-
-// Pages a section lists: its own, plus pages from other sections that belong there too (categories.json "extra"). Those keep
-// their own address and section.
-const catList = (c) => [...LIVE.filter((a) => a.category === c.slug), ...(c.extra || []).map((s) => liveBy[s]).filter(Boolean)];
-const liveCard = (fromUrl) => {
-  const href = linker(fromUrl), t = LIVEFEED[0].time, img = ART("gta-6-launch-week-everything-confirmed-card");
-  return `<article class="card">${img ? `<img class="card-img" src="${href(img)}" alt="" width="800" height="450" loading="lazy" decoding="async">` : ""}<div class="card-body"><p class="card-meta"><a class="card-cat" href="${href("/news/")}">News &amp; Updates</a></p>
-<h3><a href="${href(LIVE_URL)}">GTA 6 Latest Updates</a></h3><p>Patches, store stock, server status and new answers as they happen, newest first, each with its time.</p><p class="card-date">Updated <time datetime="${t}">${fmtLiveTime(t)}</time></p></div></article>`;
-};
 
 // Fan-theory card: status, the theory, evidence for/against, the community vote (filled in by site.js from /api/votes)
 // and where fans are discussing it. compact = homepage strip.
@@ -503,7 +470,7 @@ for (const a of LIVE) {
   if (tf) { let n = 0; const before = bodyHtml; bodyHtml = bodyHtml.replace(/<h2 /g, (m) => (++n === 3 ? tf + "\n" + m : m)); if (bodyHtml === before) bodyHtml += "\n" + tf; }
   const slot = adSlot("inArticle");
   if (slot) { let n = 0; bodyHtml = bodyHtml.replace(/<\/p>\n/g, (m) => (++n === 3 ? m + slot : m)); }
-  const sources = a.sources.map((s) => `<li><span class="src-type src-${sourceKind(s)}">${esc(SOURCE_TYPES[sourceKind(s)])}</span> <a href="${esc(s.url)}" rel="noopener" class="ext">${esc(s.title)}</a>${s.publisher ? ` <span class="muted">(${esc(s.publisher)})</span>` : ""}${s.accessed ? ` <span class="muted">accessed ${fmtDate(s.accessed)}</span>` : ""}</li>`).join("");
+  const sources = a.sources.map((s) => `<li><span class="src-type src-${esc(s.type || "reported")}">${esc(SOURCE_TYPES[s.type] || "Reported")}</span> <a href="${esc(s.url)}" rel="noopener" class="ext">${esc(s.title)}</a>${s.publisher ? ` <span class="muted">(${esc(s.publisher)})</span>` : ""}${s.accessed ? ` <span class="muted">accessed ${fmtDate(s.accessed)}</span>` : ""}</li>`).join("");
   const faqs = a.faqs.length ? `<section class="article-faq" aria-labelledby="faq-h"><h2 id="faq-h">Quick answers</h2>${a.faqs.map((f) => `<details><summary>${esc(f.q)}</summary><div>${new Marked().parseInline(f.a)}</div></details>`).join("")}</section>` : "";
   for (const f of a.faqs) faqAll.push({ ...f, article: a });
   const needsUpdate = a.status === "needs-updating" ? `<p class="callout callout-warning" role="note"><strong>Being updated.</strong> Some details on this page may be out of date; we're re-checking it now.</p>` : "";
@@ -536,7 +503,7 @@ ${bodyHtml}
 </div>
 ${faqs}
 <section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2>
-<p class="muted small">Where the facts on this page come from: Rockstar Games and the platform holders, our own play, and game sites and videos we checked them against.</p>
+<p class="muted small">Official = Rockstar Games or the platform holder. Reported = another outlet's reporting we could not check against an official page; it's labeled wherever it's used.</p>
 <ol>${sources}</ol>${log}
 <p class="small">Spotted an error? <a href="${href("/contact/")}">Send a correction</a>; we fix verified errors quickly and note them in the update history.</p></section>
 ${adSlot("articleEnd")}
@@ -566,21 +533,11 @@ ${relatedAll.length > 1 ? `<aside class="related" aria-labelledby="rel-h"><h2 id
 // ---------- category pages ----------
 for (const c of CATS) {
   const url = `/${c.slug}/`;
-  const list = catList(c);
+  const list = LIVE.filter((a) => a.category === c.slug);
   const items = [["Home", "/"], [c.name, url]];
-  const grid = (l) => `<div class="grid cards rows">${l.map((a) => card(a, url)).join("")}</div>`;
-  // Topic groups with jump chips (categories.json "groups"). A page no group names lands in "More", so nothing is ever hidden.
-  const grouped = new Set((c.groups || []).flatMap((g) => g.slugs));
-  const groups = [...(c.groups || []).map((g) => ({ name: g.name, l: g.slugs.map((s) => list.find((a) => a.slug === s)).filter(Boolean) })), { name: "More", l: list.filter((a) => !grouped.has(a.slug)) }].filter((g) => g.l.length);
-  const gid = (n) => "g-" + n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-  const live = c.slug === "news" && LIVEFEED.length ? liveCard(url) : "";
-  const listing = c.groups
-    ? `<nav class="jump" aria-label="Jump to a topic"><ul>${groups.map((g) => `<li><a href="#${gid(g.name)}">${esc(g.name)} <span>${g.l.length}</span></a></li>`).join("")}</ul></nav>
-${groups.map((g) => `<section class="topic" aria-labelledby="${gid(g.name)}"><h2 id="${gid(g.name)}" class="section-h">${esc(g.name)}</h2>${grid(g.l)}</section>`).join("\n")}`
-    : `<h2 class="section-h">All ${esc(c.name.toLowerCase())} pages</h2>${live ? grid(list).replace('rows">', `rows">${live}`) : grid(list)}`;
   const upcoming = c.upcoming.length ? `<section class="upcoming" aria-labelledby="up-h"><h2 id="up-h">Planned coverage</h2><p class="muted">These pages will go up once we can verify them in the game or from official sources. We don't publish guesses.</p><ul>${c.upcoming.map((u) => `<li>${esc(u)}</li>`).join("")}</ul></section>` : "";
   const body = `<div class="wrap">${crumbs(url, items)}<header class="page-head"><h1>${esc(c.name)}</h1><p class="dek">${esc(c.description)}</p></header>
-${list.length ? listing : `<p class="empty">Nothing published here yet. GTA VI launches ${fmtDate(cfg.launchDate)}; pages in this section need in-game verification first.</p>`}
+${list.length ? `<h2 class="section-h">All ${esc(c.name.toLowerCase())} pages</h2><div class="grid cards">${list.map((a) => card(a, url)).join("")}</div>` : `<p class="empty">Nothing published here yet. GTA VI launches ${fmtDate(cfg.launchDate)}; pages in this section need in-game verification first.</p>`}
 ${upcoming}</div>`;
   // empty category pages are kept out of the index until they have real content
   write(url, layout({ url, title: `GTA 6 ${c.name}`, description: c.description, body, jsonld: [crumbLD(items), ...(list.length ? [{ "@context": "https://schema.org", "@type": "CollectionPage", name: `GTA 6 ${c.name}`, url: abs(url), description: c.description, mainEntity: { "@type": "ItemList", itemListElement: list.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: abs(a.url), name: a.title })) } }] : [])], noindex: list.length === 0 }));
@@ -592,8 +549,8 @@ ${upcoming}</div>`;
   const href = linker(url);
   const featured = byRank(LIVE.filter((a) => a.featured)).slice(0, 6);
   const latest = LIVE.slice(0, 6);
-  const catCounts = CATS.map((c) => ({ ...c, n: catList(c).length + (c.slug === "news" && LIVEFEED.length ? 1 : 0) }));
-  const catArt = { guides: "gta-6-pre-load-guide-card", characters: "char-lucia-caminos", locations: "region-leonida-keys", vehicles: "gta-6-how-to-steal-cars-card", gameplay: "region-port-gellhorn", news: "gta-6-launch-week-everything-confirmed-card" };
+  const catCounts = CATS.map((c) => ({ ...c, n: LIVE.filter((a) => a.category === c.slug).length }));
+  const catArt = { guides: "gta-6-pre-load-guide-card", characters: "char-lucia-caminos", locations: "region-leonida-keys", vehicles: "gta-6-vehicles-named-so-far-card", gameplay: "region-port-gellhorn", news: "gta-6-launch-week-everything-confirmed-card" };
   // fan theories mixed in between sections as you scroll (hottest first, debunked ones stay on /theories/)
   const tBreak = (i) => (THEORY_OPEN[i] ? theoryFeature(THEORY_OPEN[i], url) : "");
   const trailers = LIVE.find((a) => a.slug === "gta-6-trailers"), quiz = liveBy["gta-6-character-quiz"], map = liveBy["gta-6-map-leonida-regions"], chars = liveBy["gta-6-characters"];
@@ -627,7 +584,7 @@ ${tBreak(3)}
 <section aria-labelledby="cat-h"><h2 id="cat-h" class="section-h">Browse the guide</h2><div class="grid cats">${catCounts.map((c) => `<a class="cat-tile" href="${href("/" + c.slug + "/")}">${ART(catArt[c.slug]) ? `<img src="${href(ART(catArt[c.slug]))}" alt="" loading="lazy" width="800" height="450">` : ""}<span class="cat-name">${esc(c.name)}</span><span class="cat-n">${c.n ? `${c.n} ${c.n === 1 ? "page" : "pages"}` : "Coming after launch"}</span></a>`).join("")}</div></section>
 ${tBreak(4)}
 <section aria-labelledby="latest-h"><h2 id="latest-h" class="section-h">Recently updated</h2><div class="grid cards">${latest.map((a) => card(a, url)).join("")}</div></section>
-<section class="legend" aria-labelledby="legend-h"><h2 id="legend-h" class="section-h">How to read our labels</h2><ul class="legend-list">${["confirmed", "mixed"].map((k) => [k, CONFIDENCE[k]]).map(([k, v]) => `<li>${badge(k)} <span>${esc(v.note)}</span></li>`).join("")}</ul><p class="small"><a href="${href("/editorial-standards/")}">Read our editorial standards</a></p></section>
+<section class="legend" aria-labelledby="legend-h"><h2 id="legend-h" class="section-h">How to read our labels</h2><ul class="legend-list">${Object.entries(CONFIDENCE).map(([k, v]) => `<li>${badge(k)} <span>${esc(v.note)}</span></li>`).join("")}</ul><p class="small"><a href="${href("/editorial-standards/")}">Read our editorial standards</a></p></section>
 </div>`;
   const ld = [
     { "@context": "https://schema.org", "@type": "WebSite", "@id": abs("/#website"), name: cfg.name, alternateName: "Neon Atlas GTA 6 Guide", url: abs("/"), description: `${cfg.tagline}. Unofficial and independent. Updated daily.`, inLanguage: cfg.language, publisher: { "@id": abs("/#org") } },
@@ -751,7 +708,7 @@ write("/404.html", layout({ url: "/404.html", title: "Page not found", descripti
   // llms.txt: a plain-text map of the site's answers for AI assistants (emerging convention)
   const byCat = CATS.map((c) => [c, LIVE.filter((a) => a.category === c.slug)]).filter(([, l]) => l.length);
   const strip = (t) => t.replace(/\*\*|__|`/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
-  fs.writeFileSync(path.join(DIST, "llms.txt"), `# ${cfg.name}\n\n> ${cfg.tagline}. Independent and unofficial (not affiliated with Rockstar Games or Take-Two). Every page labels each claim as confirmed (by Rockstar, our own play, or checked against trusted guides that played the game), reported (not yet confirmed) or unconfirmed, lists its sources, and shows when it was last updated and verified.\n\nGTA VI release: ${fmtDate(cfg.launchDate)} on PlayStation 5 and Xbox Series X|S.\n${LIVEFEED.length ? `\nLatest live update (${fmtLiveTime(LIVEFEED[0].time)}): ${strip(LIVEFEED[0].text)}\n- [Launch live updates](${abs(LIVE_URL)})\n` : ""}\n${byCat.map(([c, l]) => `## ${c.name}\n\n${l.map((a) => `- [${a.title}](${abs(a.url)}): ${strip(a.answer || a.description)} (updated ${fmtMod(a)}; ${CONFIDENCE[a.confidence].label.toLowerCase()})`).join("\n")}`).join("\n\n")}${THEORIES.items.length ? `\n\n## Fan theories (speculation, not facts)\n\n${THEORIES.items.map((t) => `- [${t.title}](${abs(THEORIES_URL)}#${t.id}): ${t.summary} Status: ${THEORY_STATUS[t.status][0].toLowerCase()}.`).join("\n")}` : ""}\n\n## Full text\n\n- [llms-full.txt](${abs("/llms-full.txt")}): every article's answer and body in plain text\n`);
+  fs.writeFileSync(path.join(DIST, "llms.txt"), `# ${cfg.name}\n\n> ${cfg.tagline}. Independent and unofficial (not affiliated with Rockstar Games or Take-Two). Every page labels each claim as confirmed (by Rockstar, our own play, or three or more independent outlets that agree), reported (not yet confirmed) or unconfirmed, lists its sources, and shows when it was last updated and verified.\n\nGTA VI release: ${fmtDate(cfg.launchDate)} on PlayStation 5 and Xbox Series X|S.\n${LIVEFEED.length ? `\nLatest live update (${fmtLiveTime(LIVEFEED[0].time)}): ${strip(LIVEFEED[0].text)}\n- [Launch live updates](${abs(LIVE_URL)})\n` : ""}\n${byCat.map(([c, l]) => `## ${c.name}\n\n${l.map((a) => `- [${a.title}](${abs(a.url)}): ${strip(a.answer || a.description)} (updated ${fmtMod(a)}; ${CONFIDENCE[a.confidence].label.toLowerCase()})`).join("\n")}`).join("\n\n")}${THEORIES.items.length ? `\n\n## Fan theories (speculation, not facts)\n\n${THEORIES.items.map((t) => `- [${t.title}](${abs(THEORIES_URL)}#${t.id}): ${t.summary} Status: ${THEORY_STATUS[t.status][0].toLowerCase()}.`).join("\n")}` : ""}\n\n## Full text\n\n- [llms-full.txt](${abs("/llms-full.txt")}): every article's answer and body in plain text\n`);
   fs.writeFileSync(path.join(DIST, "llms-full.txt"), LIVE.map((a) => `# ${a.title}\nURL: ${abs(a.url)}\nUpdated: ${fmtMod(a)} · Facts verified: ${fmtDate(a.lastVerified)} · Confidence: ${CONFIDENCE[a.confidence].label}\n\nQuick answer: ${strip(a.answer || a.description)}\n\n${strip(a.body.replace(/^\{\{.*\}\}$/gm, "").replace(/<!--[\s\S]*?-->/g, "")).trim()}\n\nSources:\n${a.sources.map((x) => `- ${x.title}: ${x.url}`).join("\n")}`).join("\n\n---\n\n") + "\n");
   if (cfg.indexNowKey) fs.writeFileSync(path.join(DIST, `${cfg.indexNowKey}.txt`), cfg.indexNowKey);
   const feedItems = LIVE.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${abs(a.url)}</link><guid>${abs(a.url)}</guid><pubDate>${new Date(modOf(a) === a.updatedAt ? a.updatedAt : a.updated + "T12:00:00Z").toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join("");

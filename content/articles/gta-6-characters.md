@@ -98,7 +98,7 @@ These characters run activities and side jobs you can do in free roam. Each guid
 | Contact | What they do | Our guide |
 | --- | --- | --- |
 | **Bret** | Runs the Killtelligence hunting store and hands out hunting **Target Decks** | [Target Decks](article:gta-6-bret-target-decks-unique-animals), [hunting](article:gta-6-hunting) |
-| **Kenton** | Runs a dive shop in Key Lento and sends you after **shipwreck treasure** | [Kenton's treasure](article:gta-6-scuba-gear-diving) |
+| **Kenton** | Runs a dive shop in Key Lento and sends you after **shipwreck treasure** | [Kenton's treasure](article:gta-6-shipwreck-treasure-kenton) |
 | **Moses** | Buys cheaper stolen cars in Port Gellhorn, and registers cars for you early on | [Fences](article:gta-6-fence-stolen-goods) |
 | **Randy** | Buys high-end stolen cars from his wish list | [Fences](article:gta-6-fence-stolen-goods), [stealing cars](article:gta-6-how-to-steal-cars) |
 | **Yasmani** | Fence in Little Cuba for jewelry and marked bills; sells armored truck tips | [Fences](article:gta-6-fence-stolen-goods), [bank vaults](article:gta-6-bank-vaults-armored-trucks) |

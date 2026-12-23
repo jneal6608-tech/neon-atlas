@@ -198,7 +198,7 @@ Robbing a vault gives you **4 stars**. Players suggest:
 
 - Park a **fast motorcycle** or getaway car at the back before you go in, with a spare outfit. A bike cuts through traffic, but a crash can knock your bag loose.
 - Stash a **second car** a few floors up in a **parking garage**, then swap cars and clothes there out of sight.
-- Weave through traffic, then **switch vehicles** or use a [Pay 'n' Spray](article:gta-6-pay-n-spray-mod-shops) so police can't identify your car.
+- Weave through traffic, then **switch vehicles** or use a [Pay 'n' Spray](article:gta-6-can-you-buy-cars) so police can't identify your car.
 - **Change outfits**, take off your mask and **split up** with your partner.
 
 More on losing the police: [wanted level](article:gta-6-wanted-level).

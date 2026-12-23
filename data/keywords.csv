@@ -27,7 +27,7 @@ id,query,stage,intent,demand_level,demand_basis,competition_level,competition_ba
 "kw008","gta 6 ultimate edition worth it","pre-launch","commercial","medium","estimate","medium","estimate","4","now","4","71","opinion section, clearly labelled","gta-6-editions-standard-vs-ultimate",""
 "kw010","gta 6 pre order bonus","pre-launch","commercial","medium","estimate","medium","observed","4","now","4","71","contents + eligibility table","gta-6-pre-order-bonus-vintage-vice-city-pack",""
 "kw020","gta 6 age rating","pre-launch","informational","medium","estimate","medium","estimate","4","now","4","71","parents guide","gta-6-age-rating-parents-guide",""
-"kw029","gta 6 cars","pre-launch","informational","high","estimate","high","estimate","5","after-launch","3","71","vehicle database (grows after launch)","gta-6-editions-standard-vs-ultimate",""
+"kw029","gta 6 cars","pre-launch","informational","high","estimate","high","estimate","5","after-launch","3","71","vehicle database (grows after launch)","gta-6-vehicles-named-so-far",""
 "kw030","gta 6 online","pre-launch","informational","high","estimate","high","estimate","5","after-launch","3","71","what's confirmed explainer","","In pipeline (fact-checking). Nothing official yet."
 "kw044","gta 6 beginner tips","launch-day","informational","high","estimate","high","estimate","5","after-launch","3","71","tips list (verified)","",""
 "kw054","gta 6 safehouses","first-month","informational","medium","estimate","low","estimate","4","after-launch","4","71","location list","",""

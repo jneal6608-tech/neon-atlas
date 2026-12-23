@@ -4,92 +4,13 @@
       "slug": "guides",
       "name": "Guides",
       "description": "Practical GTA VI help: 100% completion, collectibles, side activities, beginner tips, settings and fixes, written from verified sources.",
-      "upcoming": [],
-      "groups": [
-        {
-          "name": "Start here",
-          "slugs": [
-            "gta-6-beginner-tips",
-            "gta-6-launch-night-checklist",
-            "gta-6-things-to-do",
-            "gta-6-best-settings",
-            "gta-6-stuck-on-loading-screen",
-            "gta-6-missables"
-          ]
-        },
-        {
-          "name": "100% and trophies",
-          "slugs": [
-            "gta-6-100-percent-completion",
-            "gta-6-trophy-list",
-            "gta-6-challenges-list",
-            "gta-6-strangers-and-freaks",
-            "gta-6-permanent-stat-boosts",
-            "gta-6-reveal-full-map"
-          ]
-        },
-        {
-          "name": "Collectibles",
-          "slugs": [
-            "gta-6-collectible-cards",
-            "gta-6-cocaine-flamingos",
-            "gta-6-luxury-watches",
-            "gta-6-magazines-styles",
-            "gta-6-no-flusher-tags",
-            "gta-6-waink-scan-locations",
-            "gta-6-underwater-discoveries",
-            "gta-6-1010-murals",
-            "gta-6-basketball-hoops"
-          ]
-        },
-        {
-          "name": "Secrets and mysteries",
-          "slugs": [
-            "gta-6-ufo-aliens",
-            "gta-6-ghost-ship-lighthouse",
-            "gta-6-president-russo-conspiracy",
-            "gta-6-tenebrae-lux"
-          ]
-        },
-        {
-          "name": "Money, guns and gear",
-          "slugs": [
-            "gta-6-best-guns",
-            "gta-6-buckme-bank",
-            "gta-6-safe-locations",
-            "gta-6-hidden-packages",
-            "gta-6-masks"
-          ]
-        },
-        {
-          "name": "Buying and installing",
-          "slugs": [
-            "gta-6-editions-standard-vs-ultimate",
-            "gta-6-release-date-time",
-            "is-gta-6-on-pc",
-            "gta-6-physical-copy-no-disc",
-            "gta-6-pre-load-guide",
-            "gta-6-free-month-gta-plus-redeem",
-            "gta-6-age-rating-parents-guide"
-          ]
-        }
-      ]
+      "upcoming": []
     },
     {
       "slug": "characters",
       "name": "Characters",
-      "description": "Who's who in GTA VI, and how to look after Jason and Lucia: their profiles, relationship level, fitness, clothes and criminal record, with no story spoilers.",
-      "upcoming": [],
-      "extra": [
-        "gta-6-relationship-levels",
-        "gta-6-how-to-switch-characters",
-        "gta-6-strangers-and-freaks",
-        "gta-6-criminal-profile",
-        "gta-6-eat-sleep-fitness",
-        "gta-6-gyms-strength-cardio-focus",
-        "gta-6-clothes-outfits-haircuts",
-        "gta-6-pets-dogs"
-      ]
+      "description": "Who's who in GTA VI: Jason, Lucia and the people of Leonida, from Rockstar's official profiles and our own play, with no story spoilers.",
+      "upcoming": []
     },
     {
       "slug": "locations",
@@ -107,127 +28,13 @@
       "slug": "gameplay",
       "name": "Gameplay",
       "description": "How GTA VI's systems work: controls, money, wanted levels, fighting, hunting, fishing and side activities, each with its sources and the date we last checked it.",
-      "upcoming": [],
-      "groups": [
-        {
-          "name": "Money and robberies",
-          "slugs": [
-            "gta-6-how-to-make-money",
-            "gta-6-fence-stolen-goods",
-            "gta-6-rob-stores-stick-ups",
-            "gta-6-smash-n-grab",
-            "gta-6-bank-vaults-armored-trucks",
-            "gta-6-illegal-operations-safe-codes",
-            "gta-6-stock-market-investments",
-            "gta-6-garages-properties"
-          ]
-        },
-        {
-          "name": "Police and fighting",
-          "slugs": [
-            "gta-6-fighting-weave-tackle",
-            "gta-6-wanted-level",
-            "gta-6-healing-body-armor",
-            "gta-6-stealth-whistle-tag",
-            "gta-6-criminal-profile",
-            "gta-6-mission-failed"
-          ]
-        },
-        {
-          "name": "Weapons",
-          "slugs": [
-            "gta-6-weapons-list",
-            "gta-6-ammu-nation-weapons",
-            "gta-6-free-unique-weapons",
-            "gta-6-silenced-pistol-assassin-nipper",
-            "gta-6-secret-bunker-tank",
-            "gta-6-shooting-range"
-          ]
-        },
-        {
-          "name": "Cars and getting around",
-          "slugs": [
-            "gta-6-waink-app-car-scanner",
-            "gta-6-how-to-steal-cars",
-            "gta-6-how-to-sell-cars",
-            "gta-6-gas-refuel",
-            "gta-6-vehicle-menu-radio-podcasts",
-            "gta-6-radio-stations",
-            "gta-6-fast-travel",
-            "gta-6-trains-buses-ferries",
-            "gta-6-street-races",
-            "gta-6-unique-races",
-            "gta-6-demolition-derby",
-            "gta-6-stunt-jumps"
-          ]
-        },
-        {
-          "name": "Character and style",
-          "slugs": [
-            "gta-6-relationship-levels",
-            "gta-6-how-to-switch-characters",
-            "gta-6-eat-sleep-fitness",
-            "gta-6-gyms-strength-cardio-focus",
-            "gta-6-clothes-outfits-haircuts",
-            "gta-6-tattoo-studios",
-            "gta-6-photo-studio",
-            "gta-6-pets-dogs"
-          ]
-        },
-        {
-          "name": "Activities",
-          "slugs": [
-            "gta-6-activities-pool-basketball-gym",
-            "gta-6-golf",
-            "gta-6-fishing",
-            "gta-6-hunting",
-            "gta-6-bret-target-decks-unique-animals",
-            "gta-6-study-animals-binoculars",
-            "gta-6-scuba-gear-diving",
-            "gta-6-parachute-base-jumps",
-            "gta-6-drone-races-top-fun",
-            "gta-6-arcade-video-games",
-            "gta-6-meditation-spots"
-          ]
-        },
-        {
-          "name": "Secrets and collectibles",
-          "slugs": [
-            "gta-6-collectibles",
-            "gta-6-easter-eggs",
-            "gta-6-kraken",
-            "gta-6-random-events",
-            "gta-6-cheats"
-          ]
-        },
-        {
-          "name": "Menus, controls and saving",
-          "slugs": [
-            "gta-6-controls-ps5-xbox",
-            "gta-6-pause-menu-stats-progress",
-            "gta-6-phone-apps",
-            "gta-6-phone-while-driving",
-            "gta-6-first-person-mode",
-            "gta-6-how-to-save",
-            "gta-6-how-long-to-beat",
-            "gta-6-first-10-minutes"
-          ]
-        }
-      ]
+      "upcoming": []
     },
     {
       "slug": "news",
       "name": "News & Updates",
-      "description": "GTA VI updates and patches from Rockstar and what each one changed, plus the facts on release, editions, platforms and downloads.",
-      "upcoming": [],
-      "extra": [
-        "gta-6-release-date-time",
-        "gta-6-editions-standard-vs-ultimate",
-        "gta-6-free-month-gta-plus-redeem",
-        "is-gta-6-on-pc",
-        "gta-6-physical-copy-no-disc",
-        "gta-6-stuck-on-loading-screen"
-      ]
+      "description": "GTA VI updates and patches from Rockstar, newest first, with what each one changed and a link to the source.",
+      "upcoming": []
     }
   ]
 }

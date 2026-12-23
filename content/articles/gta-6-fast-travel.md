@@ -12,7 +12,7 @@ answer: >-
 category: gameplay
 status: published
 publishedAt: '2026-11-21T23:47:47Z'
-confidence: confirmed
+confidence: mixed
 targetQuery: gta 6 fast travel
 publishDate: '2026-11-21'
 related:
@@ -82,7 +82,8 @@ faqs:
   - q: When does RydeMe unlock in GTA 6?
     a: >-
       When you get your **BuckMe bank account**, during a mission in
-      **Chapter 1**. The app installs itself, so there's nothing to download.
+      **Chapter 1**. A couple of guides say Chapter 2, but the mission lists put
+      the bank account in Chapter 1.
   - q: How do you call a taxi in GTA 6?
     a: >-
       Open your phone (**D-pad up**), go to **Contacts**, **All Contacts** and
@@ -90,15 +91,16 @@ faqs:
   - q: Why does my RydeMe keep cancelling?
     a: >-
       You're somewhere a car can't reach, like a remote key, a swamp or
-      off-road. Walk to a proper road and book again.
+      off-road. Walk to a proper road and book again. Attacking a driver also
+      blocks bookings for a while, players report.
 updateLog:
-  - { date: '2026-12-21', note: 'Added a taxi vs RydeMe comparison and when the $100 skip is worth it. Every detail left on the page is confirmed.' }
   - date: '2026-12-13'
     note: >-
-      Settled when RydeMe unlocks: it comes with
+      Re-checked with nine guides. Settled when RydeMe unlocks: it comes with
       your bank account in Chapter 1, not Chapter 2. Confirmed the $100 skip,
       the $5 hurry-up and that RydeMe charges your bank while taxis take cash.
-      Added why rides cancel.
+      Added sample fares, what skipping does to the clock, why rides cancel and
+      a cost comparison.
   - date: '2026-11-24'
     note: >-
       New cover and confirmed RydeMe booking, prices and the skip prompt from
@@ -107,8 +109,8 @@ updateLog:
     note: >-
       Added the map Vehicles tab (bus stops, trains, ferries) from our own
       screenshot.
-updated: '2026-12-21'
-lastVerified: '2026-12-21'
+updated: '2026-12-13'
+lastVerified: '2026-12-13'
 ---
 **GTA 6 doesn't let you fast travel from the map, but taxis and the RydeMe app get you across Leonida in seconds if you pay to skip the drive.** Here's how, what it costs and when it unlocks, with no story spoilers.
 
@@ -119,28 +121,24 @@ lastVerified: '2026-12-21'
 >
 > Our own PS5 copy shows the RydeMe booking screen, the fare and the Skip prompt (pictures below).
 
-## Taxi or RydeMe: which should you use?
+> [!REPORTED]
+> Other details (sample fares, cancellations, the taxi's range) come from guides by people playing the game.
 
-| | **Paradise Taxi** | **RydeMe** |
-| --- | --- | --- |
-| **Unlocks** | After the **first mission** | Partway through **Chapter 1**, with your bank account |
-| **Where on your phone** | **Contacts → All Contacts** | Its own app |
-| **Paid from** | **Cash** in your pocket | Your **BuckMe** bank balance |
-| **Skip the drive** | **$100** on top of the fare | **$100** on top of the fare |
+## Chapter 1 or Chapter 2? RydeMe unlocks in Chapter 1
 
-**Our verdict:** use the taxi until you have a bank account, then switch to **RydeMe**. The Trip Details screen shows the price before you book, and you don't need to carry cash that you'd lose if you died. Keep the taxi as your backup for when RydeMe has no driver.
+**FinalBoss** and **KeenGamer** say RydeMe starts in **Chapter 2**. But the app is tied to your **bank account**: it installs itself once you open your **BuckMe** account, and that mission (**Buck Me**, about halfway through) is in **Chapter 1**. So expect RydeMe **partway through Chapter 1**, and use Paradise Taxi until then. See [BuckMe bank](article:gta-6-buckme-bank).
 
 ## Option 1: Paradise Taxi (from the first mission)
 
-1. Set a **waypoint** on the map.
+1. Set a **waypoint** on the map (you can also set it once you're in the cab).
 2. Open your phone (**D-pad up**), go to **Contacts → All Contacts** and call **Paradise Taxi**.
-3. Wait by the road and get in.
+3. Get in the back. GTABase says the in-game help also mentions **hailing a cab on the street**.
 
-You pay with the **cash you're carrying**. If you're short, stop at an [ATM](article:gta-6-buckme-bank) first.
+- It's available as soon as you finish the **first mission** and reach free roam (GTABase, FinalBoss, NoobFeed).
+- You pay with the **cash you're carrying**, GTABase and KeenGamer report, so keep some on you or visit an [ATM](article:gta-6-buckme-bank).
+- Taxis can't reach **isolated spots** like remote keys or deep swamp, but GTABase says they will take you into **fogged, undiscovered** parts of the map.
 
-## Option 2: RydeMe (from partway through Chapter 1)
-
-You don't download RydeMe. It appears on your phone by itself when you open your **BuckMe** account in Chapter 1. See [BuckMe bank](article:gta-6-buckme-bank).
+## Option 2: RydeMe (from mid Chapter 1)
 
 ### Booking a RydeMe (our PS5)
 
@@ -149,13 +147,13 @@ You don't download RydeMe. It appears on your phone by itself when you open your
 1. Set a destination on the map, then open **RydeMe** on your phone.
 2. **Trip Details** shows the **destination**, **distance**, ride type (**Standard Ryde**) and the **cost**. Ours was **$118** for **2.27 miles**.
 3. Tap **Book Ryde**. You can also **Choose Ryde** for a different car or **Change Destination**.
-4. Wait by the road. Your phone says the driver is on the way, then that they've arrived.
+4. Wait by the road. Your phone says the driver is on the way, then that they've arrived; look for **RydeMe** on the car door (GTA Boss).
 
 ![GTA 6: a RydeMe car pulling up at night, with a Skip prompt on screen](/assets/uploads/gta-6-rydeme-car-arriving.jpg)
 
 - RydeMe takes the fare from your **bank balance**, so put cash in at an ATM first.
-- If no driver is available, call **Paradise Taxi** instead.
-- Later on, a better bank account gives you **20% off RydeMe** rides. See [BuckMe tiers](article:gta-6-buckme-bank).
+- If no driver is available, call **Paradise Taxi** instead (GTABase, FinalBoss).
+- Reaching **BuckMe Silver** (Chapter 2) gives **20% off RydeMe** rides. See [BuckMe tiers](article:gta-6-buckme-bank).
 
 ## Skip the drive
 
@@ -164,35 +162,30 @@ Once you're in a taxi or RydeMe car, you get three choices:
 | Choice | Button | Cost | What it does |
 | --- | --- | --- | --- |
 | **Ride along** | - | The fare only | Real-time drive to your destination |
-| **Hurry Up** | On-screen prompt | **$5** each time | The driver speeds up a little. It doesn't save much |
-| **Skip Journey** | **Triangle** (Y) | **$100** + fare | You arrive almost at once |
+| **Hurry Up** | Circle (B) | **$5** each time | The driver speeds up a little. It doesn't save much |
+| **Skip Journey** | **Triangle** (Y) | **$100** + fare | The camera swoops up and drops you at your destination |
 
-**How to do it:** hold **L2** (**LT** on Xbox) to focus on the driver, then press **Triangle** (**Y**) when the prompt shows.
+GTABase and FinalBoss say to **hold L2** (LT) to focus on the driver first, then press Triangle when the skip prompt shows. GTA Boss says skipping takes about **15 seconds** of real time, and GTABase notes it also **moves the clock forward**, which is a handy way to pass time.
 
-## Is the $100 skip worth it?
+## What it costs: sample trips
 
-The fare goes up with distance, but the skip is always **$100**. So the longer the trip, the better the deal.
+| Trip | Distance | Fare | With skip | Source |
+| --- | --- | --- | --- | --- |
+| RydeMe to Waning Sands | 2.27 mi | **$118** | $218 | Our PS5 |
+| RydeMe to Dynamix Fitness, Bayside | 1.62 mi | **$62** | **$162** | GTA Boss |
+| RydeMe to Key Lento | 7.79 mi | **$478** | $578 | GTA Boss |
 
-Our own ride to **Waning Sands** was **2.27 miles** and cost **$118**. Skipping would have made it **$218**, nearly double, for a drive that short.
-
-| Your trip | Do this |
-| --- | --- |
-| **Short hop** in the same city | Drive, or ride along and keep the $100 |
-| **Across the map** | Skip it. The $100 is small next to the fare |
-| **Early on, low on cash** | Steal a car. It's free |
-| **Carrying a lot of loot** | Drive yourself, so your [stash bag](article:gta-6-fence-stolen-goods) stays in your trunk |
-| **Looking for things to do** | Drive. You'll miss every [random event](article:gta-6-random-events) on the way if you skip |
+Fares go up with distance, so on short trips just ride along and save the $100. On a long cross-map trip the skip is worth it.
 
 ## Why a ride won't come
 
-- You're somewhere a car **can't reach** (off-road, a remote key, deep swamp): the ride cancels itself. Walk to a proper road and try again.
-- **No driver is free.** Call Paradise Taxi.
-- **Your bank balance is too low.** RydeMe can't take the fare from your pocket, so pay some cash in at an ATM.
+- You're somewhere a car **can't reach** (off-road, a remote key, deep swamp): the ride cancels itself. Walk to a proper road and try again (VGC, NoobFeed).
+- You **attacked a driver**: RydeMe won't book for a while, NoobFeed says.
 - You don't have the app yet: it arrives with your bank account in Chapter 1.
 
 ## Other ways around
 
-- **Buses, trains and ferries** run around Leonida, but you can't call them. The map's **Vehicles** tab lists the **Bus Stops**, **Train Stations** and **Ferry Terminals**. Stations, fares and lines are in our [public transport guide](article:gta-6-trains-buses-ferries):
+- **Buses, trains and ferries** run around Leonida, but you can't call them. The map's **Vehicles** tab lists every **Bus Stop**, **Train Station** and **Ferry Terminal** (confirmed on our copy). Every station, fare and line is in our [public transport guide](article:gta-6-trains-buses-ferries):
 
 ![GTA 6 map Vehicles tab listing Mod Shops, Pay 'n' Sprays, Gas Stations, Car Washes, Electric Chargers, Garages, car drop-offs, and transport: Bus Stops, Train Stations, Ferry Terminals](/assets/uploads/gta-6-map-vehicles-filter.jpg)
 

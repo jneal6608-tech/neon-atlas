@@ -13,23 +13,13 @@ export const STATUSES = ["research", "drafting", "fact-checking", "review", "pub
 export const PUBLIC_STATUSES = new Set(["published", "needs-updating"]);
 // How sure we are about the page as a whole. Individual claims also carry callouts in the body.
 export const CONFIDENCE = {
-  confirmed: { label: "Confirmed", note: "Every key claim is confirmed: by Rockstar, by our own play, or by checking it against trusted guides that played the game." },
+  confirmed: { label: "Confirmed", note: "Every key claim is confirmed by Rockstar, by our own play, or by three or more independent trusted outlets that agree." },
   mixed: { label: "Confirmed + reported", note: "Confirmed facts plus clearly labeled reports that are not yet confirmed." },
   unconfirmed: { label: "Unconfirmed", note: "Not yet confirmed by Rockstar. Treat as provisional." },
   predicted: { label: "Prediction", note: "Our expectation, not a fact. Clearly marked as a prediction." },
   theory: { label: "Fan theory", note: "A popular idea from the community, not a fact. Shown with the evidence for and against it." },
 };
-// What each source IS (never how sure we are: the page badge and callouts say that).
-export const SOURCE_TYPES = { official: "Official", platform: "Platform holder", own: "Our own play", video: "Video", community: "Community", reported: "Game site" };
-export const sourceKind = (s) => (/^neon atlas/i.test(s.publisher || "") ? "own" : /youtube\.com|youtu\.be/.test(s.url || "") && !["official", "platform"].includes(s.type) ? "video" : SOURCE_TYPES[s.type] ? s.type : "reported");
-// The badge under a title follows the page itself: any open reported/unconfirmed claim makes it "Confirmed + reported",
-// none makes it "Confirmed". The confidence: line in the frontmatter only matters for predicted, theory and unconfirmed.
-const OPEN_CLAIM = /\[!(REPORTED|UNCONFIRMED)\]|\b(players|guides|members) (report|say)\b|\breportedly\b|\(reported\)/i;
-const pageConfidence = (data, content) => {
-  if (["predicted", "theory", "unconfirmed"].includes(data.confidence)) return data.confidence;
-  const text = [content.replace(/<!--(?! checklist)[\s\S]*?-->/g, ""), data.answer, data.description, ...(data.faqs || []).map((f) => `${f.q} ${f.a}`)].join("\n");
-  return OPEN_CLAIM.test(text) ? "mixed" : data.confidence ? "confirmed" : "unconfirmed";
-};
+export const SOURCE_TYPES = { official: "Official", reported: "Reported", community: "Community", platform: "Platform holder" };
 
 export const config = () => readJSON("site.config.json");
 export const categories = () => readJSON("content/categories.json").categories;
@@ -60,7 +50,7 @@ export function loadArticles() {
       description: data.description,
       category: data.category,
       status: data.status,
-      confidence: pageConfidence(data, content),
+      confidence: data.confidence || "unconfirmed",
       targetQuery: data.targetQuery || "",
       publishDate: iso(toDate(data.publishDate)),
       updated: iso(toDate(data.updated || data.publishDate)),
@@ -70,11 +60,10 @@ export function loadArticles() {
       featuredRank: Number.isFinite(Number(data.featuredRank)) ? Number(data.featuredRank) : 99, // lower shows first in Start here / Popular
       image: data.image || "",
       imageAlt: data.imageAlt || "",
-      // an unquoted YAML date arrives as a Date object: keep every date as plain YYYY-MM-DD text
-      sources: (data.sources || []).map((x) => (x.accessed ? { ...x, accessed: iso(toDate(x.accessed)) } : x)),
+      sources: data.sources || [],
       faqs: data.faqs || [],
       related: data.related || [],
-      updateLog: (data.updateLog || []).map((x) => (x.date ? { ...x, date: iso(toDate(x.date)) } : x)),
+      updateLog: data.updateLog || [],
       answer: data.answer || "",
       updatedAt: data.updatedAt ? new Date(data.updatedAt).toISOString() : null,
       publishedAt: data.publishedAt ? new Date(data.publishedAt).toISOString() : null,

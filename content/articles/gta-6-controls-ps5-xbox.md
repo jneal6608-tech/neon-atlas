@@ -14,7 +14,7 @@ answer: >-
 category: gameplay
 status: published
 publishedAt: '2026-11-19T05:40:04Z'
-confidence: confirmed
+confidence: mixed
 targetQuery: gta 6 controls
 publishDate: 2026-11-19T00:00:00.000Z
 related:
@@ -22,8 +22,6 @@ related:
   - gta-6-fighting-weave-tackle
   - gta-6-stealth-whistle-tag
 sources:
-  - { type: reported, title: "GTA 6 Hidden Controls Guide", url: "https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c", publisher: "GTA Boom", accessed: 2026-12-21 }
-  - { type: reported, title: "GTA 6 Car Controls: Headlights, Horn and Indicators", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-car-controls-headlights-horn-indicators/", publisher: "games.gg", accessed: 2026-12-21 }
   - type: community
     title: >-
       Neon Atlas: GTA VI Control Scheme screen on PS5, photographed on launch
@@ -101,13 +99,12 @@ faqs:
       previews for on foot, aiming, melee, vehicles, aircraft, bicycle,
       swimming and parachute.
 updatedAt: '2026-12-12T23:55:00Z'
-updated: '2026-12-21'
-lastVerified: '2026-12-21'
+updated: '2026-12-12'
+lastVerified: '2026-12-12'
 updateLog:
-  - { date: '2026-12-21', note: "Settled the open claims: the flying, bicycle, swimming and parachute buttons are confirmed, and flipping a car is L3 / LS, then hold Square / X. Added a Default vs Classic table and the five controls to learn first. Tricks we couldn't confirm came off." }
   - date: '2026-12-12'
     note: >-
-      Re-checked the buttons on this page.
+      Re-checked every button against GTABase, Beebom, games.gg and FinalBoss.
       Added Xbox buttons, aiming, driving, flying, bicycle, swimming and
       parachute controls, the Classic and Left-Handed schemes, and 20 hidden
       controls (leave the engine running, duck in a car, first-person look,
@@ -148,7 +145,7 @@ updateLog:
 | Map | **Touch pad** | **View** |
 | Pause | **Options** | **Menu** |
 
-On our PS5 screen, Circle is labelled **Rest**: a tap crouches and a hold rests. In our screenshot the movement speed setting was **Walk**, which caps you at a walk; change it in Settings → Gameplay → Movement Speed.
+On our PS5 screen, Circle is labelled **Rest**: a tap crouches and a hold rests, guides explain. In our screenshot the movement speed setting was **Walk**, which caps you at a walk; change it in Settings → Gameplay → Movement Speed.
 
 ### The D-pad (tap and hold)
 
@@ -159,7 +156,7 @@ On our PS5 screen, Circle is labelled **Rest**: a tap crouches and a hold rests.
 | **Down** | Objective and minimap | Quick navigation |
 | **Right** | Detonate explosives | Partner menu |
 
-**Switch character:** hold **D-pad right** and press **R1 / RB**. See [switching characters](article:gta-6-how-to-switch-characters).
+Our own PS5 screen lists the four hold actions (WAiNK app, radio menu, quick navigation, partner menu); the tap actions are from Beebom and games.gg. **Switch character:** hold **D-pad right** and press **R1 / RB**, games.gg reports. See [switching characters](article:gta-6-how-to-switch-characters).
 
 ## Aiming and shooting
 
@@ -170,7 +167,7 @@ On our PS5 screen, Circle is labelled **Rest**: a tap crouches and a hold rests.
 | Zoom a scope in / out | **D-pad up / down** | **D-pad up / down** |
 | Quick swap weapon | **Triangle** while aiming | **Y** |
 | Quick throw your last explosive | Hold **R1** | Hold **RB** |
-| Throw a grenade | Aim with **L2**, throw with **R2** | **LT**, then **RT** |
+| Throw a grenade | Aim with **L2**, throw with **R2** (hold **R2** to cook it) | **LT**, then **RT** |
 
 Melee (block, dodge, grapple, chokehold, tackle) is in our [fighting guide](article:gta-6-fighting-weave-tackle). Crouching, whistling and takedowns are in our [stealth guide](article:gta-6-stealth-whistle-tag).
 
@@ -196,7 +193,7 @@ Melee (block, dodge, grapple, chokehold, tackle) is in our [fighting guide](arti
 
 More on the vehicle menu in [vehicle menu and radio](article:gta-6-vehicle-menu-radio-podcasts).
 
-## Planes, helicopters, bikes, swimming and parachutes
+## Planes, helicopters, bikes, swimming and parachutes (reported)
 
 | Action | PS5 | Xbox |
 | --- | --- | --- |
@@ -215,7 +212,7 @@ More on the vehicle menu in [vehicle menu and radio](article:gta-6-vehicle-menu-
 | Parachute brakes (left / right) | **L2 / R2** | **LT / RT** |
 | Detach parachute | **Triangle** | **Y** |
 
-Flying tips are in [planes and helicopters](article:gta-6-planes-helicopters), and diving in [scuba gear](article:gta-6-scuba-gear-diving).
+Beebom and games.gg give the same buttons for these. Flying tips are in [planes and helicopters](article:gta-6-planes-helicopters), and diving in [scuba gear](article:gta-6-scuba-gear-diving).
 
 ## Hidden controls the game doesn't explain
 
@@ -230,11 +227,14 @@ Flying tips are in [planes and helicopters](article:gta-6-planes-helicopters), a
 | **Duck** | Hold **Circle** | Hold **B** | Hide below the dashboard. Works in a parked car you've just jumped into |
 | **Quick radio on / off** | Double-tap **D-pad left** | Double-tap **D-pad left** | Also works on foot with earbuds |
 | **Door attack** | **Square** | **X** | Swings the driver's door into bikers, people or cops |
-| **Bike kick** | **Square** | **X** | Kick at riders next to you |
+| **Bike kick** | **Square** | **X** | Kick at riders next to you (Push Square and Gfinity) |
 | **Yell** (road rage) | Tap **R3** | Tap **RS** | Shout at slow drivers. Holding it looks behind instead |
 | **Flip off** other drivers | **R1** | **RB** | Unarmed only |
-| **Auto-Drive** | Set a waypoint, hold **D-pad down** + **Options**, then hold **Circle** | Hold **D-pad down** + **Menu**, then hold **B** | Cinematic camera; the car drives itself to the waypoint |
-| **Let your partner drive** | Hold **D-pad right**, then **X** | Hold **D-pad right**, then **A** | Near a car, when Jason and Lucia are together |
+| **Talk to people** from your car | Hold **D-pad up** while looking at them | Hold **D-pad up** | The same greet and antagonize options as on foot (GTABase, PC Gamer) |
+| **Ride the speed limit** (PS5) | Hold **R2** to the first point of resistance | — | The DualSense adaptive trigger resists at the speed limit (GTABase, Push Square). Needs adaptive triggers on |
+| **Auto-Drive** | Set a waypoint, hold **D-pad down** + **Options**, then hold **Circle** | Hold **D-pad down** + **Menu**, then hold **B** | Cinematic camera; the car drives itself to the waypoint (Beebom, games.gg) |
+| **Wheelie / stoppie** | Pull back / push forward on the left stick while accelerating | Same | Motorbikes (Beebom) |
+| **Let your partner drive** | Hold **D-pad right**, then **X** | Hold **D-pad right**, then **A** | Near a car with both characters (Push Square, Beebom). Push Square adds you can then take a second car and tell your partner to follow with **Square / X** |
 
 ### On foot
 
@@ -242,31 +242,19 @@ Flying tips are in [planes and helicopters](article:gta-6-planes-helicopters), a
 | --- | --- | --- | --- |
 | **First-person look** | Stand still, hold **L2**, press **R3** | Hold **LT**, press **RS** | Look around and read signs; you can't move. **R2 / RT** zooms. See [first-person mode](article:gta-6-first-person-mode) |
 | **Rest or sit** | Hold **Circle** | Hold **B** | Lean on a wall, sit on a bench or the end of a jetty, or sit on grass |
+| **Lean on a railing** | **L3** (GTABase, Gfinity) or **R3** (Beebom) | **LS** or **RS** | Guides disagree on the button; try both |
 | **Flip someone off** | Hold **L2** on them, press **R1** | Hold **LT**, press **RB** | Unarmed only |
-| **Flip an overturned car** | Stand against it, press **L3**, then hold **Square** | Press **LS**, then hold **X** | Puts it back on its wheels. You can push a car that's out of fuel too |
+| **Slide over a car hood** | Run at the car and press **X** | **A** | Keeps your speed (GTABase, Beebom) |
+| **Chain jumps** | Press **X** again right after climbing | **A** | Keeps your momentum in a chase (GTABase) |
+| **Flip your cap backwards** | Items wheel (**L1**, **R1**), highlight Headwear, **D-pad up / down** | **LB**, **RB**, D-pad | Same trick raises or lowers a bandana; see [masks](article:gta-6-masks) |
+| **Reject a call** | **Circle** when the phone rings | **B** | No need to open the phone (Beebom) |
+| **Flick a cigarette** | While smoking, hold **L2**, press **R2** | **LT**, then **RT** | Flicks it at someone (Beebom) |
+| **Push or flip a vehicle** | Walk into it, then hold **Square** to shove | Hold **X** | Push a dry car to a gas station or flip an overturned one. Guides differ on the exact steps, so follow the on-screen prompt |
+| **Hold the door for your partner** | Hold **Triangle** at the passenger door | Hold **Y** | Your partner gets in; Push Square says holding it also takes the back seat |
 
-### The five worth learning first
+## Control schemes and settings
 
-1. **Hold Circle / B to duck** when police are searching: it works in any parked car you jump into.
-2. **Double-tap Triangle / Y** outside a shop you're about to rob, so the car is running when you come out.
-3. **Hold D-pad up** for WAiNK before you break into a car: it shows the alarm and tracker first.
-4. **Hold L1 / LB, then press R1 / RB** for the items wheel: your body armor and mask are there, not on the weapon wheel.
-5. **Hold D-pad down** with a waypoint set for Auto-Drive on long trips.
-
-## Which control scheme to pick
-
-| Action | Default | Classic |
-| --- | --- | --- |
-| **Run** | **L3 / LS** | **X / A** |
-| **Jump** | **X / A** | **Square / X** |
-| **Melee** | **Square / X** | **Circle / B** |
-| **Crouch** | **Circle / B** | **L3 / LS** |
-
-**Our pick:** stay on **Default** if this is your first GTA, because the button prompts in walkthroughs almost always assume it. Pick **Classic** if your hands still remember GTA V.
-
-## Control settings
-
-- **3 control schemes:** Settings → Control Scheme. **Default** is the first of three. **Classic** is closer to older GTA games; **Left-Handed** swaps the sticks, triggers and shoulder buttons.
+- **3 control schemes:** Settings → Control Scheme. **Default** is the first of three. **Classic** is closer to older GTA games; **Left-Handed** swaps the sticks and the shoulder buttons, Beebom and games.gg report.
 - **Previews** show the layout for: On Foot, Aiming, Melee, Land / Water Vehicles, Aircraft, Bicycle, Swimming and Parachute.
 - Press **Triangle** to restore all, or **Square** to restore one default.
 - **Hold or press:** Settings → Gameplay lets you switch Aiming, Interact, Loadout, [Nitrous](article:gta-6-nitrous-boost) and Directional Button Actions between hold and press.

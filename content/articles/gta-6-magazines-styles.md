@@ -75,7 +75,7 @@ The **79 Styles** are these **28** hair and makeup magazines, **17 tattoo magazi
 
 The full chapter-by-chapter list is in our [missables guide](article:gta-6-missables).
 
-- **Ashes of Glory**, **Lethal by Design**, **Orca: A Whole Different Animal**, **Body Copy** and **Off the Hook** in **Key Lento**: **Chapter 1 only**.
+- **Passion B.C.**, **Lethal by Design** and **Ashes of Glory** in **Key Lento**: **Chapter 1 only**.
 - **Two Pricks in the Bush** (book, Bayside apartment, Vice City): until the **end of Chapter 3**.
 - **Children of Wizard Wang** (comic): in **Port Gellhorn** until Chapter 2; another copy turns up in **Stockyard** from Chapter 3.
 - One Lucia style, **Lilac-Brown 90s Beachy Waves** at the **Starlet Motel**, can be missed in Chapter 2, but players say you can go back for it later.

@@ -66,7 +66,7 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Bret's Target Decks** | **15 hunting lists** from Bret | **8 unique animals** pay about **$11,000–28,000** each | [Target decks](article:gta-6-bret-target-decks-unique-animals) |
 | **Studying animals** | Binoculars from the loadout wheel | **255 species**; **100** for 100% | [Studying animals](article:gta-6-study-animals-binoculars) |
 | **Scuba diving** | Gear unlocks in **Chapter 1**; equip it from a boat | Reach wrecks and secrets | [Scuba gear](article:gta-6-scuba-gear-diving) |
-| **Shipwreck treasure** | **Kenton**'s dive shop in Key Lento, **Chapter 1** | **7 treasure sets**; **5** for 100% | [Kenton's treasure](article:gta-6-scuba-gear-diving) |
+| **Shipwreck treasure** | **Kenton**'s dive shop in Key Lento, **Chapter 1** | **7 treasure sets**; **5** for 100% | [Kenton's treasure](article:gta-6-shipwreck-treasure-kenton) |
 | **Underwater Discoveries** | Wrecks, reefs and planes, mostly in the Keys | All **33** for 100% | [Underwater discoveries](article:gta-6-underwater-discoveries) |
 | **The kraken** | Sea floor off Vice City | An easter egg to see | [Kraken](article:gta-6-kraken) |
 
@@ -121,4 +121,4 @@ Everything that counts for 100% is in one list: [100% completion](article:gta-6-
 
 ## Things that aren't in the game
 
-So you don't go looking: players report **no playable darts or bowling**, **no buying cars** (you steal and register them: see [how to keep a car](article:gta-6-how-to-steal-cars#keeping-a-car-you-take)), **no pet to keep** ([pets](article:gta-6-pets-dogs)), and no guide has found **businesses to buy** or a **stock market**.
+So you don't go looking: players report **no playable darts or bowling**, **no buying cars** (you steal and register them: see [can you buy cars](article:gta-6-can-you-buy-cars)), **no pet to keep** ([pets](article:gta-6-pets-dogs)), and no guide has found **businesses to buy** or a **stock market**.

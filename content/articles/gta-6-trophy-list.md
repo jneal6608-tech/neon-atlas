@@ -105,7 +105,7 @@ Tick them off as you go. This is our own index: each trophy points to the Neon A
 | Personal Best | Bronze | [gyms](article:gta-6-gyms-strength-cardio-focus) |
 | The Goodtime State | Bronze | [map](article:gta-6-map-leonida-regions) |
 | Road to Rehabilitation | Bronze | [Optional story missions](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
-| This Was No Boat Accident | Bronze | [Kenton's shipwreck treasure](article:gta-6-scuba-gear-diving) |
+| This Was No Boat Accident | Bronze | [Kenton's shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
 | The Lone Rider | Bronze | [Optional story missions](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
 | Supply & Demand | Bronze | [Randy's Wish List](article:gta-6-randys-wish-list) |
 | Spin On This! | Bronze | [Optional story missions](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
@@ -160,7 +160,7 @@ Each of these is a hidden **Bronze** that pops when you finish a side character'
 | Trophy | How to get it (reported) |
 | --- | --- |
 | **Road to Rehabilitation** (hidden) | Finish **Andy's** five jobs. **Lucia only**; he first gets in touch in **Chapter 3** and sends her to **Belville**. Optional story missions, not Strangers & Freaks: [where they start](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
-| **This Was No Boat Accident** (hidden) | Finish **Kenton's** treasure jobs: dive **7 shipwrecks** for him, starting in **Chapter 1** in **Key Lento**. See [Kenton's shipwreck treasure](article:gta-6-scuba-gear-diving) |
+| **This Was No Boat Accident** (hidden) | Finish **Kenton's** treasure jobs: dive **7 shipwrecks** for him, starting in **Chapter 1** in **Key Lento**. See [Kenton's shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
 | **The Lone Rider** (hidden) | Finish **Billy's** five dirt-bike jobs from the **Thrillbilly Mud Club**, Kelly County (from **Chapter 2**). Optional story missions, not Strangers & Freaks: [where they start](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |
 | **Supply & Demand** (hidden) | Finish **Randy's** car jobs at **Leonida Auto World**, Balsero (from **Chapter 3**). See [Randy's Wish List](article:gta-6-randys-wish-list) |
 | **Spin On This!** (hidden) | **Jason only**: shut down **Tyrone's** drug labs around Vice City (from **Chapter 3**). Optional story missions, not Strangers & Freaks: [where they start](article:gta-6-strangers-and-freaks#not-strangers-freaks-billy-andy-and-tyrone) |

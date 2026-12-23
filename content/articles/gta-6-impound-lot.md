@@ -9,7 +9,7 @@ publishedAt: '2026-12-10T23:40:00Z'
 confidence: mixed
 targetQuery: gta 6 impound lot
 publishDate: '2026-12-10'
-related: [gta-6-how-to-steal-cars, gta-6-garages-properties, gta-6-wanted-level]
+related: [gta-6-can-you-buy-cars, gta-6-garages-properties, gta-6-how-to-steal-cars]
 sources:
   - { type: community, title: "Neon Atlas: GTA VI My Vehicles screen with an impounded car, on our PS5 (our own copy)", url: "https://neonatlasguide.com/vehicles/gta-6-how-to-steal-cars/", publisher: "Neon Atlas", accessed: 2026-11-29 }
   - { type: reported, title: "How to Get Impounded Car Back in GTA 6 (Impound Locations and Fee)", url: "https://beebom.com/gta-6-get-car-back-from-impound/", publisher: "Beebom" }
@@ -46,7 +46,7 @@ Your **personal (registered) car** can be towed when:
 - You're **Wasted** while using it, for example during a police chase.
 - You **leave it inside an active police search area**: GamesRadar+ and games.gg say dumping your car to shake off **vehicle heat** often ends with it impounded. See [wanted level](article:gta-6-wanted-level).
 
-**Stolen cars you haven't registered don't go to the impound.** They just disappear, Beebom reports. Which cars are yours: [how to keep a car you take](article:gta-6-how-to-steal-cars#keeping-a-car-you-take).
+**Stolen cars you haven't registered don't go to the impound.** They just disappear, Beebom reports. Which cars are yours: [can you buy cars](article:gta-6-can-you-buy-cars).
 
 ## Find your impounded car
 

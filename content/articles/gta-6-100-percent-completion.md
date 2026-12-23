@@ -72,7 +72,7 @@ So it opens once you **finish the main story**. Everything you do before then al
 <!-- checklist -->
 | Requirement | Target | Our guide |
 | --- | --- | --- |
-| **Kenton sets completed** | **5 of 7** | [Shipwreck treasure](article:gta-6-scuba-gear-diving) |
+| **Kenton sets completed** | **5 of 7** | [Shipwreck treasure](article:gta-6-shipwreck-treasure-kenton) |
 | **Collectible card sets** | **15 of 18** | [Collectible cards](article:gta-6-collectible-cards) |
 | **WAiNK locations scanned** | **100** | [Waink scan locations](article:gta-6-waink-scan-locations), [Waink app](article:gta-6-waink-app-car-scanner) |
 | **Underwater discoveries** | **33 of 33** | [Underwater discoveries](article:gta-6-underwater-discoveries) |

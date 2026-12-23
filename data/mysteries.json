@@ -75,12 +75,12 @@
   },
   {
    "id": "mount-kalaga-meteorite-stone-circle",
-   "name": "Mount Kalaga meteorite crater, and meteorites around Leonida",
+   "name": "Mount Kalaga meteorite crater and stone circle",
    "kind": "easter-egg",
-   "where": "Hillside Campsite, slope south-west of Dawson Dam, Mount Kalaga National Park, Lummox County. Five more at Selkie Hole, Emerald Springs (scuba). The summit stone circle is a separate place.",
-   "when": "Any time; the glow is easiest to see at night.",
-   "how": "Walk up and press Triangle / Y. Sell at a pawn shop (Collectible Items) or to Kenton in Key Lento.",
-   "whatYouSee": "Purple smoke over a crater beside wrecked tents, with a glowing meteorite worth about $50.",
+   "where": "Disputed: summit of Mount Kalaga beside a ring of standing stones (Beebom); a small camp south-east down the slope (esports.ru); a cave under Moreau tower (toaster video 2:47).",
+   "when": "Any time.",
+   "how": "Walk up and pick up the meteorite.",
+   "whatYouSee": "A smoking crater with a meteorite you can pick up and sell.",
    "videos": [
     {
      "id": "_P7Nz-586Ik",
@@ -88,29 +88,17 @@
      "start": "2:40",
      "end": "2:49",
      "what": "Cave under Moreau with a METEORITE prompt"
-    },
-    {
-     "id": "9vBIcojNLa4",
-     "channel": "Postmode",
-     "start": "1:28",
-     "end": "2:22",
-     "what": "Crater at the wrecked campsite, with the map at 1:50"
     }
    ],
    "sources": [
     "https://beebom.com/gta-6-easter-eggs/",
-    "https://esports.ru/gta-6/guides/gta-6-zagadka-gliding-man/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-meteorites-where-to-find-and-sell/",
-    "https://gamingpromax.com/gta-6-mount-kalaga-location-collectibles-mystery/",
-    "https://mapmaster.io/games/grand-theft-auto-6/guides/Meteorite",
-    "https://theclick.gg/gta-6-meteorite-locations"
+    "https://esports.ru/gta-6/guides/gta-6-zagadka-gliding-man/"
    ],
-   "confirmedBy": "agreement",
-   "status": "confirmed",
-   "forGuide": "gta-6-easter-eggs",
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-collectibles",
    "added": "2026-12-20",
-   "lastChecked": "2026-12-21",
-   "openQuestions": "Total number of meteorites: sources give 253, 306 and 'hundreds'. What the summit stone circle is for."
+   "lastChecked": "2026-12-20"
   },
   {
    "id": "woods-payphones",
@@ -295,77 +283,6 @@
    "videos": [],
    "added": "2026-12-20",
    "lastChecked": "2026-12-20"
-  },
-  {
-   "id": "musical-road-i297",
-   "name": "Musical road",
-   "kind": "easter-egg",
-   "where": "Interstate 297 by Exit 1 (Millport turn-off), just south of Millport, by the 'WE GOT IT!' Kelly County Fireworks billboard. Strips run beside the central divider.",
-   "when": "Any time.",
-   "how": "Drive with the wheels on the inner rumble strips at a steady speed, radio off.",
-   "whatYouSee": "The strips play the GTA III pager jingle (Grand Theft Auto theme). No reward.",
-   "videos": [
-    {
-     "id": "u8BoPZq8XaU",
-     "channel": "The Easter Egg Hunter",
-     "start": "1:40",
-     "end": "1:55",
-     "what": "Clean run of the tune; map marker at 0:33"
-    },
-    {
-     "id": "2UtD-91Xh7s",
-     "channel": "DarkViperAU",
-     "start": "",
-     "end": "",
-     "what": "Own footage with the Route 297 sign"
-    },
-    {
-     "id": "hWhARJTxVqU",
-     "channel": "Postmode",
-     "start": "",
-     "end": "",
-     "what": "I-297 Exit 1 with map"
-    }
-   ],
-   "sources": [
-    "https://www.youtube.com/watch?v=u8BoPZq8XaU",
-    "https://www.youtube.com/watch?v=2UtD-91Xh7s",
-    "https://www.youtube.com/watch?v=hWhARJTxVqU",
-    "https://www.u7buy.com/blog/gta-6-musical-road/"
-   ],
-   "confirmedBy": "agreement",
-   "status": "confirmed",
-   "forGuide": "gta-6-easter-eggs",
-   "openQuestions": "Does it play correctly both ways or only against traffic? Best speed (a golf cart worked; one site says about 70 mph).",
-   "added": "2026-12-21",
-   "lastChecked": "2026-12-21"
-  },
-  {
-   "id": "train-secret-loot",
-   "name": "Secret loot on trains",
-   "kind": "viral-claim",
-   "where": "Freight trains (unchecked).",
-   "when": "-",
-   "how": "-",
-   "whatYouSee": "One clip only (lIlZl3Zmyvo). The automated video check said it looks like modded GTA V, not GTA VI, but that check is not reliable on its own, so this is neither confirmed nor debunked.",
-   "videos": [
-    {
-     "id": "lIlZl3Zmyvo",
-     "channel": "",
-     "start": "",
-     "end": "",
-     "what": "The only clip found"
-    }
-   ],
-   "sources": [
-    "https://www.youtube.com/watch?v=lIlZl3Zmyvo"
-   ],
-   "confirmedBy": "none",
-   "status": "lead",
-   "forGuide": "",
-   "openQuestions": "Find a second independent clip or check in our own game.",
-   "added": "2026-12-21",
-   "lastChecked": "2026-12-21"
   }
  ]
 }

@@ -93,7 +93,7 @@ All 19 do the same thing; pick the nearest. Landmarks are from our own play or o
 
 - **Repair:** fixes **engine and collision damage**. The price goes up with the damage: ours was **$1,100** on Lucia's Growler; GTA Boss saw **$725** on a damaged '72 Cliffhanger.
 - **Respray:** a new colour, so the police **stop recognising the car** (the car icon under your [wanted stars](article:gta-6-wanted-level)). GTA Boss reports it's **locked** unless your car has vehicle heat, and you must **repair** first. Its doors **don't** save you mid-chase: lose the pursuit, then pull in. A respray doesn't clear your **outfit** or **appearance** heat.
-- **Register:** make a stolen car yours, from **early Chapter 3**. The fee depends on the car (up to **$100,000**) and needs a free storage slot. See [how to keep a car you take](article:gta-6-how-to-steal-cars#keeping-a-car-you-take).
+- **Register:** make a stolen car yours, from **early Chapter 3**. The fee depends on the car (reportedly **$1,400 to $100,000**) and needs a free storage slot. See [can you buy cars](article:gta-6-can-you-buy-cars).
 - **Sell:** from Chapter 3, Pay 'n' Sprays **buy** untracked cars and cars with a **Standard Tracker**, with a **daily limit**. GTABase says a good one fetches **around $4,000 or more**. Some cars may be **refused** because of their tracker. See [how to steal cars](article:gta-6-how-to-steal-cars).
 - **Stored Vehicles:** a second tab lists the cars you own, with what each would sell for (our own copy).
 
@@ -140,7 +140,7 @@ Locations are from games.gg and PowerPyx, which agree on the county for every sh
 | Item | Price |
 | --- | --- |
 | Pay 'n' Spray repair | Scales with damage: **$1,100** on ours, **$725** in GTA Boss's example |
-| Registering a car | Depends on the car, up to **$100,000** for a Truffade Thrax |
+| Registering a car | About **$1,400 to $100,000**, depending on the car |
 | Remove livery and stickers / restore finish (mod shop) | **$50** / **$185** (our own copy) |
 | Pro Build "Retro Build" Standard / Advanced ('70 Ganado) | **$1,535** / **$2,730** (games.gg) |
 | Nitrous Boost | About **$5,000**. See [nitrous](article:gta-6-nitrous-boost) |

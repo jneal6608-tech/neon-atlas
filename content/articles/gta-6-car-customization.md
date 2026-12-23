@@ -14,7 +14,7 @@ confidence: confirmed
 targetQuery: gta 6 car customization
 publishDate: '2026-11-21'
 related:
-  - gta-6-pay-n-spray-mod-shops
+  - gta-6-vehicles-named-so-far
   - gta-6-garages-properties
   - gta-6-editions-standard-vs-ultimate
 sources:
@@ -131,4 +131,4 @@ The Ultimate Edition adds two extra mod shops, **Rideout Customs** and **One-Eye
 ## Related
 
 - Where to keep your cars: [garages and properties](article:gta-6-garages-properties).
-- One-off cars worth finding: [standout vehicles](article:gta-6-standout-vehicles), or the [full cars list](article:gta-6-all-cars-list).
+- Standout named cars: [vehicles guide](article:gta-6-vehicles-named-so-far), or the [full cars list](article:gta-6-all-cars-list).

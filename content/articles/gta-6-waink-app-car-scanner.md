@@ -6,7 +6,7 @@ answer: "Hold **Up** on the D-pad to open **WAiNK**, get close, point the phone 
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:08:19Z'
-confidence: confirmed
+confidence: mixed
 targetQuery: gta 6 waink app
 publishDate: '2026-11-19'
 related: [gta-6-all-cars-list, gta-6-how-to-steal-cars, gta-6-vehicle-trackers]
@@ -75,7 +75,7 @@ Press **R3** to switch between scanned cars (the dots above the panel), and **Ci
 | **Sell Value** | A dollar amount | What a buyer pays in top condition; damage lowers it |
 | **Cost to Register** | A dollar amount | What a Pay 'n' Spray charges to make it yours |
 
-**Keep or sell?** Compare **Sell Value** with **Cost to Register** on the card: registering can cost far more than the car sells for, so only register cars you'll really use. See [how to keep a car](article:gta-6-how-to-steal-cars#keeping-a-car-you-take) and [fences](article:gta-6-fence-stolen-goods).
+**Keep or sell?** Compare **Sell Value** with **Cost to Register** on the card: registering can cost far more than the car sells for, so only register cars you'll really use. See [can you buy cars](article:gta-6-can-you-buy-cars) and [fences](article:gta-6-fence-stolen-goods).
 
 ## What scanning counts for
 

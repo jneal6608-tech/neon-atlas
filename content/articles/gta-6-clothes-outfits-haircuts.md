@@ -7,14 +7,14 @@ description: >-
 answer: >-
   Change clothes at your **home wardrobe**, in a **clothing store** fitting
   room, or from your **car's trunk** (up to **5 outfits** per character).
-  There are **67 clothing stores** in **5 types**, plus **17 shoe stores**
+  Players count **67 clothing stores** in **5 types**, plus **17 shoe stores**
   and **18 hair salons**. New **haircuts** need a salon; **tattoos** are at **11
   studios**. Free extras include the **Peewees** cap and T-shirt, and **70 of 79
   styles** count for 100%.
 category: gameplay
 status: published
 publishedAt: '2026-11-23T23:48:23Z'
-confidence: confirmed
+confidence: mixed
 targetQuery: gta 6 change clothes
 publishDate: '2026-11-23'
 related:
@@ -76,7 +76,6 @@ sources:
     url: 'https://www.rockstargames.com/VI/editions'
     publisher: Rockstar Games
     accessed: 2026-11-23T00:00:00.000Z
-  - { type: reported, title: "Where to Buy Clothes in GTA 6: All Clothing Stores", url: "https://gamertweak.com/where-to-buy-clothes-in-gta-6-all-clothing-stores/", publisher: "GamerTweak" }
 faqs:
   - q: How do you change clothes in GTA 6?
     a: >-
@@ -84,14 +83,14 @@ faqs:
       or your **car's trunk** (up to 5 saved outfits per character).
   - q: How many clothing stores are in GTA 6?
     a: >-
-      **67**, in five types: 17 Casual & Street, 11 Sportswear, 10
+      Players count **67** in five types: 17 Casual & Street, 11 Sportswear, 10
       Formal, 24 Souvenir & Swimwear and 5 Thrift. The **17 shoe stores** are a
       separate type.
   - q: How do you get a haircut in GTA 6?
     a: >-
-      Visit one of the **18 hair and beauty salons**. The first is **Barnacle
-      Beauties** in Key Lento, southeast of Jason's house. Style magazines
-      unlock extra looks to use at a salon.
+      Visit one of the **18 hair and beauty salons**. At home you can only cut
+      your hair shorter or shave, players report. Style magazines unlock extra
+      looks to use at a salon.
   - q: How do you get the free Peewees outfit in GTA 6?
     a: >-
       Scan all **four Peewees billboards** with the WAiNK app, then collect the
@@ -99,23 +98,22 @@ faqs:
       Enigma x Peewees cap and T-shirt for both characters.
   - q: Do clothes count for 100% in GTA 6?
     a: >-
-      The 100% list has a **Discovered Styles** row: **70 of 79**. The 79
-      are 13 Jason magazine styles, 15 Lucia magazine styles,
+      The 100% list has a **Discovered Styles** row: **70 of 79**. PowerPyx
+      breaks the 79 into 13 Jason magazine styles, 15 Lucia magazine styles,
       17 magazine tattoos and 34 luxury watches. Bought clothes don't count.
   - q: Can you get tattoos in GTA 6?
     a: >-
-      Yes. There are **11 tattoo studios**, and only **Electric Fang
+      Yes. Players report **11 tattoo studios**, and only **Electric Fang
       Tattoo** needs the **Ultimate Edition**. The other 10 are in every
       edition.
 updateLog:
-  - { date: '2026-12-21', note: 'Settled every open claim: store, shoe store, salon and tattoo studio counts are confirmed, and details we could not confirm are gone. Added the Well Dressed challenge.' }
   - { date: '2026-12-14', note: 'Re-checked against PowerPyx, games.gg, GTABase, Dexerto, GTA Boss and Rockstar. The Ultimate Edition shop, salon and tattoo parlor are on Rockstar''s edition list. Fixed the Styles section: PowerPyx lists all 79 (13 Jason and 15 Lucia magazine styles, 17 magazine tattoos, 34 watches), so bought clothes do not count. Noted Dexerto counts 84 clothes sellers by including shoe stores and other shops. Added a masks link where you shop.' }
   - { date: '2026-12-12', note: "Linked the new masks guide." }
   - date: '2026-12-09'
     note: >-
       Re-checked everything and made it a full guide: all 67 clothing stores by
       type (a checklist), the 17 shoe stores, all 18 hair salons with areas,
-      outfit slots, trunk outfits and accessories, the free
+      outfit slots (guides say 10 or 15), trunk outfits and accessories, the free
       Peewees cap and T-shirt, magazine styles, Ultimate Edition and Vintage
       Vice City Pack clothing, how Styles count for 100%, and the November 30
       wardrobe fix.
@@ -125,29 +123,32 @@ updateLog:
       studios are open to everyone. Linked our new tattoo studios guide.
   - date: '2026-11-24'
     note: Added our own clothing store screenshot.
-updated: '2026-12-21'
-lastVerified: '2026-12-21'
+updated: '2026-12-14'
+lastVerified: '2026-12-14'
 ---
 **You can change your clothes, hair and tattoos in GTA 6,** and a new look can even help you lose the cops. Here's where to shop, how outfits work, the free outfits worth getting, and how styles count for 100%, with no story spoilers.
 
 > [!CONFIRMED]
-> There are **67 clothing stores** in 5 types, **17 shoe stores**, **18 hair and beauty salons** and **11 tattoo studios**. **Rockstar** lists the **Stock 305** clothing store, **Sara's Unisex Salon** and the **Electric Fang** tattoo parlor as **Ultimate Edition** extras ([Rockstar Games](https://www.rockstargames.com/VI/editions)).
+> There are **18 hair and beauty salons**, with the names and areas in our table below. **Rockstar** lists the **Stock 305** clothing store, **Sara's Unisex Salon** and the **Electric Fang** tattoo parlor as **Ultimate Edition** extras ([Rockstar Games](https://www.rockstargames.com/VI/editions)).
+
+> [!REPORTED]
+> From guides by people playing the game (sources below). Store counts are PowerPyx's, and games.gg gives the same numbers; map sites count differently. Guides disagree on how many outfits you can save, so we give both numbers. The store screen and prices are from our own PS5 copy.
 
 ## Where to change clothes
 
 | Where | What you can do |
 | --- | --- |
-| **Home wardrobe** | Change into anything you own, and save outfits to put on again later |
+| **Home wardrobe** | Change into anything you own and save outfits: GTABase says **10**, PowerPyx says **15** |
 | **Clothing store or gym** | Change in the **fitting room** (and buy new clothes at a store) |
 | **Car trunk** | Swap outfits on the go: **up to 5** per character, in your **personal car**; also up to **3 of each accessory** |
 
-Clothes you buy stay **unlocked for good**. Put on or take off accessories like sunglasses from your loadout (**hold L1**). The **November 30 patch** fixed owned clothes **disappearing from your wardrobe**, so if something went missing, update the game. See [patch notes](article:gta-6-patch-notes-updates).
+Clothes you buy stay **unlocked for good**. Put on or take off accessories like sunglasses from your loadout (**hold L1**), and in the loadout's items tab you can change **how some pieces are worn**, GTABase reports. The **November 30 patch** fixed owned clothes **disappearing from your wardrobe**, so if something went missing, update the game. See [patch notes](article:gta-6-patch-notes-updates).
 
 ![GTA 6 Drip Drops clothing store: Lucia trying on a light blue Drip Drops T-shirt priced $120, with Buy and Buy & Wear options](/assets/uploads/gta-6-drip-drops-clothing-store.jpg)
 
 In a store, pick an item to **try it on**, then **Buy** (Square) or **Buy & Wear** (X). Our Drip Drops T-shirt cost **$120**.
 
-## Clothing stores: 67 in 5 types
+## Clothing stores: 67 in 5 types (reported)
 
 Stores show up on the map as an **orange T-shirt icon** once you uncover the area. Open **Map → Style** and pick a type to list them, with a counter of how many you've found. Stores of the **same brand sell the same clothes**, so one visit per brand is enough. Some **Ammu-Nations** and **mod shops** sell clothes too. **Masks** are sold elsewhere: see [where to buy masks](article:gta-6-masks).
 
@@ -158,11 +159,11 @@ Stores show up on the map as an **orange T-shirt icon** once you uncover the are
 | **Formal** | 10 | Nola, Ferruccio Tucci |
 | **Souvenir & Swimwear** | 24 | Leroy's, The Wonder Whale, De'luge Swimwear and 21 more |
 | **Thrift** | 5 | Nifty Threads Island Wear, Hamlet Thrift, Aline's Thrift Store, Dr Froogal, Bargain World |
-| **Total** | **67** | Shoe stores are separate: 17 more, below |
+| **Total** | **67** | GameLeap and KeenGamer also count 67; one map site lists 68, and Dexerto's map pins **84** places that sell clothes because it adds shoe stores and other shops |
 
 ### The 67 clothing stores
 
-Tick each one off as you find it. Where the area is blank, use **Map → Style** to jump to the store.
+Areas are given where guides name them; the rest you'll find under **Map → Style**.
 
 <!-- checklist -->
 | Store | Type | Area |
@@ -224,7 +225,7 @@ Tick each one off as you find it. Where the area is blank, use **Map → Style**
 | Island Gifts | Souvenir & Swimwear | |
 | Washed Ashore Souvenirs | Souvenir & Swimwear | |
 | Coastal Souvenirs | Souvenir & Swimwear | |
-| **De'luge Swimwear** | Souvenir & Swimwear | Ocean Beach |
+| **De'luge Swimwear** | Souvenir & Swimwear | Ocean Beach (bikinis upstairs, right wall) |
 | Larry's Lagoon | Souvenir & Swimwear | |
 | Waves | Souvenir & Swimwear | |
 | Gifts A GoGo | Souvenir & Swimwear | |
@@ -233,13 +234,13 @@ Tick each one off as you find it. Where the area is blank, use **Map → Style**
 | Hamlet Thrift | Thrift | Hamlet |
 | Aline's Thrift Store | Thrift | La Perle |
 | Dr Froogal | Thrift | |
-| Bargain World | Thrift | Port Gellhorn |
+| Bargain World | Thrift | Kelly County |
 
 **Need a suit?** The formal brands are **Nola** and **Ferruccio Tucci**; the nearest to the start are in **Capri**.
 
-## Shoe stores: 17
+## Shoe stores: 17 (reported)
 
-Shoes have their own type under **Map → Style → Footwear**.
+Shoes have their own type under **Map → Style → Footwear**, games.gg reports.
 
 <!-- checklist -->
 | Brand | Stores | Areas |
@@ -251,8 +252,10 @@ Shoes have their own type under **Map → Style → Footwear**.
 
 ## Haircuts: 18 hair and beauty salons
 
-- For a **new hairstyle**, visit a salon (**orange scissors icon**; **Map → Style → Hair & Beauty**). Standard styles are sold everywhere; only each salon's **signature styles** differ.
+- At home you can only go **shorter** (cut or shave).
+- For a **new style**, visit a salon (**orange scissors icon**; **Map → Style → Hair & Beauty**). Standard styles are sold everywhere; only each salon's **signature styles** differ.
 - **Beauty salons** also let Lucia change her **nail color and makeup**.
+- Players say switching back to an old cut costs again. games.gg paid **$46** for a Straight Quiff at Barnacle Beauties.
 
 <!-- checklist -->
 | Salon | Area | County | Type |
@@ -278,22 +281,22 @@ Shoes have their own type under **Map → Style → Footwear**.
 
 ## Tattoos
 
-There are **11 tattoo studios** across Leonida, open from **Chapter 1**. Only **Electric Fang Tattoo** (50+ designs) is part of the **Ultimate Edition**; the other 10 are in every edition. Studios also do **piercings** and **removal**. Full list and prices: [all 11 tattoo studios](article:gta-6-tattoo-studios).
+Players report **11 tattoo studios** across Leonida, open from **Chapter 1**. Only **Electric Fang Tattoo** (50+ designs) is part of the **Ultimate Edition**; the other 10 are in every edition. Studios also do **piercings** and **removal**. Full list and prices: [all 11 tattoo studios](article:gta-6-tattoo-studios).
 
 ## Free and reward looks
 
-- **Mr Enigma x Peewees cap and T-shirt:** scan all **four Peewees billboards** with the WAiNK app, then target the **manager** at the **Belville Peewees** and pick **Collect Prize** (come back in the day if he isn't there). It unlocks for **both characters**. Billboard locations: [WAiNK scan locations](article:gta-6-waink-scan-locations).
-- **Magazine styles:** scan **style magazines** with WAiNK to unlock new **hairstyles, facial hair and makeup** (**13 for Jason** and **15 for Lucia**), then use them at a salon. Where they are: [magazines and styles](article:gta-6-magazines-styles).
+- **Mr Enigma x Peewees cap and T-shirt:** scan all **four Peewees billboards** with the WAiNK app, then target the **manager** at the **Belville Peewees** and pick **Collect Prize** (come back in the day if he isn't there). It unlocks for **both characters**, and wearing both pieces gets you **free meals at any Peewees**, GTA Boss reports. Billboard locations: [WAiNK scan locations](article:gta-6-waink-scan-locations).
+- **Magazine styles:** scan **style magazines** with WAiNK to unlock new **hairstyles, facial hair and makeup** (players report **13 for Jason** and **15 for Lucia**), then use them at a salon. Where they are: [magazines and styles](article:gta-6-magazines-styles).
 - **Luxury watches** you find around the map are styles too: see [luxury watches](article:gta-6-luxury-watches).
 
 ## Ultimate Edition and Vintage Vice City Pack clothing
 
-- **Ultimate Edition:** Rockstar lists **Stock 305 Clothing Store**, **Sara's Unisex Salon**, the **Electric Fang Tattoo Parlor** and **Vice City Style** among its extras, spread through the story. Stock 305 is in **Stockyard** and Sara's is in **Hamlet**. See [editions](article:gta-6-editions-standard-vs-ultimate).
+- **Ultimate Edition:** Rockstar lists **Stock 305 Clothing Store**, **Sara's Unisex Salon**, the **Electric Fang Tattoo Parlor** and **Vice City Style** among its extras, spread through the story. Players place Stock 305 in **Stockyard** and Sara's in **Hamlet**. See [editions](article:gta-6-editions-standard-vs-ultimate).
 - **Vintage Vice City Pack:** a **vintage pastel linen suit** and retro haircut for Jason, and a **red sequin mini dress** and curls for Lucia. See the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack).
 
 ## Styles and 100%
 
-The in-game [100% list](article:gta-6-100-percent-completion) has a **Discovered Styles** row: you need **70 of 79**. Track it under **Progress → Collections → Exploration → Discovered Styles**. These are the 79:
+The in-game [100% list](article:gta-6-100-percent-completion) has a **Discovered Styles** row: you need **70 of 79**. Track it under **Progress → Collections → Exploration → Discovered Styles**. GTABase and PowerPyx both give **70 of 79**, and PowerPyx lists what the 79 are:
 
 | Counts toward Styles | How many |
 | --- | --- |
@@ -307,7 +310,7 @@ So clothes you **buy** don't count: scan [style magazines](article:gta-6-magazin
 
 ## Lose the police with a new look
 
-Police describe you by your **clothes**, your **car** and whether you're together. Wear a **mask** for crimes ([where to buy masks](article:gta-6-masks)), then change your outfit (and accessories, and car) to shake a description. Change **out of sight**: the new outfit only throws them off once nobody is watching you. Spending over **$5,000 on clothes** also ticks off the **Well Dressed** challenge ([challenges list](article:gta-6-challenges-list)). See [wanted level](article:gta-6-wanted-level).
+Police describe you by your **clothes**, your **car** and whether you're together. Wear a **mask** for crimes ([where to buy masks](article:gta-6-masks)), then change your outfit (and accessories, and car) to shake a description. GTABase adds that if you're wanted with no spare outfit, you can **steal an outfit** from a clothing store. See [wanted level](article:gta-6-wanted-level).
 
 ## Body shape
 

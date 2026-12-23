@@ -19,7 +19,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import { ROOT, config, loadArticles, isLive, isScheduled, STATUSES, readJSON } from "../src/content.mjs";
 import { thinReport } from "./thin-pages.mjs";
-import { keywordPriority, expectedCtr, SOURCE_WEIGHT, overlap, coverage, tokens } from "../src/scoring.mjs";
+import { keywordPriority, expectedCtr, SOURCE_WEIGHT, overlap, tokens } from "../src/scoring.mjs";
 
 const args = process.argv.slice(2);
 const cmd = args[0];
@@ -87,25 +87,13 @@ function questionClusters(d) {
   return res.sort((x, y) => y.score - x.score);
 }
 
-// How well a page targets a search query: its target query and title first, then the search title, the slug and the
-// FAQ questions, and last its answer and description (a page can target "slap" in its search title while its visible title says "fight").
-function queryMatch(query, a) {
-  return Math.max(
-    overlap(query, a.targetQuery), overlap(query, a.title),
-    0.98 * coverage(query, a.seoTitle), 0.95 * coverage(query, a.slug.replace(/-/g, " ")),
-    ...(a.faqs || []).map((f) => 0.9 * coverage(query, f.q)),
-    0.7 * coverage(query, `${a.seoTitle} ${a.description} ${a.answer}`),
-  );
-}
-
 function gscAnalysis(d) {
   if (!d.gsc) return null;
   const gaps = [], ctr = [], striking = [];
   for (const r of d.gsc.queries || []) {
-    if (!tokens(r.query).length) continue; // just "gta 6": nothing to target
-    const best = d.live.map((a) => ({ a, s: queryMatch(r.query, a) })).sort((x, y) => y.s - x.s)[0];
+    const best = d.live.map((a) => ({ a, s: Math.max(overlap(r.query, a.targetQuery), overlap(r.query, a.title)) })).sort((x, y) => y.s - x.s)[0];
     if ((!best || best.s < 0.5) && r.impressions >= 20) gaps.push({ ...r, nearest: best && best.s >= 0.25 ? best.a : null });
-    if (r.position >= 8 && r.position <= 20 && r.impressions >= 50) striking.push({ ...r, page: best && best.s >= 0.5 ? best.a : null });
+    if (r.position >= 8 && r.position <= 20 && r.impressions >= 50) striking.push({ ...r, page: best?.a });
   }
   for (const p of d.gsc.pages || []) {
     const exp = expectedCtr(p.position);

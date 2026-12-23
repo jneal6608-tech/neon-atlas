@@ -32,14 +32,3 @@ export function overlap(a, b) {
   let n = 0; for (const t of A) if (B.has(t)) n++;
   return n / Math.min(A.size, B.size);
 }
-// Share of the query's own words that a text contains (0-1). Unlike overlap(), a short text can't score high by accident.
-// Filler words ("how to slap people", "how to slap someone") don't change what the reader is asking.
-// "bodyslam" = "body slam", and "punches" = "punch".
-const FILLER = new Set(["people", "someone", "somebody", "person", "out"]);
-const words = (s) => tokens(String(s || "").replace(/bodyslam/gi, "body slam")).map((t) => (t.length > 3 ? t.replace(/(es|s)$/, "") : t));
-export function coverage(query, text) {
-  const Q = new Set(words(query).filter((t) => !FILLER.has(t))), T = new Set(words(text));
-  if (!Q.size) return 0;
-  let n = 0; for (const t of Q) if (T.has(t)) n++;
-  return n / Q.size;
-}

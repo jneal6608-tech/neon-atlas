@@ -18,7 +18,7 @@ targetQuery: gta 6 fighter jet
 publishDate: '2026-11-22'
 related:
   - gta-6-wanted-level
-  - gta-6-how-to-steal-cars
+  - gta-6-vehicles-named-so-far
   - gta-6-how-to-steal-cars
 sources:
   - type: community
@@ -182,4 +182,4 @@ The **November 30** and **December 8** patches both fixed wanted levels that wen
 - A **tank** waits in the southern part of the same base: taking one gives **3 stars** and the **Challenging Tank** trophy. There's also a [hidden bunker tank](article:gta-6-secret-bunker-tank).
 - Cars you can take: [how to steal cars](article:gta-6-how-to-steal-cars).
 - A free purple supercar: [Waxman Island Emerus](article:gta-6-waxman-island-emerus).
-- One-off cars worth finding: [standout vehicles](article:gta-6-standout-vehicles).
+- The game's signature named vehicles: [vehicles guide](article:gta-6-vehicles-named-so-far).

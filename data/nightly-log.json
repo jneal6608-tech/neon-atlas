@@ -188,35 +188,7 @@
         "searches": 12,
         "watch": 16
       },
-      "notes": "Cleanup night: 20 pages cleaned, 3 thin pages merged (payday loans into stick-ups, mini golf into golf, pre-order bonus into editions). Writer B did not count confirmed claims, so 52 is writer A only. Golf title overclaimed \"all 5\" while a possible third full course is pending: reworded to \"5 courses we verified\". 94 pages still carry reported wording.",
-      "pr": 93
-    },
-    {
-      "date": "2026-12-21",
-      "pr": 94,
-      "mode": "CLEANUP",
-      "new": 0,
-      "deepened": 3,
-      "confirmed": 34,
-      "corrections": 34,
-      "shots": 14,
-      "measured": 0,
-      "cleaned": 20,
-      "reverified": 0,
-      "merged": 3,
-      "thinLeft": 1,
-      "pendingLeft": 74,
-      "mysteries": {
-        "added": 2,
-        "confirmed": 2,
-        "leads": 1,
-        "debunked": 0
-      },
-      "videoCalls": {
-        "searches": 7,
-        "watch": 10
-      },
-      "notes": "confirmed counts settled claims logged as corrections (28 writer A, 6 writer B). GTABase pin counts and member-made lists cannot be confirmed: hidden-packages lost its 325-pin list and was rebuilt around four agreed stashes. Writer A needed no video at all, so give more of the YouTube budget to the mystery writer."
+      "notes": "Cleanup night: 20 pages cleaned, 3 thin pages merged (payday loans into stick-ups, mini golf into golf, pre-order bonus into editions). Writer B did not count confirmed claims, so 52 is writer A only. Golf title overclaimed \"all 5\" while a possible third full course is pending: reworded to \"5 courses we verified\". 94 pages still carry reported wording."
     }
   ]
 }

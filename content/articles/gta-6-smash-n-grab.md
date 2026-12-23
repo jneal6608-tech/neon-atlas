@@ -13,7 +13,7 @@ answer: >-
 category: gameplay
 status: published
 publishedAt: '2026-11-22T23:47:22Z'
-confidence: confirmed
+confidence: mixed
 targetQuery: gta 6 smash and grab
 publishDate: '2026-11-22'
 related:
@@ -51,7 +51,6 @@ sources:
     title: 'GTA 6 Jewelry Stores: All 35 Listed, Payouts, Safe Codes'
     url: 'https://leonipedia.com/guides/jewelry-stores/'
     publisher: Leonipedia
-  - { type: reported, title: "Smash 'N' Grabs", url: "https://gta.wiki/w/Smash_'N'_Grabs", publisher: "GTA Wiki" }
 faqs:
   - q: How many Smash 'n' Grabs are in GTA 6?
     a: >-
@@ -67,15 +66,15 @@ faqs:
   - q: Which Smash 'n' Grab pays the most in GTA 6?
     a: >-
       The big jewelry stores. Ten of them show a take of **$14,000 to
-      $25,000**, including Icegem Diamonds & Watches, Covgari and Kowalski.
+      $25,000**, including Icegem Diamonds & Watches, Covgari and Kowalski. One
+      guide puts three Decor District stores even higher.
   - q: Do you need all 35 Smash 'n' Grabs for 100%?
-    a: 'No. You need **34 of 35**, so you can skip one.'
+    a: 'No. Players report you need **34 of 35**.'
   - q: Are jewelry store safe codes the same for everyone?
     a: >-
       No. Free-roam pawn shop and jewelry store safes get a **new code each
       robbery**. Ask an employee at gunpoint or find the code on a note.
 updateLog:
-  - { date: '2026-12-21', note: 'Re-checked every claim: 34 of 35 for 100% is confirmed, the three Decor District stores show $14,000 to $25,000, and the Snap Gun comes in Chapter 3.' }
   - date: '2026-11-24'
     note: >-
       Added our own screenshots: disarming the security system and smashing a
@@ -85,13 +84,16 @@ updateLog:
       Added the full list of all 35 stores with areas, counties and map take
       values, confirmed the count, county split, unlock points and safe rule,
       and added safe-code and Sneakthief trophy tips.
-updated: '2026-12-21'
-lastVerified: '2026-12-21'
+updated: '2026-12-07'
+lastVerified: '2026-12-07'
 ---
 **Smash 'n' Grabs are quick store robberies where you smash the display cases, empty the safe and run,** and there are 35 of them. Here's every one, with no story spoilers.
 
 > [!CONFIRMED]
-> There are **35 Smash 'n' Grabs (15 pawn shops, 20 jewelry stores)**, split by county as below. Pawn shops open in **Chapter 2** and jewelry stores in **Chapter 3**, and you must loot the **back-room safe** for a store to count. You need **34 of 35** for 100%.
+> There are **35 Smash 'n' Grabs (15 pawn shops, 20 jewelry stores)**, split by county as below. Pawn shops open in **Chapter 2** and jewelry stores in **Chapter 3**, and you must loot the **back-room safe** for a store to count.
+
+> [!REPORTED]
+> The map listing and the two screenshots are from our own PS5 copy. Areas and take values come from players' maps (GTABase and PowerPyx agree on every store's take; games.gg differs on three). **34 of 35 for 100%** is reported by GTABase and PowerPyx.
 
 ## Find them on the map
 
@@ -113,7 +115,7 @@ By county: **Vice-Dale County 26** (11 pawn, 15 jewelry), **Mariana County 3** (
 
 ## All 35 Smash 'n' Grabs
 
-Tick them off as you go. The **take value** is the range the map shows for that store.
+Tick them off as you go. Areas are the neighborhoods GTABase's map uses.
 
 ### Vice-Dale County: pawn shops (11)
 
@@ -141,9 +143,9 @@ Tick them off as you go. The **take value** is the range the map shows for that 
 | **All That Glitters** | Downtown | $9,000–20,000 |
 | **Peacock** | Downtown | $9,000–20,000 |
 | **Richardson Jewelry & Diamonds** | Downtown | $4,500–12,000 |
-| **Blanc & Giroux** | Decor District | $14,000–25,000 |
-| **Roval Jewelry** | Decor District | $14,000–25,000 |
-| **Covgari** | Decor District | $14,000–25,000 |
+| **Blanc & Giroux** | Decor District | $14,000–25,000 (one guide: up to $35,000) |
+| **Roval Jewelry** | Decor District | $14,000–25,000 (one guide: up to $35,000) |
+| **Covgari** | Decor District | $14,000–25,000 (one guide: up to $35,000) |
 | **Akoya Jewelers** | Vice Beach | $14,000–25,000 |
 | **Rococo Rich** | Vice Beach | $14,000–25,000 |
 | **Legendary Custom Jewelry** | Vice Beach | $14,000–25,000 |
@@ -180,13 +182,13 @@ Tick them off as you go. The **take value** is the range the map shows for that 
 | **Skala** | Jewelry | Waning Sands | $14,000–25,000 |
 | **Kowalski** | Jewelry | Waning Sands | $14,000–25,000 |
 
-Not sure which store you're at? Select its icon on the map: the name and take value show there.
+Name spellings differ a little between maps (one writes "Ayoka", another "White Sand"). The in-game name is what shows when you select the icon.
 
 ## How to do one
 
 ![GTA 6 Smash 'n' Grab: Lucia in a mask and vest at a pawn shop alarm panel, with the prompt Triangle Disarm Security System](/assets/uploads/gta-6-jewelry-disarm-security.jpg)
 
-1. **Get in.** The front door works, or use the **Snap Gun** on a locked back door to stay quiet. You get it in **Chapter 3** as you progress the story. Not every store has a back door it can open, so walk round the building first.
+1. **Get in.** The front door works, or use the **Snap Gun** on a locked back door to stay quiet. Players report it unlocks as you progress the story (Chapter 3).
 2. **Disarm the security system** first: on our copy there's a panel on the wall (**Triangle: Disarm Security System**).
 3. Walk up to a case and **smash** it (**Triangle: Smash**), then pick up what's inside. Breaking the glass alone doesn't collect the jewelry.
 
@@ -210,12 +212,12 @@ Free-roam pawn shop and jewelry store safes get a **new code every robbery**, so
 ## Trophies and 100%
 
 - **Sneakthief:** empty a **jewelry store safe** without being spotted. Go in the back with the **Snap Gun**, turn off the **alarm**, shoot the **cameras** and use the code, not a bomb. See the [trophy list](article:gta-6-trophy-list).
-- **100%:** you need **34 of 35**, so one store you can't stand can be skipped. See the [100% checklist](article:gta-6-100-percent-completion).
+- **100%:** players report you need **34 of 35**. See the [100% checklist](article:gta-6-100-percent-completion).
 
 ## Tips
 
 - **Start with the big ones.** Once jewelry stores open, Vice Beach and the Decor District have the highest takes.
-- **Sell the jewelry** to a fence. **Yasmani** in Little Cuba pays best for it, and it isn't cash until you sell it. See [fences](article:gta-6-fence-stolen-goods).
+- **Sell the jewelry** to a fence: players report **Yasmani** in Little Cuba pays best. See [fences](article:gta-6-fence-stolen-goods).
 - **Bank your cash** before you get caught: you lose what you carry if you're busted. See [beginner tips](article:gta-6-beginner-tips).
 
 ## Related

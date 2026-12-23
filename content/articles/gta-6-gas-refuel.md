@@ -13,12 +13,12 @@ answer: >-
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:06:09Z'
-confidence: confirmed
+confidence: mixed
 targetQuery: gta 6 gas
 publishDate: '2026-11-19'
 related:
+  - gta-6-vehicles-named-so-far
   - gta-6-how-to-steal-cars
-  - gta-6-controls-ps5-xbox
   - gta-6-fast-travel
 sources:
   - type: community
@@ -154,7 +154,7 @@ Electric cars **can't use gas pumps**. Drive up to an **Electric Charger** inste
 
 ## How to check your fuel
 
-When you get in a car, its name shows in the bottom-left corner with **status icons** underneath. On Jason's '70 Ganado we saw two green icons there, an engine and a fuel pump. See the picture in our [editions guide](article:gta-6-editions-standard-vs-ultimate#how-you-get-each-edition-vehicle).
+When you get in a car, its name shows in the bottom-left corner with **status icons** underneath. On Jason's '70 Ganado we saw two green icons there, an engine and a fuel pump. See the picture in our [vehicles guide](article:gta-6-vehicles-named-so-far).
 
 ## The low fuel warning
 

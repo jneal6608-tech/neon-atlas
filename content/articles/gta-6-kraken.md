@@ -6,7 +6,7 @@ answer: "**Yes, the kraken is real, but it's a sculpture, not a monster.** A gia
 category: gameplay
 status: published
 publishedAt: '2026-11-22T22:15:26Z'
-confidence: confirmed
+confidence: mixed
 targetQuery: gta 6 kraken
 publishDate: '2026-11-22'
 updated: '2026-12-20'
