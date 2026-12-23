@@ -51,8 +51,6 @@ When you scan one with **WAiNK**, it shows the standout's own name instead of th
 
 Our **Progress → Stats** page reads **Standout Vehicles Found 4 / 267**. Check yours in the same place: the number on your own screen is the one to aim for. **Ultimate Edition** owners have extra cars, so two players can see different totals.
 
-Some cars have more than one possible spot, so a map can show more pins than there are cars.
-
 ## The 25 standout styles
 
 The **Standout** tab under **Progress → Vehicles** sorts them into **25 styles**. Our own game shows **17** in **Ultra-Luxe**, which it calls "rare, high-end rides". Here are all 25, in alphabetical order:
@@ -110,7 +108,7 @@ Some side characters give standouts as rewards (for example **Yago's Elegy** and
 2. **Lose any heat** and watch for a **tracker** (WAiNK shows it). See [vehicle trackers](article:gta-6-vehicle-trackers).
 3. Drive to a **Pay 'n' Spray** and choose **Register**. Prices range from **$8,500** for the Devil's Rope Gauntlet to **$70,000** for Andrew Node's Thrax. Then [customize it](article:gta-6-car-customization) and keep it in a [garage](article:gta-6-garages-properties).
 
-**Careful at the mod shop:** a standout's special parts may be unique. If you replace them, you can't put them back, so check what you're swapping first. Aircraft can't be registered, so a standout helicopter is only yours for the flight.
+**Aircraft don't work this way.** You can't register one, so a standout helicopter is only yours for the flight.
 
 ## 100% and trophies
 

@@ -128,7 +128,7 @@ Tick them off as you go. This is our own index: each trophy points to the Neon A
 | On the Spot | Bronze | [Pay 'n' Sprays](article:gta-6-pay-n-spray-mod-shops) |
 | Treat Yo Self | Bronze | Any shop counts; guns, car mods and tattoos add up fastest |
 | Catch Me If You Can | Bronze | [planes](article:gta-6-planes-helicopters) |
-| Challenging Tank | Bronze | [stealing a fighter jet](article:gta-6-steal-fighter-jet), [secret bunker](article:gta-6-secret-bunker-tank) |
+| Challenging Tank | Bronze | [stealing a fighter jet](article:gta-6-steal-fighter-jet), [secret bunker](article:gta-6-president-russo-conspiracy) |
 | Gunslinger | Bronze | [gyms and Focus](article:gta-6-gyms-strength-cardio-focus) |
 | Ten Pin | Bronze | [fighting](article:gta-6-fighting-weave-tackle) |
 | In The Beginning… | Bronze | Rooftop bar on Ocean Beach (details below) |
@@ -198,7 +198,7 @@ Each of these is a hidden **Bronze** that pops when you finish a side character'
 | **On the Spot** | Bronze | Register **10 vehicles** to the Scooter Bros app. Use cheap cars and bikes, and you need free garage space. See [Pay 'n' Sprays](article:gta-6-pay-n-spray-mod-shops) |
 | **Treat Yo Self** | Bronze | Spend **$100,000** in shops in total. Guns, car mods and tattoos use it up fastest (GTABase). See [Ammu-Nation](article:gta-6-ammu-nation-weapons) and [tattoo studios](article:gta-6-tattoo-studios) |
 | **Catch Me If You Can** (hidden) | Bronze | Steal a **passenger jet** from a boarding gate at **VCIA** (not one out on the airfield), take off and fly about 1 km away. See [planes](article:gta-6-planes-helicopters) |
-| **Challenging Tank** (hidden) | Bronze | Steal a **tank** from Mile Zero Air Station and take out enemies with it. See [stealing a fighter jet](article:gta-6-steal-fighter-jet). Another tank is hidden in a [secret bunker](article:gta-6-secret-bunker-tank) |
+| **Challenging Tank** (hidden) | Bronze | Steal a **tank** from Mile Zero Air Station and take out enemies with it. See [stealing a fighter jet](article:gta-6-steal-fighter-jet). Another tank is hidden in a [secret bunker](article:gta-6-president-russo-conspiracy) |
 | **Gunslinger** | Bronze | Take down **5 enemies** in one use of **Combat Focus**. Gang-operation thugs count; cops and civilians don't. See [gyms and Focus](article:gta-6-gyms-strength-cardio-focus) |
 | **Ten Pin** (hidden) | Bronze | **Kick 10 people** off a bike within **60 seconds** (**Square** / **X** while riding). See [fighting](article:gta-6-fighting-weave-tackle) |
 | **In The Beginning…** (hidden) | Bronze | Order an **Apple Martini** at the **Ocean View rooftop bar** on **Ocean Beach** and drink it standing at the bar (GTABase) |

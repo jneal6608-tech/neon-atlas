@@ -16,7 +16,7 @@ updateLog:
   - { date: '2026-12-20', note: 'Added the Gliding Man fire tower mystery on Mount Kalaga with a night route, the three logbooks, the one-time shed and the Moreau radio. Re-checked the rest: kept only confirmed details, named the substation areas they agree on, and took out the bike name, the Toy Story snake and other single-source details.' }
   - { date: '2026-12-19', note: 'Re-checked every easter egg. Added a tick-off list of the five, the 12 substations in order with the area and button for each, and our own photo of the Vintage Vice City Pack text that names Tommy Vercetti. Softened the claim that the portal never appears for Lucia (we could not confirm it), named the dog (Cool Dog), and added the Bigfoot knock-out scene and the snake in the Fast & Furious car.' }
   - { date: '2026-12-14', note: 'The UFO is the start of a three-part alien quest: it gives the The Truth Is Out There trophy and, once finished, permanent Health, Stamina and Focus boosts (we had said no reward). Linked our new UFO, Ghost Ship and Tenebrae Lux guides.' }
-related: [gta-6-kraken, gta-6-secret-bunker-tank, gta-6-pets-dogs]
+related: [gta-6-kraken, gta-6-president-russo-conspiracy, gta-6-pets-dogs]
 sources:
   - { type: official, title: "Grand Theft Auto VI: Vintage Vice City Pack, PlayStation Store description (photographed on our own PS5)", url: "https://neonatlasguide.com/assets/uploads/gta-6-vintage-vice-city-pack-contents.jpg", publisher: "Rockstar Games" }
   - { type: reported, title: "How to Get Tommy Vercetti Outfit & Bike in GTA 6: Vice City Easter Egg & Location, Explained", url: "https://insider-gaming.com/tommy-vercetti-gta-6-easter-egg/", publisher: "Insider Gaming" }
@@ -203,7 +203,7 @@ Up in **Mount Kalaga National Park** in Lummox County, in the far north of Leoni
 ## More secrets
 
 - The [kraken](article:gta-6-kraken) under the sea.
-- A free tank and unique guns in the [secret bunker](article:gta-6-secret-bunker-tank).
+- A free tank and unique guns in the [secret bunker](article:gta-6-president-russo-conspiracy).
 - The [Ghost Ship and ghost lighthouse](article:gta-6-ghost-ship-lighthouse), which gives you the Cursed Knife.
 - The hidden puzzle game on your home console: [Tenebrae Lux](article:gta-6-tenebrae-lux).
 - Free guns hidden around the map: [free unique weapons](article:gta-6-free-unique-weapons).

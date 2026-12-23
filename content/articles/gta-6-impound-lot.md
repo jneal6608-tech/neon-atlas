@@ -46,7 +46,7 @@ Your **personal (registered) car** can be towed when:
 
 - You're **Busted** while using it.
 - You're **Wasted** while using it, for example during a police chase.
-- You **leave it inside an active police search area**: GamesRadar+ and games.gg say dumping your car to shake off **vehicle heat** often ends with it impounded. See [wanted level](article:gta-6-wanted-level).
+- You **leave it inside an active police search area**. Dumping your car to shake off **vehicle heat** often ends with it impounded. See [wanted level](article:gta-6-wanted-level).
 
 **Stolen cars you haven't registered don't go to the impound.** They just disappear. Which cars are yours: [how to keep a car you take](article:gta-6-how-to-steal-cars#keeping-a-car-you-take).
 
@@ -109,7 +109,7 @@ A car that's **wrecked** or left somewhere isn't at the impound. What happens de
 | --- | --- |
 | **Registered, destroyed or lost** | Order it back through **Scooter Bros** for a fee, from **Chapter 2**. |
 | **Unregistered, destroyed** | Gone for good, along with **anything in its trunk**. |
-| **Unregistered, left behind** | Only the **last** one you drove is marked on the map, under **Personal**. Park it outside your safehouse or in a [garage](article:gta-6-garages-properties) to keep it. |
+| **Unregistered, left behind** | It isn't yours, so you can't call it back. **Register** it if you want to keep it, then store it in a [garage](article:gta-6-garages-properties). |
 
 ## Tips
 

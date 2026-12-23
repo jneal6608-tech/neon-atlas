@@ -109,7 +109,7 @@ Every free unique weapon guides have found outside story missions, by area. Tick
 | **Swamp Bait Akulus** | Marsh southwest of Hamlet | Floor of the bigger ruined waterfront shack | GTA Boom, Beebom, GTA Boss |
 | **Cruel Huntsman's SM-69** | Same shacks | Side deck, by the carcasses | GTA Boom |
 | **Marabunta Grande Hobo** | South of Hamlet, by the highway | Weapon case in the storage building behind the Hamlet pawn shop. Armed gang members inside | GTA Boom, NoobFeed, Beebom, GTA Boss |
-| **Cold War 556** | Northwest of Big Pine | Inside the second secret bunker (hatch code **085355**), against a crate in the vehicle bay. See [secret bunker](article:gta-6-secret-bunker-tank) | Beebom, GTA Boss |
+| **Cold War 556** | Northwest of Big Pine | Inside the second secret bunker (hatch code **085355**), against a crate in the vehicle bay. See [secret bunker](article:gta-6-president-russo-conspiracy) | Beebom, GTA Boss |
 
 ### Vice City and the coast (Vice-Dale)
 

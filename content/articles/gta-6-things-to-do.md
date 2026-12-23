@@ -109,7 +109,7 @@ Stolen loot from all of these goes to a **fence**: see [where to sell stolen goo
 | **WAiNK locations** | **108** landmarks, sculptures and tags to scan | **100** for 100% | [WAiNK scan locations](article:gta-6-waink-scan-locations) |
 | **No Flusher tags** | **15** sidewalk tags around Vice Beach | Any **10** lead to the fastest car | [No Flusher tags](article:gta-6-no-flusher-tags) |
 | **1010 murals** | **5** murals to photograph in Vice City | A **'95 Grotti Cheetah** and a free garage | [1010 murals](article:gta-6-1010-murals) |
-| **Secret bunkers** | A hidden trail of codes starting on Sharktooth Island | Guns and a **tank** | [Secret bunker](article:gta-6-secret-bunker-tank) |
+| **Secret bunkers** | A hidden trail of codes starting on Sharktooth Island | Guns and a **tank** | [Secret bunker](article:gta-6-president-russo-conspiracy) |
 | **Challenges** | **80** in 8 categories, open from the start | **70** for 100% | [Challenges](article:gta-6-challenges-list) |
 
 Everything that counts for 100% is in one list: [100% completion](article:gta-6-100-percent-completion). All collectibles: [collectibles guide](article:gta-6-collectibles).
