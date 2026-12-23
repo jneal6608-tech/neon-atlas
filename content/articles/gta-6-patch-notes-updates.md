@@ -33,7 +33,7 @@ updateLog:
   - { date: '2026-12-11', note: 'Checked for anything after December 8: no new update yet. The December 8 version (01.003.001) and the November 30 version and sizes are now confirmed. Corrected the 930.087.001 explanation: it is the name of Rockstar''s Support article, used for both the November 30 and December 8 notes.' }
   - { date: '2026-12-08', note: 'Added the December 8 update (1.003.001 on PS5) and what it fixed, plus answers on the pre-launch day one updates.' }
 faqs:
-  - { q: "What is the latest GTA 6 update?", a: "Version **01.003.001**, released **December 8, 2026**. It's a small fix patch after the big **November 30** update. There was no newer update as of December 22." }
+  - { q: "What is the latest GTA 6 update?", a: "Version **01.003.001**, released **December 8, 2026**. It's a small fix patch after the big **November 30** update. There was no newer update as of December 23." }
   - { q: "How big is the latest GTA 6 update?", a: "About **612 MB on PS5** and **1.77 GB on Xbox Series X/S**." }
   - { q: "Was there a GTA 6 day one patch?", a: "Yes, two updates came out before launch: **01.002.000** on November 13 and **01.002.001** on November 16, 2026. Rockstar didn't publish notes for either. The first patch with notes came on November 23." }
   - { q: "Is GTA 6 update 1.004 out?", a: "No. As of **December 23, 2026** there's no official update with that number. The latest version is **01.003.001**, released on December 8." }
