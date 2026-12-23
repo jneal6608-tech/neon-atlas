@@ -624,7 +624,7 @@ GTABase lists these secret quests in its Strangers & Freaks list. PowerPyx and g
 | **Manhunt (Hyde Island)** | **Hyde Island**, north Lummox County | About **$15,000** + **Island Poacher FF-50** rifle |
 | **Mushroom Trip** | Orange shipping container, southeast shore of **Lake Tallaloko**, north of Millport | Permanent max **Stamina** (one character) + a tattoo |
 | **Capri Cops (By Invitation Only)** | Get arrested by the Capri police at the **Beacon Circle** pavilion | A shotgun in the car trunk |
-| **President Russo's Bunkers** + **Project Rumba** | The **Friends of Freedom** memorial, Downtown Vice City, Chapter 3 | **Hauners Ridgway** tank, rifles, permanent max **Focus** |
+| **President Russo's Bunkers** + **Project Rumba** | The **Friends of Freedom** memorial, Downtown Vice City, in the daytime | **Hauners Ridgway** tank, rifles, permanent max **Focus** |
 
 Full guide: the [President Russo bunkers and brainwashing quest](article:gta-6-president-russo-conspiracy) (the tank and the Focus boost). More permanent upgrades: [permanent stat boosts](article:gta-6-permanent-stat-boosts).
 

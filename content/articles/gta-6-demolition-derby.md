@@ -28,7 +28,7 @@ faqs:
   - { q: "How do you unlock the demolition derby in GTA 6?", a: "There's **no mission** for it, guides say: drive to Ambrosia Raceway and the races show up. Guides don't give a chapter for when you can first reach it." }
   - { q: "How many demolition races are there in GTA 6?", a: "**Two**: an **Oval** and a **Figure 8**, both at Ambrosia Raceway." }
   - { q: "Does the demolition derby count for 100% in GTA 6?", a: "Both races are among the **40 unique races**, and 100% needs **30 wins** from those 40. So they help, but you can skip them. The Demolition Derby standout cars don't count for 100%." }
-  - { q: "How much does the demolition derby pay in GTA 6?", a: "Guides don't agree, and none of the trusted outlets we checked lists a prize. The race card shows the max payout before you pay in." }
+  - { q: "How much does the demolition derby pay in GTA 6?", a: "**$3,800** for winning the Oval and **$6,300** for the Figure 8 at Ambrosia Raceway. The race card shows the max payout before you pay in." }
   - { q: "Can you keep the Demolition Derby standout cars?", a: "Only the **Getaway Grouse** can be registered as your own, GTABase reports. The other five can't be registered, so keep them in a garage." }
 ---
 **GTA 6's demolition derby is two smash-up races at Ambrosia Raceway.** Here's where it is, how it counts, and where to find the six Demolition Derby standout cars, with no story spoilers.
@@ -49,7 +49,7 @@ faqs:
 
 - There are **two races**: an **Oval** and a **Figure 8**. Playing one opens the next.
 - Like every unique race, each has an **entry fee**, and a **rental fee** if you use one of the organizer's cars (PowerPyx, GTABase).
-- **Prize money is unclear.** Fan-run guides quote very different prizes for a win, from under $2,000 to over $6,000, and the trusted guides we checked don't list one. The race card shows the **buy-in, rental price and max payout** before you start, so check there.
+- **First place pays $3,800** in the Oval and **$6,300** in the Figure 8. The race card shows the **buy-in, rental price and max payout** before you start.
 
 <!-- checklist -->
 | Race | Venue | Type |

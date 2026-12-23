@@ -143,7 +143,7 @@ Locations are from games.gg and PowerPyx, which agree on the county for every sh
 | Registering a car | Depends on the car, up to **$100,000** for a Truffade Thrax |
 | Remove livery and stickers / restore finish (mod shop) | **$50** / **$185** (our own copy) |
 | Pro Build "Retro Build" Standard / Advanced ('70 Ganado) | **$1,535** / **$2,730** (games.gg) |
-| Nitrous Boost | About **$5,000**. See [nitrous](article:gta-6-nitrous-boost) |
+| Nitrous Boost | About **$5,000**. See [nitrous](article:gta-6-fastest-cars#nitrous) |
 
 No guide we could read gives a Pay 'n' Spray **respray** price yet.
 

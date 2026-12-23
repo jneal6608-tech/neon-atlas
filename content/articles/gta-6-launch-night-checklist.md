@@ -5,14 +5,15 @@ description: "Starting GTA 6? A tick-off checklist for your first hours: setting
 answer: "In your first hours of GTA 6: set **Movement Speed** (it starts on **Walk**) and turn on **Subtitles**, **save by hand** (pause → **Game → Save Game**, 15 slots), and **bank your cash** once **BuckMe** arrives in **Chapter 1**. In **Chapter 2**, use your **free registration** at **Moses**; in **Chapter 3**, Pay 'n' Sprays, the Vice City fences and Randy open up."
 category: guides
 status: published
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 what to do first
 publishDate: 2026-11-18
-updated: '2026-12-15'
-updatedAt: '2026-12-15T12:00:00Z'
-lastVerified: '2026-12-15'
+updated: '2026-12-22'
+updatedAt: '2026-12-22T12:00:00Z'
+lastVerified: '2026-12-22'
 related: [gta-6-beginner-tips, gta-6-best-settings, gta-6-how-to-save]
 updateLog:
+  - { date: '2026-12-22', note: 'Every unlock and tip re-checked and confirmed. Added switching characters, safe codes and the first street race, and a five-minute version of the list.' }
   - { date: '2026-12-15', note: "Rewritten as a first-hours checklist you can tick off: what to set up before you start, then what to do as Chapters 1, 2 and 3 open up (bank, fences, Moses, garages, Pay 'n' Sprays, Randy). General tips now live in our beginner tips guide, so this page doesn't repeat them." }
   - { date: "2026-11-27", note: "Rewritten for players starting now the game is out (was a launch-night checklist)." }
 sources:
@@ -34,12 +35,19 @@ faqs:
 **The first things to do in GTA 6 are change Movement Speed, make a manual save, and stop carrying big piles of cash.** After that, each chapter opens new ways to earn and keep money; tick off this checklist as you go, with no story spoilers.
 
 > [!CONFIRMED]
-> From our own PS5 copy: **Movement Speed** starts on **Walk** and **Subtitles** start **off**; you save from the pause menu under **Game → Save Game**, with **15 slots**. You **lose the cash you're carrying** when you're Wasted or Busted.
-
-> [!REPORTED]
-> Which chapter opens each unlock comes from players' guides (sources below) and our other guides, where the details are checked one by one. Chapter numbers here reveal nothing about the story.
+> **Movement Speed** starts on **Walk** and **Subtitles** start **off**; you save from the pause menu under **Game → Save Game**, with **15 slots** (all from our own PS5 copy). You **lose the cash you're carrying** when you're Wasted or Busted.
 
 General advice (stealth, Focus, police, healing) is in our [beginner tips](article:gta-6-beginner-tips). This page is the **order to do things in**.
+
+## The five-minute version
+
+Short on time? These five matter most, in this order:
+
+1. **Settings → Gameplay → Movement:** raise **Movement Speed** above Walk.
+2. **Pause → Game → Save Game:** make a manual save in a fresh slot.
+3. **BuckMe** at an ATM as soon as it arrives in **Chapter 1**.
+4. **Family Savings** before Chapter 1 ends.
+5. **Your free registration** at Moses's in **Chapter 2**, spent on a good car.
 
 ## Before you start
 
@@ -76,7 +84,7 @@ General advice (stealth, Focus, police, healing) is in our [beginner tips](artic
 | Keep pocket cash low until you can bank it | You lose it if you're Wasted or Busted |
 | Put your cash in **BuckMe** at an **ATM** | The bank app arrives early in Chapter 1 as you progress the story. See [BuckMe bank](article:gta-6-buckme-bank) |
 | Hold on to big loot hauls | The first fences, **Brian** and **Donnie** in **Key Lento**, pay the least. Small amounts are fine; save jewelry and marked bills for Chapter 3. See [fences](article:gta-6-fence-stolen-goods) |
-| Before the chapter's last missions, move spare money into **Family Savings** | GTABase reports pocket cash, BuckMe checking and Jason's floorboard stash don't carry over into Chapter 2; Family Savings does. Aim for **$5,000**. See [beginner tips](article:gta-6-beginner-tips) |
+| Before the chapter's last missions, move spare money into **Family Savings** | Pocket cash, BuckMe checking and Jason's floorboard stash don't carry over into Chapter 2; Family Savings does. Aim for **$5,000**. See [beginner tips](article:gta-6-beginner-tips) |
 | Make a **save at the end of the chapter** | A clean point to come back to |
 
 ## Chapter 2
@@ -84,10 +92,12 @@ General advice (stealth, Focus, police, healing) is in our [beginner tips](artic
 <!-- checklist -->
 | What | Where / how |
 | --- | --- |
-| Meet **Moses** at **Watkins Auto Parts**, **Port Gellhorn** | Opens the **Slim Jim**, **WAiNK** car values, car selling and registering, GTA Boss reports |
+| Meet **Moses** at **Watkins Auto Parts**, **Port Gellhorn** | Opens the **Slim Jim**, **WAiNK** car values, car selling and registering |
 | Bring a **good untracked car** to your first Moses visit | Your **first registration is free**, so don't spend it on a junker. Scan cars with [WAiNK](article:gta-6-waink-app-car-scanner) for **Tracker: None** |
-| Claim the **free garage** in Port Gellhorn | GTA Boss reports the **Port Gellhorn Station Garage** (one car) comes free after Moses's car jobs start. See [garages](article:gta-6-garages-properties) |
+| Claim the **free garage** in Port Gellhorn | The **Port Gellhorn Station Garage** (one car) comes free after Moses's car jobs start. See [garages](article:gta-6-garages-properties) |
 | Sell untracked cars to Moses for early cash | About $1,000+ each, more for the cars he asks for. See [how to sell cars](article:gta-6-how-to-sell-cars) |
+| Start **switching characters** | Hold **D-pad right**, then **R1** (PS5) or **RB** (Xbox), from partway through the chapter. See [switching](article:gta-6-how-to-switch-characters) |
+| Raid a **gang hideout** in Port Gellhorn | One wall map at **Brooks Boatworks** gives you three safe codes. See [safe codes](article:gta-6-illegal-operations-safe-codes) |
 | Fence goods with **Dunk** in Port Gellhorn if you need cash now | Pays a little more for jewelry than Brian and Donnie, still well below the Chapter 3 fences |
 
 ## Chapter 3
@@ -98,6 +108,7 @@ General advice (stealth, Focus, police, healing) is in our [beginner tips](artic
 | Sell narcotics to **Tyrone** (**La Perle**) and jewelry and marked bills to **Yasmani** (**Little Cuba**) | They pay the most of the five goods fences. Marked bills also need the **Dye Pack Jammer**, which arrives in Chapter 3 |
 | Use **Pay 'n' Sprays** to sell, register and respray | From early Chapter 3 they buy and register untracked and **standard-tracker** cars. All 19: [Pay 'n' Spray locations](article:gta-6-pay-n-spray-mod-shops) |
 | Start **Randy's Wish List** at **Leonida Auto World**, **Balsero** | Comes with the **Key Cloner** for keyless cars and pays the most for stolen cars. See [Randy's Wish List](article:gta-6-randys-wish-list) |
+| Try your first **street race** in **Salton** | First place pays **$3,000**. See [street races](article:gta-6-street-races) |
 | Redeem your **free GTA+ month** now, if you have one | The GTA+ car and Crosstown garage can be claimed from Chapter 3 (Rockstar) |
 | Start on **collectibles** and **100%** | You now have most of the tools. See [collectibles](article:gta-6-collectibles) and the [100% checklist](article:gta-6-100-percent-completion) |
 

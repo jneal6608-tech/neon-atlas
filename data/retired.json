@@ -11,6 +11,7 @@
   { "slug": "gta-6-can-you-buy-cars", "from": "/vehicles/gta-6-can-you-buy-cars/", "to": "gta-6-how-to-steal-cars", "date": "2026-12-21", "why": "Thin page merged into the car stealing guide as its Keeping a car you take section (registering a stolen car is the only way to own one)." },
   { "slug": "gta-6-vehicles-named-so-far", "from": "/vehicles/gta-6-vehicles-named-so-far/", "to": "gta-6-editions-standard-vs-ultimate", "date": "2026-12-21", "why": "Thin page listing the edition vehicles, merged into the editions guide as its How you get each edition vehicle section." },
   { "slug": "gta-6-shipwreck-treasure-kenton", "from": "/gameplay/gta-6-shipwreck-treasure-kenton/", "to": "gta-6-scuba-gear-diving", "date": "2026-12-21", "why": "Merged into the scuba guide: same topic, and nobody dives for treasure without the scuba gear steps." },
-  { "slug": "gta-6-secret-bunker-tank", "from": "/gameplay/gta-6-secret-bunker-tank/", "to": "gta-6-president-russo-conspiracy", "date": "2026-12-22", "why": "Merged into the President Russo guide: the bunker and tank are the first half of the same quest." }
+  { "slug": "gta-6-secret-bunker-tank", "from": "/gameplay/gta-6-secret-bunker-tank/", "to": "gta-6-president-russo-conspiracy", "date": "2026-12-22", "why": "Merged into the President Russo guide: the bunker and tank are the first half of the same quest." },
+  { "slug": "gta-6-nitrous-boost", "from": "/vehicles/gta-6-nitrous-boost/", "to": "gta-6-fastest-cars", "date": "2026-12-22", "why": "Thin page with no searches, merged into the fastest cars guide as its Nitrous section." }
 ]
 }

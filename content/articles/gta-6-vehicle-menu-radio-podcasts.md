@@ -94,7 +94,7 @@ Tap D-pad Left for an indicator; **hold** it for the menu.
 | **Listen for sirens** | **Double-tap D-pad Left** to cut the radio |
 | **Stop for fuel or a phone call** | **Hazard lights**, in the menu's Vehicle tab |
 
- More buttons: [controls](article:gta-6-controls-ps5-xbox), [nitrous](article:gta-6-nitrous-boost) and [fuel](article:gta-6-gas-refuel).
+ More buttons: [controls](article:gta-6-controls-ps5-xbox), [nitrous](article:gta-6-fastest-cars#nitrous) and [fuel](article:gta-6-gas-refuel).
 
 ## Radio tab: the stations
 

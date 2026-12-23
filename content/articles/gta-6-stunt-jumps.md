@@ -40,7 +40,7 @@ faqs:
 | --- | --- |
 | **100% completion** | Any **300 of 397** stunts (jumps, bridge flights, knife flights, BASE jumps in any mix) |
 | **Cunning Stunts** (Silver trophy) | **250** stunts of any kind. See the [trophy list](article:gta-6-trophy-list) |
-| **Unlimited nitrous cheat** | **50 stunt jumps**. See [cheats](article:gta-6-cheats) and [nitrous](article:gta-6-nitrous-boost) |
+| **Unlimited nitrous cheat** | **50 stunt jumps**. See [cheats](article:gta-6-cheats) and [nitrous](article:gta-6-fastest-cars#nitrous) |
 
 - **Just land it.** Every jump has a small extra challenge on its map card (a flip, a certain car, your partner riding along, a radio station). It's optional: the jump counts as soon as you land it.
 - **Find them on the map:** open the **Exploration** filter and pick **Stunt Spots**. You only see the ones you've uncovered.
@@ -233,7 +233,7 @@ Pairs that share a challenge (chain both in one run): the **Key Lento Bridge** a
 - **Bring a fast, light motorbike.** A bike clears jumps a heavier car falls short on. See [motorcycles](article:gta-6-motorcycles); upgrade the engine at a [mod shop](article:gta-6-car-customization).
 - **Scout first.** Roll up to the ramp slowly, look at the landing, then back up for a long straight run.
 - **Hit the middle of the ramp at full speed**, and make small corrections in the air.
-- **Use nitrous** on long gaps: see [nitrous](article:gta-6-nitrous-boost).
+- **Use nitrous** on long gaps: see [nitrous](article:gta-6-fastest-cars#nitrous).
 - **Do them in clusters.** Ocean Beach's garage roofs, the Waste Transfer landfill and the bridge pairs give you several jumps a few seconds apart.
 - **Mix in other stunts.** If a ramp is fighting you, a bridge flight or BASE jump counts the same toward 300.
 - More on the long haul: [how long to 100%](article:gta-6-how-long-to-beat) and [collectibles](article:gta-6-collectibles).
