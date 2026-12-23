@@ -98,7 +98,7 @@ The Salton meet takes cars with a street rating of **500 to 780**. If yours does
 
 First place pays **$3,000** and second **$1,500**. The Chavos XS is the fastest of the three by a clear margin, so it's the safe pick if you just want the win. If you already own a car that fits, take that: it's the cheapest way in.
 
-Every other race shows its prize as the **max payout** on its race card, and the buy-in rises with it: about a **tenth** of the top prize. Racing is a steady earner, not a fast one: see [how to make money](article:gta-6-how-to-make-money) for bigger paydays.
+Every other race shows its prize as the **max payout** on its race card, and the buy-in rises with it: about a **tenth** of the top prize. The rating limit rises too: **500–850** at the **La Perle** and **Gloriana Key** meets, and **500–999** at **Ocean Beach**. Racing is a steady earner, not a fast one: see [how to make money](article:gta-6-how-to-make-money) for bigger paydays.
 
 ## Upgrade your car
 
