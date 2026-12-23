@@ -15,20 +15,188 @@
     {
       "slug": "locations",
       "name": "Locations",
-      "description": "The GTA VI map of Leonida, area by area: its regions and towns, and the collectibles to find in each one.",
-      "upcoming": []
+      "description": "The GTA VI map of Leonida, area by area: its regions and towns, how to get around, safes and safehouses, and the collectibles to find in each place.",
+      "upcoming": [],
+      "extra": [
+        "gta-6-reveal-full-map",
+        "gta-6-waink-scan-locations",
+        "gta-6-safe-locations",
+        "gta-6-garages-properties",
+        "gta-6-1010-murals",
+        "gta-6-meditation-spots",
+        "gta-6-underwater-discoveries",
+        "gta-6-trains-buses-ferries"
+      ]
     },
     {
       "slug": "vehicles",
       "name": "Vehicles",
       "description": "GTA VI cars, bikes, boats and aircraft: lists by class, the fastest rides, where to find rare ones, trackers, selling and customization.",
-      "upcoming": []
+      "upcoming": [],
+      "groups": [
+        {
+          "name": "Fastest and rarest cars",
+          "slugs": [
+            "gta-6-fastest-cars",
+            "gta-6-standout-vehicles",
+            "gta-6-waxman-island-emerus",
+            "gta-6-wymans-cars"
+          ]
+        },
+        {
+          "name": "Stealing and selling",
+          "slugs": [
+            "gta-6-how-to-steal-cars",
+            "gta-6-how-to-sell-cars",
+            "gta-6-randys-wish-list",
+            "gta-6-vehicle-trackers",
+            "gta-6-waink-app-car-scanner",
+            "gta-6-impound-lot"
+          ]
+        },
+        {
+          "name": "Repairs and upgrades",
+          "slugs": [
+            "gta-6-pay-n-spray-mod-shops",
+            "gta-6-car-customization",
+            "gta-6-gas-refuel"
+          ]
+        },
+        {
+          "name": "Bikes, boats and aircraft",
+          "slugs": [
+            "gta-6-motorcycles",
+            "gta-6-boats-jet-skis",
+            "gta-6-planes-helicopters",
+            "gta-6-steal-fighter-jet"
+          ]
+        },
+        {
+          "name": "Full lists",
+          "slugs": [
+            "gta-6-all-cars-list",
+            "gta-6-police-emergency-vehicles"
+          ]
+        }
+      ],
+      "extra": [
+        "gta-6-how-to-steal-cars",
+        "gta-6-how-to-sell-cars",
+        "gta-6-waink-app-car-scanner",
+        "gta-6-gas-refuel"
+      ]
     },
     {
       "slug": "gameplay",
       "name": "Gameplay",
       "description": "How GTA VI's systems work: controls, money, wanted levels, fighting, hunting, fishing and side activities, each with its sources and the date we last checked it.",
-      "upcoming": []
+      "upcoming": [],
+      "groups": [
+        {
+          "name": "Money and robberies",
+          "slugs": [
+            "gta-6-how-to-make-money",
+            "gta-6-fence-stolen-goods",
+            "gta-6-rob-stores-stick-ups",
+            "gta-6-smash-n-grab",
+            "gta-6-bank-vaults-armored-trucks",
+            "gta-6-illegal-operations-safe-codes",
+            "gta-6-stock-market-investments",
+            "gta-6-garages-properties"
+          ]
+        },
+        {
+          "name": "Police and fighting",
+          "slugs": [
+            "gta-6-fighting-weave-tackle",
+            "gta-6-wanted-level",
+            "gta-6-healing-body-armor",
+            "gta-6-stealth-whistle-tag",
+            "gta-6-criminal-profile",
+            "gta-6-mission-failed"
+          ]
+        },
+        {
+          "name": "Weapons",
+          "slugs": [
+            "gta-6-weapons-list",
+            "gta-6-ammu-nation-weapons",
+            "gta-6-free-unique-weapons",
+            "gta-6-silenced-pistol-assassin-nipper",
+            "gta-6-shooting-range"
+          ]
+        },
+        {
+          "name": "Cars and getting around",
+          "slugs": [
+            "gta-6-waink-app-car-scanner",
+            "gta-6-how-to-steal-cars",
+            "gta-6-how-to-sell-cars",
+            "gta-6-gas-refuel",
+            "gta-6-vehicle-menu-radio-podcasts",
+            "gta-6-radio-stations",
+            "gta-6-fast-travel",
+            "gta-6-trains-buses-ferries",
+            "gta-6-street-races",
+            "gta-6-unique-races",
+            "gta-6-demolition-derby",
+            "gta-6-stunt-jumps"
+          ]
+        },
+        {
+          "name": "Character and style",
+          "slugs": [
+            "gta-6-relationship-levels",
+            "gta-6-how-to-switch-characters",
+            "gta-6-eat-sleep-fitness",
+            "gta-6-gyms-strength-cardio-focus",
+            "gta-6-clothes-outfits-haircuts",
+            "gta-6-tattoo-studios",
+            "gta-6-photo-studio",
+            "gta-6-pets-dogs"
+          ]
+        },
+        {
+          "name": "Activities",
+          "slugs": [
+            "gta-6-activities-pool-basketball-gym",
+            "gta-6-golf",
+            "gta-6-fishing",
+            "gta-6-hunting",
+            "gta-6-bret-target-decks-unique-animals",
+            "gta-6-study-animals-binoculars",
+            "gta-6-scuba-gear-diving",
+            "gta-6-parachute-base-jumps",
+            "gta-6-drone-races-top-fun",
+            "gta-6-arcade-video-games",
+            "gta-6-meditation-spots"
+          ]
+        },
+        {
+          "name": "Secrets and collectibles",
+          "slugs": [
+            "gta-6-collectibles",
+            "gta-6-easter-eggs",
+            "gta-6-myths-real-or-fake",
+            "gta-6-kraken",
+            "gta-6-random-events",
+            "gta-6-cheats"
+          ]
+        },
+        {
+          "name": "Menus, controls and saving",
+          "slugs": [
+            "gta-6-controls-ps5-xbox",
+            "gta-6-pause-menu-stats-progress",
+            "gta-6-phone-apps",
+            "gta-6-phone-while-driving",
+            "gta-6-first-person-mode",
+            "gta-6-how-to-save",
+            "gta-6-how-long-to-beat",
+            "gta-6-first-10-minutes"
+          ]
+        }
+      ]
     },
     {
       "slug": "news",

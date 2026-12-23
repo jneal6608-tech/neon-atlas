@@ -202,7 +202,7 @@ One easy route to 30: Gellhorn (11) + Hit 'N Run VC (9) + Thrillbilly (8) + Boon
 ## Tips for winning
 
 - **Rent the best car** when you're unsure. On the first street race the dearest rental is the fastest, and a win more than pays for it.
-- **Bring your own** car when it fits the rating: no rental fee. Upgrade it at a [mod shop](article:gta-6-car-customization), add [nitrous](article:gta-6-nitrous-boost), or pick from the [fastest cars](article:gta-6-fastest-cars).
+- **Bring your own** car when it fits the rating: no rental fee. Upgrade it at a [mod shop](article:gta-6-car-customization), add [nitrous](article:gta-6-fastest-cars#nitrous), or pick from the [fastest cars](article:gta-6-fastest-cars).
 - **Do a venue in one go.** Each win opens the next race at that venue.
 - **At Boone**, get off the back of the pack early, before eliminations start.
 

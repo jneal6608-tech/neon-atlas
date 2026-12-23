@@ -137,7 +137,7 @@ updatedAt: '2026-11-19T23:46:42.008Z'
 
 - **You download the whole game either way.** A code-in-box copy needs the same free space as a digital copy (reported at up to 212 GB). See our [download size guide](article:gta-6-pre-load-guide).
 - **No disc drive needed.** Because there's no disc, the code works on consoles without a disc drive, as long as it's for the right platform (PS5 or Xbox Series X|S).
-- **Redeem, then download.** Enter the code on your PlayStation or Xbox account to add the game, then download it like a digital copy.
+- **Redeem, then download.** Enter the code on your PlayStation or Xbox account to add the game, then download it like a digital copy. While it downloads, read our [beginner tips](article:gta-6-beginner-tips).
 - **Only the Standard Edition comes in a box.** Rockstar lists Standard as "Digital or Code in Box" and Ultimate as "Digital" only. See [editions](article:gta-6-editions-standard-vs-ultimate).
 
 ## Is there a GTA 6 collector's edition? (What's in the collector's box)

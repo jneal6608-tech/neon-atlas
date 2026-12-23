@@ -81,7 +81,19 @@ lastVerified: '2026-12-14'
 | **Radio on or off** | Double-tap **D-pad Left** | Double-tap **D-pad Left** |
 | **Camera, destination, Cinematic Mode, Auto-Drive** | Hold **D-pad Down** | Hold **D-pad Down** |
 
-Tap D-pad Left for an indicator; **hold** it for the menu. More buttons: [controls](article:gta-6-controls-ps5-xbox), [nitrous](article:gta-6-nitrous-boost) and [fuel](article:gta-6-gas-refuel).
+Tap D-pad Left for an indicator; **hold** it for the menu.
+
+### When to use the menu, and when not to
+
+| You want to | Fastest way |
+| --- | --- |
+| **Hide from the cops at night** | Tap **Circle / B** until the lights are off, then hold it to **duck**. No menu needed |
+| **Rob a shop with a getaway car ready** | **Double-tap Triangle / Y** so the engine keeps running |
+| **Load stolen goods quickly** | Open the **Trunk** from the menu before you get out |
+| **Listen for sirens** | **Double-tap D-pad Left** to cut the radio |
+| **Stop for fuel or a phone call** | **Hazard lights**, in the menu's Vehicle tab |
+
+ More buttons: [controls](article:gta-6-controls-ps5-xbox), [nitrous](article:gta-6-fastest-cars#nitrous) and [fuel](article:gta-6-gas-refuel).
 
 ## Radio tab: the stations
 

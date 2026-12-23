@@ -179,7 +179,7 @@ Melee (block, dodge, grapple, chokehold, tackle) is in our [fighting guide](arti
 | Brake / reverse | **L2** | **LT** |
 | **Handbrake** (hold while turning to drift) | **X** | **A** |
 | Steer | Left stick | Left stick |
-| Horn / [nitrous](article:gta-6-nitrous-boost) | **L3** | **LS** |
+| Horn / [nitrous](article:gta-6-fastest-cars#nitrous) | **L3** | **LS** |
 | Headlights (each tap: off, low, high) | **Circle** | **B** |
 | **Duck** to hide from the cops | Hold **Circle** | Hold **B** |
 | Turn signals | **D-pad left / right** | **D-pad left / right** |
@@ -257,7 +257,7 @@ Beebom and games.gg give the same buttons for these. Flying tips are in [planes 
 - **3 control schemes:** Settings → Control Scheme. **Default** is the first of three. **Classic** is closer to older GTA games; **Left-Handed** swaps the sticks and the shoulder buttons, Beebom and games.gg report.
 - **Previews** show the layout for: On Foot, Aiming, Melee, Land / Water Vehicles, Aircraft, Bicycle, Swimming and Parachute.
 - Press **Triangle** to restore all, or **Square** to restore one default.
-- **Hold or press:** Settings → Gameplay lets you switch Aiming, Interact, Loadout, [Nitrous](article:gta-6-nitrous-boost) and Directional Button Actions between hold and press.
+- **Hold or press:** Settings → Gameplay lets you switch Aiming, Interact, Loadout, [Nitrous](article:gta-6-fastest-cars#nitrous) and Directional Button Actions between hold and press.
 - **Focus** is on **L3 + R3** by default, with one alternative.
 - **Map button:** the touch pad can be changed in Settings → Controller → Touch Pad Button.
 

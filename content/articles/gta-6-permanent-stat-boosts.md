@@ -92,7 +92,7 @@ That's the phone's **Fitness** app in our own game: the gym tracks (**Strength**
 - **Shirley's rum (missable):** early in Chapter 1, Shirley next door asks for rum. The clerk at **Three Sheets Liquor** gives it to you free; bring it back. Push Square says it's gone once you reach **Chapter 2**. If you lose the bottle, the clerk gives you another (NoobFeed).
 - **Iguana bet:** this one is **random**. Run around the grassy woods **east of Port Gellhorn** until you hear shooting, join the shooters, then accept the **$500** bet to shoot iguanas and beat them.
 - **Shooting ranges:** Push Square counts two range boosts; PowerPyx and Insider Gaming say each challenge adds a little, and GTA Boss says gold on a whole range adds more. See [shooting ranges](article:gta-6-shooting-range).
-- **President Russo bunker quest (Chapter 3 on):** start by talking to the man at the **memorial in Downtown Vice City** in the daytime and asking about what happened. It's a long chain of codes and bunkers that ends with a **Focus** boost and unique weapons. Part of it is the [secret bunker tank](article:gta-6-secret-bunker-tank).
+- **President Russo bunker quest:** start by talking to the man at the **memorial in Downtown Vice City** in the daytime and asking about what happened. It's a long chain of codes and bunkers that ends with a **Focus** boost and unique weapons. Every step: [secret bunker and President Russo quest](article:gta-6-president-russo-conspiracy).
 
 ## All three: the UFO
 

@@ -9,7 +9,7 @@ publishedAt: '2026-12-11T23:43:00Z'
 confidence: mixed
 targetQuery: gta 6 police car
 publishDate: '2026-12-11'
-related: [gta-6-how-to-steal-cars, gta-6-wanted-level, gta-6-secret-bunker-tank]
+related: [gta-6-how-to-steal-cars, gta-6-wanted-level, gta-6-president-russo-conspiracy]
 sources:
   - { type: reported, title: "GTA 6 Best Emergency Vehicles List", url: "https://www.gtabase.com/gta-6/vehicles/best-emergency-vehicles/", publisher: "GTABase" }
   - { type: reported, title: "MTL Pumper: GTA 6 Vehicle Stats & How To Get", url: "https://www.gtabase.com/vehicles/gta-6/fire-truck", publisher: "GTABase" }
@@ -130,7 +130,7 @@ GTABase lists **30** vehicles in GTA 6's **Emergency** class. There's no in-game
 | --- | --- |
 | **Interstate Stockade '99** | Armored cash truck. These matter for robbing bank vaults: see [bank vaults](article:gta-6-bank-vaults-armored-trucks) |
 
-**No coast guard:** no guide we read lists a coast guard boat by that name. Police boats and the airboat are what's listed. Military vehicles like the tank are a different class: see [secret bunker and tank](article:gta-6-secret-bunker-tank).
+**No coast guard:** no guide we read lists a coast guard boat by that name. Police boats and the airboat are what's listed. Military vehicles like the tank are a different class: see [secret bunker and tank](article:gta-6-president-russo-conspiracy).
 
 ## The 5 Law & Order police standouts
 
@@ -226,4 +226,4 @@ Three [Challenges](article:gta-6-challenges-list) in the Criminal list use polic
 - **For Cop Car Theft, pick something tough.** You need to survive 5 minutes wanted: an armored **Police Riot** or a fast **Gauntlet Interceptor** helps.
 - **Escape on a bus.** If you ditch the police car out of sight, a passing bus is a sneaky getaway: see [trains, buses and ferries](article:gta-6-trains-buses-ferries).
 - **Fire trucks and ambulances are slow.** Don't use one as a getaway car.
-- **Want more military hardware?** The tank is in a secret bunker: [secret bunker and tank](article:gta-6-secret-bunker-tank). Fighter jets: [steal a fighter jet](article:gta-6-steal-fighter-jet).
+- **Want more military hardware?** The tank is in a secret bunker: [secret bunker and tank](article:gta-6-president-russo-conspiracy). Fighter jets: [steal a fighter jet](article:gta-6-steal-fighter-jet).

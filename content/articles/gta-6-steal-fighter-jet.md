@@ -179,7 +179,7 @@ The **November 30** and **December 8** patches both fixed wanted levels that wen
 
 ## More vehicles
 
-- A **tank** waits in the southern part of the same base: taking one gives **3 stars** and the **Challenging Tank** trophy. There's also a [hidden bunker tank](article:gta-6-secret-bunker-tank).
+- A **tank** waits in the southern part of the same base: taking one gives **3 stars** and the **Challenging Tank** trophy. There's also a [hidden bunker tank](article:gta-6-president-russo-conspiracy).
 - Cars you can take: [how to steal cars](article:gta-6-how-to-steal-cars).
 - A free purple supercar: [Waxman Island Emerus](article:gta-6-waxman-island-emerus).
 - The game's signature named vehicles: [vehicles guide](article:gta-6-vehicles-named-so-far).

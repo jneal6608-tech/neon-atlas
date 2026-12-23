@@ -143,6 +143,8 @@ If you're short on space:
 - **"Not enough space":** free more than the game's listed size. Consoles often need extra headroom while installing.
 - **It installed but won't load:** make sure the latest update has installed too, then see our [loading screen and crash fixes](article:gta-6-stuck-on-loading-screen).
 
+**While it downloads:** read the [beginner tips](article:gta-6-beginner-tips), pick your [settings](article:gta-6-best-settings) and look over the [map](article:gta-6-map-leonida-regions).
+
 ## Do you need internet to install a physical copy?
 
 Yes. The Rockstar Store says the box contains **only a download code, not a disc**, and that "an internet connection and platform account are required to download the game."

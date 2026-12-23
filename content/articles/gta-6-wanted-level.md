@@ -208,7 +208,7 @@ In our screenshot the third icon was a **gun**, because we were on foot with a w
 - **Break line of sight**: alleys, ladders, unlocked doors, woods and bushes.
 - **Leave the red circle.** The compass shows red in the directions still inside it; head for the part that isn't.
 - **Don't kill cops.** It only brings a bigger response.
-- **Use speed:** [nitrous](article:gta-6-nitrous-boost) or one of the [fastest cars](article:gta-6-fastest-cars) helps on open roads. Keep moving if **K9 dogs** are on you: hiding in place doesn't work against them.
+- **Use speed:** [nitrous](article:gta-6-fastest-cars#nitrous) or one of the [fastest cars](article:gta-6-fastest-cars) helps on open roads. Keep moving if **K9 dogs** are on you: hiding in place doesn't work against them.
 - Police **don't show on the minimap** any more; use **Focus** (**L3 + R3** on PS5) to spot them.
 
 **Flashing white (visual lost):** stay hidden and still until the stars stop flashing.

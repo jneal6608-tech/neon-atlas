@@ -43,6 +43,12 @@ for (const a of loadArticles()) if (["published", "needs-updating"].includes(a.s
 // Every live article needs a real GTA VI picture (user rule): our own screenshot first, else an official Rockstar image.
 for (const a of loadArticles()) if (["published", "needs-updating"].includes(a.status) && !["ours/art", "official/art"].some((d) => fs.existsSync(path.join(ROOT, `assets/${d}/${a.slug}.jpg`)))) err(`content/articles/${a.file}`, `no cover picture: add our screenshot as assets/ours/art/${a.slug}.jpg (+ -card, -share) or an official Rockstar image in assets/official/art`);
 
+// Privacy: the consent default (cookies off in the EEA, UK and Switzerland) must come before any Google tag.
+for (const [u, h] of pages) {
+  const tag = h.search(/googletagmanager\.com\/(gtm|gtag)|pagead2\.googlesyndication\.com/), c = h.indexOf("gtag('consent','default'");
+  if (tag !== -1 && (c === -1 || c > tag)) err(u || "/", "a Google tag loads before the consent default (CONSENT_DEFAULT in src/build.mjs)");
+}
+
 let links = 0;
 for (const [u, h] of pages) {
   const f = u || "/";

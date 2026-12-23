@@ -212,7 +212,7 @@
    "status": "lead",
    "forGuide": "",
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20"
+   "lastChecked": "2026-12-22"
   },
   {
    "id": "kurt-cobain",
@@ -283,6 +283,426 @@
    "videos": [],
    "added": "2026-12-20",
    "lastChecked": "2026-12-20"
+  },
+  {
+   "id": "musical-road-i297",
+   "name": "Musical road",
+   "kind": "easter-egg",
+   "where": "Interstate 297 by Exit 1 (Millport turn-off), just south of Millport, by the 'WE GOT IT!' Kelly County Fireworks billboard. Strips run beside the central divider.",
+   "when": "Any time.",
+   "how": "Drive with the wheels on the inner rumble strips at a steady speed, radio off.",
+   "whatYouSee": "The strips play the GTA III pager jingle (Grand Theft Auto theme). No reward.",
+   "videos": [
+    {
+     "id": "u8BoPZq8XaU",
+     "channel": "The Easter Egg Hunter",
+     "start": "1:40",
+     "end": "1:55",
+     "what": "Clean run of the tune; map marker at 0:33"
+    },
+    {
+     "id": "2UtD-91Xh7s",
+     "channel": "DarkViperAU",
+     "start": "",
+     "end": "",
+     "what": "Own footage with the Route 297 sign"
+    },
+    {
+     "id": "hWhARJTxVqU",
+     "channel": "Postmode",
+     "start": "",
+     "end": "",
+     "what": "I-297 Exit 1 with map"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=u8BoPZq8XaU",
+    "https://www.youtube.com/watch?v=2UtD-91Xh7s",
+    "https://www.youtube.com/watch?v=hWhARJTxVqU",
+    "https://www.u7buy.com/blog/gta-6-musical-road/"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Does it play correctly both ways or only against traffic? Best speed (a golf cart worked; one site says about 70 mph).",
+   "added": "2026-12-21",
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "id": "train-secret-loot",
+   "name": "Secret loot on trains",
+   "kind": "viral-claim",
+   "where": "Freight trains (unchecked).",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "One clip only (lIlZl3Zmyvo). The automated video check said it looks like modded GTA V, not GTA VI, but that check is not reliable on its own, so this is neither confirmed nor debunked.",
+   "videos": [
+    {
+     "id": "lIlZl3Zmyvo",
+     "channel": "",
+     "start": "",
+     "end": "",
+     "what": "The only clip found"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=lIlZl3Zmyvo"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "openQuestions": "Find a second independent clip or check in our own game.",
+   "added": "2026-12-21",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "train-can-be-stopped",
+   "name": "You can stop a train",
+   "kind": "viral-claim",
+   "where": "Any stretch of track.",
+   "when": "Any time.",
+   "how": "Stand on the rails well ahead, or block them with a heavy truck.",
+   "whatYouSee": "The train brakes to a stop; too close and it hits you.",
+   "videos": [
+    {
+     "id": "S_ZKvXRosL0",
+     "channel": "Perkovic",
+     "start": "0:11",
+     "end": "0:26",
+     "what": "Dump truck across the tracks halts the train"
+    }
+   ],
+   "sources": [
+    "https://www.dexerto.com/gta/gta-6-players-are-devasted-by-train-nerf-after-spending-years-trying-to-stop-it-in-gta-5-3430898",
+    "https://www.gadgetreview.com/gta-6s-train-can-be-stopped-and-some-players-are-not-happy-about-it",
+    "https://spawningpoint.com/article/gta-6-physics-myths-realism-tested-ps5-pro-2026",
+    "https://www.sportskeeda.com/gta/can-drive-ride-stop-train-gta-6",
+    "https://www.youtube.com/watch?v=S_ZKvXRosL0"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-myths-real-or-fake",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "train-can-be-derailed",
+   "name": "You can derail a train",
+   "kind": "viral-claim",
+   "where": "Any stretch of track.",
+   "when": "Any time.",
+   "how": "Hit it hard with a loaded dump truck; a bulldozer and an SUV failed in one test.",
+   "whatYouSee": "The locomotive or carriages come off the rails.",
+   "videos": [
+    {
+     "id": "2__Gm6l9j1M",
+     "channel": "Jelly",
+     "start": "0:16",
+     "end": "0:22",
+     "what": "Dump truck derails the locomotive"
+    }
+   ],
+   "sources": [
+    "https://www.gfinityesports.com/article/gta-6-can-you-destroy-trains",
+    "https://www.dexerto.com/gta/gta-6-players-are-devasted-by-train-nerf-after-spending-years-trying-to-stop-it-in-gta-5-3430898",
+    "https://spawningpoint.com/article/gta-6-physics-myths-realism-tested-ps5-pro-2026",
+    "https://www.youtube.com/watch?v=2__Gm6l9j1M"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-myths-real-or-fake",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "drive-a-train",
+   "name": "You can drive a train",
+   "kind": "viral-claim",
+   "where": "-",
+   "when": "-",
+   "how": "No prompt at the cab; passenger only.",
+   "whatYouSee": "-",
+   "videos": [],
+   "sources": [
+    "https://spawningpoint.com/article/gta-6-physics-myths-realism-tested-ps5-pro-2026",
+    "https://www.sportskeeda.com/gta/can-drive-ride-stop-train-gta-6",
+    "Dattrax train test footage (YouTube)"
+   ],
+   "confirmedBy": "agreement",
+   "status": "debunked",
+   "forGuide": "gta-6-myths-real-or-fake",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "own-a-dog",
+   "name": "You can own a dog or cat",
+   "kind": "viral-claim",
+   "where": "-",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "No adoption or pet shop; Dolores the snake is the only pet.",
+   "videos": [],
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-pets-can-you-have-a-pet-and-pet-animals/",
+    "https://techwiser.com/gta-6-pets/",
+    "https://bloxodes.com/articles/gta-6-can-you-have-a-pet",
+    "https://roonby.com/2026/11/25/can-you-own-pets-in-gta-6-how-to-pet-and-feed-animals/"
+   ],
+   "confirmedBy": "agreement",
+   "status": "debunked",
+   "forGuide": "gta-6-myths-real-or-fake",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "update-1-004",
+   "name": "Official update 1.004",
+   "kind": "viral-claim",
+   "where": "-",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "No official notes found; December 8 (01.003.001) is the newest on Push Square, Insider Gaming, Beebom and GamesRadar+, read 2026-12-22. Rockstar Support and Newswire would not load for us.",
+   "videos": [],
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-patch-notes",
+    "https://insider-gaming.com/gta-6-patch-notes/",
+    "https://beebom.com/gta-6-patch-notes-updates-tracker/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
+   ],
+   "confirmedBy": "agreement",
+   "status": "debunked",
+   "forGuide": "gta-6-patch-notes-updates",
+   "openQuestions": "Re-check nightly: a real 1.004 could arrive any day, and then this page and the myths page both change.",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "man-who-cannot-die",
+   "name": "'The man who can't die'",
+   "kind": "mystery",
+   "where": "A tower (place not shown).",
+   "when": "-",
+   "how": "Snipe the NPC in the orange shirt.",
+   "whatYouSee": "He is shot, then appears on the tower. One clip, could be a second NPC.",
+   "videos": [
+    {
+     "id": "ozr0GW7SvBQ",
+     "channel": "",
+     "start": "0:26",
+     "end": "0:44",
+     "what": "NPC shot, then seen on the tower"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=ozr0GW7SvBQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "pool-crouch-trick",
+   "name": "Crouch-in-pool trick",
+   "kind": "viral-claim",
+   "where": "A swimming pool.",
+   "when": "-",
+   "how": "Crouch in the pool.",
+   "whatYouSee": "Movement glitch, may explain cursed-pool.",
+   "videos": [
+    {
+     "id": "woIDhjsv4NM",
+     "channel": "GTA Verse",
+     "start": "0:46",
+     "end": "0:55",
+     "what": "The trick"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=woIDhjsv4NM"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "kalaga-ghost-passenger",
+   "name": "Ghost in the passenger seat",
+   "kind": "mystery",
+   "where": "A road on Mount Kalaga.",
+   "when": "Night.",
+   "how": "Drive the road.",
+   "whatYouSee": "A ghost appears in the passenger seat. May be the same thing as kalaga-ghost-girl.",
+   "videos": [
+    {
+     "id": "jQgJZlrrFSo",
+     "channel": "",
+     "start": "4:33",
+     "end": "",
+     "what": "The ghost"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=jQgJZlrrFSo"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "capri-pentagram-warehouse",
+   "name": "Demonic mascot at a pentagram warehouse",
+   "kind": "mystery",
+   "where": "A warehouse in Capri.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "-",
+   "videos": [
+    {
+     "id": "jQgJZlrrFSo",
+     "channel": "",
+     "start": "1:19",
+     "end": "",
+     "what": "Warehouse and mascot"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=jQgJZlrrFSo"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "stranger-things-cave",
+   "name": "Stranger Things cave",
+   "kind": "easter-egg",
+   "where": "Manifest Canyon, north of Port Gellhorn.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "A bike, chalk marks and a back-room light.",
+   "videos": [],
+   "sources": [
+    "games.gg (guide title seen, full guide not read)"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Needs two more independent sources.",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "last-of-us-eggs",
+   "name": "The Last of Us references",
+   "kind": "easter-egg",
+   "where": "Lummox County.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "A case named We Came Together and a hidden mushroom hideout.",
+   "videos": [],
+   "sources": [
+    "games.gg (guide title seen, full guide not read)"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Needs two more independent sources.",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "delorean-flx-pwrd",
+   "name": "DeLorean-style car, plate FLX PWRD",
+   "kind": "easter-egg",
+   "where": "A mansion in Waning Sands.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "-",
+   "videos": [],
+   "sources": [
+    "games.gg (guide title seen, full guide not read)"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "airliner-wing-ride",
+   "name": "Ride on an airliner wing",
+   "kind": "viral-claim",
+   "where": "-",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "Fails in two creators' tests (T5G at 2:17, Caylus at 0:35).",
+   "videos": [],
+   "sources": [
+    "YouTube tests by T5G and Caylus"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "openQuestions": "One more failed test settles it as fake.",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "rob-train-passengers",
+   "name": "Rob train passengers",
+   "kind": "viral-claim",
+   "where": "-",
+   "when": "-",
+   "how": "Aim at passengers on a moving train.",
+   "whatYouSee": "About $11 to $15 each (Dattrax at 2:06); Spawning Point also says you can rob commuters.",
+   "videos": [],
+   "sources": [
+    "https://spawningpoint.com/article/gta-6-physics-myths-realism-tested-ps5-pro-2026",
+    "Dattrax train test footage (YouTube)"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-myths-real-or-fake",
+   "openQuestions": "One more source, or our own try.",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "s5k-myth-video-claims",
+   "name": "Single-video claims to test",
+   "kind": "viral-claim",
+   "where": "-",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "Steer a cargo ship (7:30), shoot down an airliner (0:00), hide in a van to lose police (5:52), register an airboat by glitch (5:24), register a sheriff truck for $8,000 (6:15), swim under the map near Tequesta Retreat (11:43).",
+   "videos": [],
+   "sources": [
+    "https://www.youtube.com/watch?v=S5kW8W5Bpro"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "openQuestions": "One video each. Test in our own game.",
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22"
   }
  ]
 }

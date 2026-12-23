@@ -1,8 +1,8 @@
 ---
 title: "GTA 6 Easter Eggs: Tommy Vercetti's Outfit, the Jet Ski Dog and More"
 seoTitle: "GTA 6 Easter Eggs: Vice City Portal & Jet Ski Dog"
-description: "GTA 6 easter eggs: the Vice City portal and Tommy's shirt, the Jet Ski Dog's $1,200, a Fast & Furious car, Bigfoot, the UFO and the Gliding Man towers."
-answer: "Five of GTA 6's best easter eggs: a **portal to the 2002 Vice City** that unlocks **Tommy Vercetti's Hawaiian shirt and a motorbike** (start at the radio tower in **Key Lento**), **Cool Dog**, the jet-ski dog in **Gambit Bay** who leads you to about **$1,200**, a **Fast & Furious tribute car** in a **Vespucci Island** villa garage, **Bigfoot** by **Cottonmouth Lake**, a **UFO** at night in **Kelly County** from Chapter 2, and the unsolved **Gliding Man** mystery at four fire towers on **Mount Kalaga**."
+description: "GTA 6 easter eggs: the Vice City portal and Tommy's shirt, the Jet Ski Dog's $1,200, the musical road, a Fast & Furious car, Bigfoot, the UFO and more."
+answer: "The best GTA 6 easter egg is the **portal to the 2002 Vice City**, which unlocks **Tommy Vercetti's Hawaiian shirt and a motorbike**: start at the radio tower in **Key Lento**. Also worth finding: **Cool Dog** on his jet ski in **Gambit Bay** (about **$1,200**), **Bigfoot** by **Cottonmouth Lake**, a **UFO** at night in **Kelly County**, and the **musical road** on **Interstate 297**."
 category: gameplay
 status: published
 publishedAt: '2026-12-03T23:59:30Z'
@@ -15,7 +15,7 @@ updateLog:
   - { date: '2026-12-20', note: 'Added the Gliding Man fire tower mystery on Mount Kalaga with a night route, the three logbooks, the one-time shed and the Moreau radio. Re-checked the rest: kept only details that several guides agree on, named the substation areas they agree on, and took out the bike name, the Toy Story snake and other single-source details.' }
   - { date: '2026-12-19', note: 'Re-checked every easter egg. Added a tick-off list of the five, the 12 substations in order with the area and button for each, and our own photo of the Vintage Vice City Pack text that names Tommy Vercetti. Softened the claim that the portal never appears for Lucia (we could not confirm it), named the dog (Cool Dog), and added the Bigfoot knock-out scene and the snake in the Fast & Furious car.' }
   - { date: '2026-12-14', note: 'The UFO is the start of a three-part alien quest: it gives the The Truth Is Out There trophy and, once finished, permanent Health, Stamina and Focus boosts (we had said no reward). Linked our new UFO, Ghost Ship and Tenebrae Lux guides.' }
-related: [gta-6-kraken, gta-6-secret-bunker-tank, gta-6-pets-dogs]
+related: [gta-6-kraken, gta-6-president-russo-conspiracy, gta-6-pets-dogs]
 sources:
   - { type: official, title: "Grand Theft Auto VI: Vintage Vice City Pack, PlayStation Store description (photographed on our own PS5)", url: "https://neonatlasguide.com/assets/uploads/gta-6-vintage-vice-city-pack-contents.jpg", publisher: "Rockstar Games" }
   - { type: reported, title: "How to Get Tommy Vercetti Outfit & Bike in GTA 6: Vice City Easter Egg & Location, Explained", url: "https://insider-gaming.com/tommy-vercetti-gta-6-easter-egg/", publisher: "Insider Gaming" }
@@ -166,7 +166,7 @@ Up in **Mount Kalaga National Park** in Lummox County, in the far north of Leoni
 ## More secrets
 
 - The [kraken](article:gta-6-kraken) under the sea.
-- A free tank and unique guns in the [secret bunker](article:gta-6-secret-bunker-tank).
+- A free tank and unique guns in the [secret bunker](article:gta-6-president-russo-conspiracy).
 - The [Ghost Ship and ghost lighthouse](article:gta-6-ghost-ship-lighthouse), which gives you the Cursed Knife.
 - The hidden puzzle game on your home console: [Tenebrae Lux](article:gta-6-tenebrae-lux).
 - Free guns hidden around the map: [free unique weapons](article:gta-6-free-unique-weapons).

@@ -205,7 +205,7 @@ That's a scan from our own game, on a different car (a Bravado Bison). The panel
 - **Bad off-road and fragile.** Stay on paved roads.
 - **Two seats, no storage**, GTABase and Game Rant say, so it's no good for carrying stolen goods.
 - **Sell value:** GTABase says **$33,000**, Insider Gaming **$30,000**, games.gg's scan **$32,945**. The price drops with damage.
-- **Nitrous:** Game Rant and Sportskeeda say it comes with [nitrous](article:gta-6-nitrous-boost); GTABase says it has "custom mods" and a pearlescent finish.
+- **Nitrous:** Game Rant and Sportskeeda say it comes with [nitrous](article:gta-6-fastest-cars#nitrous); GTABase says it has "custom mods" and a pearlescent finish.
 - It's a **Standout** vehicle in the **Ultra-Luxe** set, so it counts toward **Standout Vehicles Found** on Progress → Stats. That total read **267** on our own stats page. See [standout vehicles](article:gta-6-standout-vehicles).
 
 ## Keeping the car

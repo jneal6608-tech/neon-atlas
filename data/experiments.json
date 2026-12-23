@@ -453,6 +453,541 @@
    "checkAfter": "2027-01-03",
    "result": null,
    "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-garages-properties",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-garages-properties/",
+   "kind": "description/answer",
+   "change": "Answer changed (adds '3 secret garages come with a car inside', drops the 1010 example); FAQs changed (garage code 92665 added, boat FAQ removed). Title, description unchanged.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 2,
+    "impressions": 1067,
+    "ctr": "0.19%",
+    "position": 10.4
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-healing-body-armor",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-healing-body-armor/",
+   "kind": "description/answer",
+   "change": "Answer changed (white line wording, Zombix $15, dropped police car trunks); Zombix FAQ added. Title locked, unchanged.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 2204,
+    "ctr": "0.05%",
+    "position": 2.6
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-save",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-how-to-save/",
+   "kind": "description/answer",
+   "change": "Answer changed ('one autosave in its own slot'). Title locked, unchanged.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 1106,
+    "ctr": "0.09%",
+    "position": 3.5
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-fence-stolen-goods",
+   "url": "http://neonatlasguide.com/gameplay/gta-6-fence-stolen-goods/",
+   "kind": "description/answer",
+   "change": "Answer rewritten to list the 7 locations; FAQs rewritten; locations table moved first. Title, description unchanged.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 4733,
+    "ctr": "0.00%",
+    "position": 5.3
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-steal-cars",
+   "url": "http://neonatlasguide.com/gameplay/gta-6-how-to-steal-cars/",
+   "kind": "merge",
+   "change": "Merged gta-6-can-you-buy-cars in (301); FAQs changed (Can you buy cars added first); 'Keeping a car you take' section expanded. Title, description, answer unchanged.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 1696,
+    "ctr": "0.00%",
+    "position": 4.2
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": "",
+   "oldPage": "gta-6-can-you-buy-cars",
+   "oldBaseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 192,
+    "ctr": "0.52%",
+    "position": 9.6
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-vehicle-trackers",
+   "url": "https://neonatlasguide.com/vehicles/gta-6-vehicle-trackers/",
+   "kind": "description/answer",
+   "change": "Answer changed (plain Chapter 4 and Mamba GT); what-to-do table added. Title, description unchanged.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 704,
+    "ctr": "0.00%",
+    "position": 4.3
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-how-to-sell-cars",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-how-to-sell-cars/",
+   "kind": "description/answer",
+   "change": "Answer changed ('three a day' at Pay 'n' Spray); FAQs changed; best cars table and sell-or-keep table. Title, description unchanged.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 169,
+    "ctr": "0.00%",
+    "position": 6.2
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-editions-standard-vs-ultimate",
+   "url": "https://neonatlasguide.com/guides/gta-6-editions-standard-vs-ultimate/",
+   "kind": "merge",
+   "change": "Merged gta-6-vehicles-named-so-far in (301); edition vehicle table and Squalo FAQ added. Title locked, unchanged.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 1533,
+    "ctr": "0.07%",
+    "position": 11.9
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": "",
+   "oldPage": "gta-6-vehicles-named-so-far",
+   "oldBaseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 2,
+    "impressions": 157,
+    "ctr": "1.27%",
+    "position": 8.1
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-easter-eggs",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-easter-eggs/",
+   "kind": "description/answer",
+   "change": "description: \"GTA 6 easter eggs: the Vice City portal and Tommy's shirt, the Jet Ski Dog's $1,200, a Fast & Furious car, Bigfoot, the UFO and the Gliding Man towers.\" -> \"GTA 6 easter eggs: the Vice City portal and Tommy's shirt, the Jet Ski Dog's $1,200, the musical road, a Fast & Furious car, Bigfoot, the UFO and more.\" || answer: \"Five of GTA 6's best easter eggs: a **portal to the 2002 Vice City** that unlocks **Tommy Vercetti's Hawaiian shirt and a motorbike** (start at the radio tower in **Key Lento**), **Cool Dog**, the jet-ski dog in **Gambit Bay** who leads you to about **$1,200**, a **Fast & Furious tribute car** in a **Vespucci Island** villa garage, **Bigfoot** by **Cottonmouth Lake**, a **UFO** at night in **Kelly County** from Chapter 2, and the unsolved **Gliding Man** mystery at four fire towers on **Mount Kalaga**.\" -> \"GTA 6's best easter eggs: a **portal to the 2002 Vice City** that unlocks **Tommy Vercetti's Hawaiian shirt and a motorbike** (start at the radio tower in **Key Lento**), **Cool Dog**, the jet-ski dog in **Gambit Bay** who leads you to about **$1,200**, a **Fast & Furious tribute car** in a **Vespucci Island** villa garage, **Bigfoot** by **Cottonmouth Lake**, a **UFO** at night in **Kelly County** from Chapter 2, the **musical road** on **Interstate 297** by Millport that plays the GTA III theme, **glowing meteorites** you can sell, and the unsolved **Gliding Man** mystery at four fire towers on **Mount Kalaga**.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 20,
+    "ctr": "0.00%",
+    "position": 24.2
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-clothes-outfits-haircuts",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-clothes-outfits-haircuts/",
+   "kind": "description/answer",
+   "change": "answer: \"Change clothes at your **home wardrobe**, in a **clothing store** fitting room, or from your **car's trunk** (up to **5 outfits** per character). Players count **67 clothing stores** in **5 types**, plus **17 shoe stores** and **18 hair salons**. New **haircuts** need a salon; **tattoos** are at **11 studios**. Free extras include the **Peewees** cap and T-shirt, and **70 of 79 styles** count for 100%.\" -> \"Change clothes at your **home wardrobe**, in a **clothing store** fitting room, or from your **car's trunk** (up to **5 outfits** per character). There are **67 clothing stores** in **5 types**, plus **17 shoe stores** and **18 hair salons**. New **haircuts** need a salon; **tattoos** are at **11 studios**. Free extras include the **Peewees** cap and T-shirt, and **70 of 79 styles** count for 100%.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 1093,
+    "ctr": "0.00%",
+    "position": 8.3
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-release-date-time",
+   "url": "https://neonatlasguide.com/guides/gta-6-release-date-time/",
+   "kind": "description/answer",
+   "change": "description: \"GTA 6 released on November 19, 2026, on PS5 and Xbox Series X|S. The release date, platforms, the road to launch, and where to start playing.\" -> \"GTA 6 released on November 19, 2026, on PS5 and Xbox Series X|S. Prices, editions, download size, both delays and every update since launch.\" || answer: \"**GTA 6 came out on Thursday, November 19, 2026**, on **PS5 and Xbox Series X|S**. It unlocked at midnight local time. There's **no PC version**: the game is on those two consoles only.\" -> \"**GTA 6 came out on Thursday, November 19, 2026**, on **PS5 and Xbox Series X|S**. It unlocked at midnight local time and is on sale now, from **$79.99**. There's **no PC version**, and the download needs up to **212 GB**.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 2,
+    "impressions": 2165,
+    "ctr": "0.09%",
+    "position": 15.6
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-map-leonida-regions",
+   "url": "https://neonatlasguide.com/locations/gta-6-map-leonida-regions/",
+   "kind": "description/answer",
+   "change": "description: \"GTA VI's map is the state of Leonida: six official regions, five counties, their towns, islands and landmarks, map icons, shop counts and how the map fog works.\" -> \"GTA VI's map is the state of Leonida: six official regions, five counties, their towns, islands and landmarks, its size next to GTA 5's, shop counts and how the map fog works.\" || answer: \"GTA VI is set in the fictional state of **Leonida**. Rockstar names six regions: **Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga**. The in-game map splits Leonida into **five counties**: **Vice-Dale, Mariana, Kelly, Leonard and Lummox**. The official map size isn't confirmed.\" -> \"GTA VI is set in the fictional state of **Leonida**. Rockstar names six regions: **Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga**. The in-game map splits Leonida into **five counties**: **Vice-Dale, Mariana, Kelly, Leonard and Lummox**. Rockstar says it's about **twice the size of GTA 5's map**.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 892,
+    "ctr": "0.00%",
+    "position": 2.2
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-scuba-gear-diving",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-scuba-gear-diving/",
+   "kind": "merge",
+   "change": "description: \"Where to get free scuba gear in GTA 6 in every chapter (Kenton's boat and six more spots), dive controls, what the kit includes and why it vanishes on land.\" -> \"Where to get free scuba gear in GTA 6 in every chapter, the dive controls, and Kenton's 7 shipwreck treasure sets with all 41 items to tick off.\" || answer: \"Scuba gear is **free** in GTA 6 and there's **no scuba shop**. It unlocks after **Island Dreams**, an early **Chapter 1** side mission with Kenton. After Chapter 1 the surest spot is **Kenton's boat** at his dive shop in **Key Lento**; kits also lie on docks in **Vice City**, **Capri**, **Port Gellhorn** and more. Press **Triangle** (Y) to put it on, hold **R1** (RB) to dive and press **X** (A) to surface.\" -> \"Scuba gear is **free** in GTA 6 and there's **no scuba shop**. It unlocks after **Island Dreams**, an early **Chapter 1** side mission with Kenton. From then on the surest spot is **Kenton's boat** at his dive shop in **Key Lento**. Press **Triangle** (Y) to put it on, hold **R1** (RB) to dive and press **X** (A) to surface. Kenton then buys **7 shipwreck treasure sets** (**41 items**); you need **5 of 7** for 100%.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 390,
+    "ctr": "0.26%",
+    "position": 9.6
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": "",
+   "oldPage": "gta-6-shipwreck-treasure-kenton",
+   "oldBaseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 17,
+    "ctr": "0.00%",
+    "position": 6.7
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-missables",
+   "url": "https://neonatlasguide.com/guides/gta-6-missables/",
+   "kind": "description/answer",
+   "change": "description: \"The GTA 6 missables guides report, chapter by chapter: unique weapons, cars, garages, cards, magazines and timed jobs, plus what's safe to leave until later.\" -> \"GTA 6 missables chapter by chapter, with no spoilers: unique weapons, cars, garages, cards, magazines and timed jobs, plus what's safe to leave until later.\" || answer: \"Nothing on GTA 6's **100% list** and **no trophy** is truly missable, guides agree. What you can lose for good is **extras**: unique weapons like **Donnie's H&L .38** (Chapter 1), the **Del Rio Boulevard** and **Southside Storage** garages (Chapter 3), a few **cards and magazines**, and **timed jobs** marked with an **hourglass**. There's **no mission replay**, so **save manually before each chapter ends**.\" -> \"Nothing on GTA 6's **100% list** and **no trophy** is truly missable. What you can lose for good is **extras**: unique weapons like **Donnie's H&L .38** (Chapter 1), the **Del Rio Boulevard** and **Southside Storage** garages (Chapter 3), a few **cards and magazines**, and **timed jobs** marked with an **hourglass**. There's **no mission replay**, so **save manually before each chapter ends**.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 2,
+    "impressions": 56,
+    "ctr": "3.57%",
+    "position": 9.6
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-hidden-packages",
+   "url": "https://neonatlasguide.com/guides/gta-6-hidden-packages/",
+   "kind": "description/answer",
+   "change": "description: \"GTA 6's hidden packages: what they are, how many GTABase's map counts (325), what's inside, if they count for 100%, how to find them, and a list by area.\" -> \"GTA 6 has no Hidden Packages collectible. Here are the stashes worth finding instead: where they are, the codes, what they pay and what counts for 100%.\" || answer: \"GTA 6 has **no official Hidden Packages collectible** like old Vice City: there's no counter for them in **Progress**. The name comes from **GTABase's map**, which pins **325** one-off stashes (drugs, cash boxes, wallets, jewelry and mailboxes). They **don't count for 100% or any trophy** on their own, but the drugs and jewelry you **sell to a fence** do count toward the **fencing goals**.\" -> \"GTA 6 has **no Hidden Packages collectible** like old Vice City: there's no counter, no trophy and nothing for 100%. What it has is **loose stashes** of cash, drugs and jewelry. The best early ones are the **Pelican Valley research outpost** (about **$10,000**, boathouse code **0212**), the **South Vice-Dale warehouse** near Hamlet, the **Manatee Motel** and the yard behind **Three Sheets Liquor** in Key Lento.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 180,
+    "ctr": "0.56%",
+    "position": 7.9
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "gta-6-random-events",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-random-events/",
+   "kind": "description/answer",
+   "change": "description: \"How random events work in GTA 6, and the best ones to look out for: armored trucks with $15,000, broken-down cars with cash and guns, free rifles and the jet ski dog.\" -> \"GTA 6 random events explained: how to find them with no map icons, which come back, and 14 worth stopping for, with where, when and what each one pays.\" || answer: \"GTA 6 is packed with **random events**: GTABase has mapped **555 spots** where one can happen as you travel (spots, not 555 different events). The best ones pay well, players report: **armored truck** jobs in Vice City drop bags of about **$10,800–15,000**, **broken-down cars** hide **cash and guns** in the trunk, saving a stranger can earn a free **shotgun**, and the **jet ski dog** leads you to about **$1,200**.\" -> \"GTA 6 has **over 1,000 encounters**, Rockstar says, and **none has a map icon**: listen for shouting or sirens, then press **L3 + R3** (LS + RS) for Focus. **Finish one and it's gone for good**; drive past and it can come back. The best to stop for are **Cool Dog** (about **$1,200**), the **man in the fox suit** (a unique SMG), the **injured hunter** (a unique sniper rifle) and the **smoking planes** that drop cocaine. None of them counts for 100%.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 2,
+    "impressions": 67,
+    "ctr": "2.99%",
+    "position": 6.8
+   },
+   "checkAfter": "2027-01-04",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-how-long-to-beat",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-how-long-to-beat/",
+   "kind": "description/answer",
+   "change": "description: description: \"How long GTA 6 takes to beat: about 50 to 60 hours for the main story, 80 to 100+ with side content and 200+ hours for 100%, per reviewers. No spoilers.\" -> \"How long GTA 6 takes to beat: about 50 to 60 hours for the main story, 65 to 80 with side content and around 200 for 100%, plus a days-per-week planner.\" || answer: answer: \"Reviewers who finished it put GTA 6's **main story at about 50–60 hours** (around 40 if you rush), **80–100+ hours** with side content, and **200+ hours for 100%** or the Platinum. The story has **five chapters**. There's no official length from Rockstar.\" -> \"**GTA 6's main story takes about 50 to 60 hours.** Expect **65 to 80 hours** if you do side content along the way, and **around 200 hours for 100%** or the Platinum trophy. The quickest finish we have a time for is **42 hours**, on mostly main missions. The story has **five chapters**.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 388,
+    "ctr": "0.00%",
+    "position": 10.19
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-fastest-cars",
+   "url": "https://neonatlasguide.com/vehicles/gta-6-fastest-cars/",
+   "kind": "description/answer",
+   "change": "description: description: \"The fastest cars and motorcycles in GTA 6 by the in-game Speed stat, the best pick in each class, and where to find or steal each one, with whose numbers.\" -> \"The fastest cars and motorcycles in GTA 6 by the in-game Speed stat, the best pick in each class, where to find each one, what it costs to keep, and how nitrous works.\" || answer: answer: \"The fastest car in GTA 6 is **Andrew Node's Thrax**, a one-off Truffade Thrax with a **9.2/10** Speed rating, kept in a mansion garage on **Starfish Island**. The fastest regular car is the **Progen Emerus** (**8.3**). For bikes, guides point to the **Burnished Alvino** (**7.6**) and the regular **Nagasaki SFB 1000** (**7.1**). These are in-game **ratings out of 10**, not measured mph.\" -> \"The fastest car in GTA 6 is **Andrew Node's Thrax**, a one-off Truffade Thrax with a **9.2/10** Speed rating, kept in a mansion garage on **Starfish Island**. The fastest regular car is the standard **Truffade Thrax** (**8.7**), ahead of the **Progen Emerus** (**8.3**). The fastest bike is the **Burnished Alvino** (**7.6**). These are the game's own **ratings out of 10**, not mph.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": "0%",
+    "position": null
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-fastest-cars",
+   "url": "https://neonatlasguide.com/vehicles/gta-6-fastest-cars/",
+   "kind": "merge",
+   "change": "merge: Merged gta-6-nitrous-boost (retired, 301) into the #nitrous section",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": "0%",
+    "position": null,
+    "merged": {
+     "gta-6-nitrous-boost": {
+      "range": "2026-11-15..2026-12-18",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": "0%",
+      "position": null
+     }
+    }
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-pets-dogs",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-pets-dogs/",
+   "kind": "answer",
+   "change": "answer: answer: \"**No, you can't own, adopt or keep a dog or cat in GTA 6**, and none follow you around; the only pet guides mention is **Jason's snake Dolores**. You **can pet dogs and cats** you meet: hold **L2 / LT** to focus on the animal, **Praise** it until **Pet** appears, then pet it. Petting gives a small **Focus** boost, and **pet treats** ($6 for 10) calm guard dogs.\" -> \"**No, you can't own, adopt or keep a dog or cat in GTA 6**, and none follow you around; the only pet in the game is **Jason's snake Dolores**. You **can pet dogs and cats** you meet: hold **L2 / LT** to focus on the animal, **Praise** it until **Pet** appears, then pet it. Petting gives a small **Focus** boost, and **Pet Snacks** ($6 for 10) calm guard dogs.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 185,
+    "ctr": "0.00%",
+    "position": 7.98
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-boats-jet-skis",
+   "url": "https://neonatlasguide.com/vehicles/gta-6-boats-jet-skis/",
+   "kind": "title/description/answer",
+   "change": "title: title: \"How to Get a Boat in GTA 6: Free Boats, Jet Skis and 17 Marinas\" -> \"How to Get a Boat in GTA 6: Free Boats, Jet Skis and Marinas\" || description: description: \"How to get a boat in GTA 6: the free boat and jet ski in the Keys, 17 marinas, the 28 watercraft in Progress, yachts and the key cloner, controls and anchor.\" -> \"How to get a boat in GTA 6: the free boat and jet ski in the Keys, where the marinas are, the 28 watercraft in Progress, yachts and the key cloner, controls and anchor.\" || answer: answer: \"The quickest **free boat** is Jason's **fishing boat** at the **dock behind his house** in **Key Lento**, with a **jet ski** on a trailer next to it; both are there during **Chapter 1**. After that you **take boats** from any of the **17 marinas** GTABase maps, or any dock (luxury yachts need the **key cloner**). You **can't buy or register** a boat. Hold **Left** on the D-pad and pick **Anchor** in the vehicle menu to keep one in place.\" -> \"The quickest **free boat** is Jason's **fishing boat** at the **dock behind his house** in **Key Lento**, with a **jet ski** on a trailer next to it; both are there during **Chapter 1**. After that you **take boats** from any marina or dock (luxury yachts need the **key cloner**). You **can't buy or register** a boat. Hold **Left** on the D-pad and pick **Anchor** in the vehicle menu to keep one in place.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 159,
+    "ctr": "0.00%",
+    "position": 8.37
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-standout-vehicles",
+   "url": "https://neonatlasguide.com/vehicles/gta-6-standout-vehicles/",
+   "kind": "description/answer",
+   "change": "description: description: \"What GTA 6 standout vehicles are, how many there are (267 on our stats page, about 281 in guides), the 25 styles, the best ones and where they're parked.\" -> \"What GTA 6 standout vehicles are, how many there are (our stats page shows 267), the 25 styles, the best ones and where they're parked.\" || answer: answer: \"**Standout vehicles** are rare, customized versions of normal cars and bikes with their own looks and upgraded stats. Guides count about **281** in **25 styles**; our own **Progress → Stats** page showed **267**. They sit at **fixed spots** or come as **rewards**, and **none are needed** for 100% or any trophy, guides say. The best is **Andrew Node's Thrax** on **Starfish Island**.\" -> \"**Standout vehicles** are rare, customized versions of normal cars and bikes with their own looks and upgraded stats. Our **Progress → Stats** page counts **267**, sorted into **25 styles**. They sit at **fixed spots** or come as **rewards**, and **none are needed** for 100% or any trophy. The best is **Andrew Node's Thrax** on **Starfish Island**.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 67,
+    "ctr": "0.00%",
+    "position": 8.84
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-stunt-jumps",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-stunt-jumps/",
+   "kind": "description",
+   "change": "description: description: \"The 130 GTA 6 stunt jumps guides map, in one checklist, each with its area and launch spot, plus how to land them, the trophy, the nitrous cheat and the 300 stunts 100% needs.\" -> \"The 130 GTA 6 stunt jumps in one checklist, each with its area and launch spot, plus how to land them, the trophy, the nitrous cheat and the 300 stunts 100% needs.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 48,
+    "ctr": "0.00%",
+    "position": 31.92
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-impound-lot",
+   "url": "https://neonatlasguide.com/vehicles/gta-6-impound-lot/",
+   "kind": "description/answer",
+   "change": "description: description: \"Why police impound your car in GTA 6, every impound lot guides name, the Scooter Bros fee, breaking your car out for free, and what happens to wrecked cars.\" -> \"Why police impound your car in GTA 6, where the impound lots are, the Scooter Bros fee, breaking your car out for free, and what happens to wrecked cars.\" || answer: answer: \"Police **impound your registered car** if you're **Busted or Wasted** while using it, or leave it in a police search area. Find it on the map under **Personal**. Get it back by paying in the **Scooter Bros** app (from **Chapter 2**, about **$550–700**, players report) or by **breaking into the lot** for free and losing a **1–2 star** wanted level.\" -> \"Police **impound your registered car** if you're **Busted or Wasted** while using it, or leave it in a police search area. Find it on the map under **Personal**. Get it back by paying in the **Scooter Bros** app (from **Chapter 2**, about **$550–700**) or by **breaking into the lot** for free and losing a **1–2 star** wanted level.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 47,
+    "ctr": "0.00%",
+    "position": 18.66
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-magazines-styles",
+   "url": "https://neonatlasguide.com/guides/gta-6-magazines-styles/",
+   "kind": "description/answer",
+   "change": "description: description: \"How magazines, books and comics work in GTA 6, how many you need for 100%, how to unlock new hairstyles and makeup by scanning style magazines, and which ones you can miss.\" -> \"Where to find GTA 6 magazines: all 28 style magazines that unlock hair, beards and makeup for Jason and Lucia, 16 books and comics, and what 100% needs.\" || answer: answer: \"GTA 6 has two kinds of magazine, players report. **Magazines, books and comics** (27, plus 7 **Book Swaps**) you just read; you need **30 of 34** for 100%. **Style magazines** you **scan with the WAiNK app** to unlock **hairstyles, facial hair and makeup**: **13 for Jason** and **15 for Lucia**. Then visit a **salon** to use them.\" -> \"GTA 6 has two kinds of magazine. You **read** the **27 magazines, books and comics**: with 7 **Book Swaps** that makes 34, and **100% needs 30**. You **scan** the **28 style magazines** with the **WAiNK app** to unlock **hair, facial hair and makeup**: **13 for Jason** and **15 for Lucia**. Then buy the look at a **salon or barber**. Every style magazine's spot is listed below.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 1,
+    "impressions": 27,
+    "ctr": "3.70%",
+    "position": 40.93
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-president-russo-conspiracy",
+   "url": "https://neonatlasguide.com/guides/gta-6-president-russo-conspiracy/",
+   "kind": "title/seoTitle/description/answer",
+   "change": "title: title: \"GTA 6 President Russo Conspiracy: Brainwashing Quest, Codes and Rewards\" -> \"GTA 6 Secret Bunker: All Codes, Free Tank and the Russo Quest\" || seoTitle: seoTitle: \"GTA 6 President Russo Quest: Brainwashing Codes\" -> \"GTA 6 Secret Bunker Codes, Free Tank & Russo Quest\" || description: description: \"How to do GTA 6's hidden President Russo quest: where it starts, both bunkers, the brainwashing loops, codes 090607 and President Russo 0612, and the Focus boost.\" -> \"Where GTA 6's two secret bunkers are, every code to get in (010317, 2975, 085355), the free tank inside, and the brainwashing steps: 090607 and President Russo 0612.\" || answer: answer: \"Talk to the man by the **Friends of Freedom memorial** in **Downtown Vice City** (from **Chapter 3**, in daytime) to start a two-part hidden quest. Part 1 is the **two bunkers** and the **free tank**. Part 2 is a **brainwashing** sequence in the second bunker: keypad **090607**, computer password **President Russo 0612**. It ends with a **permanent max Focus boost**, the **Brainwasher 1922** pistol and a **tattoo**.\" -> \"GTA 6 has **two secret bunkers**. The first is on **Sharktooth Island** (door code **010317**, safe **2975**). The second is under a hatch near **Big Pine** in **North Mariana County** (code **085355**) and holds a free **Hauners Ridgway tank** and the **Cold War 556** rifle. Start by talking to the man at the **Friends of Freedom memorial** in **Downtown Vice City** in the daytime. Part 2, the brainwashing (**090607**, then **President Russo 0612**), gives a **permanent max Focus boost**.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 19,
+    "ctr": "0.00%",
+    "position": 6.47
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-patch-notes-updates",
+   "url": "https://neonatlasguide.com/news/gta-6-patch-notes-updates/",
+   "kind": "answer",
+   "change": "answer: answer: \"The latest GTA 6 update is version **01.003.001**, released **December 8, 2026**: a small patch (about **612 MB** on PS5) that fixes missions that wouldn't progress, autosaves, wanted levels and graphics glitches. Nothing newer had come out by **December 20**. Before it came the big **November 30** update (**01.003.000**) with well over 100 fixes, and a 7-fix patch on **November 23**.\" -> \"The latest GTA 6 update is version **01.003.001**, released **December 8, 2026**: a small patch (about **612 MB** on PS5) that fixes missions that wouldn't progress, autosaves, wanted levels and graphics glitches. Nothing newer had come out by **December 22**, and **01.004** isn't an official update. Before it came the big **November 30** update (**01.003.000**) with well over 100 fixes, and a 7-fix patch on **November 23**.\"",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": "0.00%",
+    "position": 29.9
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-myths-real-or-fake",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-myths-real-or-fake/",
+   "kind": "new",
+   "change": "new: New guide: GTA 6 Myths: What's Real and What's Fake",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": "0%",
+    "position": null
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-president-russo-conspiracy",
+   "url": "https://neonatlasguide.com/guides/gta-6-president-russo-conspiracy/",
+   "kind": "merge",
+   "change": "merge: Retired; merged into gta-6-president-russo-conspiracy (301 redirect via data/retired.json)",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 19,
+    "ctr": "0.00%",
+    "position": 6.47,
+    "merged": {
+     "gta-6-secret-bunker-tank": {
+      "range": "2026-11-15..2026-12-18",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": "0%",
+      "position": null
+     }
+    }
+   },
+   "checkAfter": "2027-01-05",
+   "result": null,
+   "note": ""
   }
  ]
 }

@@ -32,9 +32,10 @@ faqs:
   - { q: "Where do I upgrade a motorcycle in GTA 6?", a: "At the specialist mod shop: **Two Wheel Fury Motorsport** for sports bikes, **Dirt Merchants** for dirt bikes and **Ledford Motorcycle Workshop** for choppers." }
   - { q: "Can you keep a motorcycle in GTA 6?", a: "Yes. Register it at a **Pay 'n' Spray** like a car, and it becomes a personal vehicle you can call in with **Scooter Bros**." }
 updateLog:
+  - { date: '2026-12-22', note: "Fixed the Hung Carbon RS: its stock Speed is 6.7, not 7.0." }
   - { date: '2026-12-17', note: 'Re-checked the 29-bike count and the scan-or-ride rule against PowerPyx. Added our own screenshots of the Progress → Vehicles menu (the Bikes tab) and the map''s Mod Shops filter.' }
   - { date: '2026-12-14', note: 'Re-checked against games.gg, GTA Boss, Beebom and PowerPyx. The 29-bike count, the Burnished Alvino as the fastest stock bike (7.6) and Emilio''s Lectro (7.4, Rockridge) are now confirmed. Fixed the Burnished Alvino spot (southeast side of Starfish Island), added KD''s SFB 1000, upgraded top speeds and register prices.' }
-updated: '2026-12-17'
+updated: '2026-12-22'
 lastVerified: '2026-12-17'
 ---
 **GTA 6 has a proper garage's worth of two-wheelers: superbikes, choppers, dirt bikes, mobility scooters and pedal bikes.** Here's every one guides have listed, the fastest, the free one-offs and how to ride them, with no story spoilers.
@@ -128,7 +129,7 @@ games.gg lists the first five plus the LomBike; GTABase and PowerPyx add the **C
 | Principe **Burnished Alvino** | 7.6 | **Starfish Island**: the mansion on the **southeast** side, in the open garage bay on the **left of the courtyard** (games.gg, Beebom). Two guards patrol, Beebom says | **No tracker**, no Key Cloner, but it's **alarmed**; **$9,150** to register |
 | Principe **Emilio's Lectro** | 7.4 | **Emilio's Auto Center**, **Rockridge**, Vice City, west of the big freeway junction: inside the **left** garage | Break in through the garage door; trespassing can get you wanted |
 | Nagasaki **Smokescreen Carbon RS** | 7.0 | Inside a **SCOOP** container at a construction site: push the concrete block away with a vehicle, then cut the lock | The **cut-off tool** |
-| Nagasaki **Hung Carbon RS** | 7.0 (ties the Smokescreen, games.gg and GTA Boss) | Just north of **Belville**, near the railway, **hanging from a tree** | A gun: shoot the two rope points. No tracker |
+| Nagasaki **Hung Carbon RS** | 6.7 (same as a regular Carbon RS) | Just north of **Belville**, near the railway, **hanging from a tree** | A gun: shoot the two rope points. No tracker |
 | Western **Searing Zombie Bobber** | | **Farm Fix Meth Lab**, north of Belville: at the foot of the office stairs (GTA Boss) | Get past the armed bikers guarding it; no tracker |
 
 More on these spots: [fastest cars and bikes](article:gta-6-fastest-cars). If one isn't there, change the time of day or leave the area and come back.
