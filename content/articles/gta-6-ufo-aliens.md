@@ -117,4 +117,4 @@ These three night encounters come from Dexerto's encounter map only, so treat th
 - [Easter eggs](article:gta-6-easter-eggs): the Vice City portal, Bigfoot and more.
 - [The Gliding Man](article:gta-6-easter-eggs#the-gliding-man-an-unsolved-mystery-on-mount-kalaga): four fire towers on Mount Kalaga, their rangers' logbooks and a radio that plays static at night.
 - [Ghost Ship and ghost lighthouse](article:gta-6-ghost-ship-lighthouse) for another night-time mystery.
-- [Secret bunker and free tank](article:gta-6-secret-bunker-tank).
+- [Secret bunker and free tank](article:gta-6-president-russo-conspiracy).

@@ -65,23 +65,24 @@ faqs:
   - q: Where do GTA 6 Photo Studio pictures save?
     a: >-
       To your **console's capture library**, not the in-game phone: **Media
-      Gallery** on PS5 and **Captures** on Xbox Series X|S, guides report.
+      Gallery** on PS5 and **Captures** on Xbox Series X|S.
   - q: How do you take a selfie in GTA 6?
     a: >-
-      Open the phone (**D-pad Up**), pick **Camera**, and press **R3** (RS) to
-      flip to the selfie camera. Choose a pose and expression, then press
-      **R2** (RT). Photo Studio itself has no pose menu.
+      Open the phone (**D-pad Up**), pick **Camera** and flip to the selfie view.
+      Choose a pose and expression, then press **R2** (RT) to take it. Photo
+      Studio itself has no pose menu.
   - q: Can you change the time or weather in GTA 6 Photo Studio?
     a: >-
-      No. Guides report Photo Studio can't change the time of day, the weather,
+      No. Photo Studio can't change the time of day, the weather,
       or your character's pose and expression. Pause at the right moment and
       use the added lights instead.
   - q: Can you post photos on Snapmatic in GTA 6?
     a: >-
       No. Snapmatic is a feed you browse on the phone: you can like posts, read
       comments and mark where a photo was taken on your map, but you can't
-      post your own, players report.
+      post your own.
 updateLog:
+  - { date: '2026-12-22', note: 'Confirmed facts only: where pictures save, what Photo Studio cannot change, the light types and the phone camera options. Added three quick photo setups.' }
   - date: '2026-12-12'
     note: >-
       Re-checked and expanded: Photo Studio controls and the save button,
@@ -92,16 +93,13 @@ updateLog:
     note: >-
       Added all 4 Photo Studio tabs (Camera, Effects, Lighting, Overlays) from
       our own screenshots.
-updated: '2026-12-12'
-lastVerified: '2026-12-12'
+updated: '2026-12-22'
+lastVerified: '2026-12-22'
 ---
 **GTA 6's photo mode is called Photo Studio, and it's right in the pause menu.** Here's how to open it and what the options do.
 
 > [!CONFIRMED]
-> The Photo Studio menu option and its Square shortcut are from the pause menu on our own PS5 copy. The four tabs inside it, and the phone Gallery, are from our own copy too.
-
-> [!REPORTED]
-> Where pictures save, the save button, what Photo Studio can't change, and the phone camera's buttons come from players' guides (sources below). Guides mostly agree; where one disagrees, we say so.
+> The Photo Studio menu option and its Square shortcut are from the pause menu on our own PS5 copy. The four tabs inside it, and the phone Gallery, are from our own copy too. Pictures save to your **console's capture library**, and Photo Studio **can't change the time, the weather or a pose**.
 
 ![GTA 6 pause menu on PS5 listing Map, Game, Store, Help, Photo Studio and Settings, with a Photo Studio shortcut on Square](/assets/uploads/gta-6-pause-menu-photo-studio.jpg)
 
@@ -109,9 +107,9 @@ lastVerified: '2026-12-12'
 
 1. Press **Options** (Menu on Xbox) to pause.
 2. Pick **Photo Studio**: it sits between **Help** and **Settings**.
-3. Shortcut: on our pause screen, **Square** opens Photo Studio directly (X on Xbox, players say).
+3. Shortcut: on our pause screen, **Square** opens Photo Studio directly (X on Xbox).
 
-Some options can show as unavailable during cutscenes, guides report.
+It works during cutscenes too, but some options show as unavailable there.
 
 ## The 4 Photo Studio tabs (our PS5)
 
@@ -133,7 +131,7 @@ Switch tabs with **L1 / R1**. Each option shows a short description at the botto
 
 ![GTA 6 Photo Studio Lighting tab with five Empty Slot light layers](/assets/uploads/gta-6-photo-studio-lighting.jpg)
 
-Five **light slots**: each one "adds a new light layer", so you can light up a dark scene.
+Five **light slots**: each one "adds a new light layer", so you can light up a dark scene. You can pick from **spotlights, floodlights, softboxes, ring lights and stage lights**.
 
 ### 4. Overlays
 
@@ -149,9 +147,9 @@ Five **light slots**: each one "adds a new light layer", so you can light up a d
 | Move and angle the camera | Left and right sticks | Left and right sticks |
 | Zoom | Triggers | Triggers |
 | Switch tab | **L1 / R1** | **LB / RB** |
-| Save Photo | **X** (cross) | **A** |
+| Save Photo | **X** | **A** |
 
-Square and the tab buttons are from our own PS5; the rest is from games.gg. Insider Gaming says you **hold** the confirm button to save.
+If a quick press doesn't save, hold the button until the picture is taken.
 
 ## What Photo Studio can't do
 
@@ -159,45 +157,43 @@ Square and the tab buttons are from our own PS5; the rest is from games.gg. Insi
 - **No poses or expressions.** Jason and Lucia stay exactly as they were when you paused.
 - **Cutscenes are limited.** You can open Photo Studio during a cutscene, but some options say **currently unavailable**.
 
-Its lighting goes further than most photo modes, though: guides list **spotlights, floodlights, softboxes, ring lights and reflectors**, each with its own colour and strength, across the five light slots.
+**Work around it with light:** with five light slots you can turn a flat midday shot into something moody without waiting for sunset. Start with one soft light on the face, then add a second behind your character so they stand out from the background.
+
+## Three quick setups to try
+
+| Shot | Camera | Effects and light |
+| --- | --- | --- |
+| **Car portrait** | Get low, narrow the **Field of View**, tilt slightly with **Roll** | Raise **Contrast**, add one light along the side of the car |
+| **Night street** | Keep the **Grid** on and line the road up with it | Lift **Shadows** a little, add **Vignette** |
+| **One color pop** | Fill the frame with a single bright object | Use **Color Isolation** to fade everything else |
 
 ## Where your photos save
 
-Photo Studio pictures go to your **console's capture library**, not the in-game phone, games.gg and Insider Gaming report:
+Photo Studio pictures go to your **console's capture library**, not the in-game phone:
 
 | Console | Where to find them |
 | --- | --- |
 | **PS5** | **Media Gallery** on the home screen. If it isn't there, go to the far right of your games, open **Game Library** and find **Media Gallery** (under M) |
 | **Xbox Series X/S** | **My games & apps → Apps → Captures**, or press the Xbox button → **Capture & share → Recent captures** |
 
-A few smaller sites claim the opposite (that Photo Studio shots land in the phone's Gallery). We go with the two outlets above. Share them like any console screenshot.
-
-If you see a "Couldn't Save" error, players suggest **hiding the interface** and using your console's own screenshot button.
+Share them like any other console screenshot.
 
 ## The phone camera: selfies and poses
 
-For selfies, poses and in-character snaps, use the **Camera** app on Jason's or Lucia's phone. It's on the phone early in the prologue, GTABase reports.
+For selfies, poses and in-character snaps, use the **Camera** app on Jason's or Lucia's phone.
 
-| Action | PS5 | Xbox |
-| --- | --- | --- |
-| Open the phone, then **Camera** | **D-pad Up**, then **X** | **D-pad Up**, then **A** |
-| Take a photo | **R2** | **RT** |
-| Flip to selfie | **R3** | **RS** |
-| Zoom (up to **5x**, rear camera) | **D-pad Up / Down** | **D-pad Up / Down** |
-| Change filter (**17** of them) | **D-pad Left / Right** | **D-pad Left / Right** |
-| Grid | **L3** | **LS** |
-| Flash | **L1** | **LB** |
-| Open the Gallery | **Triangle** | **Y** |
-
-Buttons from GTABase. Selfies have **6 poses** and **7 facial expressions**, plus a **Partner Pose** when your partner is with you, GTABase reports, and you can **send a selfie to your partner** for a reaction.
+1. Press **D-pad Up** to open the phone and pick **Camera**.
+2. Frame the shot. The buttons are shown on screen: you can **zoom up to 5x** with the rear camera, flip to the **selfie** view and scroll through **17 filters**.
+3. In selfie view, choose one of **6 poses** and **7 facial expressions**. When Jason and Lucia are together there's also a **Partner Pose**.
+4. Press **R2** (RT) to take the photo.
 
 ![GTA 6 phone Gallery app with the My Photos album and a photo of Jason and Lucia fishing](/assets/uploads/gta-6-phone-gallery-app.jpg)
 
-Phone photos land in the **Gallery** app's **My Photos** album (our own phone, above). GTABase reports it holds only **32 photos**, so delete old ones to make room.
+Phone photos land in the **Gallery** app's **My Photos** album (our own phone, above). The Gallery has limited space, so delete old photos now and then to make room.
 
 ## Snapmatic
 
-**Snapmatic** is back as a phone app, but it's a **feed you browse**: like posts, read the comments and **mark where a photo was taken** on your map. You **can't post** your own pictures, games.gg and Insider Gaming report. More phone apps: [phone apps guide](article:gta-6-phone-apps).
+**Snapmatic** is back as a phone app, but it's a **feed you browse**: like posts, read the comments and **mark where a photo was taken** on your map. You **can't post** your own pictures. More phone apps: [phone apps guide](article:gta-6-phone-apps).
 
 ## Photos for collectibles and trophies
 

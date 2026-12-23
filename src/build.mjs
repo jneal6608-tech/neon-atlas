@@ -213,7 +213,7 @@ function renderMarkdown(md, fromUrl, ctxName) {
 }
 // ---------- layout ----------
 const NAV = [
-  ["Live", LIVE_URL], ...(THEORIES_PAUSED ? [] : [["Theories", THEORIES_URL]]), ["Guides", "/guides/"], ["Characters", "/characters/"], ["Locations", "/locations/"],
+  ["Latest", LIVE_URL], ...(THEORIES_PAUSED ? [] : [["Theories", THEORIES_URL]]), ["Guides", "/guides/"], ["Characters", "/characters/"], ["Locations", "/locations/"],
   ["Vehicles", "/vehicles/"], ["Gameplay", "/gameplay/"], ["News", "/news/"], ["FAQ", "/faq/"],
 ];
 const LOGO = `<svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 8.5 21.5 22h-3l-1.2-3.2h-2.6L13.5 22h-3zm0 5.2-.9 2.7h1.8z" fill="currentColor"/></svg>`;
@@ -535,12 +535,12 @@ ${tocHtml}
 ${bodyHtml}
 </div>
 ${faqs}
+${next ? `<aside class="up-next" aria-label="Up next">${ART(`${next.slug}-card`) ? `<img src="${href(ART(`${next.slug}-card`))}" alt="" width="800" height="450" loading="lazy">` : ""}<div><p class="label">Up next</p><a href="${href(next.url)}">${esc(next.title)}</a><p>${esc(next.description)}</p></div></aside>` : ""}
 <section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2>
 <p class="muted small">Where the facts on this page come from: Rockstar Games and the platform holders, our own play, and game sites and videos we checked them against.</p>
 <ol>${sources}</ol>${log}
 <p class="small">Spotted an error? <a href="${href("/contact/")}">Send a correction</a>; we fix verified errors quickly and note them in the update history.</p></section>
 ${adSlot("articleEnd")}
-${next ? `<aside class="up-next" aria-label="Up next">${ART(`${next.slug}-card`) ? `<img src="${href(ART(`${next.slug}-card`))}" alt="" width="800" height="450" loading="lazy">` : ""}<div><p class="label">Up next</p><a href="${href(next.url)}">${esc(next.title)}</a><p>${esc(next.description)}</p></div></aside>` : ""}
 </article>
 ${sidebar}
 </div>
@@ -605,7 +605,7 @@ ${upcoming}</div>`;
   ${ourFreshHtml(url)}
 </div></div></section>
 <div class="wrap">
-${LIVEFEED.length ? `<section class="live-strip" aria-labelledby="ls-h"><p class="live-strip-h" id="ls-h"><span class="live-dot" aria-hidden="true"></span> Latest updates</p><ol>${LIVEFEED.slice(0, 3).map((e) => `<li><time datetime="${e.time}">${fmtLiveTime(e.time)}</time> ${new Marked().parseInline(e.text)}</li>`).join("")}</ol><a class="btn btn-ghost" href="${href(LIVE_URL)}">All live updates →</a></section>` : ""}
+${LIVEFEED.length ? `<section class="live-strip" aria-labelledby="ls-h"><p class="live-strip-h" id="ls-h"><span class="live-dot" aria-hidden="true"></span> Latest updates</p><ol>${LIVEFEED.slice(0, 3).map((e) => `<li><time datetime="${e.time}">${fmtLiveTime(e.time)}</time> ${new Marked().parseInline(e.text)}</li>`).join("")}</ol><a class="btn btn-ghost" href="${href(LIVE_URL)}">All latest updates →</a></section>` : ""}
 <section class="fresh" aria-labelledby="fresh-h">
   <div class="fresh-head"><p class="fresh-kicker"><span class="live-dot" aria-hidden="true"></span> Always current</p><h2 id="fresh-h">Updated daily</h2><p>Neon Atlas is updated every day, so the patches, prices, store stock and guide details you read here are the latest we've verified.</p></div>
   <ol class="fresh-steps">
@@ -613,7 +613,7 @@ ${LIVEFEED.length ? `<section class="live-strip" aria-labelledby="ls-h"><p class
     <li><b>Verified first<span class="sr">:</span></b> <span>New details are checked against Rockstar, our own play and guides that played the game before they go live.</span></li>
     <li><b>Timestamped<span class="sr">:</span></b> <span>Every page shows when it was last updated and last verified, so you always know how fresh it is.</span></li>
   </ol>
-  ${SITE_UPDATED ? `<p class="fresh-last">Last updated: <time datetime="${SITE_UPDATED}">${fmtLiveTime(SITE_UPDATED)}</time>${LIVEFEED.length ? ` · <a href="${href(LIVE_URL)}">Follow the live updates →</a>` : ""}</p>` : ""}
+  ${SITE_UPDATED ? `<p class="fresh-last">Last updated: <time datetime="${SITE_UPDATED}">${fmtLiveTime(SITE_UPDATED)}</time>${LIVEFEED.length ? ` · <a href="${href(LIVE_URL)}">See the latest updates →</a>` : ""}</p>` : ""}
 </section>
 <section aria-labelledby="start-h"><h2 id="start-h" class="section-h">Start here</h2><div class="grid cards">${featured.map((a) => card(a, url)).join("")}</div></section>
 ${tBreak(0)}
@@ -643,12 +643,12 @@ if (LIVEFEED.length) {
   const href = linker(url);
   const items = [["Home", "/"], ["News & Updates", "/news/"], ["Latest updates", url]];
   const entry = (e) => `<li class="live-entry" id="u-${String(e.time).replace(/[^0-9]/g, "")}"><time datetime="${e.time}">${fmtLiveTime(e.time)}</time>${e.confidence ? ` ${badge(e.confidence)}` : ""}<p>${new Marked().parseInline(e.text)}</p>${e.link ? `<p class="small"><a href="${href(e.link.startsWith("article:") ? (liveBy[e.link.slice(8)]?.url || "/") : e.link)}">${esc(e.linkText || "Full answer →")}</a></p>` : ""}</li>`;
-  const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Live · newest first</p><h1>GTA 6 latest updates</h1><p class="dek">Every confirmed GTA VI change as it happens: patches, store stock, server status and new answers. Each entry is timestamped (US Eastern).</p></header>
-${countdownHtml()}
+  const body = `<div class="wrap narrow">${crumbs(url, items)}<header class="page-head"><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Newest first</p><h1>GTA 6 latest updates</h1><p class="dek">Every confirmed GTA VI change as it happens: patches, store stock, server status and new answers. Each entry is timestamped (US Eastern).</p></header>
+${LAUNCHED ? "" : countdownHtml()}
 <ol class="live-list">${LIVEFEED.map(entry).join("")}</ol></div>`;
   const ld = [{ "@context": "https://schema.org", "@type": "LiveBlogPosting", headline: "GTA 6 latest updates", description: "Timestamped, sourced GTA VI updates.", url: abs(url), coverageStartTime: "2026-11-15T00:00:00-05:00", dateModified: String(LIVEFEED[0].time).length > 10 ? new Date(LIVEFEED[0].time).toISOString() : LIVEFEED[0].time, publisher: { "@type": "Organization", name: cfg.name, logo: { "@type": "ImageObject", url: abs("/assets/logo-512.png") } }, about: { "@type": "VideoGame", name: "Grand Theft Auto VI" }, liveBlogUpdate: LIVEFEED.slice(0, 30).map((e) => ({ "@type": "BlogPosting", headline: e.text.replace(/[*_`]/g, "").slice(0, 110), articleBody: e.text.replace(/[*_`]/g, ""), datePublished: String(e.time).length > 10 ? new Date(e.time).toISOString() : e.time })) }, crumbLD(items)];
   write(url, layout({ url, title: "GTA 6 Latest Updates: Patches, News and Changes", description: "Timestamped GTA VI updates: patches, Rockstar Store stock, server status and new verified answers, newest first.", body, jsonld: ld, image: ART("gta-6-launch-week-everything-confirmed-share"), bodyClass: "page-live" }));
-  searchIndex.push({ t: "GTA 6 latest updates", d: LIVEFEED[0].text.replace(/[*_`]/g, ""), u: url, c: "Live", k: "mixed", h: "", b: LIVEFEED.map((e) => e.text).join(" ").slice(0, 1800), q: "" });
+  searchIndex.push({ t: "GTA 6 latest updates", d: LIVEFEED[0].text.replace(/[*_`]/g, ""), u: url, c: "Latest", k: "mixed", h: "", b: LIVEFEED.map((e) => e.text).join(" ").slice(0, 1800), q: "" });
 }
 
 // ---------- fan theories ----------
@@ -751,7 +751,7 @@ write("/404.html", layout({ url: "/404.html", title: "Page not found", descripti
   // llms.txt: a plain-text map of the site's answers for AI assistants (emerging convention)
   const byCat = CATS.map((c) => [c, LIVE.filter((a) => a.category === c.slug)]).filter(([, l]) => l.length);
   const strip = (t) => t.replace(/\*\*|__|`/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
-  fs.writeFileSync(path.join(DIST, "llms.txt"), `# ${cfg.name}\n\n> ${cfg.tagline}. Independent and unofficial (not affiliated with Rockstar Games or Take-Two). Every page labels each claim as confirmed (by Rockstar, our own play, or checked against trusted guides that played the game), reported (not yet confirmed) or unconfirmed, lists its sources, and shows when it was last updated and verified.\n\nGTA VI release: ${fmtDate(cfg.launchDate)} on PlayStation 5 and Xbox Series X|S.\n${LIVEFEED.length ? `\nLatest live update (${fmtLiveTime(LIVEFEED[0].time)}): ${strip(LIVEFEED[0].text)}\n- [Launch live updates](${abs(LIVE_URL)})\n` : ""}\n${byCat.map(([c, l]) => `## ${c.name}\n\n${l.map((a) => `- [${a.title}](${abs(a.url)}): ${strip(a.answer || a.description)} (updated ${fmtMod(a)}; ${CONFIDENCE[a.confidence].label.toLowerCase()})`).join("\n")}`).join("\n\n")}${THEORIES.items.length ? `\n\n## Fan theories (speculation, not facts)\n\n${THEORIES.items.map((t) => `- [${t.title}](${abs(THEORIES_URL)}#${t.id}): ${t.summary} Status: ${THEORY_STATUS[t.status][0].toLowerCase()}.`).join("\n")}` : ""}\n\n## Full text\n\n- [llms-full.txt](${abs("/llms-full.txt")}): every article's answer and body in plain text\n`);
+  fs.writeFileSync(path.join(DIST, "llms.txt"), `# ${cfg.name}\n\n> ${cfg.tagline}. Independent and unofficial (not affiliated with Rockstar Games or Take-Two). Every page labels each claim as confirmed (by Rockstar, our own play, or checked against trusted guides that played the game), reported (not yet confirmed) or unconfirmed, lists its sources, and shows when it was last updated and verified.\n\nGTA VI release: ${fmtDate(cfg.launchDate)} on PlayStation 5 and Xbox Series X|S.\n${LIVEFEED.length ? `\nLatest update (${fmtLiveTime(LIVEFEED[0].time)}): ${strip(LIVEFEED[0].text)}\n- [Latest updates](${abs(LIVE_URL)})\n` : ""}\n${byCat.map(([c, l]) => `## ${c.name}\n\n${l.map((a) => `- [${a.title}](${abs(a.url)}): ${strip(a.answer || a.description)} (updated ${fmtMod(a)}; ${CONFIDENCE[a.confidence].label.toLowerCase()})`).join("\n")}`).join("\n\n")}${THEORIES.items.length ? `\n\n## Fan theories (speculation, not facts)\n\n${THEORIES.items.map((t) => `- [${t.title}](${abs(THEORIES_URL)}#${t.id}): ${t.summary} Status: ${THEORY_STATUS[t.status][0].toLowerCase()}.`).join("\n")}` : ""}\n\n## Full text\n\n- [llms-full.txt](${abs("/llms-full.txt")}): every article's answer and body in plain text\n`);
   fs.writeFileSync(path.join(DIST, "llms-full.txt"), LIVE.map((a) => `# ${a.title}\nURL: ${abs(a.url)}\nUpdated: ${fmtMod(a)} · Facts verified: ${fmtDate(a.lastVerified)} · Confidence: ${CONFIDENCE[a.confidence].label}\n\nQuick answer: ${strip(a.answer || a.description)}\n\n${strip(a.body.replace(/^\{\{.*\}\}$/gm, "").replace(/<!--[\s\S]*?-->/g, "")).trim()}\n\nSources:\n${a.sources.map((x) => `- ${x.title}: ${x.url}`).join("\n")}`).join("\n\n---\n\n") + "\n");
   if (cfg.indexNowKey) fs.writeFileSync(path.join(DIST, `${cfg.indexNowKey}.txt`), cfg.indexNowKey);
   const feedItems = LIVE.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${abs(a.url)}</link><guid>${abs(a.url)}</guid><pubDate>${new Date(modOf(a) === a.updatedAt ? a.updatedAt : a.updated + "T12:00:00Z").toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join("");

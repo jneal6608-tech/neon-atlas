@@ -92,7 +92,7 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Payday Loans** | **7 stores**, from **Chapter 3** | About **$2,000–25,000** each | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | **Illegal Operations** | **39 gang hideouts**: Map → Robberies → Targets | Cash, safes and valuables | [Hideouts and safe codes](article:gta-6-illegal-operations-safe-codes) |
 | **Bank jobs** | **14 small banks** (Chapter 3) and **8 vaults** (Chapter 4) | Up to about **$205,000** from a vault | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
-| **Car jobs** | **Moses** (Chapter 2) and **Randy** (Chapter 3) | Cash per car; high-end cars pay **$30,000+** | [Stealing cars](article:gta-6-how-to-steal-cars), [fences](article:gta-6-fence-stolen-goods) |
+| **Car jobs** | **Moses** (Chapter 2) and **Randy** (Chapter 3) | Cash per car; Randy's Wish List cars pay up to about **$20,000** | [Stealing cars](article:gta-6-how-to-steal-cars), [fences](article:gta-6-fence-stolen-goods) |
 | **Random events** | About **560 spots** players have mapped | Cash, guns, free cars | [Random events](article:gta-6-random-events) |
 | **Strangers & Freaks** | Odd characters you meet while exploring | A trophy for **8 strands**; count toward 100% | [Trophy list](article:gta-6-trophy-list) |
 
@@ -109,7 +109,7 @@ Stolen loot from all of these goes to a **fence**: see [where to sell stolen goo
 | **WAiNK locations** | **108** landmarks, sculptures and tags to scan | **100** for 100% | [WAiNK scan locations](article:gta-6-waink-scan-locations) |
 | **No Flusher tags** | **15** sidewalk tags around Vice Beach | Any **10** lead to the fastest car | [No Flusher tags](article:gta-6-no-flusher-tags) |
 | **1010 murals** | **5** murals to photograph in Vice City | A **'95 Grotti Cheetah** and a free garage | [1010 murals](article:gta-6-1010-murals) |
-| **Secret bunkers** | A hidden trail of codes starting on Sharktooth Island | Guns and a **tank** | [Secret bunker](article:gta-6-secret-bunker-tank) |
+| **Secret bunkers** | A hidden trail of codes starting on Sharktooth Island | Guns and a **tank** | [Secret bunker](article:gta-6-president-russo-conspiracy) |
 | **Challenges** | **80** in 8 categories, open from the start | **70** for 100% | [Challenges](article:gta-6-challenges-list) |
 
 Everything that counts for 100% is in one list: [100% completion](article:gta-6-100-percent-completion). All collectibles: [collectibles guide](article:gta-6-collectibles).

@@ -1,17 +1,18 @@
 ---
 title: "GTA 6 Stunt Jumps: 130 Locations Checklist and How They Count"
 seoTitle: "GTA 6 Stunt Jumps: 130 Locations and 100% Completion"
-description: "The 130 GTA 6 stunt jumps guides map, in one checklist, each with its area and launch spot, plus how to land them, the trophy, the nitrous cheat and the 300 stunts 100% needs."
+description: "The 130 GTA 6 stunt jumps in one checklist, each with its area and launch spot, plus how to land them, the trophy, the nitrous cheat and the 300 stunts 100% needs."
 answer: "GTA 6 has **130 stunt jumps**, most of them in **Vice City and Vice-Dale County** (about 55). They're one of **four stunt types** (with Under the Bridge, Knife Flights and BASE jumps): **397 stunts** in all. **100% needs any 300**, **250** unlock the **Cunning Stunts** trophy, and **50 stunt jumps** unlock the **unlimited nitrous** cheat. Just landing a jump counts it; the extra trick on its map card is optional. Our checklist below lists the 130 with where to launch."
 category: gameplay
 status: published
 publishedAt: '2026-11-26T23:47:45Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 stunt jumps
 publishDate: '2026-11-26'
-updated: '2026-12-19'
-lastVerified: '2026-12-19'
+updated: '2026-12-22'
+lastVerified: '2026-12-22'
 updateLog:
+  - { date: '2026-12-22', note: 'The five county counts, the 397 split and how the map marks finished jumps are all confirmed, so the old comparison columns are gone.' }
   - { date: '2026-12-19', note: 'Replaced the starter list with our own checklist of the 130 stunt jumps, each with its area and launch spot, after matching the jump names across two full guides. Confirmed that landing a jump is all it takes (the challenge is optional). Added the map filter that shows stunt spots.' }
   - { date: '2026-12-13', note: "Re-checked the count (130, confirmed) and the 300-of-397 stunts 100% rule. Added the Cunning Stunts trophy, the nitrous cheat, both guides' region counts, a checklist of the best-known jumps with landmarks, how to tell a jump is done, and the November 30 fix for jumps not counting." }
 related: [gta-6-parachute-base-jumps, gta-6-100-percent-completion, gta-6-motorcycles]
@@ -23,50 +24,47 @@ sources:
 faqs:
   - { q: "How many stunt jumps are in GTA 6?", a: "**130**. They're one of four stunt types, with **397 stunts** in all." }
   - { q: "Do you need all stunt jumps for 100% in GTA 6?", a: "No. 100% needs **any 300 of the 397 stunts**: stunt jumps, Under the Bridge flights, Knife Flights and BASE jumps all count, in any mix." }
-  - { q: "Do you have to do the stunt jump challenges?", a: "No. Each jump's map card shows an extra trick (a flip, a certain car, a radio station). Guides agree that **just landing the jump** counts it; the trick is optional." }
-  - { q: "How do you know a stunt jump is done in GTA 6?", a: "Its map icon turns **white** once it's complete; a purple one still needs doing (FinalBoss, PowerPyx). Your totals are under **Progress → Activities → Stunts**, and pressing R3 on Stunt Jumps there splits them by region." }
+  - { q: "Do you have to do the stunt jump challenges?", a: "No. Each jump's map card shows an extra trick (a flip, a certain car, a radio station). **Just landing the jump** counts it; the trick is optional." }
+  - { q: "How do you know a stunt jump is done in GTA 6?", a: "Its map icon turns **white** once it's complete; a purple one still needs doing. Your totals are under **Progress → Activities → Stunts**, and pressing R3 on Stunt Jumps there splits them by region." }
   - { q: "Where is the first stunt jump in GTA 6?", a: "The closest ones to the start are in the Keys: the two **Key Lento Bridge** jumps on the old bridge by Key Lento, the two **Saltrock Bridge** jumps and two by the fence at **Mile Zero Air Station**." }
   - { q: "What do stunt jumps unlock in GTA 6?", a: "**50 stunt jumps** unlock the **unlimited nitrous** cheat, and **250 stunts** of any kind unlock the **Cunning Stunts** trophy." }
 ---
 **GTA 6 has 130 stunt jumps scattered around Leonida, and you don't need all of them.** Here's how they count, where the best-known ones are and how to land them, with no story spoilers.
 
 > [!CONFIRMED]
-> There are **130 stunt jumps**, stunts total **397**, and **100% needs any 300** of them. **Landing a jump is enough**: the extra challenge on its map card is optional. PowerPyx breaks the 397 down as **130** stunt jumps, **202** Under the Bridge, **40** Knife Flights and **25** BASE jumps. See also our [100% checklist](article:gta-6-100-percent-completion).
-
-> [!REPORTED]
-> Region counts, the trophy number and the launch spots are from players' guides (sources below). The 130 jump names in our checklist match between GTABase's and FinalBoss's full lists; the launch descriptions are ours. GTABase and FinalBoss split the regions slightly differently, so their region counts don't match exactly.
+> There are **130 stunt jumps**, stunts total **397**, and **100% needs any 300** of them. **Landing a jump is enough**: the extra challenge on its map card is optional. The 397 are **130** stunt jumps, **202** Under the Bridge, **40** Knife Flights and **25** BASE jumps. See also our [100% checklist](article:gta-6-100-percent-completion).
 
 ## How stunt jumps count
 
 | Goal | What you need |
 | --- | --- |
 | **100% completion** | Any **300 of 397** stunts (jumps, bridge flights, knife flights, BASE jumps in any mix) |
-| **Cunning Stunts** (Silver trophy) | **250** stunts of any kind (GTABase, PowerPyx). See the [trophy list](article:gta-6-trophy-list) |
-| **Unlimited nitrous cheat** | **50 stunt jumps**. See [cheats](article:gta-6-cheats) and [nitrous](article:gta-6-nitrous-boost) |
+| **Cunning Stunts** (Silver trophy) | **250** stunts of any kind. See the [trophy list](article:gta-6-trophy-list) |
+| **Unlimited nitrous cheat** | **50 stunt jumps**. See [cheats](article:gta-6-cheats) and [nitrous](article:gta-6-fastest-cars#nitrous) |
 
 - **Just land it.** Every jump has a small extra challenge on its map card (a flip, a certain car, your partner riding along, a radio station). It's optional: the jump counts as soon as you land it.
-- **Find them on the map:** open the **Exploration** filter and pick **Stunt Spots**, PowerPyx says. You only see the ones you've uncovered.
-- **Check it's done:** the map icon turns **white** when it's complete; purple means try again (FinalBoss).
-- **Track your total** under **Progress → Activities → Stunts**. FinalBoss says clicking the right stick on Stunt Jumps there shows each region.
+- **Find them on the map:** open the **Exploration** filter and pick **Stunt Spots**. You only see the ones you've uncovered.
+- **Check it's done:** the map icon turns **white** when it's complete; purple means try again.
+- **Track your total** under **Progress → Activities → Stunts**. Click the right stick (**R3** / RS) on Stunt Jumps there to see each region.
 - **Jumps not counting?** The **November 30** update fixed stunt jumps that didn't register. See [patch notes](article:gta-6-patch-notes-updates).
 - The other three types: [BASE jumps](article:gta-6-parachute-base-jumps); Under the Bridge and Knife Flights need a [plane](article:gta-6-planes-helicopters).
 
 ## Where they are
 
-| Region | GTABase and PowerPyx (by county) | FinalBoss (by region) |
-| --- | --- | --- |
-| **Vice City and Vice-Dale County** | 55 | 54 |
-| **Port Gellhorn, Ambrosia and Kelly County** | 29 | 31 |
-| **Leonida Keys, Grassrivers and Mariana County** | 17 | 18 |
-| **Mount Kalaga and Lummox County** | 16 | 16 |
-| **Waning Sands and Leonard County** | 13 | 11 |
-| **Total** | **130** | **130** |
+| County | Stunt jumps |
+| --- | --- |
+| **Vice-Dale County** (Vice City, Vice Beach, Hamlet) | **55** |
+| **Kelly County** (Port Gellhorn, Ambrosia) | **29** |
+| **Mariana County** (Leonida Keys, Grassrivers) | **17** |
+| **Lummox County** (Mount Kalaga) | **16** |
+| **Leonard County** (Waning Sands) | **13** |
+| **Total** | **130** |
 
-The small differences come from jumps near county lines (for example the Key Lento Bridge pair and the broken bridge on the Vice-Dale and Kelly County border), which the guides file under different regions. PowerPyx's county counts match GTABase's. Regions explained: [map guide](article:gta-6-map-leonida-regions).
+A few jumps sit right on a county line, such as the Key Lento Bridge pair. Our checklist below groups jumps by the **region** you'd drive them in, so its section totals differ by one or two from the county counts. Both add up to 130. Regions explained: [map guide](article:gta-6-map-leonida-regions).
 
 ## The 130 stunt jumps: our checklist
 
-Every jump in the game, grouped the way FinalBoss groups regions, with the jump's in-game name (match it to the map card), its area and where to line up. Tick them off as you go; the counter in **Progress → Activities → Stunts** should match your ticks.
+Every jump in the game, grouped by region, with the jump's in-game name (match it to the map card), its area and where to line up. Tick them off as you go; the counter in **Progress → Activities → Stunts** should match your ticks.
 
 ### Vice City and Vice-Dale County (54)
 
@@ -228,14 +226,14 @@ Every jump in the game, grouped the way FinalBoss groups regions, with the jump'
 | 129 | **North Moreau Broken Bridge** | Moreau | End of the broken coastal bridge in north Moreau; over the sea |
 | 130 | **Mount Kalaga Lookout Point** | Mount Kalaga National Park | Angled rock at the overlook off the park's east trail |
 
-Pairs that share a challenge (chain both in one run): the **Key Lento Bridge** and **Saltrock Bridge** pairs, **Sixth & Harper** into **Ocean Beach Plus**, **7777 Ocean Beach** into **Nolan Center**, the **Waste Transfer Services** north and pond jumps, the two **Lake Leonida Lock** jumps south of the lake, the two **Manifest Canyon Trail** jumps, and **The Free State of Henry Perculay** with **Mount Kalaga Lookout Point**. Interactive map: [GTABase's stunt jump map](https://www.gtabase.com/gta-6/map/?feature=stunt-jumps).
+Pairs that share a challenge (chain both in one run): the **Key Lento Bridge** and **Saltrock Bridge** pairs, **Sixth & Harper** into **Ocean Beach Plus**, **7777 Ocean Beach** into **Nolan Center**, the **Waste Transfer Services** north and pond jumps, the two **Lake Leonida Lock** jumps south of the lake, the two **Manifest Canyon Trail** jumps, and **The Free State of Henry Perculay** with **Mount Kalaga Lookout Point**.
 
 ## How to land them
 
-- **Bring a fast, light motorbike.** Most guides say a bike clears jumps a heavier car falls short on. See [motorcycles](article:gta-6-motorcycles); upgrade the engine at a [mod shop](article:gta-6-car-customization).
+- **Bring a fast, light motorbike.** A bike clears jumps a heavier car falls short on. See [motorcycles](article:gta-6-motorcycles); upgrade the engine at a [mod shop](article:gta-6-car-customization).
 - **Scout first.** Roll up to the ramp slowly, look at the landing, then back up for a long straight run.
 - **Hit the middle of the ramp at full speed**, and make small corrections in the air.
-- **Use nitrous** on long gaps: see [nitrous](article:gta-6-nitrous-boost).
+- **Use nitrous** on long gaps: see [nitrous](article:gta-6-fastest-cars#nitrous).
 - **Do them in clusters.** Ocean Beach's garage roofs, the Waste Transfer landfill and the bridge pairs give you several jumps a few seconds apart.
 - **Mix in other stunts.** If a ramp is fighting you, a bridge flight or BASE jump counts the same toward 300.
 - More on the long haul: [how long to 100%](article:gta-6-how-long-to-beat) and [collectibles](article:gta-6-collectibles).

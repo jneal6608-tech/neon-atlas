@@ -224,6 +224,8 @@ lastVerified: '2026-12-20'
 
 That's the **Default** control scheme. Lock on first, wait for their swing, dodge, then punch: that beats mashing.
 
+**Next:** [lose the police](article:gta-6-wanted-level) if someone calls them, [heal up](article:gta-6-healing-body-armor), or hit harder by [raising Strength](article:gta-6-gyms-strength-cardio-focus).
+
 {{ourvideo:946jNO-GOpU|GTA 6 Fighting Gameplay: Tackle, Choke and Grab (PS5)}}
 
 Watch the moves in action above: tackling, grabbing, choking and hitting, from our own PS5 copy.

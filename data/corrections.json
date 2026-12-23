@@ -2801,6 +2801,346 @@
     "Own Progress screen",
     "games.gg"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-silenced-pistol-assassin-nipper",
+   "claim": "Status of the pistol's location, button and stats",
+   "was": "Several details marked as coming from two guides",
+   "now": "Location, Triangle / Y, permanent unlock and shared use confirmed; exact stats taken off",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PC Gamer",
+    "Game Rant",
+    "games.gg",
+    "GTA Boom",
+    "Beebom",
+    "GamesFuze"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-street-races",
+   "claim": "Profit from winning the first race in the $900 rental",
+   "was": "About $1,800 up (rental plus a separate buy-in)",
+   "now": "$2,100 up: the rental price already includes the buy-in",
+   "how": "agreement",
+   "wrongSources": [
+    "Our own sum"
+   ],
+   "rightSources": [
+    "HowToVideoGame (balance dropped exactly $900)",
+    "Allthings.how",
+    "WeeGrind footage (own car charged $300 only; button reads Rent & Start Race)"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-illegal-operations-safe-codes",
+   "claim": "Palmer Fishing Warehouse safe code",
+   "was": "1886 or 1887, guides disagree",
+   "now": "1886",
+   "how": "agreement",
+   "wrongSources": [
+    "NoobFeed",
+    "GTA Scoop"
+   ],
+   "rightSources": [
+    "Metaforge (own photos)",
+    "Dexerto",
+    "games.gg",
+    "SVG",
+    "FinalBoss",
+    "Game Rant"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-illegal-operations-safe-codes",
+   "claim": "Saber Shipping Facility safe code",
+   "was": "1122, one guide suggests 1965",
+   "now": "1122 (Oficina on the wall map; 1965 is Casa Guardia, 8046 the Yard)",
+   "how": "agreement",
+   "wrongSources": [
+    "GTA Scoop"
+   ],
+   "rightSources": [
+    "Insider Gaming (map photo)",
+    "Metaforge",
+    "Dexerto",
+    "games.gg",
+    "SVG",
+    "FinalBoss"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-illegal-operations-safe-codes",
+   "claim": "Areas: Palmer Fishing Warehouse, Manatee Motel, Walker Farm, Vespucci Mansion, Weed Grow",
+   "was": "Watson Bay; maps disagree; maps disagree; Rialto Islands; Millport",
+   "now": "Bobcat Key; Grassrivers; Frogswater; Vespucci Island; East Lummox County",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase map labels"
+   ],
+   "rightSources": [
+    "Insider Gaming",
+    "Metaforge",
+    "SVG",
+    "Dexerto"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-how-to-make-money",
+   "claim": "Demolition derby prize",
+   "was": "Unclear: $1,900-3,150 or $3,800-6,300",
+   "now": "$3,800 (Oval) and $6,300 (Figure 8)",
+   "how": "agreement",
+   "wrongSources": [
+    "TechWiser (every race payout is exactly half, including the $3,000 first race)"
+   ],
+   "rightSources": [
+    "GTABase",
+    "PC Gamer",
+    "NeonLightsMedia"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-how-long-to-beat",
+   "claim": "How long GTA 6 takes",
+   "was": "50-60 h story (about 40 rushed), 80-100+ h with side content, 200+ h for 100%, no official figure",
+   "now": "50-60 h story (42 rushed), 65-80 h with side content, around 200 h for 100%; Rockstar's Rob Nelson took about 80 h",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Screen Rant",
+    "Push Square",
+    "Pure Xbox",
+    "Techloy",
+    "SCUF",
+    "GamesRadar+ (Nelson quote)",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-fastest-cars",
+   "claim": "Fastest regular car",
+   "was": "Progen Emerus (8.3)",
+   "now": "Truffade Thrax (8.7), ahead of the Emerus (8.3)",
+   "how": "agreement",
+   "wrongSources": [
+    "Dexerto's regular-car list, which leaves the Thrax out"
+   ],
+   "rightSources": [
+    "Insider Gaming",
+    "Beebom",
+    "GTA Boss",
+    "games.gg",
+    "AlcastHQ",
+    "GameLeap"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-fastest-cars",
+   "claim": "Cost to register the Burnished Alvino",
+   "was": "$1,830",
+   "now": "$9,150",
+   "how": "agreement",
+   "wrongSources": [
+    "games.gg (earlier version of its page)"
+   ],
+   "rightSources": [
+    "GTA Boss",
+    "AlcastHQ",
+    "games.gg (current)"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-fastest-cars",
+   "claim": "Where the Royal Ruby Emerus is",
+   "was": "Guides disagree",
+   "now": "Garage of the Vespucci Mansion, an Illegal Operation on Vespucci Island",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "AlcastHQ",
+    "GTA Boss",
+    "Insider Gaming",
+    "Metaforge"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-boats-jet-skis",
+   "claim": "Number of marinas",
+   "was": "17 marinas in total",
+   "now": "15 named marinas, no total claimed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "LibertyCity.net",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-boats-jet-skis",
+   "claim": "Boat storage",
+   "was": "You can store a boat at Washington Beach",
+   "now": "No storage: a parked boat may be gone",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "games.gg",
+    "Dot Esports",
+    "our garages guide sources"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-fishing",
+   "claim": "Fish names",
+   "was": "Atlantic Herring, Florida Gar and similar real-world names",
+   "now": "In-game names: Atlantic Thread Herring, Leonida Gar",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase",
+    "Dexerto"
+   ],
+   "rightSources": [
+    "GTA Boss",
+    "games.gg",
+    "IGN"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-fishing",
+   "claim": "Atlantic Thread Herring hotspot",
+   "was": "Grassrivers",
+   "now": "Atlantic, northeast of Vice Beach",
+   "how": "agreement",
+   "wrongSources": [
+    "Dexerto"
+   ],
+   "rightSources": [
+    "games.gg",
+    "GTA Boss",
+    "IGN"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-fishing",
+   "claim": "Number of Cal's fishing dares",
+   "was": "3",
+   "now": "5",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "GTA Boss",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-standout-vehicles",
+   "claim": "Total standouts",
+   "was": "About 281 in guides, 267 on ours",
+   "now": "267, from our stats page",
+   "how": "own-play",
+   "wrongSources": [
+    "PowerPyx",
+    "Beebom",
+    "GTA Boss"
+   ],
+   "rightSources": [
+    "Neon Atlas own PS5 screen"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-magazines-styles",
+   "claim": "Missable magazines",
+   "was": "A few can be missed for good",
+   "now": "A copy can go, but the title turns up elsewhere",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "FinalBoss",
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-patch-notes-updates",
+   "claim": "Update 1.004",
+   "was": "Presented as a rumour",
+   "now": "No official update by that number as of December 22",
+   "how": "rockstar",
+   "wrongSources": [],
+   "rightSources": [
+    "Rockstar update notes"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-president-russo-conspiracy",
+   "claim": "When the quest opens",
+   "was": "Chapter 3",
+   "now": "No chapter stated: sources disagree",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase (3)",
+    "Guided (1)"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-how-to-make-money",
+   "claim": "Randy's cars payout",
+   "was": "$30,000+ per car",
+   "now": "$3,150-20,200 per car, as on our Wish List page",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-motorcycles",
+   "claim": "Hung Carbon RS Speed",
+   "was": "7.0",
+   "now": "6.7",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "GTA Boss"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gta-6-key-lento-collectibles",
+   "claim": "Red Braided Cornrows Top Knot style",
+   "was": "Lucia's",
+   "now": "Jason's",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": []
   }
  ]
 }

@@ -241,7 +241,7 @@ Grouped by the part of the map they're in. Area names are the ones the map sites
 | **Ambrosia Liquors** | Ambrosia | none | About **$1,200** |
 | **Walker Farm** (hideout) | Ambrosia | - | Locked safe |
 | **Kowalski's safe** | Waning Sands | changes | Players report different codes |
-| **President's bunker** | Sharktooth Island | **2975** | See [secret bunker](article:gta-6-secret-bunker-tank) |
+| **President's bunker** | Sharktooth Island | **2975** | See [secret bunker](article:gta-6-president-russo-conspiracy) |
 
 ### Mount Kalaga and Lummox County
 
