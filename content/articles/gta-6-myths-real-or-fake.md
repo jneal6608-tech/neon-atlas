@@ -40,6 +40,8 @@ faqs:
 
 ## The verdicts
 
+Tick off the real ones as you see them for yourself.
+
 <!-- checklist -->
 | Claim | Verdict | Where | How to see it yourself |
 | --- | --- | --- | --- |
@@ -56,13 +58,18 @@ faqs:
 | **There are meteorites to pick up** | **Real** | **Hillside Campsite**, Mount Kalaga | Walk up to the purple smoke and pick up the rock |
 | **There's a kraken** | **Real, but a sculpture** | Sea floor south of **Gloriana Key** | Take a boat and scuba gear |
 | **The Gliding Man can be found** | **Unsolved** | Four fire towers around **Mount Kalaga** | Read the logbooks, then wait at Moreau Tower after dark |
-| **You can own a dog or cat** | **Fake** | – | You can only pet and feed the ones you meet |
-| **You can buy a car** | **Fake** | – | Steal one and register it instead |
-| **You can drive a train** | **Fake** | – | The cab has no way in: you ride as a passenger |
-| **Hidden Packages are back** | **Fake** | – | Open Progress → Collections: there's no list for them |
-| **There's a full first-person mode** | **Fake** | – | Only a few actions give you that view |
-| **You can play it on PC** | **Fake** | – | PS5 and Xbox Series X/S only |
-| **Update 1.004 is out** | **Fake** | – | The newest version is 01.003.001, from December 8 |
+
+And the ones that aren't true:
+
+| Claim | Verdict | What's true instead |
+| --- | --- | --- |
+| **You can own a dog or cat** | **Fake** | You can only pet and feed the ones you meet |
+| **You can buy a car** | **Fake** | Steal one and register it instead |
+| **You can drive a train** | **Fake** | The cab has no way in: you ride as a passenger |
+| **Hidden Packages are back** | **Fake** | Open Progress → Collections: there's no list for them |
+| **There's a full first-person mode** | **Fake** | Only a few actions give you that view |
+| **You can play it on PC** | **Fake** | PS5 and Xbox Series X/S only |
+| **Update 1.004 is out** | **Fake** | The newest version is 01.003.001, from December 8 |
 
 ## Creatures and ghosts
 
@@ -80,7 +87,7 @@ It's part of a hidden lighthouse mystery, so sailing out on your own won't find 
 
 ### The Gliding Man: still unsolved
 
-The four towers, the logbooks and the eerie static on Moreau Tower's radio are all in the game. What nobody has found is an ending. If a video promises you the final step or a reward, be careful. What is there so far is in our [easter eggs guide](article:gta-6-easter-eggs).
+The four towers, the logbooks and the eerie static on Moreau Tower's radio are all in the game. What nobody has found is an ending. If a video promises you the final step or a reward, be careful. Everything found up to now is in our [easter eggs guide](article:gta-6-easter-eggs).
 
 ## Aliens, portals and the secret bunker
 

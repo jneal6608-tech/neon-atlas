@@ -2,7 +2,7 @@
 title: "GTA 6 Missables: What You Can Miss (No Spoilers)"
 seoTitle: "GTA 6 Missables: Checklist by Chapter"
 description: "GTA 6 missables chapter by chapter, with no spoilers: unique weapons, cars, garages, cards, magazines and timed jobs, plus what's safe to leave until later."
-answer: "Nothing on GTA 6's **100% list** and **no trophy** is truly missable. What you can lose for good is **extras**: unique weapons like **Donnie's H&L .38** (Chapter 1), the **Del Rio Boulevard** and **Southside Storage** garages (Chapter 3), a few **cards and magazines**, and **timed jobs** marked with an **hourglass**. There's **no mission replay**, so **save manually before each chapter ends**."
+answer: "Nothing on GTA 6's **100% list** and **no trophy** is truly missable. What you can lose for good is **extras**: unique weapons like **Donnie's H&L .38** (Chapter 1), the **Del Rio Boulevard** and **Southside Storage** garages (Chapter 3), a few **cards**, and **timed jobs** marked with an **hourglass**. There's **no mission replay**, so **save manually before each chapter ends**."
 category: guides
 status: published
 publishedAt: '2026-12-11T23:40:00Z'

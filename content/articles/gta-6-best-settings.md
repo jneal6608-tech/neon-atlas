@@ -72,9 +72,9 @@ updateLog:
 | --- | --- | --- | --- |
 | Movement Speed | Gameplay → Movement | Walk (1 of 4) | Pick a faster option if walking feels slow. Rockstar: "Your max speed will be a walk when L is fully pushed." |
 | Subtitles | UI → Subtitles & Captions | Off (1 of 3) | Turn on if you miss dialogue. |
-| Mute Licensed Music | Audio → Setup | Off | Turn on before recording or streaming. |
+| Mute Licensed Music | Audio → Setup | Off | Turn on before recording or streaming. See [radio stations](article:gta-6-radio-stations). |
 | Targeting | Gameplay → Combat | Partial (2 of 3) | Partial: "Aiming will move towards a nearby target but will not lock on." |
-| Aim Assist Strength | Gameplay → Combat | 4 | Raise for more help, lower for more control. |
+| Aim Assist Strength | Gameplay → Combat | 4 | Raise for more help, lower for more control. Then pick from the [best guns](article:gta-6-best-guns). |
 | Motion Blur Strength | Display → Visual Effects | 3 | Lower it if you get motion sick or want a sharper image. |
 | Camera Shake / Camera Bob | Camera → Comfort | On / 10 | Turn down for comfort. |
 | Cinematic Kill Shot / Vehicle Crash Frequency | Camera → Cinematic | 3 / 3 | Lower to see fewer slow-motion moments. |
@@ -148,4 +148,6 @@ The menu has eight tabs. Switch tabs with **L1** and **R1**.
 
 ## Account
 
-Customer Support, Rockstar Games Account, **GTA+ Boosts** (shown locked on ours), Credits, and the legal pages.
+Customer Support, Rockstar Games Account, **GTA+ Boosts** (shown locked on ours), Credits, and the legal pages. Got a free month? See [how to redeem GTA+](article:gta-6-free-month-gta-plus-redeem).
+
+Settings done? Next: [beginner tips](article:gta-6-beginner-tips) and the [first hours checklist](article:gta-6-launch-night-checklist).
