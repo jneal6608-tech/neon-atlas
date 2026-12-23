@@ -107,8 +107,8 @@ That last one is handy: if your partner is already near where you want to go, sw
 | Button | What it does |
 | --- | --- |
 | **Triangle** (PS5) / **Y** (Xbox) | **Split Up & Take**: your partner drives off with the car |
-| **Square** / **X** | **Speed Up** |
-| **X** / **A** | **Pull Over** |
+| **Square** (PS5) / **X** (Xbox) | **Speed Up** |
+| **X** (PS5) / **A** (Xbox) | **Pull Over** |
 
 Your partnership level is in [relationship levels](article:gta-6-relationship-levels).
 
