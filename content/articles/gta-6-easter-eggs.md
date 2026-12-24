@@ -102,8 +102,8 @@ Easter eggs can be finicky: if one doesn't trigger, try a different time of day 
 | **Musical road** | Interstate 297, Exit 1, just south of **Millport** | Any time | None: it plays the GTA III theme |
 | **Mount Kalaga meteorite** | Smoking crater at **Hillside Campsite**, south-west of Dawson Dam | Any time; the glow is easiest to spot at **night** | A meteorite worth about **$50** |
 | **Stranger Things cave** | **Manifest Canyon**, by the railway tunnel, northeast of Port Gellhorn | Any time | A purple Chrissie [collectible card](article:gta-6-collectible-cards) |
-| **La Llorona**, the ghost woman | Road north of **Bret's Killtelligence Provisions**, Lummox County | **1 AM–4 AM**, alone in your own car | A haunted car, then a small **Focus** boost if you save her |
-| **Arthur Morgan's hat** | Yard sale at a blue house, south end of **Port Gellhorn** | From **Chapter 2** | The hat, for **$35** |
+| **La Llorona**, the ghost woman | Road north of **Bret's Killtelligence Provisions**, Lummox County | Best **1 AM–4 AM**, alone in your own car | A haunted car, then a small **Focus** boost if you save her |
+| **Arthur Morgan's hat** | Yard sale at a blue house, south end of **Port Gellhorn** | From **Chapter 2** | The hat, to buy and wear |
 | **Breaking Bad pizza** | Roof of a green house, west side of **Ambrosia** | Any time | None: a photo stop |
 | **Breaking Bad tent house** | Southeast **Capri**, south of Tortoise Lake | Any time | None: a photo stop |
 | **SpongeBob bus stop** | **Cicada Avenue**, near Bluegrass | Any time | None: you can sit inside |
@@ -210,7 +210,7 @@ A cave in **Manifest Canyon**, northeast of **Port Gellhorn** in Kelly County, i
 
 This is the scariest drive in Leonida. She haunts the back roads of **Lummox County**, and the best place to meet her is the road directly **north of Bret's Killtelligence Provisions**, near the railway crossing on **Sassafrass Rd** below Mount Kalaga.
 
-- **When:** between **1 AM and 4 AM**.
+- **When:** your best chance is between **1 AM and 4 AM**.
 - **Who:** you, **alone**. Open the partner menu and pick **Split Up** first.
 - **What to bring:** a car you own but don't love, because it's the one that ends up haunted.
 
@@ -220,7 +220,7 @@ Drive slowly. Thick **green fog** and a green-lit **streetlight** mean she's clo
 
 ## Quick ones: TV shows and Red Dead
 
-- **Arthur Morgan's hat:** from **Chapter 2** there's a **yard sale** at a blue house at the southern end of **Port Gellhorn**. The hat from Red Dead Redemption 2 is by the couch, and it's yours for **$35**. Before Chapter 2 the yard is empty.
+- **Arthur Morgan's hat:** from **Chapter 2** there's a **yard sale** at a blue house at the southern end of **Port Gellhorn**. The hat from Red Dead Redemption 2 is by the couch, on sale as the **Genuine Cowboy Hat**. Before Chapter 2 the yard is empty.
 - **Breaking Bad pizza:** in **Ambrosia**, go west from the gun store on the western edge of town to a curved street of houses. There's a **pizza on the left side of a green house's roof**, like the one Walter White threw. Zoom in from the street, because the people who live there don't like trespassers.
 - **Breaking Bad tent house:** in southeast **Capri**, east of the stadium and south of **Tortoise Lake**, a house is wrapped in a **green-and-yellow fumigation tent** with a **Leonida Pest Control** sign out front.
 - **SpongeBob's house:** the bus stop on **Cicada Avenue**, near Bluegrass, is a big yellow **pineapple** with a round window. You can walk in and use the bench.

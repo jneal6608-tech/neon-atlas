@@ -31,7 +31,7 @@ faqs:
   - { q: "Is there a cave under Emerald Springs in GTA 6?", a: "Yes. **Selkie Hole** is a big flooded cave system on the **west side of Emerald Springs**, Kelly County. Free **scuba gear** and a **flashlight** are at the entrance, and the **Explorer's Knife** and **meteorites** are inside." }
   - { q: "Is there an alien under Southpoint Airfield in GTA 6?", a: "Yes, in a lab under a fenced compound by a radio tower near the airfield, south of Hamlet. The lab door needs a **personal code** from the alien quest, so you can't just walk in." }
   - { q: "Where is the president's bunker in GTA 6?", a: "On **Sharktooth Island**, just north of **Waning Sands**. The door code is **010317**. A second bunker, with a tank, is under a hatch near **Big Pine**: **085355**." }
-  - { q: "What is the Frampton Islands bunker code in GTA 6?", a: "**3612**. The bunker is on the northern tip of the **Frampton Islands**, off the north-east coast of Lummox County. There's no loot or cash inside." }
+  - { q: "What is the Frampton Islands bunker code in GTA 6?", a: "**3612**. The bunker is on the **Frampton Islands**, off the north-east coast of Lummox County. Go for the creepy scene inside, not for loot." }
   - { q: "Which underground place should you visit first in GTA 6?", a: "The **trailer armory** by Griffin Shooting Range in Balsero. It needs no code, there's no quest to finish first, and it has a free **rocket launcher**." }
 ---
 **People share cutaway pictures of caves, labs and bunkers under GTA 6's map. The pictures are mock-ups, but the places are real.** Here are 13 you can go into, where the door is, the code if it needs one, and whether it's worth the trip. No story spoilers.
@@ -58,9 +58,9 @@ faqs:
 | **President's bunker** | **Sharktooth Island**, north of Waning Sands | Swim or take a boat, then use the keypad by the door | **010317** (safe **2975**) | **Russo's 1922** pistol |
 | **Black site bunker** | Woods between **Big Pine** and **Tola Bay**, North Mariana County | Small hatch in the ground; the keypad is on a **tree** | **085355** | **Hauners Ridgway** tank, **Cold War 556** rifle |
 | **Alien lab** | Fenced compound by a radio tower, south of **Hamlet** | Only after the abduction and the dream; stairs, then an elevator | **Your own**, from the dream | Permanent **Health, Stamina and Focus** |
-| **Freddie's bunker** | West side of **North Leonard County**, by Lake Leonida | Push the **shipping container** off the hidden stairs on the east side, then dodge mines and drones; return when he texts | None | Cash and **hurricanes** added to your weather |
-| **Treehouse shelter** | South-east corner of **Mount Kalaga**, by the Leonard County line | Steps in the ground under a **lone treehouse** | None | A **collectible card** |
-| **Frampton Islands bunker** | Northern tip of the **Frampton Islands**, north-east of Lummox County | Metal door in a grassy hillside, keypad beside it | **3612** | A creepy scene, no loot |
+| **Freddie's bunker** | West side of **North Leonard County**, by Lake Leonida | Use the **bulldozer** on the east side to push the **shipping container** off the hidden tunnel, then dodge mines and drones; return when he texts | None | Cash and **hurricanes** added to your weather |
+| **Treehouse shelter** | South-east corner of **Mount Kalaga**, Lummox County | Steps in the ground under a **lone treehouse** | None | A **collectible card** |
+| **Frampton Islands bunker** | **Frampton Islands**, off the far north-east coast of Lummox County | Metal door in a grassy hillside, keypad beside it | **3612** | A creepy scene |
 | **Burg Facility 1** | West of **Mile Zero Air Station** | Dive under the yellow platform, swim in through the hatch by the "Do Not Enter" signs | None | A **meteorite** (about $50) and staff computers to read |
 | **Burg Facility 2** | East of **Little Hardin Island**, Leonard County | Same | None | Same |
 | **Burg Facility 3** | West of **Wild Hog Point**, Kelly County | Same | None | Same |
@@ -84,7 +84,7 @@ This is the one that surprises people, because the tunnels show up on your **map
 
 The easiest one to miss, at the very top of the map. There's no bridge, so take a [boat](article:gta-6-boats-jet-skis) or a helicopter. Look for a **metal door set into a grassy hillside** and enter **3612** on the keypad beside it. You don't need to have found the code first.
 
-Take a flashlight. Follow the corridor marked **Water Analysis and Testing** down to the bottom. There's nothing to steal, but what you see **changes after a later side mission**, so it's worth two visits.
+Take a flashlight. Follow the corridor marked **Water Analysis and Testing** down to the bottom. Go for the scene, not for loot: what you see **changes after a later side mission**, so it's worth two visits.
 
 ## The treehouse shelter on Mount Kalaga
 

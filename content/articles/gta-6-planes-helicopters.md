@@ -9,9 +9,10 @@ publishedAt: '2026-11-26T23:47:45Z'
 confidence: confirmed
 targetQuery: gta 6 planes
 publishDate: '2026-11-26'
-updated: '2026-12-21'
+updated: '2026-12-23'
 lastVerified: '2026-12-21'
 updateLog:
+  - { date: '2026-12-23', note: 'Took out the exact distance for the airport trophy: just fly well clear of the airport.' }
   - { date: '2026-12-21', note: 'Settled every spot: named the Boundary Road airstrip and Rockridge Hospital, added pads and strips in the north, and dropped details we could not confirm.' }
   - { date: '2026-12-09', note: 'Rebuilt as a full guide: a checklist of the helipads, airstrips, airport and dock where guides find aircraft, plane and helicopter controls for PS5 and Xbox, landing tips, fuel, parachutes, and which planes you can keep. Re-checked the Southwind helicopter, the airport and the no-license detail against more guides.' }
   - { date: '2026-12-12', note: "Linked the new map fog guide." }
@@ -93,7 +94,7 @@ faqs:
 
 **Our pick for a first flight** is Southwind: a seaplane and a helicopter side by side, no guards, and open water in front of you if the take-off goes wrong.
 
-**Airport trophy:** stealing a passenger jet from a gate and flying about 1 km away is the hidden **Catch Me If You Can** trophy. See the [trophy list](article:gta-6-trophy-list).
+**Airport trophy:** stealing a passenger jet from a gate and flying it well clear of the airport is the hidden **Catch Me If You Can** trophy. See the [trophy list](article:gta-6-trophy-list).
 
 ## Aircraft you can fly
 

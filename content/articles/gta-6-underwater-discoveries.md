@@ -31,7 +31,7 @@ faqs:
 updated: '2026-12-23'
 lastVerified: '2026-12-23'
 updateLog:
-  - { date: '2026-12-23', note: 'Settled every open claim and corrected three spots: the Selfie Circle is off Wild Hog Point (not Vice Beach), the Trolley Car Reefs are north of Maroon Key and the Underwater Hotel is just off Key Lento''s west shore. Regrouped the list by county and added a dive route.' }
+  - { date: '2026-12-23', note: 'Settled every open claim and corrected three spots: the Selfie Circle is in Kelly County (not off Vice Beach), the Trolley Car Reefs are north of Maroon Key and the Underwater Hotel is just off Key Lento''s west shore. Regrouped the list by county and added a dive route.' }
 ---
 **Under the sea around Leonida are 33 hidden sights: shipwrecks, crashed planes, giant bones and secret labs.** Here's every one, with no story spoilers.
 
@@ -115,7 +115,7 @@ Grouped by area, starting from Key Lento, where most of them are. Directions are
 | Discovery | What it is | Where |
 | --- | --- | --- |
 | **Burg Facility 3** (Kelly County) | Underwater lab | West of **Wild Hog Point**, under a yellow platform |
-| **Selfie Circle** (Kelly County) | Ring of sunken statues | South of **Wild Hog Point**, so do it with Burg Facility 3 |
+| **Selfie Circle** (Kelly County) | Ring of sunken statues | On the seabed off the **Kelly County** coast |
 | **Kraken Sculpture** (Vice-Dale County) | Giant sculpture | Far offshore south of Gloriana Key, near the southern map edge. See [the kraken](article:gta-6-kraken) |
 | **Burg Facility 2** (Leonard County) | Underwater lab | East of **Little Hardin Island**, under a yellow platform |
 
@@ -129,7 +129,7 @@ That's **33**: 6 Kenton wrecks, 13 other wrecks and aircraft, 5 Burg facilities,
 4. **Come back through the trench** by the Ocio wreck: plane, yacht, sailboat and sailing ship.
 5. **Mile Zero trip:** Burg 4, Burg 1, the private jet, the coral farm and the galleon.
 6. **Bay trip:** the four carcasses, all shallow and quick.
-7. **Four long hauls last:** the two off Wild Hog Point together, then the Kraken Sculpture and Burg Facility 2.
+7. **Four long hauls last:** Burg Facility 3 off Wild Hog Point, the Selfie Circle, the Kraken Sculpture and Burg Facility 2.
 
 ## Burg facilities and meteorites
 

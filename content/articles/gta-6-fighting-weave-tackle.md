@@ -95,6 +95,16 @@ sources:
     url: 'https://insider-gaming.com/ten-pin-gta-6/'
     publisher: Insider Gaming
     accessed: '2026-12-12'
+  - type: reported
+    title: All GTA 6 Wrestling Moves and How to Perform Them During Combat
+    url: 'https://beebom.com/all-gta-6-wrestling-moves/'
+    publisher: Beebom
+    accessed: '2026-12-24'
+  - type: reported
+    title: GTA 6 fighting moves guide
+    url: 'https://www.gtaboom.com/gta-6-fighting-moves-guide-4e50'
+    publisher: GTA BOOM
+    accessed: '2026-12-24'
 faqs:
   - q: How do you fight in GTA 6?
     a: >-
@@ -124,7 +134,9 @@ faqs:
   - q: How do you body slam in GTA 6?
     a: >-
       In a fist fight, **hold Square** (the melee button on PS5) to do a
-      **special attack**. Jason's special attacks include a **body slam**.
+      **special attack**. Jason's special attacks include a **body slam**. If
+      you keep getting a punch, weaken them first, **grab** with **R2 / RT**,
+      then move the **left stick** and press **Square / X**.
   - q: Can you dodge punches in GTA 6?
     a: >-
       Yes. Tap **X** on PS5 (**A** on Xbox) just as an attack comes in to
@@ -166,6 +178,10 @@ faqs:
       Yes: **hold X** on PS5 (**A** on Xbox) to block. **Tap** it just as a
       punch comes in to **dodge or parry** instead, then punch to counter.
 updateLog:
+  - date: '2026-12-23'
+    note: >-
+      Added how to slam someone from a grab, for when holding the button only
+      gives you a punch.
   - date: '2026-12-20'
     note: >-
       Settled every open claim. Confirmed and stated plainly: the Xbox weapon
@@ -205,7 +221,7 @@ updateLog:
       play.
   - date: '2026-11-22'
     note: 'Added grabbing and headlock chokes, from our own play.'
-updated: '2026-12-20'
+updated: '2026-12-23'
 lastVerified: '2026-12-20'
 ---
 **In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a special attack like a body slam.** Fighting is more than mashing punch, though: you can also **grab** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for each move.
@@ -267,6 +283,12 @@ The body slam is a **special attack**:
 3. **Hold Square** (instead of tapping it) to do a special attack. Jason's special attacks include a **body slam**.
 
 When someone is **on the ground**, holding Square makes him **kick** them instead.
+
+**Keep getting a punch instead of a slam?** Do it from a **grab**:
+
+1. Land **a few punches** first. Someone at full strength can break free.
+2. Hold **R2 / RT** to grab them.
+3. Move the **left stick** and press **Square / X**. The stick direction, and whether you're in front or behind, decide which slam or throw you get.
 
 > [!TIP]
 > Special attacks are big, slow moves. Land a couple of punches or **dodge or parry** an incoming hit first, then hold Square while they're open.

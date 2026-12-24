@@ -54,7 +54,7 @@ Tick off the real ones as you see them for yourself.
 | **Bigfoot is in the game** | **Real** | Road by **Cottonmouth Lake**, south of Hamlet | From Chapter 1, look for a dead animal by the road and listen for a growl |
 | **You can be abducted by a UFO** | **Real** | Back roads of **Kelly County** near Port Gellhorn | At night, from Chapter 2, find the car with its doors open and lights flashing |
 | **There's a Ghost Ship** | **Real** | Off **Little Hardin Island**, far northeast | Find the Cursed Knife, then look out from the top of the lighthouse at night |
-| **A ghost woman haunts the back roads** | **Real** | Road north of **Bret's Killtelligence Provisions**, Lummox County | Drive it alone between 1 AM and 4 AM and watch for green fog |
+| **A ghost woman haunts the back roads** | **Real** | Road north of **Bret's Killtelligence Provisions**, Lummox County | Drive it alone, ideally between 1 AM and 4 AM, and watch for green fog |
 | **There's a portal to the old Vice City** | **Real** | **Key Lento** radio tower, then the **T.H. Power Station** | Switch on 12 substations in order and reach Reactor 2 between 7 PM and 6 AM |
 | **A secret bunker hides a tank** | **Real** | Woods near **Big Pine**, North Mariana County | Start at the Friends of Freedom memorial, Downtown Vice City, in the daytime |
 | **A road plays the GTA III theme** | **Real** | **Interstate 297**, Exit 1, south of Millport | Put your wheels on the rumble strips by the central divider |
@@ -95,7 +95,7 @@ It's part of a hidden lighthouse mystery, so sailing out on your own won't find 
 
 ### The ghost woman (La Llorona): real
 
-She's the weeping woman from Latin American folklore, and she isn't a rumor. Drive the mountain road north of **Bret's Killtelligence Provisions** in **Lummox County** between **1 AM and 4 AM**, without your partner. Your engine dies in green fog, she crawls onto the car, and then she shows up in the passenger seat. The car stays haunted for the next few nights, so don't take your favorite. How it ends, and how to get the Focus boost: [easter eggs](article:gta-6-easter-eggs).
+She's the weeping woman from Latin American folklore, and she isn't a rumor. Drive the mountain road north of **Bret's Killtelligence Provisions** in **Lummox County** at night (your best chance is **1 AM to 4 AM**), without your partner. Your engine dies in green fog, she crawls onto the car, and then she shows up in the passenger seat. The car stays haunted for the next few nights, so don't take your favorite. How it ends, and how to get the Focus boost: [easter eggs](article:gta-6-easter-eggs).
 
 ### The Gliding Man: still unsolved
 
