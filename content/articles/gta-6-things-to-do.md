@@ -6,12 +6,15 @@ answer: "Outside the story, GTA 6 has **sports and games** (pool, golf, mini gol
 category: guides
 status: published
 publishedAt: '2026-12-12T23:55:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: things to do in gta 6
 publishDate: '2026-12-12'
-lastVerified: '2026-12-15'
-related: [gta-6-100-percent-completion, gta-6-collectibles, gta-6-how-to-make-money]
+lastVerified: '2026-12-23'
+related: [gta-6-100-percent-completion, gta-6-collectibles, gta-6-how-to-make-money, gta-6-underground-hidden-places]
 sources:
+  - { type: reported, title: "GTA 6 Businesses: Only Garages for Sale", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses", publisher: "GTA Boss" }
+  - { type: reported, title: "GTA 6 stock market: is there one?", url: "https://games.gg/world-of-warcraft/guides/gta-6-stock-market-is-there-one-and-how-do-you-make-money/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 property guide: what you can and can't buy in Leonida", url: "https://egamers.io/gta-6-property-guide-what-you-can-and-cant-buy-in-leonida-at-launch/", publisher: "eGamers" }
   - { type: reported, title: "Best Things to Do in GTA 6 Outside the Main Story", url: "https://www.gtabase.com/gta-6/articles/best-things-to-do-in-gta-6-outside-main-story", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 100% Completion Checklist & Guide", url: "https://www.powerpyx.com/gta-6-100-completion-checklist/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 100% Completion Checklist and Requirements", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/", publisher: "games.gg" }
@@ -19,17 +22,15 @@ sources:
 faqs:
   - { q: "What is there to do in GTA 6 besides the story?", a: "Plenty: **pool, golf, mini golf, basketball** and **video games**, **races** of several kinds, **robberies** from corner stores up to banks, **hunting** and **fishing**, side jobs for **car buyers** and a **dive shop**, **Strangers & Freaks** encounters, **random events** and hundreds of **collectibles**." }
   - { q: "What are the best side activities for money in GTA 6?", a: "**Bank jobs** pay the most (up to about **$205,000** from a vault), then **Smash 'n' Grabs**, **gang hideouts** and **high-end cars for Randy**. Hunting Bret's **unique animals** pays about **$11,000 to $28,000** each." }
-  - { q: "Does GTA 6 have golf, darts or bowling?", a: "**Golf** and **mini golf**, yes: two full courses and three mini golf courses. **Darts and bowling** aren't playable, players report." }
+  - { q: "Does GTA 6 have golf, darts or bowling?", a: "**Golf** and **mini golf**, yes: two full courses and three mini golf courses. **Darts and bowling** aren't playable." }
   - { q: "Is there anything to do after you finish GTA 6's story?", a: "Yes. The **cheats** list opens after the story, and every activity, robbery and collectible on this page stays available, so you can keep going for **100%**." }
-  - { q: "Can you buy businesses or play the stock market in GTA 6?", a: "Not as far as players have found. Your money goes on **guns, clothes, tattoos, garages, car registration** and **upgrades** instead." }
+  - { q: "Can you buy businesses or play the stock market in GTA 6?", a: "No. The only property for sale is **garages**, and there's no share trading. Your money goes on **guns, clothes, tattoos, garages, car registration** and **upgrades** instead." }
 updateLog:
+  - { date: '2026-12-23', note: 'Settled every open claim, corrected Randy''s Wish List pay (up to $31,250 for one car with its bonus) and added a pick-by-chapter table and picks by how much time you have.' }
   - { date: "2026-12-15", note: "Added the Map → Activities list from our own screenshot." }
-updated: '2026-12-15'
+updated: '2026-12-23'
 ---
 **GTA 6's story is long, but Leonida has even more to do around it.** Here's the best of it in one place: every activity, race, robbery, side job and collectible we cover, how each one starts, what it pays and where our full guide is, with no story spoilers.
-
-> [!REPORTED]
-> Counts, prices and unlock chapters come from our own guides, each built from several players' guides (sources on each page). Where an activity unlocks through the story we give the chapter or say "as you progress the story". Nothing here describes what happens in a mission.
 
 ## Quick picks
 
@@ -40,6 +41,22 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 - **Best for driving:** the [40 unique races](article:gta-6-unique-races) and [stunt jumps](article:gta-6-stunt-jumps).
 - **Best early freebies:** a free rocket launcher and other guns in Chapter 1: [free unique weapons](article:gta-6-free-unique-weapons).
 - **Best surprise:** [random events](article:gta-6-random-events) and **Strangers & Freaks**: just drive around.
+
+## What to do in each chapter
+
+| Chapter | Newly open | Do this first |
+| --- | --- | --- |
+| **1** | Fishing, scuba diving, golf, hoops, free weights, Kenton's dive jobs | Grab the free rocket launcher, then dive for Kenton |
+| **2** | Hunting, stick-ups, pawn shops, Moses's car jobs | Meet Bret and start his hunting lists |
+| **3** | Vice City: street races, jewelry stores, Payday Loans, small banks, Randy's list, gyms | Get a gym membership and try a jewelry store |
+| **4** | Bank vaults | Rob your first vault near the end of the chapter |
+| **After the story** | Cheats | Clean up your 100% list |
+
+## If you only have...
+
+- **10 minutes:** one [stick-up](article:gta-6-rob-stores-stick-ups), a few [stunt jumps](article:gta-6-stunt-jumps), or a [pool](article:gta-6-activities-pool-basketball-gym) game.
+- **30 minutes:** a round of [golf](article:gta-6-golf), one [drone race](article:gta-6-drone-races-top-fun) spot, or a [gang hideout](article:gta-6-illegal-operations-safe-codes).
+- **A whole evening:** one of [Kenton's treasure sets](article:gta-6-scuba-gear-diving), a [Bret hunting list](article:gta-6-bret-target-decks-unique-animals), or a run of [bank vaults](article:gta-6-bank-vaults-armored-trucks).
 
 ## Sports, games and downtime
 
@@ -92,8 +109,8 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Payday Loans** | **7 stores**, from **Chapter 3** | About **$2,000–25,000** each | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
 | **Illegal Operations** | **39 gang hideouts**: Map → Robberies → Targets | Cash, safes and valuables | [Hideouts and safe codes](article:gta-6-illegal-operations-safe-codes) |
 | **Bank jobs** | **14 small banks** (Chapter 3) and **8 vaults** (Chapter 4) | Up to about **$205,000** from a vault | [Bank vaults](article:gta-6-bank-vaults-armored-trucks) |
-| **Car jobs** | **Moses** (Chapter 2) and **Randy** (Chapter 3) | Cash per car; Randy's Wish List cars pay up to about **$20,000** | [Stealing cars](article:gta-6-how-to-steal-cars), [fences](article:gta-6-fence-stolen-goods) |
-| **Random events** | About **560 spots** players have mapped | Cash, guns, free cars | [Random events](article:gta-6-random-events) |
+| **Car jobs** | **Moses** (Chapter 2) and **Randy** (Chapter 3) | Cash per car; one of Randy's [Wish List](article:gta-6-randys-wish-list) cars pays **$31,250** with its bonus | [Stealing cars](article:gta-6-how-to-steal-cars), [fences](article:gta-6-fence-stolen-goods) |
+| **Random events** | All over the map: just drive around | Cash, guns, free cars | [Random events](article:gta-6-random-events) |
 | **Strangers & Freaks** | Odd characters you meet while exploring | A trophy for **8 strands**; count toward 100% | [Trophy list](article:gta-6-trophy-list) |
 
 Stolen loot from all of these goes to a **fence**: see [where to sell stolen goods](article:gta-6-fence-stolen-goods). More ways to earn: [how to make money](article:gta-6-how-to-make-money).
@@ -121,4 +138,4 @@ Everything that counts for 100% is in one list: [100% completion](article:gta-6-
 
 ## Things that aren't in the game
 
-So you don't go looking: players report **no playable darts or bowling**, **no buying cars** (you steal and register them: see [how to keep a car](article:gta-6-how-to-steal-cars#keeping-a-car-you-take)), **no pet to keep** ([pets](article:gta-6-pets-dogs)), and no guide has found **businesses to buy** or a **stock market**.
+So you don't go looking: there are **no playable darts or bowling**, **no buying cars from a dealer** (you steal and register them: see [how to keep a car](article:gta-6-how-to-steal-cars#keeping-a-car-you-take)), **no pet to keep** ([pets](article:gta-6-pets-dogs)), **no businesses or houses to buy** (only [garages](article:gta-6-garages-properties)) and **no stock market**.

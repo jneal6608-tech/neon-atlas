@@ -6,11 +6,14 @@ answer: "From **Chapter 2**, drive the back roads **northwest of the Starlet Mot
 category: guides
 status: published
 publishedAt: '2026-12-14T23:52:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 ufo location
 publishDate: '2026-12-14'
-related: [gta-6-easter-eggs, gta-6-waink-scan-locations, gta-6-gyms-strength-cardio-focus]
+related: [gta-6-easter-eggs, gta-6-waink-scan-locations, gta-6-gyms-strength-cardio-focus, gta-6-underground-hidden-places]
 sources:
+  - { type: reported, title: "GTA 6 UFO and Alien Questline Guide", url: "https://conquestcapped.com/guides/gta-6/ufo-alien/", publisher: "ConquestCapped" }
+  - { type: reported, title: "GTA 6 Alien Dreams Quest Guide", url: "https://playday.one/2026/11/23/gta-6-alien-quest-walkthrough/", publisher: "DayOne" }
+  - { type: reported, title: "GTA 6 Alien UFO Quest: Location, Dream Codes and Walkthrough", url: "https://rankedboost.com/gta/alien-quest/", publisher: "RankedBoost" }
   - { type: reported, title: "GTA 6 UFO Mission: Start Location and Stat Upgrades", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-ufo-abduction", publisher: "GTA Boss" }
   - { type: reported, title: "GTA 6: Full Alien UFO questline walkthrough", url: "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/", publisher: "VGC" }
   - { type: reported, title: "How to find GTA 6's alien", url: "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/", publisher: "PC Gamer" }
@@ -20,19 +23,21 @@ sources:
   - { type: reported, title: "Where to Find the UFO Encounter in GTA 6", url: "https://insider-gaming.com/where-to-find-ufo-in-gta-6-explained/", publisher: "Insider Gaming" }
   - { type: reported, title: "UFO Easter egg", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/", publisher: "Dexerto" }
 faqs:
-  - { q: "Where is the UFO in GTA 6?", a: "On the back roads **northwest of the Starlet Motel** in Port Gellhorn, **Kelly County**, late at night from **Chapter 2**. Look for a roadside car with its **doors open and lights flashing**; it can also appear on other quiet Kelly County roads." }
+  - { q: "Where is the UFO in GTA 6?", a: "On the back roads **northwest of the Starlet Motel** in Port Gellhorn, **Kelly County**, late at night from **Chapter 2**. Look for a roadside car with its **doors open and lights flashing**; it also appears on other quiet Kelly County roads." }
   - { q: "Why won't the GTA 6 UFO spawn?", a: "Go **alone** (no partner), go **late at night** (after midnight, ideally after 2 AM) and be in **Chapter 2** or later. Even then the car doesn't spawn every night, so sleep and try again." }
   - { q: "What is the alien keypad code in GTA 6?", a: "It changes between saves. Count the **bars in each of the four columns** above the keypad in the dream, left to right, and use the same four digits at the base." }
   - { q: "What do you get for the GTA 6 alien quest?", a: "The **The Truth Is Out There** trophy after the abduction, and **permanent boosts to max Health, Stamina and Focus** when you finish all three parts." }
-  - { q: "Where is the alien base in GTA 6?", a: "An abandoned, fenced-off compound by a **radio tower** near **Southpoint Airfield**, **south of Hamlet** in Mariana County." }
+  - { q: "Where is the alien base in GTA 6?", a: "An abandoned, fenced-off compound by a **radio tower** near **Southpoint Airfield**, **south of Hamlet** and just north of the bridge to **Shoeless Keys**." }
+  - { q: "How do you solve the alien light panel in GTA 6?", a: "Work **right to left**. Press button 4 until light 4 is the finished color, then button 3 for light 3, button 2 for light 2 and button 1 for light 1. Then pull the lever. It works from any starting lights." }
+updated: '2026-12-23'
+lastVerified: '2026-12-23'
+updateLog:
+  - { date: '2026-12-23', note: 'Settled every open claim. Added a right-to-left method that solves the light panel from any start, and a fix table for when the car or dream won''t appear. Corrected counties: Capri is in Mariana County and Ambrosia is in Kelly County. Bud is a separate encounter; the roadside car is what starts the quest.' }
 ---
 **GTA 6 hides a full alien quest in three parts, and finishing it gives you a stat boost no gym can.** Here's how to start it, every puzzle answer and where the base is, with no story spoilers.
 
 > [!CONFIRMED]
-> The quest starts from **Chapter 2** with a **roadside car (doors open, lights flashing)** on the back roads of **Kelly County** near Port Gellhorn, **at night**. The base is the compound **south of Hamlet**, and finishing it **permanently raises max Health, Stamina and Focus**. The **The Truth Is Out There** trophy comes from the abduction in Part 1.
-
-> [!REPORTED]
-> The exact start time, the light-puzzle presses and who gets the stat boost are reported, and guides differ on them (details below). The keypad code is **different between saves**.
+> The quest starts from **Chapter 2** with a **roadside car (doors open, lights flashing)** on the back roads of **Kelly County** near Port Gellhorn, **at night**. The base is the compound **south of Hamlet**, and finishing it **permanently raises max Health, Stamina and Focus**. The **The Truth Is Out There** trophy comes from the abduction in Part 1. The keypad code is **different between saves**, so count your own.
 
 ## At a glance
 
@@ -40,43 +45,70 @@ faqs:
 | --- | --- |
 | **Unlocks** | **Chapter 2** onward |
 | **Start** | Roadside car **northwest of the Starlet Motel**, Port Gellhorn, Kelly County |
-| **Time** | Late at night. GTA Boss says from about **midnight**; PowerPyx, Gfinity and FinalBoss say **after 2 AM** |
+| **Time** | Late at night. Your best chance is **after 2 AM** |
 | **Who** | **Jason or Lucia, alone**. With your partner along, it won't trigger |
 | **Parts** | 3: the abduction, a dream, the base |
 | **Trophy** | **The Truth Is Out There** (Bronze, hidden), at the end of Part 1 |
 | **Reward** | **Permanent max Health, Stamina and Focus** after Part 3 |
-| **Money** | None reported |
 
 ## Part 1: find the UFO
 
-1. **Save first** in free roam (FinalBoss's tip), then leave your partner behind.
-2. Go to the back roads **northwest of the Starlet Motel** after midnight, ideally after **2 AM**. GTA Boss points to a dirt pull-off by a **trail sign** west of the motel.
-3. Look for a parked car with its **doors open** and **lights flickering**. Your own headlights flicker when you're close (Insider Gaming). VGC and PC Gamer found it on other quiet roads too: east of Port Gellhorn and north of **Capri**, both in Kelly County.
+1. **Save first** in free roam, then leave your partner behind.
+2. Go to the back roads **northwest of the Starlet Motel** after midnight, ideally after **2 AM**. Start with the dirt road that runs west from the motel.
+3. Look for a parked car with its **doors open** and **lights flickering**. Your own headlights **flicker when you're close**. It also turns up on other quiet roads around Port Gellhorn, so drive a loop if the first road is empty.
 4. **No car?** It doesn't spawn every night. Drive off, **sleep** to the next night and check again.
-5. Follow the **trail of clothes** up the path into the woods. Use your **flashlight**, or **Focus** (L3 + R3, PC Gamer says), to see them in the dark.
+5. Follow the **trail of clothes** up the path into the woods. Use your **flashlight**, or **Focus** (L3 + R3), to see them in the dark.
 6. Head for the **bright blue light** and let the scene play. Agree to help, then walk **back to the car**.
 7. You're abducted and wake up **three in-game days** later. **The Truth Is Out There** unlocks.
 
-**Bud first?** Insider Gaming met a man shouting at the sky from his pickup in the same countryside before the UFO appeared. He's a separate encounter (below), and guides don't say you need him to start the quest.
+**Do you need to talk to Bud?** No. **Bud** is the man on a dirt road who shouts at the sky about aliens. He's a separate encounter in the same countryside. The quest starts at the **roadside car**, whether you've met him or not.
+
+### The car or the dream won't appear?
+
+| Problem | Fix |
+| --- | --- |
+| No car at all | Go **alone**, in **Chapter 2** or later, and wait until after **2 AM** |
+| Still no car | It doesn't spawn every night. Drive out of the area, sleep and come back |
+| A parked car, but nothing happens | The right one has its **doors open** and **lights flashing** |
+| You slept and had no dream | Sleep as the **same character** who was abducted, on more than one night |
+| The keypad at the base says no | Finish the dream first, and use **your own** code |
 
 ## Part 2: the dream
 
 Sleep at a safehouse **as the character who was abducted**. It can take a few nights (or a few story missions) before the dream starts.
 
 1. **White room:** walk into the **black oval doorway**.
-2. **Egg room:** **crouch and move slowly**. Eggs glow blue when you're near and **yellow** when you're too close; a yellow egg that bursts sends you back to the start (pick Continue, not Give Up). GTA Boss says the crossing takes about two minutes.
+2. **Egg room:** **crouch and move slowly**. Eggs glow blue when you're near and **yellow** when you're too close; a yellow egg that bursts sends you back to the start (pick Continue, not Give Up).
 3. **Planet room:** inspect the small **Earth globe**. Spin and zoom it: it shows the Part 3 site (a run-down building by a **lattice radio tower**, near a highway bridge, a **toll station** across the water and a small **airfield**).
-4. **Keypad:** above it are **four columns of horizontal bars**. Count each column **left to right**; that's your four-digit code. **Write it down**: you need it again in Part 3. Guides got different codes (2314, 2431, 3124), so count your own.
-5. **Light panel:** get all **four lights** to the same final color, then pull the **lever** on the left. GTA Boss says pressing buttons **4, 3, 4, 3, 1** (numbered left to right) does it. VGC explains why: button 1 changes light 1, button 2 lights 1 and 2, button 3 lights 2 and 3, button 4 lights 3 and 4, and each light goes off → red → final color.
+4. **Keypad:** above it are **four columns of horizontal bars**. Count each column **left to right**; that's your four-digit code. **Write it down**: you need it again in Part 3. A code from someone else's video won't work.
+5. **Light panel:** get all **four lights** to the same final color, then pull the **lever**. See the method just below.
 6. **Three doors:** take the **milk bottle** from the **left** room (the one with cows), **skip the middle** room (it hurts you) and put the bottle in the **machine** in the **right** room. You wake up.
 
-GTA Boss says waking adds an **Exploration** objective to find the place, with **no map marker**.
+### The light panel, solved from any start
+
+Each button changes its own light **and the one to its left**. Every press moves a light one step: off → middle color → finished color → off.
+
+| Button (left to right) | Lights it changes |
+| --- | --- |
+| **1** | 1 |
+| **2** | 1 and 2 |
+| **3** | 2 and 3 |
+| **4** | 3 and 4 |
+
+So work **right to left**, because no button touches a light to its right:
+
+1. Press **4** until light 4 is finished.
+2. Press **3** until light 3 is finished.
+3. Press **2** until light 2 is finished.
+4. Press **1** until light 1 is finished, then pull the lever.
+
+**Skip a button if its light is already finished.** Pressed the wrong one? Don't restart: just begin again from button 4.
 
 ## Part 3: the base
 
-**Where:** the abandoned, fenced compound by a radio tower near **Southpoint Airfield**, **south of Hamlet** (Mariana County), on the road north from **Key Lento**. You must finish Parts 1 and 2 first, or the keypad won't work. Your partner can come along for this part.
+**Where:** the abandoned, fenced compound by a radio tower near **Southpoint Airfield**, **south of Hamlet**. Driving north from **Key Lento**, look **left** as the **Shoeless Keys** bridge ends. You must finish Parts 1 and 2 first, or the keypad won't work. Your partner can come along for this part.
 
-1. **Get in:** climb or jump the fence (a truck or van helps, VGC says), shoot the padlock or ram the gate (PC Gamer). Then climb the **ladder** on the outside wall to the roof and drop through the **hatch**, or kick in the **double doors**. Leave a door open for the way out.
+1. **Get in:** climb or jump the fence (parking a truck or van against it helps), shoot the padlock or ram the gate. Then climb the **ladder** on the outside wall to the roof and drop through the **hatch**, or kick in the **double doors**. Leave a door open for the way out.
 2. **Keypad:** at the bottom of the **red-lit stairs**, enter your **dream code**. Take the **elevator** down and follow the tunnel.
 3. **Control room:** solve the **same light panel** as the dream and pull the lever.
 4. **Same three doors:** milk from the **left**, skip the **middle**, bottle into the machine in the **right** room.
@@ -87,24 +119,21 @@ GTA Boss says waking adds an **Exploration** objective to find the place, with *
 
 | Reward | When | Notes |
 | --- | --- | --- |
-| **The Truth Is Out There** (Bronze, hidden) | End of Part 1 | GTA Boss: 5G on Xbox |
+| **The Truth Is Out There** (Bronze, hidden) | End of Part 1 | Also an Xbox achievement |
 | **Max Health up** | End of Part 3 | Permanent |
 | **Max Stamina up** | End of Part 3 | Permanent |
-| **Max Focus up** | End of Part 3 | Permanent. GTA Boss says the three go **past what normal training reaches** |
+| **Max Focus up** | End of Part 3 | Permanent |
 
-**Who gets the boost?** Guides disagree. VGC says **both Jason and Lucia** get it; GTA Boss says a partner who tags along for Part 3 **doesn't**. To be safe, do Part 3 as the character who was abducted. For other ways to raise stats, see [gyms, Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
+**Do Part 3 as the character who was abducted**, so the boost goes to the one you've been playing. For other ways to raise stats, see [gyms, Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
 
 ## Other UFO and alien secrets
 
 <!-- checklist -->
 | Secret | Where | What you get |
 | --- | --- | --- |
-| **Bud the UFO believer** | A pickup by the road in the **Port Gellhorn countryside**, Kelly County, at night. Dexerto maps **12** possible spots | A random encounter. Meet him again and he leads you to a crash site in the hills (Dexerto) |
-| **UFO van abduction** | Countryside road on the edge of **Ambrosia**, Lummox County, at night | A short scene with a UFO and a van (Dexerto) |
-| **UFO snipers** | Top deck of the car park by the **Aichi condominiums**, **Washington Beach**, Vice City, at night | Dexerto says the three nearby rooftops each have a **unique rifle** to take |
+| **Bud the UFO believer** | A dirt road in the **Port Gellhorn countryside**, Kelly County, at night | A random encounter: be friendly and he tells you what he saw |
 | **Unidentified Animal Pen (UAP)** | The **UFO-shaped barn** behind a light-blue house on Kingston Rd, **Watson Bay** | A WAiNK landmark scan: see [WAiNK scan locations](article:gta-6-waink-scan-locations) |
 
-These three night encounters come from Dexerto's encounter map only, so treat their exact spots as reported. Note that Dexerto's own UFO page gives a fixed keypad code and a 2 PM start; other guides say the code varies and the quest runs late at night.
 
 ## Tips
 
