@@ -40,7 +40,7 @@ faqs:
   - { q: "Can you own a dog in GTA 6?", a: "No. You can pet, praise and feed the dogs and cats you meet, but you can't adopt one. **Dolores**, Jason's snake, is the only pet in the game." }
   - { q: "Is the kraken real in GTA 6?", a: "It's there, but it isn't alive. It's a metal **sculpture** around a sunken ship south of **Gloriana Key**, and it can't attack you." }
   - { q: "Are there Hidden Packages in GTA 6?", a: "Not as a collectible. The game's **Progress → Collections** screen has no list for them. There are loose stashes of cash and goods to find instead." }
-  - { q: "Is GTA 6 update 1.004 real?", a: "No official update with that number had come out by **December 22, 2026**. The newest one is the **December 8** patch, version **01.003.001**." }
+  - { q: "Is GTA 6 update 1.004 real?", a: "No official update with that number had come out by **December 23, 2026**. The newest one is the **December 8** patch, version **01.003.001**." }
 ---
 **Leonida is full of wild stories, and a surprising number of them are true.** Here are the big GTA 6 myths with a plain verdict for each: real or fake, where to go and how to see it for yourself. No story spoilers.
 
@@ -76,6 +76,7 @@ And the ones that aren't true:
 | **Hidden Packages are back** | **Fake** | Open Progress → Collections: there's no list for them |
 | **There's a full first-person mode** | **Fake** | Only a few actions give you that view |
 | **You can play it on PC** | **Fake** | PS5 and Xbox Series X/S only |
+| **Snow or a Christmas update is in Vice City** | **Fake** | The snowy clips use a mod menu. [Details](article:gta-6-patch-notes-updates) |
 | **Update 1.004 is out** | **Fake** | The newest version is 01.003.001, from December 8 |
 
 ## Creatures and ghosts
@@ -146,7 +147,7 @@ You get a first-person view when you aim down a scope or raise your phone while 
 
 ### Play on PC or install update 1.004
 
-GTA 6 is on **PS5 and Xbox Series X/S** only, so treat any PC download as a scam: [is GTA 6 on PC?](article:is-gta-6-on-pc) And as of December 22, 2026 there's no official update numbered 1.004. How to check your version: [patch notes](article:gta-6-patch-notes-updates).
+GTA 6 is on **PS5 and Xbox Series X/S** only, so treat any PC download as a scam: [is GTA 6 on PC?](article:is-gta-6-on-pc) And as of December 23, 2026 there's no official update numbered 1.004. How to check your version: [patch notes](article:gta-6-patch-notes-updates).
 
 ## How to spot a fake GTA 6 clip
 

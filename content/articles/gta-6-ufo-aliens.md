@@ -95,7 +95,7 @@ Each button changes its own light **and the one to its left**. Every press moves
 | **3** | 2 and 3 |
 | **4** | 3 and 4 |
 
-So work **right to left**, because no button touches a light to its right:
+If the panel is dark, press the **big button on the right** first. Then work **right to left**, because no button touches a light to its right:
 
 1. Press **4** until light 4 is finished.
 2. Press **3** until light 3 is finished.

@@ -322,9 +322,9 @@
     "PowerPyx"
    ],
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20",
+   "lastChecked": "2026-12-23",
    "status": "pending",
-   "why": "One source"
+   "why": "One source Bank and vault ranges confirmed on gta-6-bank-vaults-armored-trucks; the pawn/jewelry part was not rechecked"
   },
   {
    "page": "gta-6-rob-stores-stick-ups",
@@ -428,9 +428,9 @@
     "AltChar"
    ],
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20",
+   "lastChecked": "2026-12-23",
    "status": "pending",
-   "why": "One source per detail"
+   "why": "One source per detail The $10,000 truck tip after two Payday jobs is on gta-6-bank-vaults-armored-trucks; the $1,000 tip part was not rechecked"
   },
   {
    "page": "gta-6-rob-stores-stick-ups",
@@ -1452,9 +1452,9 @@
     "games.gg"
    ],
    "added": "2026-12-21",
-   "lastChecked": "2026-12-21",
-   "status": "pending",
-   "why": "Two sources; also on gta-6-gyms-strength-cardio-focus"
+   "lastChecked": "2026-12-23",
+   "status": "published",
+   "why": "Now on gta-6-gyms-strength-cardio-focus"
   },
   {
    "page": "gta-6-eat-sleep-fitness",
@@ -1710,9 +1710,9 @@
     "GTABase"
    ],
    "added": "2026-12-21",
-   "lastChecked": "2026-12-21",
-   "status": "pending",
-   "why": "Two sources (GTABase only generally)"
+   "lastChecked": "2026-12-23",
+   "status": "published",
+   "why": "Now on gta-6-randys-wish-list"
   },
   {
    "page": "gta-6-fence-stolen-goods",
@@ -1838,9 +1838,9 @@
     "GTABase"
    ],
    "added": "2026-12-21",
-   "lastChecked": "2026-12-21",
-   "status": "pending",
-   "why": "Fewer than three clear sources"
+   "lastChecked": "2026-12-23",
+   "status": "published",
+   "why": "Now on gta-6-randys-wish-list"
   },
   {
    "page": "gta-6-vehicle-trackers",
@@ -1864,9 +1864,9 @@
     "GTABase"
    ],
    "added": "2026-12-21",
-   "lastChecked": "2026-12-21",
-   "status": "pending",
-   "why": "They count different parts; gta-6-randys-wish-list explains it and still names sources to readers"
+   "lastChecked": "2026-12-23",
+   "status": "published",
+   "why": "22 names on the list, 19 to deliver; on gta-6-randys-wish-list"
   },
   {
    "page": "gta-6-how-to-sell-cars",
@@ -2113,9 +2113,9 @@
     "Dexerto ($10,000)"
    ],
    "added": "2026-12-21",
-   "lastChecked": "2026-12-21",
-   "status": "pending",
-   "why": "Three agree but Dexerto lists $10,000; owner can check the WAiNK card"
+   "lastChecked": "2026-12-23",
+   "status": "published",
+   "why": "$21,250 plus $10,000 bonus; Dexerto alone lists $10,000, possibly the bonus"
   },
   {
    "page": "gta-6-editions-standard-vs-ultimate",
@@ -3829,6 +3829,831 @@
    "lastChecked": "2026-12-22",
    "status": "pending",
    "why": "One source"
+  },
+  {
+   "page": "gta-6-randys-wish-list",
+   "claim": "Payouts: Baller ST-D $7,050, Windsor Drop $7,100, Banshee $3,150, Paragon $14,755, Mamba about $12,025-12,110",
+   "sources": [
+    "GTA BOOM",
+    "NiaMeowDB",
+    "PowerPyx"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Under three sources, or figures conflict (PowerPyx gives $20,200 for the Baller)"
+  },
+  {
+   "page": "gta-6-randys-wish-list",
+   "claim": "Thrax pays $31,510 or $17,480",
+   "sources": [
+    "PowerPyx",
+    "GTABase",
+    "GTA BOOM"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Sources conflict; owner can check the WAiNK card"
+  },
+  {
+   "page": "gta-6-randys-wish-list",
+   "claim": "Neon, Carbonizzare and Cypher can still be delivered though crossed off",
+   "sources": [
+    "AlcastHQ"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-randys-wish-list",
+   "claim": "Randy pays the list price only once per model; unread texts stall his tips",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-randys-wish-list",
+   "claim": "Hellfire spawns at the raceway or at a Capri hotel",
+   "sources": [
+    "GTA Boss",
+    "PowerPyx"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Sources conflict"
+  },
+  {
+   "page": "gta-6-randys-wish-list",
+   "claim": "Toros in the hexagonal showroom; Tempesta and Furia on Vespucci",
+   "sources": [
+    "PowerPyx"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-randys-wish-list",
+   "claim": "Ten list cars appear at the Ocean View Poolside Bar",
+   "sources": [
+    "AlcastHQ"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-randys-wish-list",
+   "claim": "Let your partner drive the target car while you follow by RydeMe",
+   "sources": [
+    "AlcastHQ",
+    "GTA BOOM"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-pay-n-spray-mod-shops",
+   "claim": "Respray costs about $100 or $200; a repair example cost $725",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Figures differ; owner can check"
+  },
+  {
+   "page": "gta-6-pay-n-spray-mod-shops",
+   "claim": "Pro Build Retro Build prices $1,535 and $2,730",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-pay-n-spray-mod-shops",
+   "claim": "Euroform roll cage and Street Racing Setup; One-Eyed Willie's bash bars",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-pay-n-spray-mod-shops",
+   "claim": "A good car pays $4,000 or more",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-bank-vaults-armored-trucks",
+   "claim": "A street armored truck pays $9,720-$21,600",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "gmtreks claims $75,000+"
+  },
+  {
+   "page": "gta-6-bank-vaults-armored-trucks",
+   "claim": "Showing a rifle or shotgun raises guard alert; medium Lombank #21 is by a dock",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-bank-vaults-armored-trucks",
+   "claim": "Returning to a bank too soon pays less",
+   "sources": [
+    "ConquestCapped"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-bank-vaults-armored-trucks",
+   "claim": "Teller drawers at Lombank Downtown hold $7,000-9,000",
+   "sources": [
+    "Insider Gaming"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-bank-vaults-armored-trucks",
+   "claim": "Only Gruppe Sechs vans lead to vaults",
+   "sources": [
+    "AlcastHQ"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-best-guns",
+   "claim": "Smaller Ammu-Nation-style shops (Pawn & Gun in Port Gellhorn, Zenon's) stock the DSG and KZ-59",
+   "sources": [
+    "allthings.how"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-best-guns",
+   "claim": "Purchase counts that unlock guns: FF-50 13, FF-SR 8, PD-90 13",
+   "sources": [
+    "Beebom"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-best-guns",
+   "claim": "1922 has a 36-round magazine; KZ-59 has a 100-round drum",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-gyms-strength-cardio-focus",
+   "claim": "Ajax Gym is in Oldby Island or Washington Beach",
+   "sources": [
+    "games.gg",
+    "Magic Game World",
+    "Consolyte",
+    "Power Up Gaming",
+    "TechWiser"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Sources conflict; owner can check the map"
+  },
+  {
+   "page": "gta-6-gyms-strength-cardio-focus",
+   "claim": "Protein halves recovery; the Starlet Motel pool has a gym",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-gyms-strength-cardio-focus",
+   "claim": "Stats drop if you stop training; Jason has a bike under his house",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-gyms-strength-cardio-focus",
+   "claim": "Lightning-bolt icons mark gym machines",
+   "sources": [
+    "Beebom"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-wymans-cars",
+   "claim": "Deviant pays $1,000 or $1,500",
+   "sources": [
+    "Push Square",
+    "PowerPyx",
+    "MetaForge",
+    "GamesRadar+"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Three say $1,000, GamesRadar+ says $1,500"
+  },
+  {
+   "page": "gta-6-wymans-cars",
+   "claim": "Pay per ordinary scan is $50, $125 or $150",
+   "sources": [
+    "GTABase",
+    "MetaForge"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Sources conflict"
+  },
+  {
+   "page": "gta-6-wymans-cars",
+   "claim": "Registration costs $100",
+   "sources": [
+    "Push Square",
+    "MetaForge"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-wymans-cars",
+   "claim": "A Chapter 4 bug can stop his payment",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-pre-load-guide",
+   "claim": "Installed size is 210.5 GB on PS5; size after the latest patches",
+   "sources": [
+    "GamesRadar+"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source; owner can check PS5 storage"
+  },
+  {
+   "page": "gta-6-underwater-discoveries",
+   "claim": "The Huntress has an autopilot",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-underwater-discoveries",
+   "claim": "The Arras Bullhead comes from Kenton's first job",
+   "sources": [],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "No agreement found"
+  },
+  {
+   "page": "gta-6-underwater-discoveries",
+   "claim": "A Burg safe holds a meteorite, with its code in a staff email",
+   "sources": [],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "No agreement found"
+  },
+  {
+   "page": "gta-6-underwater-discoveries",
+   "claim": "The Underwater Hotel can be found without scuba gear",
+   "sources": [
+    "Map Master"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-ufo-aliens",
+   "claim": "Whether both characters get the stat boost",
+   "sources": [
+    "GTA Boss",
+    "VGC"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "GTA Boss says only the one who finishes; VGC says both"
+  },
+  {
+   "page": "gta-6-ufo-aliens",
+   "claim": "Earliest hour the car appears: 10 PM, midnight or 2 AM",
+   "sources": [
+    "ConquestCapped",
+    "GTA Boss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Sources conflict"
+  },
+  {
+   "page": "gta-6-ufo-aliens",
+   "claim": "UFO van scene near Ambrosia and snipers at the Aichi condominiums",
+   "sources": [
+    "Dexerto",
+    "ConquestCapped"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-underground-hidden-places",
+   "claim": "The Balsero trailer armory can be looted in Chapter 1",
+   "sources": [
+    "u7buy (says early game)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "No source tested it in Chapter 1; owner can check"
+  },
+  {
+   "page": "gta-6-underground-hidden-places",
+   "claim": "Hidden Party Cave and Mine Entrance near Forest Mill Road, Mount Kalaga",
+   "sources": [
+    "LibertyCity map"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-underground-hidden-places",
+   "claim": "The treehouse shelter card is Lexi Campbell (Bronze), Jack of Hearts set",
+   "sources": [
+    "games.gg",
+    "Power Up Gaming"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Two sources; page says only collectible card. port-gellhorn-collectibles puts a Lexi Campbell card at the drive-in"
+  },
+  {
+   "page": "gta-6-underground-hidden-places",
+   "claim": "Frampton Islands bunker entrance: headland just east of Partridge Bay, or the eastern island",
+   "sources": [
+    "GTA BOOM",
+    "Magic Game World"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Page says northern tip of the Frampton Islands; owner can pin it"
+  },
+  {
+   "page": "gta-6-no-flusher-tags",
+   "claim": "The hideout group chat only starts from Chapter 3",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-no-flusher-tags",
+   "claim": "The mansion's street: Sabal Circle, second house on the right, or Savile Circle",
+   "sources": [
+    "GTA Boss",
+    "games.gg",
+    "Insider Gaming"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree"
+  },
+  {
+   "page": "gta-6-no-flusher-tags",
+   "claim": "Modding Andrew Node's Thrax turns it into a normal Thrax",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-no-flusher-tags",
+   "claim": "The No Flusher and Peewees progress tabs stay locked until the first scan",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-drone-races-top-fun",
+   "claim": "Entry fee is $250 a go",
+   "sources": [
+    "Vandal"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-drone-races-top-fun",
+   "claim": "Cash prize $750 / $1,500 / $3,000",
+   "sources": [
+    "GTA Wiki",
+    "games.gg (says no cash reward)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree"
+  },
+  {
+   "page": "gta-6-drone-races-top-fun",
+   "claim": "Hold Square / X to restart, Circle / B to quit",
+   "sources": [
+    "Vandal"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-drone-races-top-fun",
+   "claim": "Trial 2 is open from the start, or opens after trial 1",
+   "sources": [
+    "PowerPyx",
+    "Vandal",
+    "GTA Wiki"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree"
+  },
+  {
+   "page": "gta-6-1010-murals",
+   "claim": "Registering the 1010 Cheetah costs $32,750",
+   "sources": [
+    "games.gg",
+    "Beebom"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "GamesRadar+ says it is free once driven out"
+  },
+  {
+   "page": "gta-6-1010-murals",
+   "claim": "You also unlock an Artist 1010 livery for other cars",
+   "sources": [
+    "Hold to Reset",
+    "Shacknews"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-1010-murals",
+   "claim": "A base jump starts on the Piker building's roof",
+   "sources": [
+    "GamesRadar+"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-meditation-spots",
+   "claim": "The trophy does not need the Chapter 1 house meditation",
+   "sources": [
+    "PowerPyx",
+    "Beebom (unsure)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree"
+  },
+  {
+   "page": "gta-6-meditation-spots",
+   "claim": "A weed stash is in ruins by a meditation spot in Moreau",
+   "sources": [
+    "player comments"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "no trusted source"
+  },
+  {
+   "page": "gta-6-waink-scan-locations",
+   "claim": "AHOL starter spots: SW 4th St Tequesta, J&M Multi Services, Euroform Automotive, NE 10th St and Mirimar Dr, Cirque de Cuisine",
+   "sources": [
+    "FinalBoss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-study-animals-binoculars",
+   "claim": "Oceanarium animals do not count, unlike the zoos",
+   "sources": [
+    "Gfinity"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-study-animals-binoculars",
+   "claim": "Roadside zoo in Emerald Springs with tiger, chimpanzee, macaque, alligator and macaw",
+   "sources": [
+    "Gfinity"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-study-animals-binoculars",
+   "claim": "Rattlesnakes west of LTF Airfield; cats around the Starlet Motel",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-study-animals-binoculars",
+   "claim": "Some species (Bengal tiger, chimpanzee, macaques) are zoo-only",
+   "sources": [
+    "Gfinity"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-luxury-watches",
+   "claim": "18 watches go to Jason and 16 to Lucia",
+   "sources": [
+    "Beebom",
+    "games.gg (table gives 17 and 17)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree on the Elite"
+  },
+  {
+   "page": "gta-6-luxury-watches",
+   "claim": "Octane 'Elite' at Palmer Fishing Warehouse: Gold & Green for Jason or Gold & Black for Lucia",
+   "sources": [
+    "Beebom",
+    "games.gg",
+    "GTABase"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree"
+  },
+  {
+   "page": "gta-6-luxury-watches",
+   "claim": "Yasmani's Novak watch pays $23,500 and the tip costs $5,000",
+   "sources": [
+    "MetaForge"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "one source"
+  },
+  {
+   "page": "gta-6-ghost-ship-lighthouse",
+   "claim": "Exact start hour: 10 PM or midnight",
+   "sources": [
+    "Vice",
+    "PC Games",
+    "VGC",
+    "Push Square",
+    "Gfinity",
+    "NoobFeed"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree; midnight works for all"
+  },
+  {
+   "page": "gta-6-ghost-ship-lighthouse",
+   "claim": "A storm or going solo helps it trigger",
+   "sources": [
+    "FinalBoss",
+    "VGC"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "two sources, others contradict solo"
+  },
+  {
+   "page": "gta-6-masks",
+   "claim": "Jackson Firearms, Richardson Hunting Supplies, Woodhatch and Gellhorn Outfitters sell masks",
+   "sources": [
+    "GTABase",
+    "GIGA"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-masks",
+   "claim": "Ahol Ski Mask at Stock 305 costs $205",
+   "sources": [
+    "games.gg",
+    "GIGA"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-permanent-stat-boosts",
+   "claim": "A boost applies to both Jason and Lucia",
+   "sources": [
+    "Push Square (yes)",
+    "GTA Boss, AlcastHQ, Vice (only the one who earns it)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree"
+  },
+  {
+   "page": "gta-6-permanent-stat-boosts",
+   "claim": "Your partner also gets the UFO boost if present at the end",
+   "sources": [
+    "AlcastHQ, GamesFuze (yes)",
+    "GTA Boss (no)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree"
+  },
+  {
+   "page": "gta-6-permanent-stat-boosts",
+   "claim": "Iguana bet is $500 or $250",
+   "sources": [
+    "Insider Gaming",
+    "GTA Boss",
+    "Vice",
+    "AlcastHQ"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree"
+  },
+  {
+   "page": "gta-6-permanent-stat-boosts",
+   "claim": "Metalhead quest is open from 8 PM or 10 PM",
+   "sources": [
+    "Push Square",
+    "Insider Gaming",
+    "GTA Boss"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "sources disagree; midnight to 4 AM works"
+  },
+  {
+   "page": "gta-6-permanent-stat-boosts",
+   "claim": "Shirley's rum gives 2% to 3% of a Focus level",
+   "sources": [
+    "NoobFeed",
+    "AlcastHQ"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "two sources"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Clown in the Haymarket Building elevator, 10 PM to 2 AM",
+   "sources": [
+    "The Loadout",
+    "Dexerto (listed)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "needs a third source"
   }
  ]
 }

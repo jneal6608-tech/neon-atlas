@@ -101,7 +101,7 @@ updated: '2026-12-23'
 - **Duke 556:** full-auto, **30** rounds, good accuracy (**6.8**), sold even at the smallest store. Needs a bank account.
 - **Kozlov KZ-59:** cheaper, with the **second-highest damage** of the class (**5.4**). It's locked until you've bought a couple of other guns. The Expanded stores sell it; a smaller store may not.
 - **Later:** the **ADB FRA** battle rifle ($2,900) hits harder (**5.8**) and reaches further. The **Vom Feuer VF-G1** ($3,700) and **Hillinger Heathen** ($2,450) are the other upgrades.
-- **Free:** the **Drug Mule KZ-59** (a special version with more range) is underwater off **Riquezas Keys**: see [scuba diving](article:gta-6-scuba-gear-diving). The **Clunker 556** is in a weapon case at Brooks Boatworks, Port Gellhorn.
+- **Free:** the **Drug Mule KZ-59** (a special version) is underwater off **Riquezas Keys**: see [scuba diving](article:gta-6-scuba-gear-diving). The **Clunker 556** is in a weapon case at Brooks Boatworks, Port Gellhorn.
 
 ## Sniper rifles
 

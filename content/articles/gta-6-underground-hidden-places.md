@@ -84,7 +84,7 @@ This is the one that surprises people, because the tunnels show up on your **map
 
 The easiest one to miss, at the very top of the map. There's no bridge, so take a [boat](article:gta-6-boats-jet-skis) or a helicopter. Look for a **metal door set into a grassy hillside** and enter **3612** on the keypad beside it. You don't need to have found the code first.
 
-Take a flashlight. Follow the corridor marked **Water Analysis and Testing** down to the bottom. There's nothing to steal, but what you see **changes after a side mission** called The Final Flush, so it's worth two visits.
+Take a flashlight. Follow the corridor marked **Water Analysis and Testing** down to the bottom. There's nothing to steal, but what you see **changes after a later side mission**, so it's worth two visits.
 
 ## The treehouse shelter on Mount Kalaga
 
