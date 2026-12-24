@@ -173,6 +173,8 @@ On our PS5 screen, Circle is labelled **Rest**: a tap crouches and a hold rests.
 
 Melee (block, dodge, grapple, chokehold, tackle) is in our [fighting guide](article:gta-6-fighting-weave-tackle). Crouching, whistling and takedowns are in our [stealth guide](article:gta-6-stealth-whistle-tag).
 
+![GTA 6 weapon wheel opened with L1, with the Weapons and Items tabs at the top](/assets/uploads/gta-6-weapon-wheel.jpg)
+
 ## Driving (cars, motorbikes, boats)
 
 | Action | PS5 | Xbox |
@@ -234,6 +236,8 @@ Flying tips are in [planes and helicopters](article:gta-6-planes-helicopters), a
 | **Flip off** other drivers | **R1** | **RB** | Unarmed only |
 | **Auto-Drive** | Set a waypoint, hold **D-pad down** + **Options**, then hold **Circle** | Hold **D-pad down** + **Menu**, then hold **B** | Cinematic camera; the car drives itself to the waypoint |
 | **Let your partner drive** | Hold **D-pad right**, then **X** | Hold **D-pad right**, then **A** | Near a car, when Jason and Lucia are together |
+
+![GTA 6 vehicle menu on the Vehicle tab: Headlights selected and set to Automatic, with the trunk, hazard lights and engine controls beside it](/assets/uploads/gta-6-vehicle-menu-headlights.jpg)
 
 ### On foot
 

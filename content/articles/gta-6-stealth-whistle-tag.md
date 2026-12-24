@@ -67,6 +67,8 @@ On the **Classic** control scheme, crouch moves to **L3 / left stick click** (Be
 - **Focus (L3 + R3)** dims the screen and **outlines people in red**, so you can pick out guards through foliage or in the dark. GTA Boss adds that Focus also shows whether **police** are nearby. Focus is a bar that drains while you use it; see [Focus and fitness](article:gta-6-gyms-strength-cardio-focus).
 - **Binoculars** are in your weapon wheel from the start: hold **L1 / LB** and pick the **bottom-right slot**, GTABase reports. Aim with **L2 / LT** and zoom with the **D-pad**. They're the same binoculars you use to [study animals](article:gta-6-study-animals-binoculars).
 
+![GTA 6 Focus view: the street dims to blue-grey while a person ahead is highlighted in red](/assets/uploads/gta-6-focus-view-person.jpg)
+
 ## 3. Tag enemies so you never lose them
 
 Look at a guard through the binoculars and press **right on the D-pad**. A **white marker** appears over their head and they show on your **minimap** as they move, GTABase reports. You can untag someone by looking at them again, but it's better to leave a whole area tagged while you work through it.
@@ -101,6 +103,8 @@ The takedown is also listed in our [fighting guide](article:gta-6-fighting-weave
 - **Add a suppressor to a pistol** at a gun store: on our PS5, the **weapon locker** has a **Modify** option, and a fitted suppressor shows as a small icon on the gun's weapon wheel slot.
 - **Free silenced pistol:** the **Assassin Nipper .38** comes with a suppressor already on and can be found early. See [silenced pistol](article:gta-6-silenced-pistol-assassin-nipper).
 - Suppressed shots are **less likely to be noticed**, but people nearby can still react. Shoot out **cameras** and lone guards, not the middle of a crowd. Prices are in our [gun store guide](article:gta-6-ammu-nation-weapons).
+
+![Close-up of the GTA 6 weapon wheel pistol slot with the small suppressor icon in the top-right corner](/assets/uploads/gta-6-weapon-wheel-suppressor-icon.jpg)
 
 ## Getting spotted
 

@@ -102,6 +102,8 @@ If you only want the car, take this run from the bay down to the south tip: **Ma
 - **100% completion** and the **You WAiNKer!** trophy both need **100 WAiNK Locations**, from any mix of sets ([trophy list](article:gta-6-trophy-list), [100% checklist](article:gta-6-100-percent-completion)). Getting all 15 tags makes that much easier.
 - Every other collectible and its count is in our [collectibles hub](article:gta-6-collectibles).
 
+![GTA 6 Progress, Collections screen with its four tabs: Kenton's Treasures, Collectible Cards, WAiNK Locations and Exploration](/assets/uploads/gta-6-progress-collections-tabs.jpg)
+
 ## Tips
 
 - **Do Ocean Beach on foot or by bike.** Ten tags sit within a few blocks of each other.

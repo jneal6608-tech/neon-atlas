@@ -54,6 +54,8 @@ updated: '2026-12-15'
 - Track wins under **Progress → Activities → Racing**. The game lists the races in the same order as the groups below.
 - Nothing here is time-limited: you can race after the story too.
 
+![GTA 6 map Activities list, Racing section: Hit 'n' Run VC, Animal Crackers, Thrillbilly Mud Club and Raceways](/assets/uploads/gta-6-map-activities-racing.jpg)
+
 ## The 6 racing groups at a glance
 
 | Group | Races | Where | How it unlocks | Type |

@@ -126,6 +126,8 @@ faqs:
 | 8-Ball Break | Win a pool game by sinking the 8-ball on the break |
 | Double Hole In One | Get two holes in one in a row in one round |
 
+![GTA 6 basketball: Jason at a hoop under a stilt house](/assets/uploads/gta-6-basketball.jpg)
+
 More on [pool and basketball](article:gta-6-activities-pool-basketball-gym), and every hoop in [all 100 basketball hoops](article:gta-6-basketball-hoops).
 
 ## Survival

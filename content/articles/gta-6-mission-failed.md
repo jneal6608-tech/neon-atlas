@@ -178,6 +178,8 @@ Being **Wasted** or **Busted** costs the same either way:
 - **Tip:** keep a manual save at the **start of each of the 5 chapters**. You get **15 slots**, so there's room for that and more.
 - **Bugs that blocked missions:** the November 30 and December 8 updates fixed several missions that couldn't progress, and one where items went missing after you died. If a mission won't finish, update the game first. See [patch notes](article:gta-6-patch-notes-updates).
 
+![GTA 6 Save screen on PS5: one used manual save slot and a list of empty ones](/assets/uploads/gta-6-save-menu-slots.jpg)
+
 ## Tips to stop failing
 
 - **Use the accessibility settings.** Under **Settings**, **Accessible Combat** lowers enemy health and the damage you take, and **Reduced Vehicle Damage** makes cars tougher (we've seen both on our own copy). See our [settings guide](article:gta-6-best-settings).

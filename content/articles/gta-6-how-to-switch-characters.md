@@ -118,6 +118,8 @@ Your partnership level is in [relationship levels](article:gta-6-relationship-le
 - **Switching isn't meeting up.** If an activity needs both of you, switching alone leaves the other one where they were. Use **Meet Up** first.
 - **After a robbery**, split up if you want to do the next bit alone, then meet up again when it's quiet. See [wanted level](article:gta-6-wanted-level).
 
+![GTA 6 Partner Progress screen comparing time played as Jason, as Lucia and together](/assets/uploads/gta-6-progress-stats-partner.jpg)
+
 ## What each character keeps
 
 | | Separate or shared? |
@@ -127,6 +129,8 @@ Your partnership level is in [relationship levels](article:gta-6-relationship-le
 | **Guns** | Bought guns and unique guns unlock for **both**, but each has their **own loadout** |
 | **Fitness stats** | **Separate**: each has their own strength, sleep and food (see our [pause menu](article:gta-6-pause-menu-stats-progress) guide) |
 | **Criminal Profile** | **Separate**: one can be Professional while the other is Violent. See [Criminal Profile](article:gta-6-criminal-profile) |
+
+![GTA 6 pause menu showing Jason's own stats: sleep, nutrition, calories, body shape, muscle, body fat and strength](/assets/uploads/gta-6-pause-jason-stats.jpg)
 
 ## Tips
 
