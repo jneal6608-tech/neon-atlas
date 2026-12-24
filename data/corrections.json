@@ -3221,21 +3221,6 @@
   {
    "date": "2026-12-23",
    "slug": "gta-6-underwater-discoveries",
-   "claim": "Selfie Circle location",
-   "was": "East of Vice Beach",
-   "now": "Kelly County, south of Wild Hog Point",
-   "how": "agreement",
-   "wrongSources": [
-    "Gfinity"
-   ],
-   "rightSources": [
-    "PowerPyx",
-    "Neon Lights Media"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "slug": "gta-6-underwater-discoveries",
    "claim": "Trolley Car Reefs location",
    "was": "Off the east coast",
    "now": "North of Maroon Key",
@@ -3245,19 +3230,6 @@
     "PowerPyx",
     "Map Master",
     "Neon Lights Media"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "slug": "gta-6-underwater-discoveries",
-   "claim": "Underwater Hotel location",
-   "was": "Off the east coast",
-   "now": "West shore of Key Lento",
-   "how": "agreement",
-   "wrongSources": [],
-   "rightSources": [
-    "Map Master",
-    "PowerPyx"
    ]
   },
   {
@@ -3454,6 +3426,126 @@
     "DayOne",
     "ConquestCapped"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underwater-discoveries",
+   "claim": "Selfie Circle location",
+   "was": "South of Wild Hog Point",
+   "now": "Off the Kelly County coast (exact spot removed)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "Pindrop",
+    "u7buy",
+    "Neon Lights Media"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underground-hidden-places",
+   "claim": "Freddie's bunker entry",
+   "was": "Push the shipping container off the hidden stairs",
+   "now": "Use the bulldozer on the east side to push the container off the hidden tunnel",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "FinalBoss",
+    "games.gg",
+    "ItemLevel"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underground-hidden-places",
+   "claim": "Frampton Islands bunker spot",
+   "was": "Northern tip of the islands",
+   "now": "Frampton Islands, off the far north-east coast of Lummox County (tip removed)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Power Up Gaming",
+    "Magic Game World",
+    "GamingProMax"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-easter-eggs",
+   "claim": "Arthur Morgan's hat price",
+   "was": "$35",
+   "now": "Price removed: sources disagree",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": []
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-easter-eggs",
+   "claim": "La Llorona's hours",
+   "was": "1 AM to 4 AM",
+   "now": "Best chance 1 AM to 4 AM",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Hold to Reset",
+    "GamingProMax",
+    "GTA BOOM",
+    "Magic Game World"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-planes-helicopters",
+   "claim": "Catch Me If You Can distance",
+   "was": "About 1 km",
+   "now": "Well clear of the airport (also trophy-list)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Push Square",
+    "eGamers"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-impound-lot",
+   "claim": "Scooter Bros Premium daily allowance",
+   "was": "3 free uses per in-game day",
+   "now": "Free credits every in-game day, number removed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "GameTyrant",
+    "Game Rant"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-fighting-weave-tackle",
+   "claim": "How to body slam",
+   "was": "Hold Square / X only",
+   "now": "Added: from a grab (R2 / RT), move the left stick and press Square / X",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Beebom",
+    "GTABase",
+    "GTA BOOM",
+    "MetaForge"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underwater-discoveries",
+   "claim": "Underwater Hotel location",
+   "was": "Off the east coast",
+   "now": "Exact spot removed: sources disagree",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": []
   }
  ]
 }

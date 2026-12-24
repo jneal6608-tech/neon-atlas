@@ -31,7 +31,7 @@ faqs:
 updated: '2026-12-23'
 lastVerified: '2026-12-23'
 updateLog:
-  - { date: '2026-12-23', note: 'Settled every open claim and corrected three spots: the Selfie Circle is in Kelly County (not off Vice Beach), the Trolley Car Reefs are north of Maroon Key and the Underwater Hotel is just off Key Lento''s west shore. Regrouped the list by county and added a dive route.' }
+  - { date: '2026-12-23', note: 'Settled every open claim and corrected three spots: the Selfie Circle is in Kelly County (not off Vice Beach) and the Trolley Car Reefs are north of Maroon Key. Regrouped the list by county and added a dive route.' }
 ---
 **Under the sea around Leonida are 33 hidden sights: shipwrecks, crashed planes, giant bones and secret labs.** Here's every one, with no story spoilers.
 
@@ -85,7 +85,7 @@ Grouped by area, starting from Key Lento, where most of them are. Directions are
 | **Nuestra Señora Lujuriosa** | Kenton wreck | By the small green islands southeast of Key Lento |
 | **Urca de Cinco Torres** | Kenton wreck | By the same small islands, next to the Lujuriosa |
 | **Nuestra Señora de la Ética Laxa** | Kenton wreck | South of the bridge between **Maroon Key** and Key Lento |
-| **Underwater Hotel** | Sunken attraction | Just off Key Lento's **west shore**. It's shallow, so it's the easiest one on the list |
+| **Underwater Hotel** | Sunken attraction | In **shallow water**, so you don't need to dive deep |
 | **Trolley Car Reefs** | Artificial reef of old trams | A short swim **north of Maroon Key** |
 
 ### Around Mile Zero and Abismo Key (5)
@@ -123,7 +123,7 @@ That's **33**: 6 Kenton wrecks, 13 other wrecks and aircraft, 5 Burg facilities,
 
 ## A dive route that saves fuel
 
-1. **Warm up at Key Lento's west shore:** the Underwater Hotel, then the Trolley Car Reefs by Maroon Key.
+1. **Warm up near Key Lento:** the Trolley Car Reefs, north of Maroon Key.
 2. **Loop south:** the Ética Laxa, Noche and Fishing Vessel, then the two wrecks by the green islands.
 3. **Head out east:** use the **Urca de Santa Sierra** as your base. Six more finds sit around it.
 4. **Come back through the trench** by the Ocio wreck: plane, yacht, sailboat and sailing ship.

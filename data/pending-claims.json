@@ -4654,6 +4654,139 @@
    "lastChecked": "2026-12-23",
    "status": "pending",
    "why": "needs a third source"
+  },
+  {
+   "page": "gta-6-underwater-discoveries",
+   "claim": "Selfie Circle exact spot: south of Wild Hog Point, east of the Crude Islands, or 2.1 km northwest of Capri",
+   "sources": [
+    "Neon Lights Media",
+    "u7buy",
+    "LibertyCity.net",
+    "Pindrop",
+    "Gfinity (east of Vice Beach)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Kelly County on four lists, but every source gives a different spot and Gfinity gives another county"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Arthur Morgan's hat costs $35",
+   "sources": [
+    "Beebom",
+    "Dexerto",
+    "Insider Gaming",
+    "PC Gamer ($5)",
+    "PlayNews ($5)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Three say $35 but PC Gamer, which bought it, says $5; owner can check the yard sale"
+  },
+  {
+   "page": "gta-6-underground-hidden-places",
+   "claim": "Frampton Islands bunker is on the northern tip of the islands",
+   "sources": [
+    "Power Up Gaming",
+    "GamingProMax",
+    "Magic Game World (eastern island)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Sources split on tip or eastern island"
+  },
+  {
+   "page": "gta-6-underground-hidden-places",
+   "claim": "There is no loot or cash in the Frampton Islands bunker",
+   "sources": [
+    "Magic Game World",
+    "GamingProMax"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-planes-helicopters",
+   "claim": "Catch Me If You Can pops about 1 km from the airport",
+   "sources": [
+    "eGamers",
+    "Push Square (a few miles)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "One source gives 1 km; another says a few miles"
+  },
+  {
+   "page": "gta-6-impound-lot",
+   "claim": "Scooter Bros Premium gives 3 free credits a day (or 5)",
+   "sources": [
+    "Game Rant",
+    "GameTyrant",
+    "games.gg",
+    "GTABase (5)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Three say 3; GTABase got 5 in its own play"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Holding Square / X alone does a body slam",
+   "sources": [
+    "Our own play",
+    "Beebom",
+    "GTABase",
+    "GTA BOOM"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Owner saw it from holding; the guides start it from a grab. Owner to recheck"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Body slam stick direction: back, or up",
+   "sources": [
+    "Beebom (back)",
+    "MetaForge (back)",
+    "GTA BOOM (up)"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Sources disagree"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Insult or provoke someone with L2 / LT so they walk up, then slap; a provoked fight costs no Criminal Profile",
+   "sources": [
+    "VICE",
+    "Gamer Tweak"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-underwater-discoveries",
+   "claim": "The Underwater Hotel is just off Key Lento's west shore",
+   "sources": [
+    "Map Master",
+    "u7buy",
+    "Neon Lights Media"
+   ],
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "status": "pending",
+   "why": "Gfinity puts it east of Vice-Dale; check on our own map"
   }
  ]
 }
