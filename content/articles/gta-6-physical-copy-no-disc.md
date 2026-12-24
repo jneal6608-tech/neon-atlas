@@ -14,7 +14,7 @@ confidence: confirmed
 targetQuery: gta 6 physical copy disc
 publishDate: 2026-11-15T00:00:00.000Z
 updated: '2026-12-24'
-lastVerified: '2026-12-18'
+lastVerified: '2026-12-24'
 related:
   - gta-6-pre-load-guide
   - gta-6-editions-standard-vs-ultimate
@@ -163,7 +163,7 @@ updatedAt: '2026-11-19T23:46:42.008Z'
 | **Leonida Keys sticker pack** | 9 vinyl stickers in a small stash bag |
 | **Double-sided souvenir poster** | Macca the Gator art on the front, a full **map of Leonida** on the back |
 
-- **Price:** **$399.99** in the US and **£349.99** in the UK, Push Square reports. The box measures about **19 x 13.5 x 12.5 inches** and doesn't get free shipping, the store says.
+- **Price:** **$399.99** in the US and **£349.99** in the UK. The box measures about **19 x 13.5 x 12.5 inches** and doesn't get free shipping.
 - **Adults only:** Rockstar labels it 18+ "adult collectibles", not a toy.
 - **Where to buy:** the [Rockstar Store](https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection). It's limited, so check the store for current stock.
 
