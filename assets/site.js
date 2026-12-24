@@ -26,10 +26,18 @@
     pageBar.className = "check-bar check-page";
     pageBar.innerHTML = '<span class="check-total"></span> <button type="button" class="check-hide" aria-pressed="false">Hide found</button>';
     const hideBtn = pageBar.querySelector(".check-hide");
-    hideBtn.addEventListener("click", () => {
-      const on = document.body.classList.toggle("hide-found");
+    const setHide = (on) => {
+      document.body.classList.toggle("hide-found", on);
       hideBtn.setAttribute("aria-pressed", String(on));
       hideBtn.textContent = on ? "Show found" : "Hide found";
+    };
+    // the choice is remembered per page
+    const HKEY = "na-hide:" + location.pathname;
+    try { setHide(localStorage.getItem(HKEY) === "1"); } catch { /* storage blocked */ }
+    hideBtn.addEventListener("click", () => {
+      const on = !document.body.classList.contains("hide-found");
+      setHide(on);
+      try { if (on) localStorage.setItem(HKEY, "1"); else localStorage.removeItem(HKEY); } catch { /* storage blocked */ }
     });
     const updateTotal = () => {
       const all = document.querySelectorAll(".table-wrap.checklist tbody tr").length, n = document.querySelectorAll(".table-wrap.checklist tr.found").length;
@@ -74,6 +82,25 @@
       });
       update();
     });
+  }
+
+  // 100% page: add up the ticks saved on every checklist page (same browser, nothing is sent anywhere)
+  const tracker = document.querySelector(".tracker");
+  if (tracker) {
+    const fill = () => {
+      for (const li of tracker.children) {
+        let saved = {};
+        try { saved = JSON.parse(localStorage.getItem("na-found:" + li.dataset.page) || "{}") || {}; } catch { /* none */ }
+        const tables = li.dataset.tables.split(","), total = +li.dataset.total;
+        const n = Math.min(total, Object.keys(saved).filter((k) => tables.includes(k.split("|")[0])).length);
+        li.querySelector("b").textContent = n;
+        li.querySelector("i").style.width = (total ? (n / total) * 100 : 0) + "%";
+        li.classList.toggle("started", n > 0); li.classList.toggle("done", n === total);
+      }
+    };
+    fill();
+    addEventListener("pageshow", (e) => { if (e.persisted) fill(); }); // back button
+    addEventListener("storage", fill); // ticked in another tab
   }
 
   // live countdown to midnight local time on launch day (the reported unlock time)

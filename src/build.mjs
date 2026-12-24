@@ -465,6 +465,18 @@ function rockstarVideo(url, label, img, fromUrl) {
   return `<div class="yt yt-rockstar"><a class="yt-play" href="${esc(url)}" target="_blank" rel="noopener" aria-label="Play ${esc(label)}, official Rockstar Games video (opens Rockstar's site)"><img src="${href(img)}" alt="" loading="lazy" width="1280" height="720"><span class="yt-btn" aria-hidden="true"></span><span class="yt-title">${esc(label)}</span></a><p class="yt-credit">Official Rockstar Games video. Plays on Rockstar's site. <a href="${esc(url)}" rel="noopener" target="_blank" class="ext">Watch on rockstargames.com</a></p></div>`;
 }
 const LAUNCH_TRAILER = ["https://www.rockstargames.com/VI/launch-trailer", "Launch Trailer", "/assets/official/art/video-launch-trailer.jpg"];
+// 100% page: totals from every checklist (data/tracker.json lists the page and which of its checklist tables count).
+// The counts are filled in by site.js from the reader's own saved ticks; tools/check.mjs checks the totals.
+function trackerHtml(fromUrl) {
+  const rows = JSON.parse(fs.readFileSync(path.join(ROOT, "data/tracker.json"), "utf8")).filter((r) => liveBy[r.slug]);
+  return `<ul class="tracker">${rows.map((r) => {
+    const a = liveBy[r.slug];
+    const sizes = [...a.body.matchAll(/<!-- checklist -->\s*\n((?:\|.*(?:\n|$))+)/g)].map((m) => m[1].trim().split("\n").length - 2);
+    const total = r.tables.reduce((n, i) => n + (sizes[i] || 0), 0);
+    if (r.tables.some((i) => !sizes[i])) warnings.push(`data/tracker.json: ${r.slug} has no checklist table ${r.tables.find((i) => !sizes[i])}`);
+    return `<li data-page="${esc(a.url)}" data-tables="${r.tables.join(",")}" data-total="${total}"><a href="${linker(fromUrl)(a.url)}">${esc(r.label)}</a><span class="tr-n"><b>0</b> / ${total}</span><span class="tr-bar" aria-hidden="true"><i></i></span></li>`;
+  }).join("")}</ul>`;
+}
 function shortcodes(html, fromUrl) {
   const href = linker(fromUrl);
   return html.replace(/<p>\{\{([a-z-]+)(?::([^}|]*))?(?:\|([^}]*))?\}\}<\/p>/g, (m, name, arg, label) => {
@@ -474,6 +486,7 @@ function shortcodes(html, fromUrl) {
       case "theirvideo": return theirVideo(arg, label, fromUrl);
       case "launchtrailer": return rockstarVideo(...LAUNCH_TRAILER, fromUrl);
       case "videos": return `<div class="video-row">${rockstarVideo(...LAUNCH_TRAILER, fromUrl)}${[["QdBZY2fkU-0", "Trailer 1"], ["VQRLujxTm3c", "Trailer 2"], ["tJbzMqJGH4k", "An Extended Look"]].map(([i, l]) => video(i, l, fromUrl)).join("")}</div>`;
+      case "tracker": return trackerHtml(fromUrl);
       case "countdown": return countdownHtml();
       case "regions": return `<div class="gallery">${REGIONS.map(([s, n, d]) => { const off = OFFICIAL("regions", s); return `<figure><img src="${href(off || ART("region-" + s))}" alt="${n} in GTA VI" width="960" height="540" loading="lazy"><figcaption><strong>${n}</strong>${esc(d)}${off ? `<span class="credit">Image: Rockstar Games</span>` : ""}</figcaption></figure>`; }).join("")}</div>`;
       case "characters": return `<div class="gallery people">${PEOPLE.map(([s, n, d]) => { const off = OFFICIAL("characters", s); return `<a href="${liveBy["gta-6-characters"] ? href(liveBy["gta-6-characters"].url) : ""}#${slugify(n)}"><figure><img src="${href(off || ART("char-" + s))}" alt="${esc(n)} in GTA VI" width="600" height="750" loading="lazy"><figcaption><strong>${esc(n)}</strong>${esc(d)}${off ? `<span class="credit">Image: Rockstar Games</span>` : ""}</figcaption></figure></a>`; }).join("")}</div>`;
@@ -534,7 +547,7 @@ ${crumbs(a.url, items)}
   <p class="byline">By ${esc(a.author)} · Updated <time datetime="${modOf(a)}">${fmtMod(a)}</time> · Facts last verified <time datetime="${a.lastVerified}">${fmtDate(a.lastVerified)}</time> · ${mins} min read</p>
 </header>
 ${a.answer ? `<section class="quick-answer" aria-labelledby="qa-${a.slug}"><p class="qa-label" id="qa-${a.slug}">Quick answer <span>Updated ${fmtMod(a)}</span></p><p class="qa-text">${new Marked().parseInline(a.answer)}</p></section>` : ""}
-${hero ? `<figure class="article-hero"><img src="${href(hero)}" alt="${IS_OFFICIAL(hero) ? `Official GTA VI image for ${esc(a.title)}` : `GTA VI gameplay screenshot for ${esc(a.title)}`}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${IS_OFFICIAL(hero) ? "Image: Rockstar Games (official GTA VI media)." : "Screenshot: Neon Atlas (our own PS5 capture). GTA VI is a Rockstar Games title."}</figcaption></figure>` : ""}
+${hero ? `<figure class="article-hero"><img src="${href(hero)}" alt="${a.heroAlt && !IS_OFFICIAL(hero) ? esc(a.heroAlt) : IS_OFFICIAL(hero) ? `Official GTA VI image for ${esc(a.title)}` : `GTA VI gameplay screenshot for ${esc(a.title)}`}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${IS_OFFICIAL(hero) ? "Image: Rockstar Games (official GTA VI media)." : "Screenshot: Neon Atlas (our own PS5 capture). GTA VI is a Rockstar Games title."}</figcaption></figure>` : ""}
 ${needsUpdate}
 ${tocHtml}
 <div class="prose">

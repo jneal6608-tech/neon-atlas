@@ -3,6 +3,7 @@ title: "Can You Use Your Phone While Driving in GTA 6? Yes"
 seoTitle: "GTA 6 Phone While Driving: Texts, GPS & First-Person"
 description: "Using the phone while driving in GTA 6: texts, setting GPS from a message, the first-person view, the Phone Display setting, which apps help on the road, and tips."
 answer: "**Yes.** Press **D-pad Up** while driving and the phone comes up in a **first-person view** from the driver's seat. You keep steering while you **read texts**, **set a destination** from a message and open apps. It covers part of the road, so glance, don't read at speed."
+heroAlt: "GTA 6 first-person driving view with the phone open on a text thread from Brian, the road and a car ahead still visible through the windshield"
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:13:55Z'
@@ -39,9 +40,7 @@ lastVerified: '2026-12-20'
 > [!CONFIRMED]
 > From our own PS5: the phone works while driving, the view switches to the driver's seat, and a text with a place in it offers **Set Destination**, which puts the spot on your minimap and compass. The **Phone Display** option is in our own **Settings → Camera** menu.
 
-![GTA 6 first-person driving view with the phone open on a text thread from Brian, the road and a car ahead still visible through the windshield](/assets/uploads/gta-6-phone-while-driving.jpg)
-
-*Message text blurred to avoid story spoilers.*
+*In the picture at the top, the message text is blurred to avoid story spoilers.*
 
 ## How to use the phone while driving
 

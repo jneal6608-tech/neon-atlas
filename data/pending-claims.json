@@ -4746,9 +4746,9 @@
     "GTA BOOM"
    ],
    "added": "2026-12-23",
-   "lastChecked": "2026-12-23",
-   "status": "pending",
-   "why": "Owner saw it from holding; the guides start it from a grab. Owner to recheck"
+   "lastChecked": "2026-12-24",
+   "status": "wrong",
+   "why": "Sources agree slams need a grab; the page now says so."
   },
   {
    "page": "gta-6-fighting-weave-tackle",
@@ -4787,6 +4787,29 @@
    "lastChecked": "2026-12-23",
    "status": "pending",
    "why": "Gfinity puts it east of Vice-Dale; check on our own map"
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "Lucia can body slam too",
+   "sources": [
+    "Elite Sports"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "GTA BOOM lists it for Jason only; Elite Sports says both. A clip as Lucia settles it."
+  },
+  {
+   "page": "gta-6-fighting-weave-tackle",
+   "claim": "The player's Strength level changes melee damage or which wrestling move plays",
+   "sources": [
+    "owner's hunch",
+    "mobstersdaily"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "No guide found shows it; only max health is confirmed. Compare a slam at Strength 1 and 4."
   }
  ]
 }

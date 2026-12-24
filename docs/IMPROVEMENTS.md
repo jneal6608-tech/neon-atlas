@@ -50,44 +50,34 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 
 ## Proposed
 
+Done 2026-12-24 (owner's yes): body slam answer and move list, stills from our fight video, 100% page tracker
+(`data/tracker.json`: add a line for each new collectible checklist), repeated cover pictures removed on 31 pages.
+The screenshot checklist opens with a **Priority** section: one shot per page that has no picture of ours. When one is used,
+tick it; when a new page has no picture of ours, add its best shot there.
+
 ### Ranked by impact x effort (2026-12-23 review; deep angle: competitors)
 
 1. **Something of our own on every page.** 24 pages (list above): one of the user's screenshots or a frame from our own
    video, plus one line of what our play showed. First: kraken (1,751 impressions), strangers-and-freaks, stunt-jumps,
    cocaine-flamingos, luxury-watches, magazines-styles, patch-notes (the console's version screen), tattoo-studios,
    no-flusher-tags, shooting-range. (High, needs screenshots.)
-2. **Fighting page: a finishing-moves section and a clearer body-slam answer.** Slap, punch, slam and fight searches are 29,000 of
-   our 41,500 impressions. Beebom, GTABase, GTA BOOM and Dexerto all start slams from a **grab** (R2 / RT, then left stick +
-   Square / X), while our quick answer says to hold the button. We added the grab method to the page on 2026-12-23; the quick
-   answer still leads with holding, because it's in a running test and rests on the owner's own play. Yes = change the answer,
-   list who does each move (Jason / Lucia, front / behind) and add "insult someone with L2 so they walk up to you" to the slap
-   steps once confirmed. (High, small.)
-3. **One short clip or picture per move.** VICE and Beebom show a picture for the move; our fighting page has one video at the top and
-   no picture of a slap, punch or slam. Three stills from **our own** fight video, one under each heading. (High, small;
-   the owner picks the moments.)
-4. **Cross-page completion tracker.** The 100% checklist reads the ticks people make on each collectible page and shows
-   "Stunt jumps 37/130" with a "continue" link. Ticks survive a return visit, but "Hide found" resets and the 100% page
-   shows none of them. Remember "Hide found" too. No account, no server. (Medium-high for returning visitors, medium.)
-5. **Don't show the same picture twice.** On about 35 pages the first inline picture is the cover again (fence,
-   random-events, wanted-level, how-to-steal-cars, healing). Use a second shot, or show the cover only. Also
-   hidden-packages leads with Rockstar art although it has our own Collections screenshot. (Medium, small.)
-6. **Tighter page tops on phones.** The breadcrumb repeats the title over 2 lines: hide the last crumb. Quick answers run
+2. **Tighter page tops on phones.** The breadcrumb repeats the title over 2 lines: hide the last crumb. Quick answers run
    62 words at the median and over 70 on about 25 pages (random-events, stunt-jumps, strangers-and-freaks,
    planes-helicopters, fishing first): aim for 50, which AI answers also quote more cleanly. (Medium, small.)
-7. **Better search:** "collectors box" returns the fighting page first ("box" matches "Xbox") and "throw" misses it. Match
+3. **Better search:** "collectors box" returns the fighting page first ("box" matches "Xbox") and "throw" misses it. Match
    whole words or word starts, rank title and answer above body, and show 8 popular questions when empty. (Medium, small.)
-8. **Lighter covers on phones.** Covers average about 200 KB and go to every screen; the 800 px `-card` file exists. Add
+4. **Lighter covers on phones.** Covers average about 200 KB and go to every screen; the 800 px `-card` file exists. Add
     `srcset`/`sizes`. (Medium, tiny.)
-9. **"Which page do I want" lines in overlapping clusters:** weapons (free-unique-weapons ↔ weapons-list ↔ best-guns),
+5. **"Which page do I want" lines in overlapping clusters:** weapons (free-unique-weapons ↔ weapons-list ↔ best-guns),
     stats, selling, money. One sentence near the top of each. (Medium, small.)
-10. **Short pages:** give first-10-minutes a spoiler-free "what the opening teaches you" and character-quiz a short
+6. **Short pages:** give first-10-minutes a spoiler-free "what the opening teaches you" and character-quiz a short
     paragraph on each character. (Medium, small.)
-11. **Sharper covers** for radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle, healing-body-armor,
+7. **Sharper covers** for radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle, healing-body-armor,
     photo-studio, from the same sets. Drop it if "Keep covers" covers these too. (Medium, small.)
-12. **Ad slot plan for after approval:** first slot after the first section (never between title and quick answer), one
+8. **Ad slot plan for after approval:** first slot after the first section (never between title and quick answer), one
     at article end, sidebar on desktop only, never inside a checklist. (Medium, small.)
-13. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
-14. **Home "Latest updates" box:** its notes are about boxed-copy stock; show guide changes and patches there. (Low, small.)
+9. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
+10. **Home "Latest updates" box:** its notes are about boxed-copy stock; show guide changes and patches there. (Low, small.)
 
 ### Competitors on the fighting searches (deep angle, 2026-12-23)
 - Our numbers: slap 14,633 impressions / 254 clicks (position 8.0), punch 6,043 / 7 (9.5), slam 5,535 / 59 (8.0), fight 2,890 /
@@ -121,18 +111,18 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 - **Blue-link wins are in fighting:** the fighting page (1,723 impr, 10 of 24 clicks) ranks 5–9 for the slap cluster.
 
 ### Nightly content priorities from real questions (no approval needed: this is the normal guide work)
-1. **Registering cars** (biggest cluster): how to register, why you can't ("it's not letting me register", "greyed out"),
+11. **Registering cars** (biggest cluster): how to register, why you can't ("it's not letting me register", "greyed out"),
    standard vs advanced trackers and when they unlock, removing a tracker, swap plates, Moses, key cloner and slim jim,
    selling stolen cars, registering for free. Check gta-6-vehicle-trackers, pay-n-spray, how-to-steal-cars and the
    WAiNK page answer each one in a FAQ; consider a dedicated "how to register a car" guide.
-2. **Heat and wanted level:** how long heat takes to clear (2 stars, 3 stars), red vs white vs blue stars, best way to lose police.
-3. **Healing:** adrenaline (where to get, buy, how to take), medkit/first aid, how to put on body armor, "i keep dying".
-4. **Fighting extras:** shove/push, throw someone (off a building), headlock, stomp, tie someone up, block, slam cars/trucks.
-5. **Weapons handling:** equip/holster/hide a gun, unequip all.
-6. **Flight school / pilot license** (several queries; the planes page ranks 12.7): answer it in the planes guide.
-7. **Saving:** turn autosave off, manual save; **gas:** where to get petrol, gas prices; **car alarm:** how to turn it off.
-8. **Editions:** "standard vs ultimate" and "$79.99 vs $99.99" rank 14–29: the editions page needs a sharper answer and comparison table.
-9. **Striking distance (positions 8–35):** garages-properties (34), editions (23), criminal-profile (14.5), planes (12.7), golf (11.9).
+12. **Heat and wanted level:** how long heat takes to clear (2 stars, 3 stars), red vs white vs blue stars, best way to lose police.
+13. **Healing:** adrenaline (where to get, buy, how to take), medkit/first aid, how to put on body armor, "i keep dying".
+14. **Fighting extras:** shove/push, throw someone (off a building), headlock, stomp, tie someone up, block, slam cars/trucks.
+15. **Weapons handling:** equip/holster/hide a gun, unequip all.
+16. **Flight school / pilot license** (several queries; the planes page ranks 12.7): answer it in the planes guide.
+17. **Saving:** turn autosave off, manual save; **gas:** where to get petrol, gas prices; **car alarm:** how to turn it off.
+18. **Editions:** "standard vs ultimate" and "$79.99 vs $99.99" rank 14–29: the editions page needs a sharper answer and comparison table.
+19. **Striking distance (positions 8–35):** garages-properties (34), editions (23), criminal-profile (14.5), planes (12.7), golf (11.9).
 
 ### Accuracy to re-check (found in the 2026-12-15 cleanup; nightly re-checks these first)
 - stock-market-investments (2026-12-16): the page calls Family Savings the "likeliest fit" for the stats line "Investments made" ($91,000 for Lucia), but our own BuckMe screen showed only $7,000 in the shared Family Savings. Unless the two screenshots are from very different times, they don't fit: check in-game, then reword.

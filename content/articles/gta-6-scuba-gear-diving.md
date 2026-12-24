@@ -11,6 +11,7 @@ answer: >-
   **Key Lento**. Press **Triangle** (Y) to put it on, hold **R1** (RB) to
   dive and press **X** (A) to surface. Kenton then buys **7 shipwreck treasure
   sets** (**41 items**); you need **5 of 7** for 100%.
+heroAlt: "GTA 6 scuba diving: Jason underwater in scuba gear watching a shark swim over a reef, with the oxygen bar at the top left"
 category: gameplay
 status: published
 publishedAt: '2026-11-22T23:47:22Z'
@@ -147,9 +148,7 @@ There's **no shop** that sells the gear. In **Chapter 1** you meet **Kenton**, w
 | Scan for treasure | **L2 / R2** | **LT / RT** |
 | Collect a find | **Triangle** | **Y** |
 
-![GTA 6 scuba diving: Jason underwater in scuba gear watching a shark swim over a reef, with the oxygen bar at the top left](/assets/uploads/gta-6-scuba-shark.jpg)
-
-This is from our own PS5. Watch the **oxygen bar** at the top left while you dive. You can swim underwater without a kit, but the gear gives you far more time. And yes, that's a **shark**: it's what the speargun is for. If your oxygen drains with the gear on, install the latest update, because the **November 30 patch** fixed that ([patch notes](article:gta-6-patch-notes-updates)).
+The picture at the top of this page is from our own PS5. Watch the **oxygen bar** at the top left while you dive. You can swim underwater without a kit, but the gear gives you far more time. And yes, that's a **shark**: it's what the speargun is for. If your oxygen drains with the gear on, install the latest update, because the **November 30 patch** fixed that ([patch notes](article:gta-6-patch-notes-updates)).
 
 ## Kenton's shipwreck treasure: how it works
 

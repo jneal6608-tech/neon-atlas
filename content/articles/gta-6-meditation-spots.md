@@ -84,7 +84,6 @@ Lucia teaches it, and you get one of two chances:
 | 8 | **Jutting Cliff** | **Mount Kalaga National Park**, Lummox County: on a cliff by a tower that overlooks a mine | 2 |
 | 9 | **Seaside** | **East of Waning Sands**, Leonard County: a rocky outcrop on the beach | 2 |
 | 10 | **Ascent** | **Peak of Mount Kalaga**, Lummox County: the stone circle at the top. Appears only after all the others | 1 |
-| | **Total** | | **18** |
 
 Turn on **Map → Exploration → Meditate Around Leonida** to see each purple icon, and the [map of Leonida](article:gta-6-map-leonida-regions) for the counties.
 

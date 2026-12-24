@@ -3546,6 +3546,23 @@
    "how": "agreement",
    "wrongSources": [],
    "rightSources": []
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-fighting-weave-tackle",
+   "claim": "How to body slam",
+   "was": "Hold Square / X",
+   "now": "From a grab: R2 / RT, left stick, then Square / X. Moves depend on the character, position and how hurt the opponent is; no source ties a move to the player's Strength level",
+   "how": "agreement",
+   "wrongSources": [
+    "our own early play"
+   ],
+   "rightSources": [
+    "Beebom",
+    "GTABase",
+    "GTA BOOM",
+    "Dexerto"
+   ]
   }
  ]
 }

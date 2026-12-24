@@ -13,7 +13,7 @@ This policy explains what {{siteName}} collects when you visit, and why. If anyt
 
 ## What stays in your browser
 
-- **Checklist ticks.** When you tick off items on our checklists, the ticks are saved in your own browser and are never sent to us. Clearing your browser's site data removes them.
+- **Checklist ticks.** When you tick off items on our checklists, the ticks (and whether you chose to hide found items) are saved in your own browser and are never sent to us. Our 100% page adds them up there too, inside your browser. Clearing your browser's site data removes them.
 - **Fan-theory votes.** Voting is paused. If you voted before, a cookie called "na_vid" with a random ID remembers your vote for up to a year. We also stored a scrambled (hashed) form of your IP address to stop repeat voting. We don't use either to find out who you are.
 
 ## Content from other companies

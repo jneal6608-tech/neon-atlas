@@ -157,6 +157,17 @@ for (const f of files) {
   if (/sk-ant-[a-z0-9-]{10,}|AIza[0-9A-Za-z_-]{30,}|ghp_[0-9A-Za-z]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY/.test(t)) err(path.relative(DIST, f), "looks like a secret/API key in public output");
 }
 
+// 100% page tracker: each total must match the checklist rows really on that page
+{
+  const at = (u) => path.join(ROOT, "dist", u, "index.html"), hub = at("/guides/gta-6-100-percent-completion/");
+  const items = fs.existsSync(hub) ? [...fs.readFileSync(hub, "utf8").matchAll(/<li data-page="([^"]+)" data-tables="([^"]+)" data-total="(\d+)">/g)] : [];
+  if (!items.length) err("100% page", "progress tracker is missing");
+  for (const [, url, tables, total] of items) {
+    const lists = [...fs.readFileSync(at(url), "utf8").matchAll(/<div class="table-wrap[^"]*\bchecklist\b[^"]*"[\s\S]*?<\/table>/g)].map((m) => ((m[0].match(/<tbody>[\s\S]*/) || [""])[0].match(/<tr>/g) || []).length);
+    const n = tables.split(",").reduce((s, i) => s + (lists[i] || 0), 0);
+    if (n !== +total) err("100% page", `tracker says ${total} for ${url} but its checklists have ${n} rows`);
+  }
+}
 console.log(`Checked ${pages.size} pages, ${links} internal links, ${smUrls.length} sitemap URLs, ${idx.length} search entries.`);
 if (warns.length) { console.log(`\n${warns.length} warning(s):`); for (const w of warns) console.log("  ! " + w); }
 if (errors.length) { console.log(`\n${errors.length} error(s):`); for (const e of errors) console.log("  ✗ " + e); process.exit(1); }

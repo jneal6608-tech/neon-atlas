@@ -3,6 +3,7 @@ title: "How to Sell Stolen Goods in GTA 6: Fence Locations"
 seoTitle: "All 7 GTA 6 Fence Locations: Who Pays Most for Loot"
 description: "All 7 GTA 6 fences with area and landmark: who pays most for narcotics, jewelry, marked bills and cars, when each opens up, and the fencing goals for 100%."
 answer: "The **7 fence locations** in GTA 6 are **Brian** and **Donnie** in **Key Lento** (Chapter 1), **Dunk** in **southern Port Gellhorn** (Chapter 2), **Tyrone** in **La Perle** and **Yasmani** in **Little Cuba** (both Vice City, Chapter 3), plus two car buyers: **Moses** at **Watkins Auto Parts, Port Gellhorn**, and **Randy** at **Leonida Auto World, Balsero**. Tyrone pays most for **narcotics**, Yasmani for **jewelry and marked bills**."
+heroAlt: "GTA 6 map Robberies tab listing Drop-offs for vehicles and goods"
 category: gameplay
 status: published
 publishedAt: '2026-11-25T23:46:55Z'
@@ -61,9 +62,7 @@ faqs:
 
 ## Find fences on the map
 
-![GTA 6 map Robberies tab listing Drop-offs for vehicles and goods](/assets/uploads/gta-6-map-robberies-filter.jpg)
-
-Open the map's **Robberies** tab (money-bag icon) and look under **Drop-offs**, as on our own PS5 above: **Vehicles** (people who buy stolen cars) and **Goods** (fences for loot). Each fence is a **green icon with their initials**. Highlight a goods fence to see how well they pay for **narcotics, jewelry and marked bills** before you drive over. If a fence's icon isn't on your map, use another one.
+Open the map's **Robberies** tab (money-bag icon) and look under **Drop-offs**, as in the picture from our own PS5 at the top of this page: **Vehicles** (people who buy stolen cars) and **Goods** (fences for loot). Each fence is a **green icon with their initials**. Highlight a goods fence to see how well they pay for **narcotics, jewelry and marked bills** before you drive over. If a fence's icon isn't on your map, use another one.
 
 ## Which fence pays the most?
 

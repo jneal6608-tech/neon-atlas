@@ -3,6 +3,7 @@ title: "How to Study Animals in GTA 6 (Birdwatching With Binoculars)"
 seoTitle: "GTA 6 Study Animals: Binoculars, 255 Species & Spots"
 description: "How to study animals in GTA 6: binocular controls, the 255-entry animal log by category, the 100 needed for 100%, the best spots including the zoo, and rewards."
 answer: "Equip **Binoculars** from the loadout wheel (hold **L1**/LB), aim at the animal, zoom with the **D-pad** until **Study** appears bottom right, then **hold R1** (RB). Up close, hold **L2**/LT and hold R1 at the Study prompt. The log is in **Progress → Animals**: **255 entries** in **8 categories**, and **any 100** count toward 100%. You never have to kill anything."
+heroAlt: "GTA 6 pause menu Progress tab showing the Stats, Vehicles, Weapons and Animals cards"
 category: gameplay
 status: published
 publishedAt: '2026-11-29T23:55:00Z'
@@ -65,8 +66,6 @@ Walk up slowly, hold **L2** (LT) to **focus** on the animal, and the interaction
 ## Where to find your log
 
 Pause menu → **Progress → Animals**. On our copy, **Animals** is the fourth card on the Progress tab, after Stats, Vehicles and Weapons.
-
-![GTA 6 pause menu Progress tab showing the Stats, Vehicles, Weapons and Animals cards](/assets/uploads/gta-6-pause-progress.jpg)
 
 <!-- checklist -->
 | Category | Entries | Easiest way to fill it |

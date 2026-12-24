@@ -7,11 +7,12 @@ description: >-
   our video.
 answer: >-
   The fight button is **Square on PS5** and **X on Xbox**: tap it to
-  **punch** (or **slap** someone you're not fighting yet) and **hold** it for a
-  special attack like a **body slam**. **X / A** dodges or parries (then
-  punch to counter), **R2 / RT** grabs, and from a **headlock** you **mash the
-  fight button** to choke. To **tackle**, sprint (click the left stick) and
-  press the fight button.
+  **punch** (or **slap** someone you're not fighting yet). To **body slam**,
+  land a few punches, **grab** with **R2 / RT**, then move the **left stick**
+  and press the fight button. **X / A** blocks or dodges. From a **headlock**,
+  **mash the fight button** to choke. To **tackle**, sprint and press the fight
+  button.
+heroAlt: "GTA 6 weapon wheel with Unarmed (fists) selected, which is how you fight hand to hand"
 category: gameplay
 status: published
 featured: true
@@ -133,10 +134,15 @@ faqs:
       default). Your character tackles them to the ground.
   - q: How do you body slam in GTA 6?
     a: >-
-      In a fist fight, **hold Square** (the melee button on PS5) to do a
-      **special attack**. Jason's special attacks include a **body slam**. If
-      you keep getting a punch, weaken them first, **grab** with **R2 / RT**,
-      then move the **left stick** and press **Square / X**.
+      As Jason, land a few punches so they can't break free, **grab** them from
+      the front with **R2 / RT**, then move the **left stick** and press
+      **Square / X**. The stick direction picks the slam.
+  - q: Do you need high Strength to body slam in GTA 6?
+    a: >-
+      Your own **Strength** level sets your **max health**, and moves aren't
+      listed as Strength unlocks. What matters is the **other person**: a
+      strong or fresh opponent breaks out of your grab, so land a few punches
+      first.
   - q: Can you dodge punches in GTA 6?
     a: >-
       Yes. Tap **X** on PS5 (**A** on Xbox) just as an attack comes in to
@@ -162,7 +168,7 @@ faqs:
   - q: How do you punch in GTA 6 on Xbox?
     a: >-
       Pick **Unarmed** on the weapon wheel and press **X**. Hold **X** for a
-      special attack like a body slam, **A** to dodge, and **RT** to grab.
+      heavy attack, **A** to dodge, and **RT** to grab.
   - q: Why can't I punch in GTA 6?
     a: >-
       You're probably holding a weapon: pick **Unarmed** (the fist) on the
@@ -178,10 +184,11 @@ faqs:
       Yes: **hold X** on PS5 (**A** on Xbox) to block. **Tap** it just as a
       punch comes in to **dodge or parry** instead, then punch to counter.
 updateLog:
-  - date: '2026-12-23'
+  - date: '2026-12-24'
     note: >-
-      Added how to slam someone from a grab, for when holding the button only
-      gives you a punch.
+      Corrected the body slam: it comes from a grab, not from holding the punch
+      button. Added which moves belong to Jason or Lucia, why people break out
+      of a grab, and stills from our own fight video.
   - date: '2026-12-20'
     note: >-
       Settled every open claim. Confirmed and stated plainly: the Xbox weapon
@@ -221,10 +228,10 @@ updateLog:
       play.
   - date: '2026-11-22'
     note: 'Added grabbing and headlock chokes, from our own play.'
-updated: '2026-12-23'
-lastVerified: '2026-12-20'
+updated: '2026-12-24'
+lastVerified: '2026-12-24'
 ---
-**In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a special attack like a body slam.** Fighting is more than mashing punch, though: you can also **grab** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for each move.
+**In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a heavy attack. Grab with R2 / RT for slams and chokes.** Fighting is more than mashing punch, though: you can also **slam** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for each move.
 
 *Buttons are written PS5 first, then Xbox: **X / A** means X on PS5 and A on Xbox, and **Square / X** means Square on PS5 and X on Xbox.*
 
@@ -246,13 +253,11 @@ That's the **Default** control scheme. Lock on first, wait for their swing, dodg
 
 Watch the moves in action above: tackling, grabbing, choking and hitting, from our own PS5 copy.
 
-![GTA 6 weapon wheel with Unarmed (fists) selected, which is how you fight hand to hand](/assets/uploads/gta-6-weapon-wheel.jpg)
-
 ## How to punch
 
 1. Pick **Unarmed** (the fist) on the weapon wheel: hold **L1** on PS5 (**LB** on Xbox).
 2. Press **Square** on PS5 or **X** on Xbox to punch. Keep pressing to string hits together.
-3. **Hold** the same button for a heavy special attack (see [body slam](#how-to-body-slam)).
+3. **Hold** the same button for a slower **heavy attack**. For slams, see [how to body slam](#how-to-body-slam).
 
 **Can't punch?** You're probably still holding a weapon, so switch to Unarmed. If that's not it, check **Settings → Control Scheme**: the **Classic** scheme moves punch to **Circle on PS5 / B on Xbox**.
 
@@ -261,6 +266,10 @@ Watch the moves in action above: tackling, grabbing, choking and hitting, from o
 
 > [!CONFIRMED]
 > **Hold L2 / LT** to lock on, **hold X / A to block**, **tap X / A** just before a hit to dodge, then **Square / X** to counter; **hold Square / X** for a heavy attack; and while grappling, **hold Square / X** to force your opponent into a weaker hold.
+
+![Jason throwing a punch in an alley in GTA 6, with a man on the ground by a dumpster](/assets/uploads/gta-6-fight-punch.jpg)
+
+*Jason mid-swing, from our own fight video.*
 
 ## How to slap someone
 
@@ -276,22 +285,31 @@ It's **not guaranteed**: sometimes it comes out as a punch instead. Once they're
 
 ## How to body slam
 
-The body slam is a **special attack**:
+A body slam comes from a **grab**, not from the punch button on its own. Play as **Jason**:
 
-1. Pick **Unarmed** on the weapon wheel and get into a fist fight.
-2. Get close to your opponent.
-3. **Hold Square** (instead of tapping it) to do a special attack. Jason's special attacks include a **body slam**.
+1. Pick **Unarmed** on the weapon wheel and **land a few punches** first.
+2. Get face to face and hold **R2 / RT** to **grab** them.
+3. Move the **left stick** and press **Square / X** once. The stick direction picks which slam or throw you get.
 
-When someone is **on the ground**, holding Square makes him **kick** them instead.
+![A man doubled over beside a black car in GTA 6 after Jason hits him](/assets/uploads/gta-6-fight-staggered.jpg)
 
-**Keep getting a punch instead of a slam?** Do it from a **grab**:
+*From our own fight video: hurt them with a few hits like this before you grab.*
 
-1. Land **a few punches** first. Someone at full strength can break free.
-2. Hold **R2 / RT** to grab them.
-3. Move the **left stick** and press **Square / X**. The stick direction, and whether you're in front or behind, decide which slam or throw you get.
+**Not getting a slam?**
 
-> [!TIP]
-> Special attacks are big, slow moves. Land a couple of punches or **dodge or parry** an incoming hit first, then hold Square while they're open.
+| What happens | Why | Fix |
+| --- | --- | --- |
+| They **break free** or shove you | They're still too strong | Land more punches, then grab again |
+| You get a **choke** | You're holding or mashing the button during the grab | Let go, move the stick, then press once |
+| You get a **punch** | You didn't grab first | Hold **R2 / RT** before you press anything else |
+
+**Does Strength matter?** Theirs does: strong or fresh opponents fight out of a grab until you've hurt them. **Your** Strength level raises your **max health**, so you last longer in a fight. Which moves you get comes down to **who you're playing as** and **where you grab from**.
+
+When someone is **on the ground**, holding **Square / X** kicks them.
+
+![Jason standing over a man on the ground in a parking lot in GTA 6](/assets/uploads/gta-6-fight-on-ground.jpg)
+
+*Once they're down, hold the fight button to keep going. From our own fight video.*
 
 ## Fighting controls (PS5 and Xbox)
 
@@ -304,7 +322,8 @@ When someone is **on the ground**, holding Square makes him **kick** them instea
 | Block | **Hold X** | **Hold A** |
 | Dodge or parry an incoming attack | **Tap X** just before the hit | **Tap A** just before the hit |
 | Counterattack (after a dodge or parry) | **Square** | **X** |
-| Body slam / special attack | **Hold Square** | **Hold X** |
+| Heavy attack | **Hold Square** | **Hold X** |
+| Body slam (Jason) | Grab with **R2**, move the **left stick**, press **Square** | Grab with **RT**, move the **left stick**, press **X** |
 | Kick someone who's down | **Hold Square** (when they're on the ground) | **Hold X** |
 | Grab | **R2** | **RT** |
 | Hit while grabbing | **Square** | **X** |
@@ -357,11 +376,15 @@ GTA 6 has a hidden set of wrestling moves. There are no button prompts for most 
 
 | Move | Who | How (PS5 / Xbox) |
 | --- | --- | --- |
-| **Stealth takedown** | Both | Sneak up behind someone who hasn't seen you, **R2 / RT**, then **mash Square / X** |
-| **Spear** (running tackle) | Both | Sprint (**click L3** / left stick) at them and press or hold **Square / X** as you arrive |
-| **Running strike** | Both | Run at them and press **Square / X** as you reach them. Lucia's comes out as a **flying kick** |
+| **Body slam** | Jason | Grab from the **front**, move the left stick, press **Square / X** |
 | **German suplex** | Jason | Grab from **behind**, hold **Square / X** briefly and let go, then **pull the left stick back** and press **Square / X** again |
+| **Dropkick** | Jason | Run at them and press **Square / X** as you reach them |
+| **Flying kick** | Lucia | The same buttons as Jason's dropkick |
 | **Flying triangle choke** | Lucia | Grab from the **front**, pull the left stick **down**, tap **Square / X**, then mash it |
+| **Running tackle** | Both | Sprint (**click L3** / left stick) at them and press or hold **Square / X** as you arrive. Jason's is a **spear** |
+| **Headlock** | Both | Grab from the **side**, then hold **Square / X** |
+| **Sleeper choke** | Both | Grab from **behind**, then **mash Square / X** |
+| **Stealth takedown** | Both | Sneak up behind someone who hasn't seen you, **R2 / RT**, then **mash Square / X** |
 
 - **The suplex is all timing.** Treat it as two presses: hold Square / X just long enough to get the rear hold, **let go**, then pull the stick back and press it again.
 - **Grab from behind or from the front** for different moves: the suplex needs you behind them, the triangle choke in front of them.

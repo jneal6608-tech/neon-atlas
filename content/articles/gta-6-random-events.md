@@ -3,6 +3,7 @@ title: "GTA 6 Random Events: The Best Ones for Cash, Guns and Loot"
 seoTitle: "GTA 6 Random Events: Best Rewards & Locations"
 description: "GTA 6 random events explained: how to find them with no map icons, which come back, and 14 worth stopping for, with where, when and what each one pays."
 answer: "GTA 6 has **over 1,000 encounters**, Rockstar says, and **none has a map icon**: listen for shouting or sirens, then press **L3 + R3** (LS + RS) for Focus. **Finish one and it's gone for good**; drive past and it can come back. The best to stop for are **Cool Dog** (about **$1,200**), the **man in the fox suit** (a unique SMG), the **injured hunter** (a unique sniper rifle) and the **smoking planes** that drop cocaine. None of them counts for 100%."
+heroAlt: "A GTA 6 random event as Lucia: Vice City Police officers detaining a man against a mural wall in a parking lot"
 category: gameplay
 status: published
 publishedAt: '2026-12-04T23:59:00Z'
@@ -42,9 +43,7 @@ lastVerified: '2026-12-21'
 > [!CONFIRMED]
 > Rockstar's developers say GTA VI has **over 1,000 encounters**, and close to **500** ambient events that can happen at **12,500** places. **Interactive events happen once**: finish one and it won't come back.
 
-![A GTA 6 random event as Lucia: Vice City Police officers detaining a man against a mural wall in a parking lot](/assets/uploads/gta-6-random-event-lucia-police.jpg)
-
-*One from our own game, as **Lucia** in Vice City: officers with a man up against a mural wall beside their patrol car.*
+*The picture at the top is one from our own game, as **Lucia** in Vice City: officers with a man up against a mural wall beside their patrol car.*
 
 ## How random events work
 
