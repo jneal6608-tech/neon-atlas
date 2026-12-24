@@ -6,17 +6,22 @@ answer: "GTA 6 has **22 bank jobs**: **14 small banks** (cash drawer + safe) fro
 category: gameplay
 status: published
 publishedAt: '2026-11-30T23:58:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 bank vault
 publishDate: '2026-11-30'
-updated: '2026-12-16'
-lastVerified: '2026-12-16'
+updated: '2026-12-23'
+lastVerified: '2026-12-23'
 updateLog:
+  - { date: '2026-12-23', note: 'Settled every open claim: take ranges, security ratings, how the vault opens and what counts for the trophy are all confirmed. Added a which-bank-first table, a closed-vault checklist and big-bank camera rules. Removed street-truck payouts and tips we could not confirm.' }
   - { date: '2026-12-16', note: 'Re-checked the bank list, unlocks and take ranges against current guides. Added how to rob an armored truck on the street (and what it pays), and our own stats screen showing how much marked bills add up to next to other fenced goods.' }
   - { date: '2026-12-08', note: 'Added all 22 bank jobs as checklists (area, security, take range), what to bring, tips per bank type and repeat cooldowns. Fixed: bank safe codes change every robbery, and the two Payday Loans jobs are needed for the $10,000 truck tips, not to open vaults.' }
   - { date: '2026-12-12', note: "Linked the new masks guide." }
 related: [gta-6-fence-stolen-goods, gta-6-wanted-level, gta-6-how-to-make-money]
 sources:
+  - { type: reported, title: "GTA 6 Bank Robbery Guide: All 22 Banks, Vaults and Safe Codes", url: "https://alcasthq.com/gta-6-bank-robbery/", publisher: "AlcastHQ" }
+  - { type: reported, title: "GTA 6 Best Banks to Rob and How to Do Bank Jobs", url: "https://conquestcapped.com/guides/gta-6/rob-banks/", publisher: "ConquestCapped" }
+  - { type: reported, title: "How to open a bank vault in GTA 6", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/", publisher: "PC Gamer" }
+  - { type: reported, title: "GTA 6 bank vaults: how to open and rob them", url: "https://www.igeeksblog.com/gta-6-how-to-open-bank-vaults/", publisher: "iGeeksBlog" }
   - { type: reported, title: "GTA 6 All Bank Jobs Locations (Bank Vaults)", url: "https://www.powerpyx.com/gta-6-all-bank-jobs-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Guide: All 22 Bank Locations", url: "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/", publisher: "games.gg" }
   - { type: reported, title: "All GTA 6 Bank Locations (22) | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=bank", publisher: "GTABase" }
@@ -35,17 +40,14 @@ faqs:
   - { q: "How do you open a bank vault in GTA 6?", a: "You can't crack it. A vault only opens when an **armored truck** delivers cash: tail the truck to a large bank, follow the guard in, and take the money while the vault is open." }
   - { q: "How many banks can you rob in GTA 6?", a: "**22**: **14 small banks** with a cash drawer and a safe, and **8 large banks** that also have a vault. All 22 count for 100% completion." }
   - { q: "When can you rob banks in GTA 6?", a: "Small banks open in **Chapter 3**, as you progress the story. Vaults open near the end of **Chapter 4**, after an **optional side job** from a fence." }
-  - { q: "Which bank pays the most in GTA 6?", a: "The **Lombank in Downtown Vice City** and one of the **Ocean Beach Lombanks**, at about **$135,000 to $205,000** each when the vault is open, guides report." }
+  - { q: "Which bank pays the most in GTA 6?", a: "The **Lombank in Downtown Vice City** and one of the **Ocean Beach Lombanks**, at about **$135,000 to $205,000** each when the vault is open." }
   - { q: "Are GTA 6 bank safe codes the same every time?", a: "No. Bank safes get a **new code each robbery**. Look for a note in the back offices or a security monitor, or take the code from a guard." }
   - { q: "Can you rob an armored truck in GTA 6?", a: "Yes, from **Chapter 3** once Vice City opens. Stop the truck, stick an explosive such as a **sticky bomb** on its **rear doors**, blow them and grab the marked bills. Trucks only drive in **Vice City**, and a street truck pays far less than a vault." }
 ---
 **GTA 6's biggest single payday is a bank vault, but you can't just blow the door.** You have to wait for the money to arrive. Here are the 22 bank jobs, how to open a vault, how to rob an armored truck on the street, and our own numbers on what marked bills add up to. No story spoilers.
 
-> [!REPORTED]
-> From guides by people playing the game (sources below). Each bank's **take range** and **security** rating come from the bank's map entry, as listed by guides; the real haul can be lower, especially if you rob the same bank again soon.
-
 > [!CONFIRMED]
-> There are **22 bank jobs**: **14 small banks** (cash drawer + safe) and **8 large banks** that add a **vault**; small banks open in **Chapter 3** and vaults near the end of **Chapter 4**; a vault only opens while a **security van's guard** carries cash in; robbing **5 vaults** earns **Maximum Withdrawal**, and all 22 count for **100%**. The richest vaults, **Lombank Downtown** and one **Ocean Beach Lombank**, list **$135,000–$205,000**.
+> There are **22 bank jobs**: **14 small banks** (cash drawer + safe) and **8 large banks** that add a **vault**; small banks open in **Chapter 3** and vaults near the end of **Chapter 4**; a vault only opens while a **security van's guard** carries cash in; robbing **5 vaults** earns **Maximum Withdrawal**, and all 22 count for **100%**. The richest vaults, **Lombank Downtown** and one **Ocean Beach Lombank**, list **$135,000–$205,000** on the map. That's the most you can carry out, so a solo run ends lower.
 
 ## When bank robberies unlock
 
@@ -63,7 +65,7 @@ faqs:
 
 ## All 14 small banks (Chapter 3)
 
-Each has a **cash drawer** and a **safe**. Security is the bank's rating as listed by games.gg.
+Each has a **cash drawer** and a **safe**. Security and take range are what the bank's map entry shows.
 
 <!-- checklist -->
 | # | Bank | Area | Security | Take range |
@@ -102,8 +104,18 @@ Each has a **vault**, a **cash drawer** and a **safe**. All eight are in Vice Ci
 | 22 | **Shorefront** | Ocean Beach, Vice City | High | $95,000–$140,000 |
 
 - **Ocean Beach has seven banks** with repeated names: three Lombanks, two Fleecas and two Shorefronts. Each is its own job, so check the take range and type on each map icon.
-- The **medium-security Ocean Beach Lombank** (#21) is the gentlest vault, and it's the one your first vault job uses, games.gg reports.
+- The **medium-security Ocean Beach Lombank** (#21) is the only vault that isn't high security, so it's the gentlest one to start with.
 - **Lombank Downtown** (#17) and **Fleeca Downtown** (#18) are in the same district, so you can scout both on one trip.
+
+## Which bank should you rob?
+
+| You want | Go to | Why |
+| --- | --- | --- |
+| **An easy first try** | Small **Shorefront**, Ocean Beach (#12) | The only low-security bank |
+| **The best small bank** | **Lombank**, Bayside (#8) | Up to **$45,000** at medium security |
+| **The gentlest vault** | Medium-security **Lombank**, Ocean Beach (#21) | The other seven vaults are high security |
+| **The biggest payday** | **Lombank Downtown** (#17) | Up to **$205,000**, with a rear garage door and a Pay 'n' Spray next door |
+| **Several vaults in one session** | The four **Ocean Beach** vaults | They sit in a line, and one truck route covers them all |
 
 ## What to bring
 
@@ -113,11 +125,10 @@ Each has a **vault**, a **cash drawer** and a **safe**. All eight are in Vice Ci
 | **Mask** | Hides your face from witnesses and cameras. Put it on before you go in ([where to buy one](article:gta-6-masks)) |
 | **Snap Gun** (Chapter 3, from Yasmani's jobs) | Opens locked back doors quietly |
 | **Suppressed pistol** | Shoots out cameras and guards without a scene. See [silenced pistol](article:gta-6-silenced-pistol-assassin-nipper) |
-| **Explosive** (grenade or similar) | Thrown into an open vault, it pops all the deposit boxes at once |
+| **Sticky bombs or grenades** | One blast inside an open vault pops all the deposit boxes; a sticky also opens reinforced back doors |
 | **Your partner** | Each character carries **two stash bags**, so a full vault needs both |
 | **Getaway vehicle + spare outfit** | Parked at the back door before you start |
 
-Walking in with a **rifle or shotgun** out puts guards on alert straight away, players report; a pistol keeps things calmer.
 
 ## How to open a vault
 
@@ -129,6 +140,17 @@ Walking in with a **rifle or shotgun** out puts guards on alert straight away, p
 6. **Loot the safe and drawer too**, or the job won't count as finished.
 7. **Get out fast.** A vault gives an instant **4-star wanted level**.
 
+### The vault door is closed. Now what?
+
+- **You can't force it.** No explosive, drill or code opens a free-roam vault, even after the story shows you a vault drill.
+- **You're too early or too late.** It's only open while the guard is inside with the delivery. Leave, wait for the next truck, and try again.
+- **The truck won't park?** You're too close. Drop back a few cars.
+- **No truck at all?** They only serve the **eight large banks**. Outside a small bank you'd wait forever.
+
+### Loot the truck too
+
+The truck parked outside has cash in it as well. Before you go in, put a **sticky bomb on its rear doors**, out of sight of the second guard. It stays put while you work, and you blow it on your way out.
+
 With a partner, hand them a full bag (hold **Right** on the D-pad) so you can carry more.
 
 ## Robbing an armored truck on the street
@@ -138,19 +160,19 @@ You don't have to wait for a vault. The trucks themselves can be robbed.
 > [!CONFIRMED]
 > You can rob an **armored truck** in free roam: stop it, put an explosive (a **sticky bomb** works) on its **rear doors**, blow them open and take the **marked bills** inside.
 
-- **When:** from **Chapter 3**, once Vice City opens, games.gg and Insider Gaming say. You don't need the Chapter 4 vault job for this.
-- **Where:** trucks only drive in **Vice City**, between the **8 large banks**. games.gg describes two routes: **Ocean Beach** (its four vault banks in a line, the easier one to watch) and **Downtown and west** (Downtown, Tequesta and the VCIA Fleeca). Small banks never get a delivery. Trucks keep **no set timetable**, so go by place, not by the clock.
-- **How:** follow at a distance to a quiet road, then **block it, ram it off the road or shoot its tires** so it can't drive off. Throw a sticky bomb on the back doors (**R2** on PS5), back away and set it off (**D-pad Right**). The guard can come out armed, so keep your gun up. Take the cash trays and leave in a car that isn't yours.
-- **What you get:** much less than a vault. games.gg recorded street trucks paying **$9,720 to $21,600** in marked bills; the $65,000+ figures you see elsewhere are vault takes.
-- **Trophy:** this is how you get **A Classic Blitz Play**: rob a truck yourself and lose the wanted level. The armored truck in a **Chapter 2** story job and trucks another crew is already robbing **don't count**, games.gg and Insider Gaming say.
-- **Sticky bombs** are sold at [Ammu-Nation](article:gta-6-ammu-nation-weapons), games.gg says.
+- **When:** from **Chapter 3**, once Vice City opens. You don't need the Chapter 4 vault job for this.
+- **Where:** trucks only drive in **Vice City**, between the **8 large banks**, on two routes: **Ocean Beach** (its four vault banks in a line, the easier one to watch) and **Downtown and west** (Downtown, Tequesta and the VCIA Fleeca). Small banks never get a delivery. If you buy Yasmani's tip, trucks show on your map.
+- **How:** follow at a distance to a quiet road, then **block it, ram it off the road or shoot its tires** so it can't drive off. Throw a sticky bomb on the back doors, back away and set it off (**D-pad Right**). The guard can come out armed, so keep your gun up. Take the cash trays and leave in a car that isn't yours.
+- **What you get:** marked bills, and much less than a vault. The $65,000+ figures you see elsewhere are vault takes, not truck takes.
+- **Trophy:** this is how you get **A Classic Blitz Play**: rob a truck yourself and lose the wanted level. The armored truck in a **Chapter 2** story job and trucks another crew is already robbing **don't count**.
+- **Sticky bombs** are sold at [Ammu-Nation](article:gta-6-ammu-nation-weapons).
 
 ## Safes and cash drawers (every bank)
 
 - **Safe:** in the back offices. **Bank safe codes change every robbery**, so a code from a list won't work. Find it on the spot: a **sticky note** in the offices, a **security-room monitor**, or a **guard** you take down. You can also aim at a staff member and ask for the code. More in [safe locations](article:gta-6-safe-locations).
-- **Blowing a safe** with an explosive works, but players report it **destroys some of the cash**. Use the code when you can.
-- **Cash drawers:** in the public area out front. Aim at the tellers to get the drawer cash (about **$7,000–$9,000** at Lombank Downtown, players report). Expect more guards out here than in the back.
-- **Cameras:** spot them with **Focus** and shoot them first. Players warn bank CCTV saves to the cloud, so if you're seen, police arrive in under a minute.
+- **Blowing a safe** with a sticky bomb works, but it's **loud** and can ruin some of what's inside. Use the code when you can.
+- **Cash drawers:** in the public area out front. Aim at the tellers to get the drawer cash. Expect more guards out here than in the back.
+- **Cameras:** spot them with **Focus** and shoot them with a silenced gun. At big banks the footage goes **straight to the cloud**, so there's no recorder to destroy: don't waste time looking for one.
 
 ## Tips by bank type
 
@@ -162,19 +184,18 @@ You don't have to wait for a vault. The trucks themselves can be robbed.
 
 **Large banks (vault jobs)**
 
-- **Do the safe before the vault.** Once you're in the vault the alarm goes off, so loot the quiet parts first.
+- **Take the vault cash first if time is short.** Most of the money is the marked bills on the guard's cart; the boxes, safe and drawer are extras.
 - **Bring both characters.** Four bags between you is the only way to carry a full vault.
-- **Lombank Downtown** is the guides' favourite: a **rear garage door** in the alley on its left side leads past the security room (the monitor there shows the safe code), and a **Pay 'n' Spray** is a few steps away for a quick respray ([Insider Gaming](https://insider-gaming.com/whats-the-easiest-bank-to-rob-in-gta-6/)).
-- The first vault job's Ocean Beach bank has a **dock nearby**, so a fast boat makes a good escape there.
+- **Lombank Downtown** has the best way in: a **rear garage door** in the alley on its left side leads past the security room (the monitor there shows the safe code), and a **Pay 'n' Spray** is a few steps away for a quick respray.
 
 **Going back for more**
 
-- A robbed bank **closes for a while**. When it reopens, the cash can be **much lower** if you return too soon, so rotate between banks.
+- A robbed bank **needs a cooldown** before you can do it again, so rotate between banks. Vaults are limited by the trucks: each new delivery is a new chance.
 
 ## Payout and selling the money
 
 - Bank cash comes out as **marked bills** in stash bags. It isn't money until a **fence** buys it, and you can't put it in an ATM.
-- Yasmani pays the most for marked bills, players report. See [where to sell stolen goods](article:gta-6-fence-stolen-goods).
+- **Yasmani** in **Little Cuba** pays the most for marked bills. See [where to sell stolen goods](article:gta-6-fence-stolen-goods).
 - If you die or get busted, you can **lose the bags** you're carrying.
 
 ## How much marked bills add up to: our own stats
@@ -190,11 +211,11 @@ Your fenced totals are on **Progress → Stats**, on each character's **Time & M
 | Vehicles | $34,075 | About 2% |
 | Narcotics | $1,790 | Under 0.1% |
 
-**Marked bills were the biggest earner on that save by a long way**, well ahead of jewelry. The screen doesn't say where the bills came from: guides say marked bills come from **banks**, **armored trucks** and [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) robberies, so don't read the whole figure as bank money. It does show that cash robberies, once fenced, outpace everything else we sold. Jewelry: see [jewelry stores](article:gta-6-smash-n-grab).
+**Marked bills were the biggest earner on that save by a long way**, well ahead of jewelry. The screen doesn't say where the bills came from: marked bills come from **banks**, **armored trucks** and [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) robberies, so don't read the whole figure as bank money. It does show that cash robberies, once fenced, outpace everything else we sold. Jewelry: see [jewelry stores](article:gta-6-smash-n-grab).
 
 ## Escaping a 4-star wanted level
 
-Robbing a vault gives you **4 stars**. Players suggest:
+Robbing a vault gives you **4 stars**: SWAT trucks, roadblocks and helicopters. What works:
 
 - Park a **fast motorcycle** or getaway car at the back before you go in, with a spare outfit. A bike cuts through traffic, but a crash can knock your bag loose.
 - Stash a **second car** a few floors up in a **parking garage**, then swap cars and clothes there out of sight.

@@ -9,8 +9,10 @@ publishedAt: '2026-12-23T00:30:00Z'
 confidence: confirmed
 targetQuery: gta 6 myths
 publishDate: '2026-12-22'
-updated: '2026-12-22'
-lastVerified: '2026-12-22'
+updated: '2026-12-23'
+lastVerified: '2026-12-23'
+updateLog:
+  - { date: '2026-12-23', note: 'Added the ghost woman of Lummox County: real, with where and when to find her.' }
 related: [gta-6-easter-eggs, gta-6-ufo-aliens, gta-6-ghost-ship-lighthouse, gta-6-kraken]
 sources:
   - { type: community, title: "Neon Atlas: Progress menu and Pay 'n' Spray screens, photographed on our own PS5", url: "https://neonatlasguide.com/gameplay/gta-6-pause-menu-stats-progress/", publisher: "Neon Atlas" }
@@ -28,13 +30,17 @@ sources:
   - { type: reported, title: "GTA 6 Kraken Easter egg location", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6: President Russo Conspiracy Walkthrough", url: "https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough", publisher: "Push Square" }
   - { type: reported, title: "GTA 6: Patch Notes - All Updates & Fixes", url: "https://www.pushsquare.com/guides/gta-6-patch-notes", publisher: "Push Square" }
+  - { type: reported, title: "GTA 6 La Llorona Ghost Girl Location and Haunted Car Guide", url: "https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/", publisher: "Hold to Reset" }
+  - { type: reported, title: "GTA 6 Ghost Lady (Ghost Girl) Location and How to Trigger Her", url: "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f", publisher: "GTA BOOM" }
+  - { type: reported, title: "How to Find Ghost Lady Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-ghost-lady-easter-egg", publisher: "NoobFeed" }
+  - { type: reported, title: "GTA 6 Ghost Lady Location: How to Encounter La Llorona", url: "https://gamingpromax.com/gta-6-ghost-lady-la-llorona-location/", publisher: "GamingProMax" }
 faqs:
   - { q: "Is Bigfoot real in GTA 6?", a: "Yes. Leonida's version is the **Skunk Ape**. Drive the road by **Cottonmouth Lake**, south of Hamlet, from Chapter 1 and look for a dead animal by the roadside." }
   - { q: "Can you stop the train in GTA 6?", a: "Yes. Stand on the track well ahead of it, or park something heavy across the rails, and the driver brakes. Stand too close and it still hits you." }
   - { q: "Can you own a dog in GTA 6?", a: "No. You can pet, praise and feed the dogs and cats you meet, but you can't adopt one. **Dolores**, Jason's snake, is the only pet in the game." }
   - { q: "Is the kraken real in GTA 6?", a: "It's there, but it isn't alive. It's a metal **sculpture** around a sunken ship south of **Gloriana Key**, and it can't attack you." }
   - { q: "Are there Hidden Packages in GTA 6?", a: "Not as a collectible. The game's **Progress → Collections** screen has no list for them. There are loose stashes of cash and goods to find instead." }
-  - { q: "Is GTA 6 update 1.004 real?", a: "No official update with that number had come out by **December 22, 2026**. The newest one is the **December 8** patch, version **01.003.001**." }
+  - { q: "Is GTA 6 update 1.004 real?", a: "No official update with that number had come out by **December 23, 2026**. The newest one is the **December 8** patch, version **01.003.001**." }
 ---
 **Leonida is full of wild stories, and a surprising number of them are true.** Here are the big GTA 6 myths with a plain verdict for each: real or fake, where to go and how to see it for yourself. No story spoilers.
 
@@ -48,6 +54,7 @@ Tick off the real ones as you see them for yourself.
 | **Bigfoot is in the game** | **Real** | Road by **Cottonmouth Lake**, south of Hamlet | From Chapter 1, look for a dead animal by the road and listen for a growl |
 | **You can be abducted by a UFO** | **Real** | Back roads of **Kelly County** near Port Gellhorn | At night, from Chapter 2, find the car with its doors open and lights flashing |
 | **There's a Ghost Ship** | **Real** | Off **Little Hardin Island**, far northeast | Find the Cursed Knife, then look out from the top of the lighthouse at night |
+| **A ghost woman haunts the back roads** | **Real** | Road north of **Bret's Killtelligence Provisions**, Lummox County | Drive it alone, ideally between 1 AM and 4 AM, and watch for green fog |
 | **There's a portal to the old Vice City** | **Real** | **Key Lento** radio tower, then the **T.H. Power Station** | Switch on 12 substations in order and reach Reactor 2 between 7 PM and 6 AM |
 | **A secret bunker hides a tank** | **Real** | Woods near **Big Pine**, North Mariana County | Start at the Friends of Freedom memorial, Downtown Vice City, in the daytime |
 | **A road plays the GTA III theme** | **Real** | **Interstate 297**, Exit 1, south of Millport | Put your wheels on the rumble strips by the central divider |
@@ -69,6 +76,7 @@ And the ones that aren't true:
 | **Hidden Packages are back** | **Fake** | Open Progress → Collections: there's no list for them |
 | **There's a full first-person mode** | **Fake** | Only a few actions give you that view |
 | **You can play it on PC** | **Fake** | PS5 and Xbox Series X/S only |
+| **Snow or a Christmas update is in Vice City** | **Fake** | The snowy clips use a mod menu. [Details](article:gta-6-patch-notes-updates) |
 | **Update 1.004 is out** | **Fake** | The newest version is 01.003.001, from December 8 |
 
 ## Creatures and ghosts
@@ -84,6 +92,10 @@ There is a giant kraken on the sea bed, wrapped around a wreck. It's built from 
 ### The Ghost Ship: real
 
 It's part of a hidden lighthouse mystery, so sailing out on your own won't find it. You need the **Cursed Knife** from a small sunken boat just east of the lighthouse first, then a pair of **binoculars** at the top. Every step: [Ghost Ship and lighthouse](article:gta-6-ghost-ship-lighthouse).
+
+### The ghost woman (La Llorona): real
+
+She's the weeping woman from Latin American folklore, and she isn't a rumor. Drive the mountain road north of **Bret's Killtelligence Provisions** in **Lummox County** at night (your best chance is **1 AM to 4 AM**), without your partner. Your engine dies in green fog, she crawls onto the car, and then she shows up in the passenger seat. The car stays haunted for the next few nights, so don't take your favorite. How it ends, and how to get the Focus boost: [easter eggs](article:gta-6-easter-eggs).
 
 ### The Gliding Man: still unsolved
 
@@ -135,7 +147,7 @@ You get a first-person view when you aim down a scope or raise your phone while 
 
 ### Play on PC or install update 1.004
 
-GTA 6 is on **PS5 and Xbox Series X/S** only, so treat any PC download as a scam: [is GTA 6 on PC?](article:is-gta-6-on-pc) And as of December 22, 2026 there's no official update numbered 1.004. How to check your version: [patch notes](article:gta-6-patch-notes-updates).
+GTA 6 is on **PS5 and Xbox Series X/S** only, so treat any PC download as a scam: [is GTA 6 on PC?](article:is-gta-6-on-pc) And as of December 23, 2026 there's no official update numbered 1.004. How to check your version: [patch notes](article:gta-6-patch-notes-updates).
 
 ## How to spot a fake GTA 6 clip
 

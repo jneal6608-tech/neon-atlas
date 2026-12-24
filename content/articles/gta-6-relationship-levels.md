@@ -3,6 +3,7 @@ title: "GTA 6 Relationship Levels: How to Get Hot Together"
 seoTitle: "GTA 6 Relationship Levels: All 4 Explained"
 description: "How Jason and Lucia's relationship works in GTA 6: the 4 levels, where to check it, what raises and lowers it, the Old Goliath tree boost, and what it unlocks."
 answer: "Jason and Lucia's relationship has **4 levels**: **Running on Empty (1/4)**, **Partners in Crime (2/4)**, **Crazy in Love (3/4)** and **Hot Together (4/4)**. Check it by **holding Right on the D-pad** or on the **Jason & Lucia** pause menu tab. It rises when they **spend time together** (greeting, holding hands, drinks, sports, robberies, answering texts) and falls when you **ignore calls and messages**."
+heroAlt: "GTA 6 Jason & Lucia pause menu tab showing the relationship level Hot Together (4/4), bank balance and cash"
 category: gameplay
 status: published
 publishedAt: '2026-11-22T22:15:26Z'
@@ -41,8 +42,6 @@ updateLog:
 > - It goes **up** when you hold hands, play sports together and do robberies as a pair, and **down** when you ignore your partner's calls and messages.
 > - It also goes up when you **greet** each other and **buy drinks**, and **both** Jason and Lucia need to put in the effort.
 > - Carving your initials into **Old Goliath**, a giant tree in **north-west Ambrosia** (Kelly County) by **Biff's Gun Supply**, with a **knife** in your inventory gives a big boost.
-
-![GTA 6 Jason & Lucia pause menu tab showing the relationship level Hot Together (4/4), bank balance and cash](/assets/uploads/gta-6-relationship-hot-together.jpg)
 
 ## Where to see your relationship level
 

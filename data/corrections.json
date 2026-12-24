@@ -3141,6 +3141,442 @@
    "how": "agreement",
    "wrongSources": [],
    "rightSources": []
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-randys-wish-list",
+   "claim": "Baller ST-D sale value",
+   "was": "$20,200",
+   "now": "No figure; scan the car",
+   "how": "agreement",
+   "wrongSources": [
+    "PowerPyx"
+   ],
+   "rightSources": [
+    "GTA BOOM",
+    "NiaMeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-bank-vaults-armored-trucks",
+   "claim": "Vault and take ranges by bank",
+   "was": "Shown as one-source reports",
+   "now": "Ranges and security confirmed for all 22 banks",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "games.gg",
+    "AlcastHQ",
+    "NoobFeed",
+    "gamesfuze"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-best-guns",
+   "claim": "Drug Mule KZ-59 against the standard KZ-59",
+   "was": "Better damage",
+   "now": "Same rating as the standard KZ-59; no better damage or range claimed",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "AlcastHQ",
+    "MeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-things-to-do",
+   "claim": "Top Randy payout",
+   "was": "About $20,000",
+   "now": "$31,250 for the Zorrusso with its bonus",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTA Boss",
+    "AlcastHQ",
+    "NiaMeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-pay-n-spray-mod-shops",
+   "claim": "Where Vice Auto Customs is",
+   "was": "Rockridge",
+   "now": "Balsero / Salton side",
+   "how": "agreement",
+   "wrongSources": [
+    "FinalBoss"
+   ],
+   "rightSources": [
+    "games.gg",
+    "AltChar",
+    "MeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underwater-discoveries",
+   "claim": "Trolley Car Reefs location",
+   "was": "Off the east coast",
+   "now": "North of Maroon Key",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "Map Master",
+    "Neon Lights Media"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-ufo-aliens",
+   "claim": "Counties of Capri and Ambrosia",
+   "was": "Capri in Kelly, Ambrosia in Lummox",
+   "now": "Capri in Mariana, Ambrosia in Kelly",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Our own map and region pages"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-ufo-aliens",
+   "claim": "Light panel solution",
+   "was": "One fixed press sequence",
+   "now": "A right-to-left method that works from any start; the keypad code differs per save",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "ConquestCapped (button effects; method worked out and simulated by us)"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-permanent-stat-boosts",
+   "claim": "When the UFO raises stats",
+   "was": "First encounter raises Health, Stamina and Focus",
+   "now": "Only finishing the third part of the UFO quest does",
+   "how": "agreement",
+   "wrongSources": [
+    "Push Square"
+   ],
+   "rightSources": [
+    "GTA Boss",
+    "Vice",
+    "Shacknews",
+    "AlcastHQ",
+    "AltChar"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-permanent-stat-boosts",
+   "claim": "How the UFO quest starts",
+   "was": "Talk to a man called Bump",
+   "now": "Empty car with doors open near the Starlet Motel. The man is called Bud and is a separate encounter",
+   "how": "agreement",
+   "wrongSources": [
+    "Push Square"
+   ],
+   "rightSources": [
+    "Dexerto",
+    "Insider Gaming",
+    "Magic Game World",
+    "PowerPyx",
+    "GTA Boss"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-permanent-stat-boosts",
+   "claim": "Shooting range Focus boost",
+   "was": "Each challenge adds a little / two boosts",
+   "now": "Gold on every course at a range, one boost per range",
+   "how": "agreement",
+   "wrongSources": [
+    "PowerPyx",
+    "Insider Gaming"
+   ],
+   "rightSources": [
+    "Vice",
+    "GTA Boss",
+    "Push Square"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-waink-scan-locations",
+   "claim": "Set of Grayson Assembly and Derelict Spy Vessel",
+   "was": "Spy Vessel a landmark, Grayson Assembly a curiosity",
+   "now": "Grayson Assembly is a landmark, Derelict Spy Vessel is a curiosity",
+   "how": "agreement",
+   "wrongSources": [
+    "GTA Boss",
+    "FinalBoss"
+   ],
+   "rightSources": [
+    "GTA Wiki",
+    "Gfinity",
+    "games.gg",
+    "Push Square"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-luxury-watches",
+   "claim": "Where the Casa Guardia watch is",
+   "was": "In the safe (1965)",
+   "now": "Upstairs on the workbench; the safe is separate",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "games.gg",
+    "PowerPyx",
+    "Pindrop"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-no-flusher-tags",
+   "claim": "Number of tags",
+   "was": "15 (one guide lists 23)",
+   "now": "15",
+   "how": "agreement",
+   "wrongSources": [
+    "games.gg WAiNK table"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "GTA Boss",
+    "Hold to Reset",
+    "GIGA",
+    "Gfinity",
+    "FinalBoss",
+    "Vandal",
+    "games.gg Thrax guide"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-ghost-ship-lighthouse",
+   "claim": "Ruined house position",
+   "was": "Just west",
+   "now": "On an islet northwest of the lighthouse",
+   "how": "agreement",
+   "wrongSources": [
+    "Push Square",
+    "Gfinity"
+   ],
+   "rightSources": [
+    "Dexerto",
+    "NoobFeed",
+    "PC Games",
+    "VGC"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-meditation-spots",
+   "claim": "Smooth Sand",
+   "was": "West coast of Capri or a small island northwest of it",
+   "now": "Sandbar off the west coast of Capri",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "Beebom",
+    "Magic Game World"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-how-to-make-money",
+   "claim": "Top Randy payout",
+   "was": "$20,200 (Furia or Baller ST-D)",
+   "now": "$31,250 for the Zorrusso with its bonus",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTA Boss",
+    "AlcastHQ",
+    "NiaMeowDB"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-port-gellhorn-collectibles",
+   "claim": "What starts the UFO quest",
+   "was": "Bud, on Pitchpole Rd",
+   "now": "The empty car near the Starlet Motel",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "VGC",
+    "PC Gamer",
+    "DayOne",
+    "ConquestCapped"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underwater-discoveries",
+   "claim": "Selfie Circle location",
+   "was": "South of Wild Hog Point",
+   "now": "Off the Kelly County coast (exact spot removed)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "Pindrop",
+    "u7buy",
+    "Neon Lights Media"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underground-hidden-places",
+   "claim": "Freddie's bunker entry",
+   "was": "Push the shipping container off the hidden stairs",
+   "now": "Use the bulldozer on the east side to push the container off the hidden tunnel",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "FinalBoss",
+    "games.gg",
+    "ItemLevel"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underground-hidden-places",
+   "claim": "Frampton Islands bunker spot",
+   "was": "Northern tip of the islands",
+   "now": "Frampton Islands, off the far north-east coast of Lummox County (tip removed)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Power Up Gaming",
+    "Magic Game World",
+    "GamingProMax"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-easter-eggs",
+   "claim": "Arthur Morgan's hat price",
+   "was": "$35",
+   "now": "Price removed: sources disagree",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": []
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-easter-eggs",
+   "claim": "La Llorona's hours",
+   "was": "1 AM to 4 AM",
+   "now": "Best chance 1 AM to 4 AM",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Hold to Reset",
+    "GamingProMax",
+    "GTA BOOM",
+    "Magic Game World"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-planes-helicopters",
+   "claim": "Catch Me If You Can distance",
+   "was": "About 1 km",
+   "now": "Well clear of the airport (also trophy-list)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Push Square",
+    "eGamers"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-impound-lot",
+   "claim": "Scooter Bros Premium daily allowance",
+   "was": "3 free uses per in-game day",
+   "now": "Free credits every in-game day, number removed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "GameTyrant",
+    "Game Rant"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-fighting-weave-tackle",
+   "claim": "How to body slam",
+   "was": "Hold Square / X only",
+   "now": "Added: from a grab (R2 / RT), move the left stick and press Square / X",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Beebom",
+    "GTABase",
+    "GTA BOOM",
+    "MetaForge"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "gta-6-underwater-discoveries",
+   "claim": "Underwater Hotel location",
+   "was": "Off the east coast",
+   "now": "Exact spot removed: sources disagree",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": []
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-fighting-weave-tackle",
+   "claim": "How to body slam",
+   "was": "Hold Square / X",
+   "now": "From a grab: R2 / RT, left stick, then Square / X. Moves depend on the character, position and how hurt the opponent is; no source ties a move to the player's Strength level",
+   "how": "agreement",
+   "wrongSources": [
+    "our own early play"
+   ],
+   "rightSources": [
+    "Beebom",
+    "GTABase",
+    "GTA BOOM",
+    "Dexerto"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-map-leonida-regions",
+   "claim": "Number of shooting ranges on the map",
+   "was": "15",
+   "now": "2 (Griffin and Rodgers Ranch)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "GTA Boss",
+    "FinalBoss"
+   ]
   }
  ]
 }

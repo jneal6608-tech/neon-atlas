@@ -11,6 +11,7 @@ answer: >-
   (quiet, from **Chapter 2**, when you meet Moses) or **smash the window** and
   hotwire it. **Keyless** cars need the **Key Cloner** from **Chapter 3**.
   **Trackers** decide who will buy or register the car.
+heroAlt: "GTA 6: Jason at a locked red pickup with the prompts Triangle Slim Jim and Square Smash Window"
 category: gameplay
 status: published
 featured: true
@@ -143,8 +144,6 @@ Full details: [Waink app guide](article:gta-6-waink-app-car-scanner).
 | **Locked** | **Slim Jim** (quiet) or **Smash Window** (fast, loud), then hotwire if needed | Smash: from the start. Slim Jim: **Chapter 2**, from Moses |
 | **Alarmed** | Use the **Slim Jim** so the alarm doesn't go off | Once you have the Slim Jim |
 | **Key Cloner** (keyless) | Clone the key with the **Key Cloner** | **Chapter 3** |
-
-![GTA 6: Jason at a locked red pickup with the prompts Triangle Slim Jim and Square Smash Window](/assets/uploads/gta-6-slim-jim-smash-window.jpg)
 
 On our PS5 copy, walking up to a locked car gives two choices: **Triangle: Slim Jim** (quiet) or **Square: Smash Window** (fast, but loud). The Slim Jim starts a short **lock minigame**. Smashing the window can trigger the **alarm** and draw attention, so watch your [wanted level](article:gta-6-wanted-level).
 

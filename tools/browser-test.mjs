@@ -96,6 +96,18 @@ await p.waitForSelector(".checklist .ck");
 if (!/^0 of \d+ found$/.test((await p.textContent(".check-count")).trim())) fail("checklist", `count should start at 0 (got "${await p.textContent(".check-count")}")`);
 await p.click(".checklist .ck >> nth=0");
 if (!/^1 of /.test((await p.textContent(".check-count")).trim())) fail("checklist", "tick did not update the count");
+// ...and the 100% page adds it up; "Hide found" is remembered
+await p.click(".check-hide");
+await p.reload();
+await p.waitForSelector(".check-hide"); // not the first tick box: its row is hidden now
+if ((await p.getAttribute(".check-hide", "aria-pressed")) !== "true") fail("checklist", '"Hide found" was forgotten after a reload');
+await p.click(".check-hide");
+await p.goto(BASE + "/guides/gta-6-100-percent-completion/");
+const cards = (await p.textContent('.tracker li[data-page="/guides/gta-6-collectible-cards/"] .tr-n')).trim();
+if (!/^1 \/ 18$/.test(cards)) fail("tracker", `100% page should show 1 / 18 card sets (got "${cards}")`);
+if ((await p.$$(".tracker li.started")).length !== 1) fail("tracker", "ticks counted on the wrong list");
+await p.goto(BASE + "/guides/gta-6-collectible-cards/");
+await p.waitForSelector(".checklist .ck");
 await p.reload(); await p.waitForSelector(".checklist .ck");
 if (!(await p.isChecked(".checklist .ck >> nth=0"))) fail("checklist", "tick was not remembered after reload");
 await p.click(".check-clear");

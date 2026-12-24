@@ -3,6 +3,7 @@ title: "GTA 6 Waink App: Scan Cars for Locks, Alarms and Trackers"
 seoTitle: "What Does the Waink App Do in GTA 6? How to Scan Cars"
 description: "How GTA 6's WAiNK app scans cars: every line on the scan card (access, alarm, tracker, sell value, register cost), how to scan, and the trophies and 100% it counts for."
 answer: "Hold **Up** on the D-pad to open **WAiNK**, get close, point the phone at a car and press **R1 / RB** to scan it. The card shows the car's name, **Access** (Locked or Key Cloner), **Security** (Alarmed), **Tracker** (None, Standard or Advanced), its **Sell Value** and **Cost to Register**. Scanning **100 different vehicles** earns the **Whip It Good** trophy, and scanned cars count toward the **200 of 277** base models for 100%."
+heroAlt: "GTA 6 car scan: Jason holding his phone toward a parked Bravado Bison pickup, with a panel showing Access Locked, Security Alarmed and Tracker None"
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:08:19Z'
@@ -38,8 +39,6 @@ updated: '2026-12-20'
 lastVerified: '2026-12-20'
 ---
 **GTA 6 lets you scan parked cars with your phone before you take them.** The scan tells you if a car is locked, has an alarm, or has a tracker. Taking cars isn't one button any more, so it pays to check first.
-
-![GTA 6 car scan: Jason holding his phone toward a parked Bravado Bison pickup, with a panel showing Access Locked, Security Alarmed and Tracker None](/assets/uploads/gta-6-waink-car-scan.jpg)
 
 ## What the scan shows
 

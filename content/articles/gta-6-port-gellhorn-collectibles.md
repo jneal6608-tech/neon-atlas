@@ -9,7 +9,7 @@ publishedAt: '2026-12-13T23:54:00Z'
 confidence: mixed
 targetQuery: gta 6 port gellhorn collectibles
 publishDate: '2026-12-13'
-related: [gta-6-key-lento-collectibles, gta-6-collectibles, gta-6-missables]
+related: [gta-6-port-gellhorn-guide, gta-6-collectibles, gta-6-missables]
 sources:
   - { type: reported, title: "GTA 6: Port Gellhorn Collectibles & Secrets Walkthrough", url: "https://www.pushsquare.com/guides/gta-6-port-gellhorn-collectibles-and-secrets-walkthrough", publisher: "Push Square" }
   - { type: reported, title: "GTA 6 Collectible Card Locations: All 480 Cards by Set", url: "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards", publisher: "GTA Boss" }
@@ -227,7 +227,7 @@ Just south of town, GTABase also maps a jump at the **Gellhorn International Rac
 ## Secrets and easter eggs
 
 - **Satan at the Hellhouse:** from about **8pm**, the garage of the "Welcome to Hellhouse" building on Gellhorn Ave is open, with two metal fans drinking inside. Drink with them and answer their questions, and a van comes to take you to meet the devil, Push Square reports.
-- **UFO:** at night on the dirt roads of southern Kelly County, around **Pitchpole Rd**, players meet a man called Bud, who starts the alien encounter in the woods. Spawns can be random. See [easter eggs](article:gta-6-easter-eggs).
+- **UFO:** late at night, alone, on the back roads **northwest of the Starlet Motel**, look for an empty car with its **doors open and lights flashing**. That car starts the alien quest. Steps: [UFO and aliens](article:gta-6-ufo-aliens).
 
 ## Tips
 

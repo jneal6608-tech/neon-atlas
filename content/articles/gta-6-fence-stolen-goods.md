@@ -2,7 +2,8 @@
 title: "How to Sell Stolen Goods in GTA 6: Fence Locations"
 seoTitle: "All 7 GTA 6 Fence Locations: Who Pays Most for Loot"
 description: "All 7 GTA 6 fences with area and landmark: who pays most for narcotics, jewelry, marked bills and cars, when each opens up, and the fencing goals for 100%."
-answer: "GTA 6 has **7 fences**: five buy loot and two buy cars. The early ones, **Brian** and **Donnie** (Key Lento, Chapter 1) and **Dunk** (Port Gellhorn, Chapter 2), pay the least. From **Chapter 3**, **Tyrone (La Perle)** pays best for **narcotics** and **Yasmani (Little Cuba)** for **jewelry and marked bills**. Stolen **cars** go to **Moses** (Port Gellhorn) or **Randy** (Balsero). For 100% you need **$100,000** of narcotics, **$100,000** of jewelry, **$250,000** of marked bills and **$200,000** of cars fenced."
+answer: "The **7 fence locations** in GTA 6 are **Brian** and **Donnie** in **Key Lento** (Chapter 1), **Dunk** in **southern Port Gellhorn** (Chapter 2), **Tyrone** in **La Perle** and **Yasmani** in **Little Cuba** (both Vice City, Chapter 3), plus two car buyers: **Moses** at **Watkins Auto Parts, Port Gellhorn**, and **Randy** at **Leonida Auto World, Balsero**. Tyrone pays most for **narcotics**, Yasmani for **jewelry and marked bills**."
+heroAlt: "GTA 6 map Robberies tab listing Drop-offs for vehicles and goods"
 category: gameplay
 status: published
 publishedAt: '2026-11-25T23:46:55Z'
@@ -48,9 +49,7 @@ faqs:
 
 ## Find fences on the map
 
-![GTA 6 map Robberies tab listing Drop-offs for vehicles and goods](/assets/uploads/gta-6-map-robberies-filter.jpg)
-
-Open the map's **Robberies** tab (money-bag icon) and look under **Drop-offs**: **Vehicles** (people who buy stolen cars) and **Goods** (fences for loot). Each fence is a **green icon with their initials**. Highlight a goods fence to see how well they pay for **narcotics, jewelry and marked bills** before you drive over.
+Open the map's **Robberies** tab (money-bag icon) and look under **Drop-offs**, as in the picture from our own PS5 at the top of this page: **Vehicles** (people who buy stolen cars) and **Goods** (fences for loot). Each fence is a **green icon with their initials**. Highlight a goods fence to see how well they pay for **narcotics, jewelry and marked bills** before you drive over. If a fence's icon isn't on your map, use another one.
 
 ## All 7 fences
 

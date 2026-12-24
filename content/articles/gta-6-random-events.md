@@ -1,8 +1,9 @@
 ---
 title: "GTA 6 Random Events: The Best Ones for Cash, Guns and Loot"
 seoTitle: "GTA 6 Random Events: Best Rewards & Locations"
-description: "How random events work in GTA 6, and the best ones to look out for: armored trucks with $15,000, broken-down cars with cash and guns, free rifles and the jet ski dog."
-answer: "GTA 6 is packed with **random events**: GTABase has mapped **555 spots** where one can happen as you travel (spots, not 555 different events). The best ones pay well, players report: **armored truck** jobs in Vice City drop bags of about **$10,800–15,000**, **broken-down cars** hide **cash and guns** in the trunk, saving a stranger can earn a free **shotgun**, and the **jet ski dog** leads you to about **$1,200**."
+description: "GTA 6 random events explained: how to find them with no map icons, which come back, and 14 worth stopping for, with where, when and what each one pays."
+answer: "GTA 6 has **over 1,000 encounters**, Rockstar says, and **none has a map icon**: listen for shouting or sirens, then press **L3 + R3** (LS + RS) for Focus. **Finish one and it's gone for good**; drive past and it can come back. The best to stop for are **Cool Dog** (about **$1,200**), the **man in the fox suit** (a unique SMG), the **injured hunter** (a unique sniper rifle) and the **smoking planes** that drop cocaine. None of them counts for 100%."
+heroAlt: "A GTA 6 random event as Lucia: Vice City Police officers detaining a man against a mural wall in a parking lot"
 category: gameplay
 status: published
 publishedAt: '2026-12-04T23:59:00Z'
@@ -26,8 +27,10 @@ updated: '2026-12-15'
 ---
 **Drive around Leonida long enough and the game throws things at you: crashes, robberies, people asking for help.** Some are worth stopping for. Here's how random events work and the best ones, with no story spoilers. For everything else to do between missions, see [things to do in GTA 6](article:gta-6-things-to-do).
 
-> [!REPORTED]
-> From a community map of random events and other players' guides (sources below). Rewards can vary from one playthrough to the next, so treat cash amounts as examples.
+> [!CONFIRMED]
+> Rockstar's developers say GTA VI has **over 1,000 encounters**, and close to **500** ambient events that can happen at **12,500** places. **Interactive events happen once**: finish one and it won't come back.
+
+*The picture at the top is one from our own game, as **Lucia** in Vice City: officers with a man up against a mural wall beside their patrol car.*
 
 ## How random events work
 

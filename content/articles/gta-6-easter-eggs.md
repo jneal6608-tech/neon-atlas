@@ -9,10 +9,12 @@ publishedAt: '2026-12-03T23:59:30Z'
 confidence: confirmed
 targetQuery: gta 6 easter eggs
 publishDate: '2026-12-03'
-updated: '2026-12-20'
-lastVerified: '2026-12-20'
+updated: '2026-12-23'
+lastVerified: '2026-12-23'
 updateLog:
-  - { date: '2026-12-20', note: 'Added the Gliding Man fire tower mystery on Mount Kalaga with a night route, the three logbooks, the one-time shed and the Moreau radio. Re-checked the rest: kept only details that several guides agree on, named the substation areas they agree on, and took out the bike name, the Toy Story snake and other single-source details.' }
+  - { date: '2026-12-23', note: 'Added five more easter eggs with exact spots: the Stranger Things cave, La Llorona and her haunted car, Arthur Morgan''s hat, two Breaking Bad houses and the SpongeBob bus stop.' }
+  - { date: '2026-12-21', note: 'Added the musical road on Interstate 297 with a clip of the tune, and the glowing meteorites with the Mount Kalaga crater. Added both to the checklist.' }
+  - { date: '2026-12-20', note: 'Added the Gliding Man fire tower mystery on Mount Kalaga with a night route, the three logbooks, the one-time shed and the Moreau radio. Re-checked the rest: kept only confirmed details, named the substation areas they agree on, and took out the bike name, the Toy Story snake and other single-source details.' }
   - { date: '2026-12-19', note: 'Re-checked every easter egg. Added a tick-off list of the five, the 12 substations in order with the area and button for each, and our own photo of the Vintage Vice City Pack text that names Tommy Vercetti. Softened the claim that the portal never appears for Lucia (we could not confirm it), named the dog (Cool Dog), and added the Bigfoot knock-out scene and the snake in the Fast & Furious car.' }
   - { date: '2026-12-14', note: 'The UFO is the start of a three-part alien quest: it gives the The Truth Is Out There trophy and, once finished, permanent Health, Stamina and Focus boosts (we had said no reward). Linked our new UFO, Ghost Ship and Tenebrae Lux guides.' }
 related: [gta-6-kraken, gta-6-president-russo-conspiracy, gta-6-pets-dogs]
@@ -42,6 +44,28 @@ sources:
   - { type: reported, title: "How to Find Watchtower Gliding Man Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", publisher: "NoobFeed" }
   - { type: reported, title: "Gliding Man in GTA 6: shed code, logbooks and radio", url: "https://esports.ru/gta-6/guides/gta-6-zagadka-gliding-man/", publisher: "Esports.ru" }
   - { type: reported, title: "GTA 6's Biggest Unsolved Mystery (gameplay video)", url: "https://www.youtube.com/watch?v=_P7Nz-586Ik", publisher: "toaster" }
+  - { type: reported, title: "How to find the GTA 6 musical road", url: "https://www.u7buy.com/blog/gta-6-musical-road/", publisher: "U7BUY" }
+  - { type: reported, title: "GTA 6 musical road (gameplay video)", url: "https://www.youtube.com/watch?v=u8BoPZq8XaU", publisher: "The Easter Egg Hunter" }
+  - { type: reported, title: "GTA 6 musical road (gameplay video)", url: "https://www.youtube.com/watch?v=2UtD-91Xh7s", publisher: "DarkViperAU" }
+  - { type: reported, title: "GTA 6 musical road location (gameplay video)", url: "https://www.youtube.com/watch?v=hWhARJTxVqU", publisher: "Postmode" }
+  - { type: reported, title: "GTA 6 Meteorite Locations", url: "https://theclick.gg/gta-6-meteorite-locations", publisher: "TheClick" }
+  - { type: reported, title: "GTA 6 Mount Kalaga: location, collectibles and mystery", url: "https://gamingpromax.com/gta-6-mount-kalaga-location-collectibles-mystery/", publisher: "GamingProMax" }
+  - { type: reported, title: "GTA 6 Meteorite guide", url: "https://mapmaster.io/games/grand-theft-auto-6/guides/Meteorite", publisher: "Map Master" }
+  - { type: reported, title: "GTA 6 Meteorites: Where to Find and Sell", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-meteorites-where-to-find-and-sell/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 Stranger Things Easter egg: Max's cave location", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/stranger-things-easter-egg/", publisher: "Dexerto" }
+  - { type: reported, title: "GTA 6: How to Find the Stranger Things Cave", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave", publisher: "Gfinity" }
+  - { type: reported, title: "Grand Theft Auto 6 Stranger Things Cave: Manifest Canyon", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stranger-things-cave-location-manifest-canyon/", publisher: "games.gg" }
+  - { type: reported, title: "GTA 6 La Llorona Ghost Girl Location and Haunted Car Guide", url: "https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/", publisher: "Hold to Reset" }
+  - { type: reported, title: "GTA 6 Ghost Lady (Ghost Girl) Location and How to Trigger Her", url: "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f", publisher: "GTA BOOM" }
+  - { type: reported, title: "How to Find Ghost Lady Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-ghost-lady-easter-egg", publisher: "NoobFeed" }
+  - { type: reported, title: "GTA 6 Ghost Lady Location: How to Encounter La Llorona", url: "https://gamingpromax.com/gta-6-ghost-lady-la-llorona-location/", publisher: "GamingProMax" }
+  - { type: reported, title: "How to Find Breaking Bad Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-breaking-bad-easter-egg", publisher: "NoobFeed" }
+  - { type: reported, title: "GTA 6 Breaking Bad Easter Eggs: Pizza Roof and Capri Fumigation House", url: "https://www.theclick.gg/gta-6-breaking-bad-easter-eggs/", publisher: "TheClick" }
+  - { type: reported, title: "GTA 6 : où trouver les easter eggs Breaking Bad", url: "https://www.gamingdeputy.com/france/gta-6-easter-eggs-breaking-bad/", publisher: "Gamingdeputy" }
+  - { type: reported, title: "SpongeBob's house Easter egg", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/spongebobs-house-easter-egg/", publisher: "Dexerto" }
+  - { type: reported, title: "GTA 6 Easter Eggs and Secrets", url: "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets", publisher: "Gamertag Mythras" }
+  - { type: reported, title: "All GTA 6 Easter Eggs and Secrets", url: "https://beebom.com/gta-6-easter-eggs/", publisher: "Beebom" }
+  - { type: reported, title: "How to get Arthur Morgan's hat in GTA 6", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/", publisher: "Dexerto" }
 faqs:
   - { q: "How do you get Tommy Vercetti's outfit in GTA 6?", a: "Switch on the radio tower in **Key Lento**, activate all **12 LPL substations** in order, then go to **Reactor 2** at the T.H. Power Station east of Hamlet between **7 PM and 6 AM**. A portal takes you to the 2002 Vice City, and you come back with his **Hawaiian shirt** and a **motorbike**." }
   - { q: "Is the Vintage Vice City Pack the same as the Tommy Vercetti easter egg?", a: "No. The pack is a paid add-on whose **weapon pattern** is inspired by Tommy Vercetti's palm tree shirt. The easter egg is free and gives you the shirt itself and a bike." }
@@ -50,7 +74,7 @@ faqs:
   - { q: "What is the Gliding Man in GTA 6?", a: "An unsolved mystery at **four fire towers** around **Mount Kalaga** in Lummox County. Three towers hold **logbooks** about lights, radio voices and a gliding figure over **Moreau Tower**, which burned down. At night Moreau's **radio** plays static. There is no reward and it isn't on the 100% list." }
   - { q: "Is there a UFO in GTA 6?", a: "Yes. From **Chapter 2**, look at night on the back roads of **Kelly County** near Port Gellhorn for a car with its doors open and lights flashing. It starts a three-part alien quest." }
 ---
-**Rockstar hid some great secrets in Leonida, and a couple of them give you real rewards.** Here are five of the best open-world easter eggs, plus the biggest unsolved mystery on the map, with where they are and how to trigger them, and no story spoilers.
+**Rockstar hid some great secrets in Leonida, and a couple of them give you real rewards.** Here are twelve open-world easter eggs worth the trip, plus the biggest unsolved mystery on the map, with where they are and how to trigger them, and no story spoilers.
 
 > [!CONFIRMED]
 > - **Vice City portal:** it starts at the **Badger R&D radio tower** in **Key Lento**. You then activate **12 LPL substations** in a fixed order (their painted letters spell **LIFE IS PASSING ME BY**, a GTA Vice City cheat), get a text reading **"U-235 REACTOR2 19-06"**, and go to **Reactor 2** at the **T.H. Power Station** east of Hamlet between **7 PM and 6 AM**. The portal leads to the **Malibu Club** from the 2002 game, and you come back with **Tommy Vercetti's Hawaiian shirt** and a **motorbike**.
@@ -72,6 +96,14 @@ Easter eggs can be finicky: if one doesn't trigger, try a different time of day 
 | **Fast & Furious car** | Villa garage, **Vespucci Island** | As soon as you can explore | A free tribute car |
 | **Bigfoot** (Skunk Ape) | Road by **Cottonmouth Lake**, south of Hamlet | From **Chapter 1** | A short scene; leads into Kirk's Skunk Ape jobs |
 | **UFO** | Back roads of **Kelly County** near Port Gellhorn | **Night**, from **Chapter 2** | Trophy, then permanent Health, Stamina and Focus boosts |
+| **Musical road** | Interstate 297, Exit 1, just south of **Millport** | Any time | None: it plays the GTA III theme |
+| **Mount Kalaga meteorite** | Smoking crater at **Hillside Campsite**, south-west of Dawson Dam | Any time; the glow is easiest to spot at **night** | A meteorite worth about **$50** |
+| **Stranger Things cave** | **Manifest Canyon**, by the railway tunnel, northeast of Port Gellhorn | Any time | A purple Chrissie [collectible card](article:gta-6-collectible-cards) |
+| **La Llorona**, the ghost woman | Road north of **Bret's Killtelligence Provisions**, Lummox County | Best **1 AM–4 AM**, alone in your own car | A haunted car, then a small **Focus** boost if you save her |
+| **Arthur Morgan's hat** | Yard sale at a blue house, south end of **Port Gellhorn** | From **Chapter 2** | The hat, to buy and wear |
+| **Breaking Bad pizza** | Roof of a green house, west side of **Ambrosia** | Any time | None: a photo stop |
+| **Breaking Bad tent house** | Southeast **Capri**, south of Tortoise Lake | Any time | None: a photo stop |
+| **SpongeBob bus stop** | **Cicada Avenue**, near Bluegrass | Any time | None: you can sit inside |
 | **Gliding Man** | Four fire towers around **Mount Kalaga**, Lummox County | Logbooks any time; Moreau radio at **night** | None: an unsolved mystery |
 
 ## Vice City portal: Tommy Vercetti's shirt and bike
@@ -137,6 +169,58 @@ The sighting ties into **Kirk's** Skunk Ape side jobs: see [Strangers and Freaks
 ## The UFO (Kelly County, at night)
 
 From **Chapter 2**, drive the **back roads of Kelly County** near Port Gellhorn at **night**. A car with its **doors open and lights flashing** marks the spot (your own lights flicker as you get close). Follow the trail of belongings into the woods and head for the **bright light**. It unlocks the hidden **The Truth Is Out There** trophy and starts a **three-part alien quest** that ends with **permanent Health, Stamina and Focus boosts**. Every step, the code and the base are in our [UFO and alien quest guide](article:gta-6-ufo-aliens).
+
+## The musical road: Interstate 297 by Millport
+
+Part of the highway plays a tune. The rumble strips on **Interstate 297** are cut so that your tyres hum the **Grand Theft Auto III theme**, the same jingle Claude's pager plays in that game.
+
+1. Head for **Millport** in northern Leonida and set a marker on **Exit 1**, the Millport turn-off on **I-297**, just south of town. The sign lists **628 West, Millport and Moreau**.
+2. Look for the **"WE GOT IT!"** billboard for **Kelly County Fireworks**. The musical strips are right by it.
+3. Move to the **inner lane, next to the central divider**, and turn your **radio off**.
+4. Put your wheels on the **rumble strips** beside the yellow line and keep a steady speed until the tune ends.
+
+{{theirvideo:u8BoPZq8XaU@1:40-1:55|The rumble strips on Interstate 297 playing the GTA III theme|The Easter Egg Hunter}}
+
+If the notes come out jumbled, turn round and run the strips the other way, watching for oncoming traffic. Bikes and small cars make it easier to stay on the line. There's no reward or trophy for it, but it's right on the way if you're heading up to Mount Kalaga for the two secrets below.
+
+## Glowing meteorites and the Mount Kalaga crater
+
+Leonida has **meteorites** you can pick up: rocks that glow purple-pink, much easier to see after dark. They aren't a quest. Each one is a separate find, there's no in-game counter for them, and they don't count toward 100%.
+
+**The one to see first** is the crash site at **Hillside Campsite**, on the slope **south-west of Dawson Dam** in **Mount Kalaga National Park**. Look for **purple smoke** rising over a crater next to wrecked tents, walk up to the rock and press **Triangle / Y** to take it. It's separate from the stone circle at the mountain's summit.
+
+**The best cluster** is at **Selkie Hole** in **Emerald Springs**: **five meteorites** in a flooded cave. You need [scuba gear](article:gta-6-scuba-gear-diving) for that one.
+
+**What they're worth:** about **$50 each**. Sell them at a **pawn shop**, under Collectible Items, or to **Kenton** in Key Lento once his shop buys from you. That's pocket change, so grab them when you pass one rather than making a trip of it.
+
+## The Stranger Things cave in Manifest Canyon
+
+A cave in **Manifest Canyon**, northeast of **Port Gellhorn** in Kelly County, is dressed up like Max's hideout from the last season of Stranger Things. You can go at any time, as Jason or Lucia.
+
+1. Go to the spot where the **railway** crosses the canyon and find the **railway tunnel** cut through the red rock.
+2. Search the rock face beside the tunnel entrance for a **narrow vertical crack**. It's on the hillside, below the top edge of the canyon. A helicopter makes it easier to spot.
+3. Squeeze through and follow the passage in.
+
+**What's inside:** an abandoned **bike**, an old campsite, rows of **chalk tally marks** counting the days, and a crack at the back that gives off a **flickering light**. Pick up the purple **Chrissie** card near the campsite and the bag of **mushrooms** beside it. The light at the back doesn't open. While you're in the canyon, the **Red Rocks** [meditation spot](article:gta-6-meditation-spots) is close by.
+
+## La Llorona: the ghost woman and your haunted car
+
+This is the scariest drive in Leonida. She haunts the back roads of **Lummox County**, and the best place to meet her is the road directly **north of Bret's Killtelligence Provisions**, near the railway crossing on **Sassafrass Rd** below Mount Kalaga.
+
+- **When:** your best chance is between **1 AM and 4 AM**.
+- **Who:** you, **alone**. Open the partner menu and pick **Split Up** first.
+- **What to bring:** a car you own but don't love, because it's the one that ends up haunted.
+
+Drive slowly. Thick **green fog** and a green-lit **streetlight** mean she's close. Your engine dies, she crawls up to the windshield, and then she's gone. Get out, use **Call Out**, and get back in: she's in the passenger seat.
+
+**It isn't over.** Keep using the same car at night and there are more scares. On the last one, the car is on fire with her trapped inside. **Shoot out the side window** to free her and you get a small **Focus** boost. Do nothing and you get no boost. Selling the car early ends the haunting without the reward.
+
+## Quick ones: TV shows and Red Dead
+
+- **Arthur Morgan's hat:** from **Chapter 2** there's a **yard sale** at a blue house at the southern end of **Port Gellhorn**. The hat from Red Dead Redemption 2 is by the couch, on sale as the **Genuine Cowboy Hat**. Before Chapter 2 the yard is empty.
+- **Breaking Bad pizza:** in **Ambrosia**, go west from the gun store on the western edge of town to a curved street of houses. There's a **pizza on the left side of a green house's roof**, like the one Walter White threw. Zoom in from the street, because the people who live there don't like trespassers.
+- **Breaking Bad tent house:** in southeast **Capri**, east of the stadium and south of **Tortoise Lake**, a house is wrapped in a **green-and-yellow fumigation tent** with a **Leonida Pest Control** sign out front.
+- **SpongeBob's house:** the bus stop on **Cicada Avenue**, near Bluegrass, is a big yellow **pineapple** with a round window. You can walk in and use the bench.
 
 ## The Gliding Man: an unsolved mystery on Mount Kalaga
 

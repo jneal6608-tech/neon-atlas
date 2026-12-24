@@ -171,7 +171,7 @@ updateLog:
 
 ## Boxed copies: code in a box, stock comes and goes
 
-The only boxed version is the **Standard Edition** in a box with a **download code** inside: there's **no disc**. On the Rockstar Store it has sold out and come back in stock several times since launch (on **December 18** it was back at **$79.99** after selling out on December 15), so check the store before you count on one. The digital Standard and Ultimate Editions are always available. Full details: [the physical copy has no disc](article:gta-6-physical-copy-no-disc).
+The only boxed version is the **Standard Edition** in a box with a **download code** inside: there's **no disc**. On the Rockstar Store it has sold out and come back in stock several times since launch, so check the store before you count on one. The digital Standard and Ultimate Editions are always available. Full details: [the physical copy has no disc](article:gta-6-physical-copy-no-disc).
 
 ## What the extra $20 gets you
 

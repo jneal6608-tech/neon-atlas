@@ -7,10 +7,11 @@ description: >-
 answer: >-
   Scuba gear is **free** in GTA 6 and there's **no scuba shop**. It unlocks
   after **Island Dreams**, an early **Chapter 1** side mission with Kenton.
-  After Chapter 1 the surest spot is **Kenton's boat** at his dive shop in
-  **Key Lento**; kits also lie on docks in **Vice City**, **Capri**, **Port
-  Gellhorn** and more. Press **Triangle** (Y) to put it on, hold **R1** (RB) to
-  dive and press **X** (A) to surface.
+  From then on the surest spot is **Kenton's boat** at his dive shop in
+  **Key Lento**. Press **Triangle** (Y) to put it on, hold **R1** (RB) to
+  dive and press **X** (A) to surface. Kenton then buys **7 shipwreck treasure
+  sets** (**41 items**); you need **5 of 7** for 100%.
+heroAlt: "GTA 6 scuba diving: Jason underwater in scuba gear watching a shark swim over a reef, with the oxygen bar at the top left"
 category: gameplay
 status: published
 publishedAt: '2026-11-22T23:47:22Z'
@@ -144,13 +145,7 @@ During Chapter 1, Kenton also drops a kit on the **small boat behind Jason's hou
 | Scan for treasure | **L2 / R2** | **LT / RT** |
 | Collect a find | **Triangle** | **Y** |
 
-The dive and surface buttons are from games.gg and Gfinity, the swim and wheel buttons from games.gg, and the detector buttons from Gfinity. The detector **beeps faster** as you get closer to something.
-
-## Underwater on our PS5
-
-![GTA 6 scuba diving: Jason underwater in scuba gear watching a shark swim over a reef, with the oxygen bar at the top left](/assets/uploads/gta-6-scuba-shark.jpg)
-
-Watch the **oxygen bar** (top left) while you dive. You can swim underwater without a kit, but the gear gives you far more time. And yes, there are **sharks**: that's what the speargun is for.
+The picture at the top of this page is from our own PS5. Watch the **oxygen bar** at the top left while you dive. You can swim underwater without a kit, but the gear gives you far more time. And yes, that's a **shark**: it's what the speargun is for. If your oxygen drains with the gear on, install the latest update, because the **November 30 patch** fixed that ([patch notes](article:gta-6-patch-notes-updates)).
 
 ## What to dive for
 

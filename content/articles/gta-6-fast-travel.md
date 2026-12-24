@@ -9,6 +9,7 @@ answer: >-
   phone's contacts (after the first mission) or use the **RydeMe** app (it
   arrives with your **bank account** in **Chapter 1**), then press
   **Triangle** (Y) to **skip** the trip for **$100** on top of the fare.
+heroAlt: "GTA 6 RydeMe app Trip Details: destination Waning Sands 2.27 mi, Standard Ryde, cost $118, with Book Ryde, Choose Ryde and Change Destination"
 category: gameplay
 status: published
 publishedAt: '2026-11-21T23:47:47Z'
@@ -141,8 +142,6 @@ lastVerified: '2026-12-13'
 ## Option 2: RydeMe (from mid Chapter 1)
 
 ### Booking a RydeMe (our PS5)
-
-![GTA 6 RydeMe app Trip Details: destination Waning Sands 2.27 mi, Standard Ryde, cost $118, with Book Ryde, Choose Ryde and Change Destination](/assets/uploads/gta-6-rydeme-trip-details.jpg)
 
 1. Set a destination on the map, then open **RydeMe** on your phone.
 2. **Trip Details** shows the **destination**, **distance**, ride type (**Standard Ryde**) and the **cost**. Ours was **$118** for **2.27 miles**.

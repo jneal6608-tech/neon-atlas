@@ -9,9 +9,10 @@ publishedAt: '2026-11-29T23:55:00Z'
 confidence: mixed
 targetQuery: gta 6 trophy list
 publishDate: '2026-11-29'
-updated: '2026-12-18'
+updated: '2026-12-23'
 lastVerified: '2026-12-18'
 updateLog:
+  - { date: '2026-12-23', note: 'Catch Me If You Can: took out the exact distance, which we could not confirm.' }
   - { date: '2026-12-20', note: 'Billy, Andy and Tyrone (The Lone Rider, Road to Rehabilitation, Spin On This!) are optional story missions, not Strangers & Freaks, as our own game shows.' }
   - { date: '2026-12-18', note: 'Re-checked the list: the 55-trophy count and its grades are now confirmed. Filled in the grades for the six side-job trophies (all Bronze) and marked the five side-character trophies as hidden. Added our own screenshot of where 100% Completion is tracked (for A Long Road) and a three-step trophy order.' }
   - { date: '2026-12-16', note: 'Re-checked the list against GTABase and GTA BOOM. Fixed the story count: 12 trophies are for the story, not 18, so 43 are not (we had left out six side-job trophies). Added the trophies for Andy, Kenton, Billy, Randy and Tyrone side jobs and the UFO, moved In The Beginning, Capital Offense and Ten Pin into the main tables now that they are worked out, fixed the Xbox count (55 achievements, one of them a 0G Mythic), and added a tick-off checklist showing which of our guides helps with each trophy.' }
@@ -197,7 +198,7 @@ Each of these is a hidden **Bronze** that pops when you finish a side character'
 | **Little Boxes** | Bronze | Buy all **8 garages** for sale in the Vice City Real Estate app. Free garages don't count. See [every garage and price](article:gta-6-garages-properties) |
 | **On the Spot** | Bronze | Register **10 vehicles** to the Scooter Bros app. Use cheap cars and bikes, and you need free garage space. See [Pay 'n' Sprays](article:gta-6-pay-n-spray-mod-shops) |
 | **Treat Yo Self** | Bronze | Spend **$100,000** in shops in total. Guns, car mods and tattoos use it up fastest (GTABase). See [Ammu-Nation](article:gta-6-ammu-nation-weapons) and [tattoo studios](article:gta-6-tattoo-studios) |
-| **Catch Me If You Can** (hidden) | Bronze | Steal a **passenger jet** from a boarding gate at **VCIA** (not one out on the airfield), take off and fly about 1 km away. See [planes](article:gta-6-planes-helicopters) |
+| **Catch Me If You Can** (hidden) | Bronze | Steal a **passenger jet** from a boarding gate at **VCIA** (not one out on the airfield), take off and fly well clear of the airport. See [planes](article:gta-6-planes-helicopters) |
 | **Challenging Tank** (hidden) | Bronze | Steal a **tank** from Mile Zero Air Station and take out enemies with it. See [stealing a fighter jet](article:gta-6-steal-fighter-jet). Another tank is hidden in a [secret bunker](article:gta-6-president-russo-conspiracy) |
 | **Gunslinger** | Bronze | Take down **5 enemies** in one use of **Combat Focus**. Gang-operation thugs count; cops and civilians don't. See [gyms and Focus](article:gta-6-gyms-strength-cardio-focus) |
 | **Ten Pin** (hidden) | Bronze | **Kick 10 people** off a bike within **60 seconds** (**Square** / **X** while riding). See [fighting](article:gta-6-fighting-weave-tackle) |

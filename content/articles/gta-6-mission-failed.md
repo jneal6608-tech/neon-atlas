@@ -10,6 +10,7 @@ answer: >-
   Checkpoint** and **Restart Mission**, so you can **skip a section you keep
   failing**, but never a whole mission. Outside missions, being **Wasted or
   Busted** costs you the **cash you're carrying** and a small bank fee.
+heroAlt: "GTA 6 mission failed screen: everything tinted red with large \"Failed\" text over a car stuck in water"
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:06:09Z'
@@ -120,8 +121,6 @@ updateLog:
     note: Published from our own PS5 screenshots.
 ---
 **When you fail a mission in GTA 6, the screen turns red and big white "Failed" text appears, frozen on the moment things went wrong.** Then you choose how to go again: retry the section, skip it, or start the mission over. Here's how failing works, with no story spoilers.
-
-![GTA 6 mission failed screen: everything tinted red with large "Failed" text over a car stuck in water](/assets/uploads/gta-6-failed.jpg)
 
 > [!CONFIRMED]
 > The **red "Failed" screen** (above, from our own PS5 copy). The fail screen offers **Retry Checkpoint**, **Skip Checkpoint** and **Restart Mission**; Skip Checkpoint is **only** on the fail screen. Being **Wasted or Busted costs all the cash you're carrying**, and there's **no mission replay**, as our [beginner tips](article:gta-6-beginner-tips) set out.

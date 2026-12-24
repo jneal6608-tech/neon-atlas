@@ -3,6 +3,7 @@ title: "GTA 6 Weapons List: Guns, Prices and How to Get Them"
 seoTitle: "GTA 6 Weapons List: Guns, Prices & Where to Buy"
 description: "The standard weapons in GTA 6 by class: 53 guns, 9 melee and 4 explosives, with Ammu-Nation prices, where to buy each, carry limits and what counts for 100%."
 answer: "GTA 6 has **66 standard weapons**: **53 guns, 9 melee weapons and 4 explosives**. For **100%** you need **any 50 of the 66**, and just **holding** a weapon once counts. Most are sold at **Ammu-Nation**; **LMGs and launchers** are only at the **6 Expanded stores**. You can carry **two sidearms, two longarms and one melee weapon** at a time."
+heroAlt: "GTA 6 Progress Weapons page on the Guns tab, with the Scorpio Nipper .38 selected and its damage, accuracy, handling and range bars, and the counter at 1 of 52"
 category: gameplay
 status: published
 publishedAt: '2026-12-08T23:56:00Z'
@@ -49,8 +50,6 @@ lastVerified: '2026-12-22'
 > The **Standard Issue Weapons** goal for 100% is **50 of 66**, holding a weapon once registers it, and melee weapons and explosives count. You carry **two sidearms, two longarms and one melee weapon**, plus explosives. The prices below are the ones the store menus show. Good early buys: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Gorse 425 $850, Shrewsbury Drifter $1,150, Shrewsbury Hobo $1,325, Fortune & Son Laird 350 $950, Wortham W-14 $1,400, Duke 556 $1,450**. The **Hauners H-AT** rocket launcher costs **$16,000** at Expanded stores.
 
 ## How weapons work
-
-![GTA 6 Progress Weapons page on the Guns tab, with the Scorpio Nipper .38 selected and its damage, accuracy, handling and range bars, and the counter at 1 of 52](/assets/uploads/gta-6-progress-weapons-guns.jpg)
 
 - **Not sure what to buy?** Our [best guns guide](article:gta-6-best-guns) picks one per class.
 - **66 standard weapons:** **53 guns, 9 melee weapons and 4 explosives**. Track them under **Progress → Weapons**, which has **Guns, Melee, Explosives** and **Variants** tabs. Each weapon's page also shows its **standard issue stats**: damage, accuracy, handling and range.

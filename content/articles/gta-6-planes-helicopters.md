@@ -3,15 +3,18 @@ title: "Can You Fly in GTA 6? Planes, Helicopters and Jets"
 seoTitle: "GTA 6 Planes & Helicopters: Where to Find Them"
 description: "Can you fly in GTA 6? Where to find a plane or helicopter, the flight controls on PS5 and Xbox, landing tips, keeping a plane, and stealing a fighter jet."
 answer: "**Yes, you can fly in GTA 6, and there's no pilot license to earn.** The easiest early aircraft are the **seaplanes and helicopter at Sherwin Boatworks in Southwind**, in the Keys. More wait on **helipads** (look for the **H** on the map), at **airstrips** near Key Lento, Port Gellhorn and Wild Hog Point, at **Vice City International Airport** (restricted) and at **Mile Zero Air Station** (fighter jets). Hold **R2 / RT** for throttle and steer with the **left stick**."
+heroAlt: "GTA 6 Mile Zero Air Station: fighter jets with missiles parked outside a hangar"
 category: vehicles
 status: published
 publishedAt: '2026-11-26T23:47:45Z'
 confidence: mixed
 targetQuery: gta 6 planes
 publishDate: '2026-11-26'
-updated: '2026-12-14'
-lastVerified: '2026-12-14'
+updated: '2026-12-23'
+lastVerified: '2026-12-21'
 updateLog:
+  - { date: '2026-12-23', note: 'Took out the exact distance for the airport trophy: just fly well clear of the airport.' }
+  - { date: '2026-12-21', note: 'Settled every spot: named the Boundary Road airstrip and Rockridge Hospital, added pads and strips in the north, and dropped details we could not confirm.' }
   - { date: '2026-12-09', note: 'Rebuilt as a full guide: a checklist of the helipads, airstrips, airport and dock where guides find aircraft, plane and helicopter controls for PS5 and Xbox, landing tips, fuel, parachutes, and which planes you can keep. Re-checked the Southwind helicopter, the airport and the no-license detail against more guides.' }
   - { date: '2026-12-12', note: "Linked the new map fog guide." }
   - { date: '2026-12-14', note: 'Re-checked the key facts: the throttle, slow-down and landing-gear buttons are now confirmed. Added the list of aircraft models guides have found, named the Bottcher Duster at the Key Lento strip, and added that the Lapwing Mallard can also be spawned with a cheat after the story.' }
@@ -44,8 +47,6 @@ faqs:
 
 > [!REPORTED]
 > Stealing a fighter jet is from our own play. Aircraft spots come from players' guides (sources below), and **parked aircraft don't always spawn**: if a pad is empty, check the next one. The Southwind seaplanes and helicopter are the best-backed spot (PC Gamer and games.gg give the same directions).
-
-![GTA 6 Mile Zero Air Station: fighter jets with missiles parked outside a hangar](/assets/uploads/gta-6-mile-zero-fighter-jets.jpg)
 
 ## Do you need a pilot license?
 
@@ -89,7 +90,7 @@ faqs:
 
 Dexerto's map also marks airfields in **Ambrosia**, **Kelly County**, **Lummox County** and **Port Gellhorn**, and side jobs use the **Sundown Private Airfield** (Leonard County, west of Waning Sands), **Avery Allen & Co. Aviation Services** (north Kelly County, east of Manifest Canyon) and the **Southpoint Airfield** (Mariana County). Guides don't say what's parked at each in free roam, so treat them as places worth a look.
 
-**Airport trophy:** stealing a passenger jet from a gate and flying about 1 km away is the hidden **Catch Me If You Can** trophy. See the [trophy list](article:gta-6-trophy-list).
+**Airport trophy:** stealing a passenger jet from a gate and flying it well clear of the airport is the hidden **Catch Me If You Can** trophy. See the [trophy list](article:gta-6-trophy-list).
 
 ## Aircraft you can fly
 

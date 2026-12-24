@@ -7,6 +7,7 @@ answer: >-
   on Xbox) on the pause screen. You can move the camera, change the field of
   view, focus and filters, add lights, then **Save Photo**. For **selfies and
   poses**, use the in-game **phone camera** instead.
+heroAlt: "GTA 6 pause menu on PS5 listing Map, Game, Store, Help, Photo Studio and Settings, with a Photo Studio shortcut on Square"
 category: gameplay
 status: published
 publishedAt: '2026-11-22T22:15:26Z'
@@ -100,8 +101,6 @@ lastVerified: '2026-12-22'
 
 > [!CONFIRMED]
 > The Photo Studio menu option and its Square shortcut are from the pause menu on our own PS5 copy. The four tabs inside it, and the phone Gallery, are from our own copy too. Pictures save to your **console's capture library**, and Photo Studio **can't change the time, the weather or a pose**.
-
-![GTA 6 pause menu on PS5 listing Map, Game, Store, Help, Photo Studio and Settings, with a Photo Studio shortcut on Square](/assets/uploads/gta-6-pause-menu-photo-studio.jpg)
 
 ## How to open Photo Studio
 

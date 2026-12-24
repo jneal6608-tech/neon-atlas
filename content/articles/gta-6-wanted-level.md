@@ -10,6 +10,7 @@ answer: >-
   you're still wanted and they're **searching the area**. Icons under the stars
   show what police **remember** (outfit, appearance, car, weapon). Break line
   of sight, leave the red area and clear those icons to lose them.
+heroAlt: "GTA 6 HUD while wanted: two red wanted stars and three icons in the top-right corner, and a red search bar across the top of the screen"
 category: gameplay
 status: published
 publishedAt: '2026-11-19T21:06:09Z'
@@ -151,8 +152,6 @@ updateLog:
 
 > [!CONFIRMED]
 > There are **six heat icons** (outfit, appearance, vehicle, weapon, partner and CCTV) and each has a fix (**change outfit**, **change your look** with a hat, glasses, mask or haircut, **swap or respray the car**, **holster the gun**, **split Jason and Lucia up**, **destroy the local CCTV footage**); **flashing stars** mean they've lost sight of you; going back into a **hot area** while you still match the description **restarts the chase**; police **don't show on the minimap**, so use **Focus**; and you can keep a **spare outfit in your car's trunk**. **Killing cops makes things worse**, and **K9 dogs** track you on foot at higher levels.
-
-![GTA 6 HUD while wanted: two red wanted stars and three icons in the top-right corner, and a red search bar across the top of the screen](/assets/uploads/gta-6-hud-wanted.jpg)
 
 ## How you get a wanted level
 

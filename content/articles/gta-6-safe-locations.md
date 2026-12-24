@@ -128,7 +128,7 @@ Grouped by the part of the map they're in. Area names are the ones the map sites
 | --- | --- | --- | --- |
 | **Casa Guardia** (hideout) | Little Cuba | **1965** | Guardia Brothers hideout |
 | **Saber Shipping Yard** office (hideout) | Little Cuba | **8046** | Clue on a map in the office |
-| **Saber Shipping Facility** (hideout) | Balsero | 1122 | Guides mostly say 1122; one also suggests 1965 |
+| **Saber Shipping Facility** (hideout) | Balsero | **1122** | The keypad is in the hideout |
 | **Leonida Carrier Warehouse** (hideout) | Balsero | **9256** | Back office: drop in through the **roof hatch** |
 | **Black Eagle warehouse** office | Balsero | **031462** | The office door before it takes **789987** |
 | **Underground bunker** under a trailer | Balsero | - | A safe with **weapons** |

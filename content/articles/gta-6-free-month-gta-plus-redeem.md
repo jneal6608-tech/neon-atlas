@@ -8,10 +8,11 @@ status: published
 confidence: mixed
 targetQuery: gta 6 free gta+ redeem
 publishDate: 2026-11-15
-updated: '2026-12-15'
+updated: '2026-12-24'
 lastVerified: '2026-12-15'
 related: [gta-6-editions-standard-vs-ultimate, gta-6-garages-properties, gta-6-release-date-time]
 updateLog:
+  - { date: '2026-12-24', note: "Removed an Xbox deadline that has passed." }
   - { date: '2026-12-15', note: "Rewritten for players now the game is out: the purchase window has closed, so the page now covers who can still redeem, the steps on PS5 and Xbox (including from the in-game Store), what GTA+ adds in GTA 6, how to switch on GTA+ Boosts, how to cancel, and a table of Xbox deadlines by purchase date." }
 sources:
   - { type: official, title: "Grand Theft Auto VI: GTA+ benefits", url: "https://www.rockstargames.com/VI/gta-plus", publisher: "Rockstar Games", accessed: 2026-12-15 }
@@ -68,7 +69,7 @@ Both the **Standard** and **Ultimate** editions counted. It's **one month per pl
 3. Pick the **free one-month GTA+ membership** that came with GTA 6.
 4. Check there's no first-month charge and complete the transaction.
 
-**Deadline: 180 days from the day you bought the game**, not from launch day. If you pre-ordered early, your window may be closing soon.
+**Deadline: 180 days from the day you bought the game**, not from launch day. If you pre-ordered in **June 2026**, your window has already started to close, so check today.
 
 ### Xbox deadline by purchase date
 
@@ -76,7 +77,6 @@ We worked these out by adding 180 days to the purchase date. Microsoft's own exp
 
 | Bought on | Redeem by about |
 | --- | --- |
-| June 24, 2026 | **December 21, 2026** |
 | July 15, 2026 | January 11, 2027 |
 | August 1, 2026 | January 28, 2027 |
 | September 1, 2026 | February 28, 2027 |

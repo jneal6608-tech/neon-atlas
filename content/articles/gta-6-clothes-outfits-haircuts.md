@@ -11,6 +11,7 @@ answer: >-
   and **18 hair salons**. New **haircuts** need a salon; **tattoos** are at **11
   studios**. Free extras include the **Peewees** cap and T-shirt, and **70 of 79
   styles** count for 100%.
+heroAlt: "GTA 6 Drip Drops clothing store: Lucia trying on a light blue Drip Drops T-shirt priced $120, with Buy and Buy & Wear options"
 category: gameplay
 status: published
 publishedAt: '2026-11-23T23:48:23Z'
@@ -143,8 +144,6 @@ lastVerified: '2026-12-14'
 | **Car trunk** | Swap outfits on the go: **up to 5** per character, in your **personal car**; also up to **3 of each accessory** |
 
 Clothes you buy stay **unlocked for good**. Put on or take off accessories like sunglasses from your loadout (**hold L1**), and in the loadout's items tab you can change **how some pieces are worn**, GTABase reports. The **November 30 patch** fixed owned clothes **disappearing from your wardrobe**, so if something went missing, update the game. See [patch notes](article:gta-6-patch-notes-updates).
-
-![GTA 6 Drip Drops clothing store: Lucia trying on a light blue Drip Drops T-shirt priced $120, with Buy and Buy & Wear options](/assets/uploads/gta-6-drip-drops-clothing-store.jpg)
 
 In a store, pick an item to **try it on**, then **Buy** (Square) or **Buy & Wear** (X). Our Drip Drops T-shirt cost **$120**.
 

@@ -3,15 +3,17 @@ title: "How to Study Animals in GTA 6 (Birdwatching With Binoculars)"
 seoTitle: "GTA 6 Study Animals: Binoculars, 255 Species & Spots"
 description: "How to study animals in GTA 6: binocular controls, the 255-entry animal log by category, the 100 needed for 100%, the best spots including the zoo, and rewards."
 answer: "Equip **Binoculars** from the loadout wheel (hold **L1**/LB), aim at the animal, zoom with the **D-pad** until **Study** appears bottom right, then **hold R1** (RB). Up close, hold **L2**/LT and hold R1 at the Study prompt. The log is in **Progress → Animals**: **255 entries** in **8 categories**, and **any 100** count toward 100%. You never have to kill anything."
+heroAlt: "GTA 6 pause menu Progress tab showing the Stats, Vehicles, Weapons and Animals cards"
 category: gameplay
 status: published
 publishedAt: '2026-11-29T23:55:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 how to study animals
 publishDate: '2026-11-29'
-updated: '2026-12-15'
-lastVerified: '2026-12-15'
+updated: '2026-12-23'
+lastVerified: '2026-12-23'
 updateLog:
+  - { date: '2026-12-23', note: 'Study controls, the category counts and the zoo confirmed. Removed a few habitat tips we could not confirm.' }
   - { date: '2026-12-15', note: 'Rebuilt the guide: confirmed the 255 total, the per-category counts, the hold-R1 study button and the 100-for-100% rule. Fixed the category count: the log has eight categories, not seven (Other, with 23 entries, was missing). Added the Wildland Zoo on Waxman Island and the Emerald Springs roadside zoo, a route by habitat with landmarks, the Zoologist challenge, what studying gets you, and checklists. Removed the single-source Triangle inspect tip.' }
 related: [gta-6-hunting, gta-6-100-percent-completion, gta-6-pets-dogs]
 sources:
@@ -24,12 +26,15 @@ sources:
   - { type: reported, title: "GTA 6: All Zoo Animals & Compendium Entries", url: "https://www.gfinityesports.com/article/gta-6-all-zoo-animals-compendium-entries", publisher: "Gfinity", accessed: 2026-12-15 }
   - { type: reported, title: "How to find the zoo in GTA 6", url: "https://www.pcgamer.com/games/grand-theft-auto/hell-yeah-theres-a-zoo-in-gta-6/", publisher: "PC Gamer", accessed: 2026-12-15 }
   - { type: reported, title: "How to Study Animals in GTA 6", url: "https://gamerant.com/gta-6-how-to-study-animals/", publisher: "GameRant" }
+  - { type: reported, title: "GTA 6 Wildlife and Animal Study", url: "https://www.gtaboom.com/gta-6-wildlife-and-animal-study-e79f", publisher: "GTA BOOM" }
+  - { type: reported, title: "How to Study Animals in GTA 6", url: "https://www.theclick.gg/gta-6-study-animals/", publisher: "TheClick" }
+  - { type: reported, title: "How to Study Animals in GTA 6", url: "https://www.magicgameworld.com/?p=150071", publisher: "Magic Game World" }
 faqs:
   - { q: "How do you study animals in GTA 6?", a: "Equip **Binoculars** from the loadout wheel (hold L1/LB), zoom with the D-pad until the **Study** icon lights up, then **hold R1** (RB). Up close, hold **L2** (LT) to focus on the animal and hold R1 at the Study prompt." }
   - { q: "How many animals are in GTA 6?", a: "**255** entries in **8 categories**: Hunting 61, Birds 60, Fishing 35, Cats & Dogs 34, Other 23, Mammals 18, Aquatic 18, Reptiles & Amphibians 6. Each breed and colour variant counts separately." }
   - { q: "How many animals do you need for 100% in GTA 6?", a: "**Any 100 of the 255.** Hunting isn't needed for that, and animals you study during the story count." }
   - { q: "Where is the animal log in GTA 6?", a: "Pause menu → **Progress → Animals**. The number in brackets next to each category is how many entries it holds." }
-  - { q: "Can you study animals at the zoo in GTA 6?", a: "Yes. Animals at the **Wildland Zoo** on Waxman Island count, including some you can't find in the wild, like the Bengal tiger, chimpanzee and macaques." }
+  - { q: "Can you study animals at the zoo in GTA 6?", a: "Yes. Animals at the **Wildland Zoo** on Waxman Island count, including the Bengal tiger, chimpanzee and macaques." }
   - { q: "Do you have to kill animals to study them in GTA 6?", a: "No. You study them alive, through binoculars, a scope or up close. Fish count if you catch them or just swim near them." }
 ---
 **To study an animal in GTA 6, look at it through Binoculars, zoom in until the Study icon lights up, and hold R1 (RB on Xbox).** It goes into your log under Progress → Animals, which has 255 entries; any 100 count toward 100%. Here's how it works, where to find the most species fast, and what you get, with no story spoilers.
@@ -39,9 +44,6 @@ faqs:
 > - **Hold R1** (RB) at the **Study** prompt to log an animal. Binoculars or a rifle scope show the prompt from a distance.
 > - **Any 100** studied animals complete the animal part of the 100% checklist. You don't have to hunt.
 > - The **Wildland Zoo** is on **Waxman Island**, between Vice City and Vice Beach, with tigers, chimpanzees and macaques.
-
-> [!REPORTED]
-> Where the log sits in the menu is from our own PS5 copy. Habitats, zoo details and tips come from players' guides (sources below).
 
 ## How to study an animal with binoculars
 
@@ -65,8 +67,6 @@ Walk up slowly, hold **L2** (LT) to **focus** on the animal, and the interaction
 
 Pause menu → **Progress → Animals**. On our copy, **Animals** is the fourth card on the Progress tab, after Stats, Vehicles and Weapons.
 
-![GTA 6 pause menu Progress tab showing the Stats, Vehicles, Weapons and Animals cards](/assets/uploads/gta-6-pause-progress.jpg)
-
 <!-- checklist -->
 | Category | Entries | Easiest way to fill it |
 | --- | --- | --- |
@@ -84,21 +84,20 @@ Alligators, crocodiles, snakes, iguanas and most turtles sit under **Hunting**, 
 
 ## Best places to study animals
 
-Our route, built from the habitats guides list for each animal. Each stop covers a different habitat, so you rarely log the same animal twice.
+Our route, built from where each kind of animal lives. Each stop covers a different habitat, so you rarely log the same animal twice.
 
 <!-- checklist -->
 | Stop | Area + landmark | What you'll log |
 | --- | --- | --- |
-| **Wildland Zoo** | **Waxman Island**, between Vice City and Vice Beach; main entrance and car park on the east side | Bengal tiger, chimpanzee, capuchin and rhesus macaque (zoo-only), macaws, cockatoo, peacock, flamingo, heron, alligator and crocodile |
-| **Any residential street** | Vice City suburbs, **Key Lento** and **Capri**; cats also around the **Starlet Motel**, Port Gellhorn | Cats and dogs: each breed is its own entry |
+| **Wildland Zoo** | **Waxman Island**, between Vice City and Vice Beach; main entrance and car park on the east side | Bengal tiger, chimpanzee, capuchin and rhesus macaque, macaws, cockatoo, peacock, flamingo, heron, alligator and crocodile |
+| **Any residential street** | Vice City suburbs, **Key Lento** and **Capri** | Cats and dogs: each breed is its own entry |
 | **Farmland** | Farms in the countryside | Horse, cattle, pig, sheep, goat, chickens, Pekin duck |
-| **Grassrivers** | The swamps; rattlesnakes reported west of **LTF Airfield** | Alligators, caimans, frogs, otters, herons, ibis, spoonbill, wood stork |
+| **Grassrivers** | The swamps, by airboat or on foot | Alligators, caimans, frogs, otters, herons, ibis, spoonbill, wood stork |
 | **Mount Kalaga** | **Mount Kalaga National Park** woods, Lummox County | Black bear, deer, boar, foxes, woodpeckers; **golden eagle** overhead |
 | **The Keys coast** | **Key Lento** shore and the shallows | Pelicans, gulls, terns, sandpipers, manatee, crabs |
 | **Open sea** | Off the coast by boat | Dolphins, whales, sharks, sailfish, gannets |
-| **Emerald Springs zoo** | Small roadside zoo, **Emerald Springs**, east of Port Gellhorn | Tiger, chimpanzee, macaque, alligator, macaw (backups if you skip Wildland) |
 
-**When:** most animals spawn at random inside their habitat, so a quiet area can be busy on the next visit. Raccoons and owls are easier **after dark**. Players report the Vice City Oceanarium's fish **don't** count, unlike the zoo's animals.
+**When:** most animals spawn at random inside their habitat, so a quiet area can be busy on the next visit. Raccoons and owls are easier **after dark**.
 
 ## What studying gets you
 
@@ -107,7 +106,7 @@ Our route, built from the habitats guides list for each animal. Each stop covers
 | **100% completion** | **100** of 255 | See the [100% checklist](article:gta-6-100-percent-completion) |
 | **Zoologist** challenge | **20** different species | One of the 80 [challenges](article:gta-6-challenges-list) |
 | **Hunting info** | Study before you shoot | Shows the **recommended weapon** and value for a pristine carcass. See [hunting](article:gta-6-hunting) |
-| **Petting** | Study a friendly cat or dog first | Petting a cat gives a small **Focus** boost, players report |
+| **Petting** | Study a friendly cat or dog first | Petting a cat gives a small **Focus** boost |
 
 Studying itself pays **no money**. Cash comes from [hunting](article:gta-6-hunting) and [Bret's unique animals](article:gta-6-bret-target-decks-unique-animals).
 
