@@ -1,12 +1,12 @@
 ---
 title: "GTA 6 Key Lento Collectibles: Cards, Magazines, Flamingos and Secrets"
 seoTitle: "GTA 6 Key Lento Collectibles & Secrets Map Guide"
-description: "The collectibles in GTA 6's Key Lento by landmark: 16 cards, magazines, style scans, flamingos, 8 hoops, WAiNK spots, safes, wrecks, stunt jumps and secrets."
-answer: "Key Lento holds about **16 collectible cards**, **9 magazines and books** plus a **Book Swap**, **3 style magazines**, **5 Cocaine Flamingos**, **8 basketball hoops**, **5 WAiNK locations**, **5 standout cars**, a **luxury watch** and **3 stunt jumps**, players report. Grab the **five reads in Jason's house** and the **house meditation** before **Chapter 1** ends."
+description: "The collectibles in GTA 6's Key Lento by landmark: 16 cards, magazines, style scans, 5 flamingos, 9 hoops, WAiNK spots, watches, wrecks, stunt jumps and secrets."
+answer: "Key Lento has **16 collectible cards**, **8 magazines and books** plus a **Book Swap**, **3 style magazines**, **5 Cocaine Flamingos**, **9 basketball hoops**, **5 WAiNK locations**, **2 luxury watches** and **3 stunt jumps** on one route from **The Rusty Anchor** to the southwest tip. Grab the **five reads in Jason's house** and the **house meditation** before **Chapter 1** ends."
 category: locations
 status: published
 publishedAt: '2026-12-13T23:53:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 key lento collectibles
 publishDate: '2026-12-13'
 related: [gta-6-leonida-keys-guide, gta-6-missables, gta-6-100-percent-completion]
@@ -28,48 +28,53 @@ sources:
   - { type: reported, title: "All GTA 6 Luxury Watches and Where to Find Them", url: "https://beebom.com/gta-6-luxury-watches-locations/", publisher: "Beebom" }
   - { type: reported, title: "Novak Laurent Alcázar: Marbles, Key Lento", url: "https://www.gtaboss.gg/gta-6/map/luxury-watches-watch-011", publisher: "GTA Boss" }
   - { type: community, title: "Neon Atlas: our own map and collectible card screenshots (PS5)", url: "https://neonatlasguide.com/guides/gta-6-collectible-cards/", publisher: "Neon Atlas", accessed: 2026-12-15 }
+  - { type: reported, title: "GTA 6 Collectible Cards: All Locations", url: "https://www.gfinityesports.com/article/gta-6-collectible-cards-all-locations", publisher: "Gfinity", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Basketball Hoop Locations", url: "https://www.theclick.gg/gta-6-basketball-hoop-locations/", publisher: "The Click", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Standout Vehicles", url: "https://alcasthq.com/gta-6-standout-vehicles/", publisher: "AlcastHQ", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Leonida Man Standout Vehicle Locations", url: "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/", publisher: "PowerPyx", accessed: 2026-12-24 }
+  - { type: reported, title: "Tropic Dawn Youga: GTA 6 Standout Location", url: "https://www.gtabase.com/gta-6/vehicles/tropic-dawn-youga", publisher: "GTABase", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 All Magazines, Books & Comics Locations", url: "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", publisher: "PowerPyx", accessed: 2026-12-24 }
+  - { type: reported, title: "All GTA 6 Codes", url: "https://alcasthq.com/gta-6-codes/", publisher: "AlcastHQ", accessed: 2026-12-24 }
 faqs:
-  - { q: "How many collectible cards are in Key Lento in GTA 6?", a: "About **16**, players report, from the Rusty Anchor in the north to the beach houses on Surfside Dr in the southwest. One sits on a tiny island off the east coast, so bring a boat." }
+  - { q: "How many collectible cards are in Key Lento in GTA 6?", a: "**16** on this route, from the Rusty Anchor in the north to the beach houses on Surfside Dr in the southwest. One (**Drake**) sits on a tiny island off the coast, so bring a boat." }
   - { q: "What can you miss in Key Lento?", a: "The **five magazines and books in Jason's house** and the **meditation spot** there are only available during **Chapter 1**. Other copies of those reads turn up later, so you can still reach the 100% target." }
-  - { q: "How many Cocaine Flamingos are in Key Lento?", a: "**Five** on PowerPyx's list. Push Square's walkthrough route passes four of them." }
-  - { q: "Are there stunt jumps in Key Lento?", a: "Yes, **three**: one at the Schlott Construction site and one at each end of the Key Lento bridge, players report." }
-  - { q: "Where is the luxury watch in Key Lento?", a: "The **Novak Laurent Alcazar** is in a house at the north end of **Dolphin Dr**, next to the house by the Corsair Key bridge. Most guides put it upstairs in a bedroom by the window." }
+  - { q: "How many Cocaine Flamingos are in Key Lento?", a: "**Five**: east of The Rusty Anchor, on Sunset Dr, on the shore rocks by The Wonder Whale, outside the decorated house on Surfside Dr, and by the white house south of Key Lento Kahuna." }
+  - { q: "How many basketball hoops are in Key Lento?", a: "**Nine**, starting with the one at **Jason's house** on Peach Palm Dr. That's half of Mariana County's 18." }
+  - { q: "Are there stunt jumps in Key Lento?", a: "Yes, **three**: one at the **Schlott Construction** site and one at each end of the gap in the old **Key Lento Bridge**." }
+  - { q: "Where is the luxury watch in Key Lento?", a: "The **Novak Laurent Alcazar** is upstairs in the party house at the north end of **Dolphin Dr**, next to the house by the Corsair Key bridge: outside stairs, first bedroom on the left." }
 updateLog:
+  - { date: '2026-12-24', note: "Added the ninth hoop, the second watch and the fifth flamingo's exact spot, and tidied every stop on the route." }
   - { date: '2026-12-22', note: "Fixed the Red Braided Cornrows style: it's Jason's, not Lucia's. Settled where Off the Hook is." }
   - { date: '2026-12-17', note: 'Re-checked the watch and stunt jumps against more guides (both now confirmed), noted where guides describe the watch room and the bridge jumps differently, and added our own map and collectible card screenshots.' }
-updated: '2026-12-22'
-lastVerified: '2026-12-17'
+updated: '2026-12-24'
+lastVerified: '2026-12-24'
 ---
 **Key Lento is the first place you can explore in GTA 6, and it's packed with collectibles.** This guide walks the island from **The Rusty Anchor** in the north down to the **southwest tip**, landmark by landmark, so you can clear it in one sweep. No story spoilers.
 
-> [!REPORTED]
-> The route and most spots come from **Push Square's** Key Lento walkthrough, by people playing the game. We checked them against **GTA Boss's** card, magazine and WAiNK maps (the landmarks match), **PowerPyx's** flamingo and hoop lists, **GTABase's** safe and wreck maps, and our own type guides. Where sources differ, we say so.
-
 > [!CONFIRMED]
-> Key Lento has **3 stunt jumps**: **Schlott Construction Key Lento**, **Key Lento Bridge East** and **Key Lento Bridge West**. Its luxury watch is the **Novak Laurent Alcazar**, in a house at the **north end of Dolphin Dr**.
+> Key Lento has **3 stunt jumps**: **Schlott Construction Key Lento**, **Key Lento Bridge East** and **Key Lento Bridge West**. Its **Novak Laurent Alcazar** watch is upstairs in the party house at the **north end of Dolphin Dr**. The reads and the meditation at **Jason's house** are only there in **Chapter 1**.
 
 ![GTA 6 pause map zoomed in on Mariana County, with the lit strip of islands in the lower right and the player arrow on it](/assets/uploads/gta-6-map-mariana-county.jpg)
 
-*Our own pause map, zoomed in on **Mariana County**. The lit strip of islands in the lower right is the Keys, with the player arrow on Key Lento. The pink gun icon near the arrow is a gun store; Key Lento's is **Chuck's Tackle & Shot**, guides report. Everything in this guide is on that strip or in the water around it.*
+*Our own pause map, zoomed in on **Mariana County**. The lit strip of islands in the lower right is the Keys, with the player arrow on Key Lento. The pink gun icon near the arrow is a gun store; Key Lento's is **Chuck's Tackle & Shot**. Everything in this guide is on that strip or in the water around it.*
 
 ## Key Lento at a glance
 
 | Type | In Key Lento | Full guide |
 | --- | --- | --- |
 | **Collectible cards** | **16** | [Collectible cards](article:gta-6-collectible-cards) |
-| **Magazines, books and comics** | **9** reads + **1** Book Swap (5 of the reads are in Jason's house, Chapter 1 only) | [Magazines and styles](article:gta-6-magazines-styles) |
+| **Magazines, books and comics** | **8** reads + **1** Book Swap (5 of the reads are in Jason's house, Chapter 1 only) | [Magazines and styles](article:gta-6-magazines-styles) |
 | **Style magazines** (scan with WAiNK) | **3** | [Magazines and styles](article:gta-6-magazines-styles) |
-| **Cocaine Flamingos** | **5** (PowerPyx) | [Cocaine Flamingos](article:gta-6-cocaine-flamingos) |
-| **Basketball hoops** | **8** | [Basketball hoops](article:gta-6-basketball-hoops) |
+| **Cocaine Flamingos** | **5** | [Cocaine Flamingos](article:gta-6-cocaine-flamingos) |
+| **Basketball hoops** | **9** | [Basketball hoops](article:gta-6-basketball-hoops) |
 | **WAiNK locations** | **5** (1 landmark, 2 curiosities, 2 sculptures) | [WAiNK scan locations](article:gta-6-waink-scan-locations) |
-| **Standout vehicles** to scan | **5** | [Standout vehicles](article:gta-6-standout-vehicles) |
-| **Luxury watch** | **1** | [Luxury watches](article:gta-6-luxury-watches) |
+| **Standout vehicles** to scan | **5** on this route | [Standout vehicles](article:gta-6-standout-vehicles) |
+| **Luxury watches** | **2** | [Luxury watches](article:gta-6-luxury-watches) |
 | **Stunt jumps** | **3** | [Stunt jumps](article:gta-6-stunt-jumps) |
 | **Meditation spot** | **1** (Jason's house, Chapter 1 only) | [Meditation spots](article:gta-6-meditation-spots) |
-| **Safes** | **9** pins on GTABase's map | [Safe locations](article:gta-6-safe-locations) |
 | **Underwater discoveries** | **18** in the waters around the island | [Underwater discoveries](article:gta-6-underwater-discoveries) |
 
-Counts are for Key Lento itself (the island south of the Corsair Key bridge), as players report them. Cards can appear in more than one spot around Leonida, so a card you miss here may turn up elsewhere.
+Counts are for Key Lento itself, the island south of the Corsair Key bridge.
 
 ## The route, stop by stop
 
@@ -99,7 +104,7 @@ Start at **The Rusty Anchor** in the northwest corner and work southwest. Each t
 | # | What | Where exactly |
 | --- | --- | --- |
 | 9 | **Basketball hoop** | Garden of the northeasternmost house, by the bridge to Corsair Key. The ball is by the front door |
-| 10 | Watch: **Novak Laurent Alcazar** | The **party house** next door: take the outside stairs up, first bedroom on the left, on the table by the window. games.gg says the party house has a **green walrus statue** out front; GTA Boss puts the watch on the **chest of drawers** under the window, in the bedroom with a pop-art poster |
+| 10 | Watch: **Novak Laurent Alcazar** | The **party house** next door: take the outside stairs up, first bedroom on the left, by the window |
 | 11 | Magazine: **Pêche** | Same bedroom |
 | 12 | Card: **Lionel Taber** (Los Santos Pounders) | Upstairs toilet of the same house, on the closed lid |
 | 13 | Style magazine: **Red Braided Cornrows Top Knot** (Jason) | The round, fenced-off building south of the party house, across from Lookout Ln: climb to the top and scan the magazine on the floor |
@@ -107,9 +112,9 @@ Start at **The Rusty Anchor** in the northwest corner and work southwest. Each t
 | 15 | **Book Swap**: Killer Prom | Two houses on, on the tortoise-shaped shelf by the road |
 | 16 | **Basketball hoop** | East side of Dolphin Dr, above a garage |
 | 17 | Card: **Marquise Bernard** | On the barrel left of the door at **Kenton's Island Dreams** shop |
-| 18 | Standout vehicle: **Bravado Tropic Dawn Youga** | Inside the **New Wave Custom & Repairs** warehouse, where Dolphin Dr meets the Sunbelt Hwy. Get in with the snap gun, then scan it |
+| 18 | Standout vehicle: **Bravado Tropic Dawn Youga** | Inside the **New Wave Custom & Repairs** warehouse, where Dolphin Dr meets the Sunbelt Hwy. It's locked, so bring a **Snap Gun**. If the warehouse is empty, come back later |
 
-The party house's garage has a keypad too: code **092319** opens it, players report (a **Spiderweb Coquette** is inside). See [safe locations](article:gta-6-safe-locations).
+The party house's garage has a keypad too: code **092319** opens it, and a **Spiderweb Coquette** is inside. See [safe locations](article:gta-6-safe-locations).
 
 ### 3. Jason's house (Peach Palm Dr): Chapter 1 only
 
@@ -150,21 +155,21 @@ The **JoySystem** under the living-room TV runs **Tenebrae Lux** and two other g
 | 32 | Card: **Thelma** (Delights Dancers) | At the very top of the Badger R&D Tower |
 | 33 | Card: **Georgia** | Across the Sunbelt Hwy at **Steven Stachan Construction**: go in from the back, next to a green box |
 | 34 | Style magazine: **Sunset Blush** (Lucia) | Aqua-blue building where Sunset Dr meets Laguna Dr, on the bed |
-| 35 | **Cocaine Flamingo** | Garden next door, by the fence |
-| 36 | Standout vehicle: **Nagasaki Rudolph Tao** | Parked outside the **Christmas House** further down Sunset Dr (it's lit up at night) |
+| 35 | **Cocaine Flamingo** | Garden next door, by the fence. There are plain lawn flamingos here too; only one is the real thing |
+| 36 | Standout vehicle: **Nagasaki Rudolph Tao** | Parked outside the **Christmas House** further down Sunset Dr (it's lit up at night). If only the trailer is there, save and reload |
 | 37 | WAiNK curiosity: **Christmas House** | The house itself |
-| 38 | Magazine: **Trigger Happy** | Waterfront beach house further southwest: up the stairs, on the corner of the dining table |
-| 39 | Card: **Dartanyon Pearson** | Same house, under the TV |
-| 40 | Standout vehicle: **Vapid Shrimp & Save Shifter** | Outside the **Shrimp & Save** store, just off Pacific Dr |
-| 41 | WAiNK curiosity: **Plunge Masters Deep Sea Chalet** | The back wall of the **Plunge Masters** dive center on the waterfront |
-| 42 | **Cocaine Flamingo** | A little further west, among the rocks on the shore |
+| 38 | Card: **Dartanyon Pearson** | White waterfront beach house further southwest: up the stairs and inside, on the shelf under the TV |
+| 39 | Standout vehicle: **Vapid Shrimp & Save Shifter** | Outside the **Shrimp & Save** store, just off Pacific Dr |
+| 40 | WAiNK curiosity: **Plunge Masters Deep Sea Chalet** | The back wall of the **Plunge Masters** dive center on the waterfront |
+| 41 | **Cocaine Flamingo** | A little further west, among the rocks on the shore |
 
 ### 6. Surfside Dr to the southwest tip
 
 <!-- checklist -->
 | # | What | Where exactly |
 | --- | --- | --- |
-| 43 | Card: **Carl Kasey** | Park southeast of **Billie's Key Lento Gift Shop**, on the ground by a picnic bench |
+| 42 | Card: **Carl Kasey** | Key Lento Public Park, southeast of **Billie's Key Lento Gift Shop**: on the ground by a park bench |
+| 43 | **Basketball hoop** | The court in the same park, by the beach |
 | 44 | Card: **Death of Swallow** | The yellow house taped off as a crime scene, in front of the broken bookcase in the dining area |
 | 45 | Card: **Drake** | The small island just off the east coast, on the ground by a tent. Take a canoe or boat |
 | 46 | **Basketball hoop** | Fenced court west of the **Crastenburg Hotel** poolside bar |
@@ -172,7 +177,7 @@ The **JoySystem** under the living-room TV runs **Tenebrae Lux** and two other g
 | 48 | WAiNK sculpture: **The Wonder Whale** | The whale statue outside the Wonder Whale shop |
 | 49 | Card: **Wokester** | On the bench at the **Sand Crab Cafe** next to the whale |
 | 50 | Standout vehicle: **Declasse Cousin Carlo's Akane** | Parked outside **Cousin Carlo's**, across the Sunbelt Hwy |
-| 51 | **Cocaine Flamingo** | In front of the heavily decorated house on Surfside Dr |
+| 51 | **Cocaine Flamingo** | In front of the heavily decorated house on Surfside Dr, south of The Wonder Whale. There are two flamingos: it's the one on the right |
 | 52 | Book: **Dicked Down in Deep Space** | Hop the back fence to the house with fairy lights: outdoor table behind the **Psychic Fortune Teller** |
 | 53 | Standout vehicle: **Flower Child Woodland** | Parked in front of the Psychic Fortune Teller |
 | 54 | **Basketball hoop** | Behind **The Red Lotus**, next to Barnacle Beauties |
@@ -180,32 +185,29 @@ The **JoySystem** under the living-room TV runs **Tenebrae Lux** and two other g
 
 ### Flamingos: the full five
 
-PowerPyx lists **five** Cocaine Flamingos in Key Lento. Push Square's route passes four (#6, #35, #42 and #51 above). Using PowerPyx's landmarks, the five are: **east of The Rusty Anchor** on the grass; **in front of a house covered in animal figures**, south of The Wonder Whale; **on the shore rocks** northwest of The Wonder Whale; a **front yard with a birdbath** west of Nifty Threads Island Wear; and the **corner of a white house** just south of Key Lento Kahuna. The birdbath and white-house ones are off Push Square's route, so they're the easiest to miss. More in [Cocaine Flamingos](article:gta-6-cocaine-flamingos).
+Four of them are on the route above (#6, #35, #41 and #51). The fifth is the easiest to miss: by the **corner of the white house** on Surfside Dr, just south of the **Key Lento Kahuna** shop. All of them: [Cocaine Flamingos](article:gta-6-cocaine-flamingos).
+
+### The second watch
+
+The **B&G Ark Royal Quantum** is in a small safe at a waterfront house near the Key Lento Marina. Who's home changes, and you want the visit when the **VR gamer** is there. Details: [luxury watches](article:gta-6-luxury-watches).
 
 ## Stunt jumps (3)
 
 <!-- checklist -->
 | Jump | Where |
 | --- | --- |
-| **Schlott Construction Key Lento** | Southeast of the Christmas House, near Laguna Ln |
-| **Key Lento Bridge East** | On the bridge track next to the Sunbelt Hwy, Push Square reports. Our [stunt jumps guide](article:gta-6-stunt-jumps) describes the pair as the ramps at each end of the gap in the old, disused Key Lento Bridge |
-| **Key Lento Bridge West** | The other end of the same bridge: chain the two |
+| **Schlott Construction Key Lento** | Southeast of the Christmas House, near Laguna Ln: hit the angled green dumpster at the building site |
+| **Key Lento Bridge East** | The east end of the gap in the old, disused Key Lento Bridge, next to the Sunbelt Hwy |
+| **Key Lento Bridge West** | The west end of the same gap: chain the two |
 
-## Safes and cash
+## Cash in Key Lento
 
-GTABase pins **9** safe spots in Key Lento. These are the ones our [safe guide](article:gta-6-safe-locations) can describe:
+- **Exotic Animals Front**, the gang hideout behind the liquor store: talk to the **parrot** in the yard and it points you to a hidden cash stash. See [Illegal Operations](article:gta-6-illegal-operations-safe-codes).
+- **Fleeca Bank:** the safe code changes every robbery. See [bank vaults](article:gta-6-bank-vaults-armored-trucks).
+- **The Siren's Chest** jewelry store: see [smash and grab](article:gta-6-smash-n-grab).
+- **Broken-Down Mobster**, a [random event](article:gta-6-random-events): cash and an SMG in the trunk.
 
-<!-- checklist -->
-| Safe | What's inside / how to open |
-| --- | --- |
-| **Exotic Animals Front** (a gang hideout behind the liquor store) | Listen to the **parrot**: it points to a hidden cash stash behind the generator. See [Illegal Operations](article:gta-6-illegal-operations-safe-codes) |
-| **Canoes and Kayaks** rental | About **$1,000**, no code |
-| **Gun Nut House** | Some cash and a gun, no code |
-| **Keyline Paint Shop** | Code changes: read the note above the box at the back of the warehouse |
-| **Security room** safe | About **$700**, no code |
-| **Fleeca Bank** | Code changes. See [bank vaults](article:gta-6-bank-vaults-armored-trucks) |
-
-Two more easy earners nearby: the **Broken-Down Mobster** [random event](article:gta-6-random-events) has cash and an SMG in the trunk, and **The Siren's Chest** jewelry store can be robbed: see [smash and grab](article:gta-6-smash-n-grab).
+More: [safe locations and codes](article:gta-6-safe-locations).
 
 ## Underwater around Key Lento
 
@@ -256,9 +258,6 @@ The Kenton wrecks hold his treasure sets: see [shipwreck treasure](article:gta-6
 None of these count for 100%, but they're fun:
 
 - **Badger R&D Tower:** climb to the control room at the top and pull the lever to start the **Vice City portal** easter egg. The full steps are in [easter eggs](article:gta-6-easter-eggs).
-- **Psychic Fortune Teller:** break in and open the **lockbox in the back room** for a message.
-- **Tiki Touchdown bar**, southwest of Jason's house: everyone inside is a nudist. There's a pool table, if you can concentrate.
-- **A yellow beach house garage** in western Key Lento is set up like a TV serial killer's kill room, with knives and saws.
 - **Jet Ski Dog:** in **Gambit Bay**, off the west coast, swim away from your boat and wait. See [pets and dogs](article:gta-6-pets-dogs).
 
 ## Tips
@@ -266,5 +265,5 @@ None of these count for 100%, but they're fun:
 - **Do Jason's house first.** It's the only part of Key Lento with a time limit.
 - **Bring a canoe or boat** for the Drake card on the eastern islet.
 - **Go at night** if you want to see the Christmas House lit up; the scan works any time.
-- **Use the snap gun** for the New Wave warehouse. If you don't have it yet, come back later.
+- **Bring a Snap Gun** for the New Wave warehouse. If you don't have it yet, come back later.
 - For the whole list of what you can lose, see [missables](article:gta-6-missables). Next area: [Port Gellhorn collectibles](article:gta-6-port-gellhorn-collectibles).
