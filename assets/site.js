@@ -263,29 +263,35 @@
   }
 
   const CHAR = {
-    jason: ["Jason Duval", "jason-duval", "You want an easy life, but things keep getting harder. Loyal, practical, and always right behind your partner."],
-    lucia: ["Lucia Caminos", "lucia-caminos", "A fighter with a plan. You learned your lesson: only smart moves from here, no matter what it takes."],
-    cal: ["Cal Hampton", "cal-hampton", "Happiest at home with the radio scanner on. Casually paranoid, and a little bit right about everything."],
-    boobie: ["Boobie Ike", "boobie-ike", "All smiles until it's time to talk business. You turn hustle into an empire."],
-    dre: ["Dre'Quan Priest", "dre-quan-priest", "More hustler than gangster. The goal was always the music, and you're chasing the next hit."],
-    dimez: ["Real Dimez", "real-dimez", "Viral hooks and a relentless social feed. One more hit away from fame."],
-    raul: ["Raul Bautista", "raul-bautista", "Confidence, charm and cunning. A professional who adapts, though the stakes keep rising."],
-    brian: ["Brian Heder", "brian-heder", "A laid-back beach bum on the outside, a great white shark underneath. You let others do the dirty work."],
+    jason: ["Jason Duval", "jason-duval", "You want an easy life, and somehow it never stays easy. Loyal, practical, and first through the door when a friend needs you."],
+    lucia: ["Lucia Caminos", "lucia-caminos", "You train, you plan and you don't waste a move. People underestimate you exactly once."],
+    cal: ["Cal Hampton", "cal-hampton", "Happiest at home with a cold drink and the radio scanner on. A little paranoid, and a little bit right."],
+    boobie: ["Boobie Ike", "boobie-ike", "All smiles until it's time to talk business. You see a street and picture owning it."],
+    dre: ["Dre'Quan Priest", "dre-quan-priest", "More hustler than gangster. You hear a hit before anyone else does, and you never stop working on it."],
+    dimez: ["Real Dimez", "real-dimez", "Loud, quick and always online. If nobody filmed it, it didn't happen."],
+    raul: ["Raul Bautista", "raul-bautista", "Confidence, charm and an exit plan. The bigger the risk, the more relaxed you look."],
+    brian: ["Brian Heder", "brian-heder", "Beach bum on the outside, shark underneath. You've done it all before, and you own the boat."],
   };
   for (const w of document.querySelectorAll('[data-widget="quiz"]')) {
-    let imgs = {}; try { imgs = JSON.parse(w.dataset.imgs || "{}"); } catch {}
+    let imgs = {}, guides = {}; try { imgs = JSON.parse(w.dataset.imgs || "{}"); guides = JSON.parse(w.dataset.guides || "{}"); } catch {}
     runQuiz(w, [
-      { q: "Pick your perfect Leonida evening.", a: [["Sunset on a boat in the Keys", ["brian", "jason"]], ["Front row at a packed club", ["boobie", "dimez"]], ["At home with a scanner and snacks", ["cal"]], ["Planning the next big score", ["raul", "lucia"]]] },
-      { q: "Your friends would call you…", a: [["Loyal", ["jason"]], ["Determined", ["lucia"]], ["Ambitious", ["dre", "boobie"]], ["A bit paranoid", ["cal"]]] },
-      { q: "How do you handle a plan going wrong?", a: [["Improvise. A professional adapts.", ["raul"]], ["Stay calm, I've seen worse", ["brian"]], ["Fight my way out", ["lucia"]], ["Post about it", ["dimez"]]] },
-      { q: "Dream job?", a: [["Running a record label", ["dre"]], ["Owning half the city", ["boobie"]], ["Anything quiet and easy", ["jason", "cal"]], ["Going viral", ["dimez"]]] },
-      { q: "Pick a ride.", a: [["A boat", ["brian"]], ["A getaway car", ["raul"]], ["Whatever's parked outside", ["jason", "lucia"]], ["Something flashy", ["boobie", "dimez"]]] },
-      { q: "Pick a motto.", a: [["Only smart moves from here.", ["lucia"]], ["Experience counts.", ["raul"]], ["It's all about heart.", ["boobie"]], ["What if everything on the internet was true?", ["cal"]]] },
+      { q: "It's a free afternoon in Leonida. Where are you?", a: [["Out on the water in the Keys", ["brian", "jason"]], ["Front row at a packed club", ["boobie", "dimez"]], ["At home with the radio scanner on", ["cal"]], ["At the shooting range", ["lucia", "raul"]]] },
+      { q: "You need a ride, now.", a: [["Whatever's parked closest", ["jason", "lucia"]], ["Something loud with a custom wrap", ["dimez", "boobie"]], ["A boat. Always a boat", ["brian"]], ["The fastest car with no tracker", ["raul"]]] },
+      { q: "How do you rob a jewelry store?", a: [["Mask on, in and out in a minute", ["raul"]], ["I plan the route home first", ["lucia"]], ["I keep the engine running outside", ["jason"]], ["I don't. I send someone", ["brian", "boobie"]]] },
+      { q: "Three stars and the police are close.", a: [["Fight my way out", ["lucia"]], ["Lose them in the swamp. I know a guy", ["brian", "jason"]], ["I heard them coming on the scanner", ["cal"]], ["Go live", ["dimez"]]] },
+      { q: "First thing you'd spend $50,000 on?", a: [["A garage, then another garage", ["boobie"]], ["Studio time", ["dre"]], ["New outfits and a tattoo", ["dimez"]], ["Rent, snacks and a better antenna", ["cal"]]] },
+      { q: "Pick a side job.", a: [["Hunting in the mountains", ["jason"]], ["Diving for shipwreck treasure", ["brian"]], ["Photographing murals around the city", ["dre", "dimez"]], ["Cracking safes in gang hideouts", ["raul", "lucia"]]] },
+      { q: "What's on the radio?", a: [["Hip-hop, and I'm taking notes", ["dre"]], ["Whatever my own song is on", ["dimez"]], ["Talk radio. They're nearly telling the truth", ["cal"]], ["Something old with the windows down", ["brian", "jason"]]] },
+      { q: "A fist fight breaks out. You...", a: [["Go for the flying kick", ["lucia"]], ["Pick someone up and put them down", ["jason"]], ["Smile, and talk everyone down", ["boobie", "raul"]], ["Were never here", ["cal"]]] },
+      { q: "Your friends say you're...", a: [["Loyal", ["jason"]], ["Ambitious", ["dre", "boobie"]], ["Determined", ["lucia"]], ["A bit much", ["dimez", "cal"]]] },
+      { q: "Pick a motto.", a: [["Only smart moves from here", ["lucia"]], ["Everybody's got a price", ["boobie"]], ["The next one's the hit", ["dre"]], ["A professional adapts", ["raul"]]] },
     ], (ans, out, again) => {
       const score = {}; for (const a of ans) for (const c of a) score[c] = (score[c] || 0) + 1;
-      const top = Object.entries(score).sort((x, y) => y[1] - x[1])[0][0];
+      const ranked = Object.entries(score).sort((x, y) => y[1] - x[1]).map(([k]) => k);
+      const top = ranked[0], second = ranked[1];
       const [name, slug, blurb] = CHAR[top];
-      out.innerHTML = `<div class="quiz-result"><img src="${imgs[slug] || ""}" alt="${name}" width="600" height="750"><div><p class="quiz-progress">You got</p><p style="font:400 2rem/1 var(--display);text-transform:uppercase;margin:0 0 8px" class="grad">${name}</p><p style="color:var(--text)">${blurb}</p><p class="muted small">Based on Rockstar's official character profile. Just for fun.</p><button type="button" class="btn">Take it again</button></div></div>`;
+      const links = (guides[top] || []).map(([u, t]) => `<li><a href="${u}">${t}</a></li>`).join("");
+      out.innerHTML = `<div class="quiz-result"><img src="${imgs[slug] || ""}" alt="${name}" width="600" height="750"><div><p class="quiz-progress">You got</p><p style="font:400 2rem/1 var(--display);text-transform:uppercase;margin:0 0 8px" class="grad">${name}</p><p style="color:var(--text)">${blurb}</p>${second ? `<p class="small">Runner-up: <strong>${CHAR[second][0]}</strong></p>` : ""}${links ? `<p class="small"><strong>Try these next</strong></p><ul class="small">${links}</ul>` : ""}<p class="muted small">Just for fun. No story spoilers.</p><button type="button" class="btn">Take it again</button></div></div>`;
       out.querySelector("button").addEventListener("click", again);
       track("quiz_complete", { result: top });
     });

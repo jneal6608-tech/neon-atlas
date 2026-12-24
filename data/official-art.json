@@ -77,5 +77,11 @@
   "gta-6-randys-wish-list": { "src": "ULTIMATE_EDITION_GROTTI_CHEETAH_04", "focus": "50% 50%" },
   "gta-6-permanent-stat-boosts": { "src": "Jason_Duval_05", "focus": "50% 45%" },
   "gta-6-how-to-sell-cars": { "src": "Real_Dimez_03", "focus": "50% 45%" },
-  "gta-6-stock-market-investments": { "src": "Boobie_Ike_02", "focus": "50% 45%" }
+  "gta-6-stock-market-investments": { "src": "Boobie_Ike_02", "focus": "50% 45%" },
+  "gta-6-leonida-keys-guide": { "src": "Leonida_Keys_01", "focus": "60% 50%" },
+  "gta-6-grassrivers-guide": { "src": "Grassrivers_01", "focus": "55% 45%" },
+  "gta-6-port-gellhorn-guide": { "src": "Port_Gellhorn_01", "focus": "45% 40%" },
+  "gta-6-ambrosia-guide": { "src": "Ambrosia_01", "focus": "60% 55%" },
+  "gta-6-mount-kalaga-guide": { "src": "Mount_Kalaga_National_Park_01", "focus": "40% 50%" },
+  "gta-6-voice-actors": { "src": "Real_Dimez_04", "focus": "50% 35%" }
 }

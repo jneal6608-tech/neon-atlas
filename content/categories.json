@@ -79,7 +79,7 @@
     {
       "slug": "characters",
       "name": "Characters",
-      "description": "Who's who in GTA VI, and how to look after Jason and Lucia: their profiles, relationship level, fitness, clothes and criminal record, with no story spoilers.",
+      "description": "Jason, Lucia and everyone they deal with in GTA 6: full guides to both leads, who buys your loot, who gives you jobs, the voice cast, and how to build up your character.",
       "upcoming": [],
       "extra": [
         "gta-6-relationship-levels",
@@ -89,13 +89,51 @@
         "gta-6-eat-sleep-fitness",
         "gta-6-gyms-strength-cardio-focus",
         "gta-6-clothes-outfits-haircuts",
-        "gta-6-pets-dogs"
+        "gta-6-pets-dogs",
+        "gta-6-fighting-weave-tackle",
+        "gta-6-permanent-stat-boosts",
+        "gta-6-tattoo-studios",
+        "gta-6-luxury-watches"
+      ],
+      "groups": [
+        {
+          "name": "Who's who",
+          "slugs": [
+            "gta-6-characters",
+            "gta-6-jason-duval",
+            "gta-6-lucia-caminos",
+            "gta-6-voice-actors",
+            "gta-6-character-quiz",
+            "gta-6-strangers-and-freaks"
+          ]
+        },
+        {
+          "name": "Playing as Jason and Lucia",
+          "slugs": [
+            "gta-6-how-to-switch-characters",
+            "gta-6-relationship-levels",
+            "gta-6-criminal-profile",
+            "gta-6-fighting-weave-tackle",
+            "gta-6-pets-dogs"
+          ]
+        },
+        {
+          "name": "Stats and looks",
+          "slugs": [
+            "gta-6-gyms-strength-cardio-focus",
+            "gta-6-eat-sleep-fitness",
+            "gta-6-permanent-stat-boosts",
+            "gta-6-clothes-outfits-haircuts",
+            "gta-6-tattoo-studios",
+            "gta-6-luxury-watches"
+          ]
+        }
       ]
     },
     {
       "slug": "locations",
       "name": "Locations",
-      "description": "The GTA VI map of Leonida, area by area: its regions and towns, how to get around, safes and safehouses, and the collectibles to find in each place.",
+      "description": "Every region of GTA 6's Leonida has its own guide: what to do there, shops, free loot, safe codes and secrets. Plus the full map, travel and location lists.",
       "upcoming": [],
       "extra": [
         "gta-6-reveal-full-map",
@@ -105,7 +143,48 @@
         "gta-6-1010-murals",
         "gta-6-meditation-spots",
         "gta-6-underwater-discoveries",
-        "gta-6-trains-buses-ferries"
+        "gta-6-trains-buses-ferries",
+        "gta-6-underground-hidden-places",
+        "gta-6-easter-eggs",
+        "gta-6-fast-travel"
+      ],
+      "groups": [
+        {
+          "name": "Area guides",
+          "slugs": [
+            "gta-6-map-leonida-regions",
+            "gta-6-vice-city-guide",
+            "gta-6-leonida-keys-guide",
+            "gta-6-grassrivers-guide",
+            "gta-6-port-gellhorn-guide",
+            "gta-6-ambrosia-guide",
+            "gta-6-mount-kalaga-guide",
+            "gta-6-leonard-county-guide"
+          ]
+        },
+        {
+          "name": "Collectible routes and secrets",
+          "slugs": [
+            "gta-6-key-lento-collectibles",
+            "gta-6-port-gellhorn-collectibles",
+            "gta-6-underground-hidden-places",
+            "gta-6-underwater-discoveries",
+            "gta-6-1010-murals",
+            "gta-6-waink-scan-locations",
+            "gta-6-meditation-spots",
+            "gta-6-easter-eggs"
+          ]
+        },
+        {
+          "name": "Getting around and places to use",
+          "slugs": [
+            "gta-6-reveal-full-map",
+            "gta-6-fast-travel",
+            "gta-6-trains-buses-ferries",
+            "gta-6-garages-properties",
+            "gta-6-safe-locations"
+          ]
+        }
       ]
     },
     {

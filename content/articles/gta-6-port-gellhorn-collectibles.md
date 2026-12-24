@@ -9,7 +9,7 @@ publishedAt: '2026-12-13T23:54:00Z'
 confidence: mixed
 targetQuery: gta 6 port gellhorn collectibles
 publishDate: '2026-12-13'
-related: [gta-6-key-lento-collectibles, gta-6-collectibles, gta-6-missables]
+related: [gta-6-port-gellhorn-guide, gta-6-collectibles, gta-6-missables]
 sources:
   - { type: reported, title: "GTA 6: Port Gellhorn Collectibles & Secrets Walkthrough", url: "https://www.pushsquare.com/guides/gta-6-port-gellhorn-collectibles-and-secrets-walkthrough", publisher: "Push Square" }
   - { type: reported, title: "GTA 6 Collectible Card Locations: All 480 Cards by Set", url: "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards", publisher: "GTA Boss" }

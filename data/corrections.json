@@ -3563,6 +3563,20 @@
     "GTA BOOM",
     "Dexerto"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-map-leonida-regions",
+   "claim": "Number of shooting ranges on the map",
+   "was": "15",
+   "now": "2 (Griffin and Rodgers Ranch)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "GTA Boss",
+    "FinalBoss"
+   ]
   }
  ]
 }
