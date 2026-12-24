@@ -13,7 +13,7 @@ status: published
 confidence: confirmed
 targetQuery: gta 6 physical copy disc
 publishDate: 2026-11-15T00:00:00.000Z
-updated: '2026-12-18'
+updated: '2026-12-24'
 lastVerified: '2026-12-18'
 related:
   - gta-6-pre-load-guide
@@ -52,6 +52,7 @@ sources:
     publisher: Push Square
     accessed: '2026-12-10'
 updateLog:
+  - { date: '2026-12-24', note: "Cut the day-by-day stock history and the Christmas delivery dates that have passed." }
   - { date: '2026-12-18', note: 'Back in stock: the Rockstar Store lists the physical (code-in-box) version at $79.99 again, while supplies last, shipping in 1–7 days.' }
   - { date: '2026-12-15', note: 'Sold out again: the Rockstar Store shows the physical (code-in-box) version as Sold Out, with no price.' }
   - { date: '2026-12-14', note: 'Back in stock: the Rockstar Store lists the physical (code-in-box) version at $79.99 again on PS5 and Xbox Series X, shipping in 1–7 days.' }
@@ -106,11 +107,10 @@ faqs:
       Collection merchandise box, which has no game or download code in it.
   - q: Is the GTA 6 physical copy sold out?
     a: >-
-      Not right now: as of **December 18** the **Rockstar Store** lists the
-      physical (code-in-box) version again at **$79.99**, while supplies last,
-      shipping in 1–7 days. It has sold out and come back several times since
-      November 26, so buy it while it's listed. Digital is always on sale on the PlayStation
-      Store and Microsoft Store.
+      It comes and goes. The **Rockstar Store** has sold out and restocked the
+      **$79.99** boxed version several times, usually within days, so check the
+      listing. Other retailers may have it, and the digital version is always
+      available.
   - q: Does GTA 6 come on a disc?
     a: >-
       No. Rockstar says the physical version "will only contain a download code
@@ -135,7 +135,7 @@ updatedAt: '2026-11-19T23:46:42.008Z'
 
 ## What that means in practice
 
-- **You download the whole game either way.** A code-in-box copy needs the same free space as a digital copy (reported at up to 212 GB). See our [download size guide](article:gta-6-pre-load-guide).
+- **You download the whole game either way.** A code-in-box copy needs the same free space as a digital copy (up to 212 GB). See our [download size guide](article:gta-6-pre-load-guide).
 - **No disc drive needed.** Because there's no disc, the code works on consoles without a disc drive, as long as it's for the right platform (PS5 or Xbox Series X|S).
 - **Redeem, then download.** Enter the code on your PlayStation or Xbox account to add the game, then download it like a digital copy. While it downloads, read our [beginner tips](article:gta-6-beginner-tips).
 - **Only the Standard Edition comes in a box.** Rockstar lists Standard as "Digital or Code in Box" and Ultimate as "Digital" only. See [editions](article:gta-6-editions-standard-vs-ultimate).
@@ -182,16 +182,16 @@ Rockstar's regions for PlayStation codes from its store:
 | United Kingdom | The United Kingdom only |
 | Any other country the Rockstar Store ships to | Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, India, Ireland, Israel, Italy, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, South Africa, Spain, Sweden, Switzerland, Turkey or Ukraine |
 
-> [!CONFIRMED]
-> **Update, December 18, 2026:** the physical (code-in-box) version is **back in stock** on the Rockstar Store at **$79.99**, while supplies last. It sold out on December 15, a day after coming back on December 14 after selling out on December 11 after coming back on December 8 (it had sold out on December 7). Before that it sold out on November 26, came back on November 30, sold out on December 1 and came back on December 2.
+> [!TIP]
+> The boxed version costs **$79.99** on the Rockstar Store. It keeps selling out and coming back, usually within a few days, so check the listing again if it's gone.
 
 **Xbox codes are not region-locked.** Rockstar's store says: "Xbox: Codes purchased are not region-locked."
 
 ## Shipping and cancellations (Rockstar Store)
 
-- **In stock (December 18, 2026):** the store lists the physical (code-in-box) version at **$79.99**, while supplies last, with shipping in **1–7 days** depending on the shipping option.
-- **Free map poster (from December 3, 2026):** the Rockstar Store adds a free **Double-Sided Leonida Map and Cover Art Poster** to any physical order, "while supplies last," one per order. You can also buy the poster on its own for **$0.99**. For delivery by **December 24**, Rockstar's Newswire says to order by **December 14** in the **US and EU**, or by **December 17** in the **UK and Canada**.
-- **Stock comes and goes:** it sold out on November 26, came back on November 30, sold out again on December 1, returned on December 2, sold out again by December 7, was back on December 8, sold out again by December 11, was back on December 14, sold out again by December 15, and was back on December 18. If you want one, buy it while it's listed.
+- **Price and shipping:** **$79.99**, with shipping in **1–7 days** depending on the option you pick.
+- **Free map poster (from December 3, 2026):** the Rockstar Store adds a free **Double-Sided Leonida Map and Cover Art Poster** to any physical order, "while supplies last," one per order. You can also buy the poster on its own for **$0.99**.
+- **Stock comes and goes.** It has sold out and returned several times since the game came out. If you want one, buy it while it's listed.
 - Other retailers may still have stock, or you can buy the **digital** version on the PlayStation Store or Microsoft Store.
 - The Rockstar Store ships to Austria, Belgium, Canada, Czechia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Spain, Sweden, Switzerland, the United Kingdom and the United States.
 - **Order problems:** contact Rockstar Support.
