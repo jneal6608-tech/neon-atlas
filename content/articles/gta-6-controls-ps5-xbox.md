@@ -11,6 +11,7 @@ answer: >-
   melee, **Triangle** interact, **Circle** crouch (hold to rest), **L3** run,
   **R3** look behind, and the **touch pad** opens the map. On Xbox it's the
   same layout: **RT, LT, RB, LB, A, X, Y, B**, and **View** for the map.
+heroAlt: "GTA 6 Control Scheme screen on PS5 showing the default on-foot button layout on a DualSense controller"
 category: gameplay
 status: published
 publishedAt: '2026-11-19T05:40:04Z'
@@ -119,8 +120,6 @@ updateLog:
 
 > [!CONFIRMED]
 > The PS5 on-foot layout is from GTA VI's own Control Scheme screen on our PS5 (Default scheme), photographed on November 19, 2026. The Xbox buttons sit in the same places (RT shoot, LT aim, RB cover, LB loadout, A jump, X melee, Y interact, B crouch, LS run), and the Classic scheme moves run to **X / A**, jump to **Square / X**, melee to **Circle / B** and crouch to **L3 / LS**.
-
-![GTA 6 Control Scheme screen on PS5 showing the default on-foot button layout on a DualSense controller](/assets/uploads/gta-6-ps5-settings-controls-on-foot.jpg)
 
 *Buttons are written PS5 first, then Xbox: **X / A** means X on PS5 and A on Xbox, and **Square / X** means Square on PS5 and X on Xbox.*
 

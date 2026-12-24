@@ -3,6 +3,7 @@ title: "How to Switch Between Jason and Lucia in GTA 6"
 seoTitle: "GTA 6: How to Switch Characters (Jason and Lucia)"
 description: "How to switch between Jason and Lucia in GTA 6: the button, when it unlocks, why it's greyed out, the partner menu, splitting up, and what each one keeps."
 answer: "Hold **right on the D-pad** and press **R1** (PS5) or **RB** (Xbox) to switch between Jason and Lucia. Free switching **unlocks partway through Chapter 2**. It's blocked in some missions and when your partner is busy (their portrait is greyed out). Holding right on its own opens the **partner menu** (split up, meet up, let them drive)."
+heroAlt: "GTA 6 partner menu while Lucia drives: Split Up & Take, Speed Up and Pull Over"
 category: gameplay
 status: published
 publishedAt: '2026-11-20T23:22:54Z'
@@ -101,8 +102,6 @@ That last one is handy: if your partner is already near where you want to go, sw
 ## The partner menu
 
 **Holding right on the D-pad without pressing R1/RB** opens the partner menu. The options change with the situation: on foot you can ask them to **drive** or **split up**. Here's ours while Lucia was driving:
-
-![GTA 6 partner menu while Lucia drives: Split Up & Take, Speed Up and Pull Over](/assets/uploads/gta-6-partner-menu-driving.jpg)
 
 | Button | What it does |
 | --- | --- |

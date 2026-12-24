@@ -4,42 +4,41 @@ The nightly run reviews the whole site from many angles (search, AI answers, acc
 speed, ads readiness, content and sourcing, trust) and keeps this list. The goal it judges by: people arrive from Google
 and AI search, get the exact answer, keep browsing, and see ads.
 
-## AdSense approval: Pass / Fix / Needs me (updated 2026-12-22 review)
+## AdSense approval: Pass / Fix / Needs me (updated 2026-12-23 review)
 
-Verdict: **closer, not yet** (review request planned Dec 28–29). **122 live pages, 0 thin** (was 1), 14 worth a look,
-2 overlapping pairs (weapons-list with free-unique-weapons 50% and best-guns 38%). What a reviewer still notices:
-"reported" labels on 52 pages and 23 pages with no picture of our own. Policies read
-again tonight, **nothing new since Dec 21**: Program policies last updated Aug 4, 2026; newest change-log entry is still
-the AdSense for Search merge (Jan 17, 2027), which doesn't touch us; same 17 spam-policy sections; the site-approval page
-still asks for "unique, original, and relevant" pages. The January 2027 core update (from Dec 16) shows no end date:
-don't react to ranking swings.
+Verdict: **closer, not yet** (review request planned Dec 28–29). **123 live pages, 0 thin**, 12 worth a look, 2 overlapping
+pairs (weapons-list with free-unique-weapons 50% and best-guns 34%). What a reviewer still notices: "reported" boxes on 32
+pages (was 52) and 24 pages with no picture of our own. Policies read again tonight, **nothing new since Dec 22**: Program
+policies last updated Aug 4, 2026; newest change-log entry is still the AdSense for Search merge (Jan 17, 2027), which
+doesn't touch us; same 17 spam-policy sections. The January 2027 core update (from Dec 16) shows no end date: don't react to
+ranking swings.
 
 **Pass**
-- **Consent:** the European and US-states messages are published in AdSense, and the live site loaded Google's
-  fundingchoicesmessages.google.com script on 2026-12-21. We have not seen the dialog itself (only shown in those
-  regions). Not checked: whether Analytics (GTM) waits for the choice.
+- **Consent:** the live site sends Google's consent default (off in the EEA, UK and Switzerland) before Tag Manager and
+  AdSense load, checked 2026-12-23. Not seen: the message itself, and that a visitor's "accept" reaches Analytics.
+- **Privacy page** matches the code: Tag Manager and Analytics, consent regions, checklist ticks, paused votes and the
+  "na_vid" cookie, the email-app contact form, YouTube, Google Fonts, AdSense.
 - ads.txt, the AdSense script, robots.txt; About, Editorial standards, Contact & corrections, Privacy and Affiliate
-  disclosure in every footer. Contact has a form (it opens the visitor's email app) and an address.
-- Thin and overlapping pages: 12 pages retired with 301s in three nights. No placeholders, no generated art.
-- Phone and desktop walk (30 pages, both sizes): no sideways scroll or script errors; the menu, search, topic chips and
-  checklists work. The paused Fan theories page is noindex and out of the menu and sitemap.
-- Restricted content: factual game description; covers are the owner's call ("Keep covers", 2026-12-18).
+  disclosure in every footer.
+- Phone and desktop walk (17 pages, both sizes): no sideways scroll or script errors; menu and search work. The paused Fan
+  theories page is noindex and out of the menu and sitemap.
+- **Restricted content:** weapons, cocaine flamingos, the mushroom trip and the lab drug are described as game items with no
+  real-world use, sale or how-to, and their pictures show no drugs. Google exempts ordinary gameplay violence. Low risk; at
+  worst some of these pages get fewer ads. Covers are the owner's call ("Keep covers", 2026-12-18).
 
 **Fix (we can do it)**
-- **Unverified wording:** 52 of 122 pages carry a `[!REPORTED]`/`[!UNCONFIRMED]` box, and the same 52 show the "Confirmed
-  + reported" badge (was 74); 46 use "players report / guides say / guides disagree" wording (was 59, counted slightly
-  differently). At about 20 pages a night: 3 more nights, done around Dec 25.
-- **Own pictures: 99 of 122 pages (81%).** Without: bret-target-decks, character-quiz, cocaine-flamingos,
-  demolition-derby, drone-races, free-month-gta-plus, ghost-ship-lighthouse, kraken, luxury-watches, magazines-styles,
-  no-flusher-tags, parachute-base-jumps, patch-notes, physical-copy-no-disc, pre-load-guide, president-russo,
-  shooting-range, stealth-whistle-tag, strangers-and-freaks, stunt-jumps, tattoo-studios, ufo-aliens, wymans-cars.
-  Proposal 1.
-- **Short pages the thin tool exempts:** first-10-minutes (194 words + our
-  video), character-quiz.
+- **Unverified wording:** 32 of 123 pages carry a `[!REPORTED]`/`[!UNCONFIRMED]` box and the "Confirmed + reported" badge; 29
+  of them also use "players report / guides say" wording. At about 20 a night: 2 more nights.
+- **Own pictures: 99 of 123 pages (80%).** Without: bret-target-decks, character-quiz, cocaine-flamingos, demolition-derby,
+  drone-races, free-month-gta-plus, ghost-ship-lighthouse, kraken, luxury-watches, magazines-styles, no-flusher-tags,
+  parachute-base-jumps, patch-notes, physical-copy-no-disc, pre-load-guide, president-russo, shooting-range,
+  stealth-whistle-tag, strangers-and-freaks, stunt-jumps, tattoo-studios, ufo-aliens, underground-hidden-places,
+  wymans-cars. Proposal 1.
+- **Short pages the thin tool exempts:** first-10-minutes (194 words + our video), character-quiz.
 
 **Needs me (only the user can do it)**
-- Screenshots for the 23 pages above (one cover + one inline each). Still frames may come **only from our own videos**,
-  never from other creators' embedded videos.
+- Screenshots for the 24 pages above (one cover + one inline each). Still frames may come **only from our own videos**.
+- Both consent mode checkboxes in AdSense > Privacy & messaging > European regulations > Settings, if not done yet.
 - Yes/no on the proposals; consider contact@neonatlasguide.com instead of a Gmail address.
 
 - **Proposed:** ideas waiting for the user's yes, ranked by impact on the goal and effort.
@@ -51,35 +50,44 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 
 ## Proposed
 
-### Ranked by impact x effort (2026-12-22 review; deep angle: readers)
+Done 2026-12-24 (owner's yes): body slam answer and move list, stills from our fight video, 100% page tracker
+(`data/tracker.json`: add a line for each new collectible checklist), repeated cover pictures removed on 31 pages.
+The screenshot checklist opens with a **Priority** section: one shot per page that has no picture of ours. When one is used,
+tick it; when a new page has no picture of ours, add its best shot there.
 
-1. **Something of our own on every page.** 23 pages (list above): one of the user's screenshots or a frame from our own
+### Ranked by impact x effort (2026-12-23 review; deep angle: competitors)
+
+1. **Something of our own on every page.** 24 pages (list above): one of the user's screenshots or a frame from our own
    video, plus one line of what our play showed. First: kraken (1,751 impressions), strangers-and-freaks, stunt-jumps,
    cocaine-flamingos, luxury-watches, magazines-styles, patch-notes (the console's version screen), tattoo-studios,
    no-flusher-tags, shooting-range. (High, needs screenshots.)
-2. **Cross-page completion tracker.** The 100% checklist reads the ticks people make on each collectible page and shows
-   "Stunt jumps 37/130" with a "continue" link. Ticks survive a return visit, but "Hide found" resets and the 100% page
-   shows none of them. Remember "Hide found" too. No account, no server. (Medium-high for returning visitors, medium.)
-3. **Don't show the same picture twice.** On about 35 pages the first inline picture is the cover again (fence,
-   random-events, wanted-level, how-to-steal-cars, healing). Use a second shot, or show the cover only. Also
-   hidden-packages leads with Rockstar art although it has our own Collections screenshot. (Medium, small.)
-4. **Tighter page tops on phones.** The breadcrumb repeats the title over 2 lines: hide the last crumb. Quick answers run
+2. **Tighter page tops on phones.** The breadcrumb repeats the title over 2 lines: hide the last crumb. Quick answers run
    62 words at the median and over 70 on about 25 pages (random-events, stunt-jumps, strangers-and-freaks,
    planes-helicopters, fishing first): aim for 50, which AI answers also quote more cleanly. (Medium, small.)
-5. **Better search:** "collectors box" returns the fighting page first ("box" matches "Xbox") and "throw" misses it. Match
+3. **Better search:** "collectors box" returns the fighting page first ("box" matches "Xbox") and "throw" misses it. Match
    whole words or word starts, rank title and answer above body, and show 8 popular questions when empty. (Medium, small.)
-6. **Lighter covers on phones.** Covers average about 200 KB and go to every screen; the 800 px `-card` file exists. Add
+4. **Lighter covers on phones.** Covers average about 200 KB and go to every screen; the 800 px `-card` file exists. Add
     `srcset`/`sizes`. (Medium, tiny.)
-7. **"Which page do I want" lines in overlapping clusters:** weapons (free-unique-weapons ↔ weapons-list ↔ best-guns),
+5. **"Which page do I want" lines in overlapping clusters:** weapons (free-unique-weapons ↔ weapons-list ↔ best-guns),
     stats, selling, money. One sentence near the top of each. (Medium, small.)
-8. **Short pages:** give first-10-minutes a spoiler-free "what the opening teaches you" and character-quiz a short
+6. **Short pages:** give first-10-minutes a spoiler-free "what the opening teaches you" and character-quiz a short
     paragraph on each character. (Medium, small.)
-9. **Sharper covers** for radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle, healing-body-armor,
+7. **Sharper covers** for radio-stations, vehicle-menu-radio-podcasts, fighting-weave-tackle, healing-body-armor,
     photo-studio, from the same sets. Drop it if "Keep covers" covers these too. (Medium, small.)
-10. **Ad slot plan for after approval:** first slot after the first section (never between title and quick answer), one
+8. **Ad slot plan for after approval:** first slot after the first section (never between title and quick answer), one
     at article end, sidebar on desktop only, never inside a checklist. (Medium, small.)
-11. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
-12. **Home "Latest updates" box:** its notes are about boxed-copy stock; show guide changes and patches there. (Low, small.)
+9. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
+10. **Home "Latest updates" box:** its notes are about boxed-copy stock; show guide changes and patches there. (Low, small.)
+
+### Competitors on the fighting searches (deep angle, 2026-12-23)
+- Our numbers: slap 14,633 impressions / 254 clicks (position 8.0), punch 6,043 / 7 (9.5), slam 5,535 / 59 (8.0), fight 2,890 /
+  6 (10.1). Slap is where we win clicks; punch and fight get almost none.
+- **Slap:** VICE and Gamer Tweak have a page for that one question. Both add "insult or provoke them first, so they walk up to
+  you" and the Criminal Profile cost. We have neither.
+- **Slam and wrestling:** Beebom (19 moves), GTA BOOM and MetaForge list each move with position and input. GTA BOOM's "why your
+  finisher isn't working" is the best section anywhere. We list five moves.
+- **Punch and fight:** allthings.how, GTABase, Dexerto and MetaForge title on "punch, block, dodge, grapple".
+- **Don't split the page:** slap, punch and slam share buttons, and separate pages would overlap. Deepen this one.
 
 ### What Search Console says (read this before acting on CTR)
 - **New export (Nov 15 – Dec 18, imported 2026-12-20): 41,501 impressions, 386 clicks.** The fighting page is the
@@ -103,29 +111,28 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
 - **Blue-link wins are in fighting:** the fighting page (1,723 impr, 10 of 24 clicks) ranks 5–9 for the slap cluster.
 
 ### Nightly content priorities from real questions (no approval needed: this is the normal guide work)
-1. **Registering cars** (biggest cluster): how to register, why you can't ("it's not letting me register", "greyed out"),
+11. **Registering cars** (biggest cluster): how to register, why you can't ("it's not letting me register", "greyed out"),
    standard vs advanced trackers and when they unlock, removing a tracker, swap plates, Moses, key cloner and slim jim,
    selling stolen cars, registering for free. Check gta-6-vehicle-trackers, pay-n-spray, how-to-steal-cars and the
    WAiNK page answer each one in a FAQ; consider a dedicated "how to register a car" guide.
-2. **Heat and wanted level:** how long heat takes to clear (2 stars, 3 stars), red vs white vs blue stars, best way to lose police.
-3. **Healing:** adrenaline (where to get, buy, how to take), medkit/first aid, how to put on body armor, "i keep dying".
-4. **Fighting extras:** shove/push, throw someone (off a building), headlock, stomp, tie someone up, block, slam cars/trucks.
-5. **Weapons handling:** equip/holster/hide a gun, unequip all.
-6. **Flight school / pilot license** (several queries; the planes page ranks 12.7): answer it in the planes guide.
-7. **Saving:** turn autosave off, manual save; **gas:** where to get petrol, gas prices; **car alarm:** how to turn it off.
-8. **Editions:** "standard vs ultimate" and "$79.99 vs $99.99" rank 14–29: the editions page needs a sharper answer and comparison table.
-9. **Striking distance (positions 8–35):** garages-properties (34), editions (23), criminal-profile (14.5), planes (12.7), golf (11.9).
+12. **Heat and wanted level:** how long heat takes to clear (2 stars, 3 stars), red vs white vs blue stars, best way to lose police.
+13. **Healing:** adrenaline (where to get, buy, how to take), medkit/first aid, how to put on body armor, "i keep dying".
+14. **Fighting extras:** shove/push, throw someone (off a building), headlock, stomp, tie someone up, block, slam cars/trucks.
+15. **Weapons handling:** equip/holster/hide a gun, unequip all.
+16. **Flight school / pilot license** (several queries; the planes page ranks 12.7): answer it in the planes guide.
+17. **Saving:** turn autosave off, manual save; **gas:** where to get petrol, gas prices; **car alarm:** how to turn it off.
+18. **Editions:** "standard vs ultimate" and "$79.99 vs $99.99" rank 14–29: the editions page needs a sharper answer and comparison table.
+19. **Striking distance (positions 8–35):** garages-properties (34), editions (23), criminal-profile (14.5), planes (12.7), golf (11.9).
 
 ### Accuracy to re-check (found in the 2026-12-15 cleanup; nightly re-checks these first)
 - stock-market-investments (2026-12-16): the page calls Family Savings the "likeliest fit" for the stats line "Investments made" ($91,000 for Lucia), but our own BuckMe screen showed only $7,000 in the shared Family Savings. Unless the two screenshots are from very different times, they don't fit: check in-game, then reword.
 - stock-market-investments: "Before Chapter 2, Checking and cash don't carry over, but Family Savings does" rests on guides only; check it, and check it isn't a story detail.
-- UFO quest start: permanent-stat-boosts says "Bump" (stargazing) starts it; ufo-aliens and port-gellhorn-collectibles say "Bud" is a separate encounter.
-- ufo-aliens puts Capri in Kelly County and Ambrosia in Lummox County; other pages say Mariana and Kelly.
+- fighting (2026-12-23): does holding Square alone body slam someone, or does it need a grab first? Sources also split on the
+  stick direction (Beebom back, GTA BOOM up). A 10-second clip from the owner settles it.
+- underwater-discoveries (2026-12-23): the Selfie Circle's exact spot (south of Wild Hog Point, by the Crude Islands or
+  northwest of Capri). The page only says Kelly County.
 - best-guns and weapons-list (2026-12-21): the Deever Tech DSG and Kozlov KZ-59 are given as Expanded stores only, but allthings.how lists the DSG at Pawn & Gun (Port Gellhorn) and the KZ-59 at Zenon's Pawn Shop (La Perle). Prices match. Check in a store menu.
-- No Flusher tags: we say 15 (PowerPyx, FinalBoss, Gfinity and GTA Boss agree); one games.gg table lists 23. A screenshot
-  of the game's No Flusher tab showing /15 would settle the "All 15" title for good.
 - Weapons: our Progress → Weapons → Guns tab lists 52 entries; PowerPyx and FinalBoss count 53 guns (66 total). Recount the Melee and Explosives tabs, and find which gun the guides count that our tab does not.
-- Pay 'n' Sprays: we say 19, Dexerto says 20.
 - all-cars-list off-road class lists 9 names but the in-game count is 8.
 - Standout vehicles: our stats page showed 267, guides say 281 (waiting on the user's screenshot).
 - editions: Ultimate item notes come from guides missing from its sources.
@@ -166,6 +173,10 @@ Small, safe fixes (wording, links, alt text, metadata, broken things) skip the l
   phones are compact (stunt-jumps 52,800 → about 29,400 px), with a page-wide count and "Hide found". Browser tests check
   four pages at a time.
 
+- 2026-12-23 review (deep angle: competitors): grab method added to the body-slam steps; Arthur Morgan's hat price, the 1 km
+  airport-trophy distance and the "3 free uses" of Scooter Bros Premium taken off (sources disagree); Freddie's bunker entry
+  names the bulldozer; Selfie Circle and Frampton spots worded to what is confirmed. Audit: mission-failed, wanted-level,
+  criminal-profile, planes-helicopters, impound-lot (13 of 15 claims held).
 - 2026-12-22 review (deep angle: readers): Randy's Wish List payouts fixed on how-to-make-money and things-to-do
   ($3,150–20,200 a car, not $30,000+); Hung Carbon RS Speed 6.7; Red Braided Cornrows is Jason's; missables no longer
   says magazines are lost for good. Myths table split so only real things have tick boxes; next-step links near the top of

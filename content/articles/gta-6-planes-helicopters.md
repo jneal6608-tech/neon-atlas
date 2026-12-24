@@ -3,15 +3,17 @@ title: "Can You Fly in GTA 6? Planes, Helicopters and Jets"
 seoTitle: "GTA 6 Planes & Helicopters: Where to Find Them"
 description: "Can you fly in GTA 6? Where to find a plane or helicopter, the flight controls on PS5 and Xbox, landing tips, keeping a plane, and stealing a fighter jet."
 answer: "**Yes, you can fly in GTA 6, and there's no pilot license to earn.** The easiest early aircraft are the **seaplanes and helicopter at Sherwin Boatworks in Southwind**, in the Keys. More wait on **helipads** (look for the **H** on the map), at **airstrips** near Key Lento, Port Gellhorn and Wild Hog Point, at **Vice City International Airport** (restricted) and at **Mile Zero Air Station** (fighter jets). Hold **R2 / RT** for throttle and steer with the **left stick**."
+heroAlt: "GTA 6 Mile Zero Air Station: fighter jets with missiles parked outside a hangar"
 category: vehicles
 status: published
 publishedAt: '2026-11-26T23:47:45Z'
 confidence: confirmed
 targetQuery: gta 6 planes
 publishDate: '2026-11-26'
-updated: '2026-12-21'
+updated: '2026-12-23'
 lastVerified: '2026-12-21'
 updateLog:
+  - { date: '2026-12-23', note: 'Took out the exact distance for the airport trophy: just fly well clear of the airport.' }
   - { date: '2026-12-21', note: 'Settled every spot: named the Boundary Road airstrip and Rockridge Hospital, added pads and strips in the north, and dropped details we could not confirm.' }
   - { date: '2026-12-09', note: 'Rebuilt as a full guide: a checklist of the helipads, airstrips, airport and dock where guides find aircraft, plane and helicopter controls for PS5 and Xbox, landing tips, fuel, parachutes, and which planes you can keep. Re-checked the Southwind helicopter, the airport and the no-license detail against more guides.' }
   - { date: '2026-12-12', note: "Linked the new map fog guide." }
@@ -47,8 +49,6 @@ faqs:
 > The basic plane controls: **hold R2 / RT** for throttle, **hold L2 / LT** to slow down and **L3** (left stick click) for the **landing gear**. No license, no unlock. Stealing a fighter jet at **Mile Zero Air Station** is from our own play.
 
 **Parked aircraft don't always spawn.** If a pad is empty, go to the next one on the list or come back later.
-
-![GTA 6 Mile Zero Air Station: fighter jets with missiles parked outside a hangar](/assets/uploads/gta-6-mile-zero-fighter-jets.jpg)
 
 ## Do you need a pilot license?
 
@@ -93,7 +93,7 @@ faqs:
 
 **Our pick for a first flight** is Southwind: a seaplane and a helicopter side by side, no guards, and open water in front of you if the take-off goes wrong.
 
-**Airport trophy:** stealing a passenger jet from a gate and flying about 1 km away is the hidden **Catch Me If You Can** trophy. See the [trophy list](article:gta-6-trophy-list).
+**Airport trophy:** stealing a passenger jet from a gate and flying it well clear of the airport is the hidden **Catch Me If You Can** trophy. See the [trophy list](article:gta-6-trophy-list).
 
 ## Aircraft you can fly
 

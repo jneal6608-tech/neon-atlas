@@ -9,6 +9,7 @@ answer: >-
   **Subtitles**, and switch on **Mute Licensed Music** if you record or stream.
   The in-game Display tab has **no performance or quality mode**: its 13 options
   are HDR, safe zone and visual effects.
+heroAlt: "GTA 6 Gameplay settings on PS5: Movement Speed set to Walk, with the description \"Your max speed will be a walk when L is fully pushed\""
 category: guides
 status: published
 featured: true
@@ -63,8 +64,6 @@ updateLog:
 
 > [!CONFIRMED]
 > Everything here comes from GTA VI's own settings menu on our PS5, photographed on launch night (November 19, 2026). Values are what our console showed then; "tips" are our suggestions, not Rockstar's.
-
-![GTA 6 Gameplay settings on PS5: Movement Speed set to Walk, with the description "Your max speed will be a walk when L is fully pushed"](/assets/uploads/gta-6-ps5-settings-gameplay-movement-speed.jpg)
 
 ## The settings to change first
 

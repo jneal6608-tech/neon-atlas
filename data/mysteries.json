@@ -128,25 +128,31 @@
    "forGuide": "",
    "videos": [],
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20"
+   "lastChecked": "2026-12-23",
+   "openQuestions": "Searched again 2026-12-23, nothing found. Needs a spot."
   },
   {
    "id": "kalaga-ghost-girl",
-   "name": "Ghost girl on a foggy Mount Kalaga road",
+   "name": "La Llorona, the ghost woman (Lummox County)",
    "kind": "mystery",
-   "where": "A foggy road lit by a green streetlamp on Mount Kalaga (Prodigy Gamers).",
-   "when": "Night, fog.",
-   "how": "Drive the road.",
-   "whatYouSee": "A ghost that says \"Help me\" and distorts your radio; an achievement (claimed).",
+   "where": "Road directly north of Bret's Killtelligence Provisions, near the railway crossing on Sassafrass Rd, below Mount Kalaga; also back roads around Grayson.",
+   "when": "1 AM to 4 AM.",
+   "how": "Alone (Split Up), in a car you own, drive slowly until green fog. After she vanishes get out and Call Out, then get back in.",
+   "whatYouSee": "Engine dies, she crawls onto the car, then appears in the passenger seat. The car stays haunted; at the end it burns with her inside and freeing her gives a small Focus boost.",
    "sources": [
-    "https://prodigygamers.com/2026/12/02/gta-6-gliding-man-mystery-full-firewatch-timeline-logbooks-theories/"
+    "https://prodigygamers.com/2026/12/02/gta-6-gliding-man-mystery-full-firewatch-timeline-logbooks-theories/",
+    "https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/",
+    "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f",
+    "https://www.noobfeed.com/articles/gta-6-ghost-lady-easter-egg",
+    "https://gamingpromax.com/gta-6-ghost-lady-la-llorona-location/"
    ],
-   "confirmedBy": "none",
-   "status": "lead",
-   "forGuide": "gta-6-ghost-ship-lighthouse",
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
    "videos": [],
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20"
+   "lastChecked": "2026-12-23",
+   "openQuestions": "Exact start hour (one source says from 9 PM). Trophy claim is disputed."
   },
   {
    "id": "belpoint-flamingo-island",
@@ -172,7 +178,8 @@
    "status": "lead",
    "forGuide": "gta-6-easter-eggs",
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20"
+   "lastChecked": "2026-12-23",
+   "openQuestions": "Yacht safe code 731997 and the Steel Blue watch confirmed 2026-12-23 (games.gg, Beebom, PowerPyx, Gfinity)."
   },
   {
    "id": "giant-white-snake",
@@ -224,7 +231,8 @@
    "status": "lead",
    "forGuide": "",
    "added": "2026-12-20",
-   "lastChecked": "2026-12-22"
+   "lastChecked": "2026-12-23",
+   "openQuestions": "Searched again 2026-12-23, no place or second source found."
   },
   {
    "id": "kurt-cobain",
@@ -358,14 +366,15 @@
     }
    ],
    "sources": [
-    "https://www.youtube.com/watch?v=lIlZl3Zmyvo"
+    "https://www.youtube.com/watch?v=lIlZl3Zmyvo",
+    "https://shazoo.ru/2026/11/28/194784/v-gta-6-legko-mozno-ograbit-poezd-s-pomoshhiu-parasiuta"
    ],
    "confirmedBy": "none",
    "status": "lead",
    "forGuide": "",
-   "openQuestions": "Find a second independent clip or check in our own game.",
+   "openQuestions": "One article (shazoo.ru) says you can parachute onto a freight train, cut open a container and find jewelry worth about $500. Needs two more or our own try.",
    "added": "2026-12-21",
-   "lastChecked": "2026-12-22"
+   "lastChecked": "2026-12-23"
   },
   {
    "id": "train-can-be-stopped",
@@ -565,14 +574,18 @@
     }
    ],
    "sources": [
-    "https://www.youtube.com/watch?v=jQgJZlrrFSo"
+    "https://www.youtube.com/watch?v=jQgJZlrrFSo",
+    "https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/",
+    "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f",
+    "https://www.noobfeed.com/articles/gta-6-ghost-lady-easter-egg",
+    "https://gamingpromax.com/gta-6-ghost-lady-la-llorona-location/"
    ],
-   "confirmedBy": "none",
-   "status": "lead",
-   "forGuide": "",
-   "openQuestions": "",
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Same encounter as kalaga-ghost-girl.",
    "added": "2026-12-22",
-   "lastChecked": "2026-12-22"
+   "lastChecked": "2026-12-23"
   },
   {
    "id": "capri-pentagram-warehouse",
@@ -605,20 +618,22 @@
    "id": "stranger-things-cave",
    "name": "Stranger Things cave",
    "kind": "easter-egg",
-   "where": "Manifest Canyon, north of Port Gellhorn.",
-   "when": "-",
-   "how": "-",
-   "whatYouSee": "A bike, chalk marks and a back-room light.",
+   "where": "Manifest Canyon, Kelly County, northeast of Port Gellhorn: narrow vertical crack in the red rock beside the railway tunnel, below the canyon's top edge.",
+   "when": "Any time, Jason or Lucia.",
+   "how": "Squeeze through the crack and follow the passage.",
+   "whatYouSee": "Abandoned bike, campsite, chalk tally marks, flickering light in a back crack, purple Chrissie card, bag of mushrooms.",
    "videos": [],
    "sources": [
-    "games.gg (guide title seen, full guide not read)"
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/stranger-things-easter-egg/",
+    "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stranger-things-cave-location-manifest-canyon/"
    ],
-   "confirmedBy": "none",
-   "status": "lead",
+   "confirmedBy": "agreement",
+   "status": "confirmed",
    "forGuide": "gta-6-easter-eggs",
-   "openQuestions": "Needs two more independent sources.",
+   "openQuestions": "Does the glowing crack at the back ever open?",
    "added": "2026-12-22",
-   "lastChecked": "2026-12-22"
+   "lastChecked": "2026-12-23"
   },
   {
    "id": "last-of-us-eggs",
@@ -635,9 +650,9 @@
    "confirmedBy": "none",
    "status": "lead",
    "forGuide": "gta-6-easter-eggs",
-   "openQuestions": "Needs two more independent sources.",
+   "openQuestions": "Two outlets mention it (games.gg, The Loadout). Needs exact spots.",
    "added": "2026-12-22",
-   "lastChecked": "2026-12-22"
+   "lastChecked": "2026-12-23"
   },
   {
    "id": "delorean-flx-pwrd",
@@ -693,9 +708,9 @@
    "confirmedBy": "none",
    "status": "lead",
    "forGuide": "gta-6-myths-real-or-fake",
-   "openQuestions": "One more source, or our own try.",
+   "openQuestions": "Still two sources on 2026-12-23. One more source, or our own try.",
    "added": "2026-12-22",
-   "lastChecked": "2026-12-22"
+   "lastChecked": "2026-12-23"
   },
   {
    "id": "s5k-myth-video-claims",
@@ -715,6 +730,145 @@
    "openQuestions": "One video each. Test in our own game.",
    "added": "2026-12-22",
    "lastChecked": "2026-12-22"
+  },
+  {
+   "id": "billionaire-cult",
+   "name": "\"Billionaire cult\" robbery",
+   "kind": "viral-claim",
+   "where": "Not known. Not shown by any article found.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "Video could not be checked (video tool out of daily quota on 2026-12-23) and no website describes it.",
+   "videos": [],
+   "sources": [
+    "https://www.youtube.com/watch?v=PVNh-lXf0zc"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "",
+   "openQuestions": "Watch the video: where is it, is it free roam or a story mission? If it is a story mission, drop it.",
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "id": "meteorite-short",
+   "name": "Meteorites Short (3M views)",
+   "kind": "viral-claim",
+   "where": "See mount-kalaga-meteorite-stone-circle.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "Video not checked (quota). Meteorites themselves are already published.",
+   "videos": [],
+   "sources": [
+    "https://www.youtube.com/watch?v=4fQPjPZLN7c"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Any new spot or price?",
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "id": "hidden-references-fr",
+   "name": "Hidden references video (French, 32 min)",
+   "kind": "easter-egg",
+   "where": "Various.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "Video not checked (quota). Breaking Bad, Stranger Things and SpongeBob references settled from websites instead.",
+   "videos": [],
+   "sources": [
+    "https://www.youtube.com/watch?v=S9fM4GpQuQM"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Look for references not listed yet.",
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "id": "breaking-bad-houses",
+   "name": "Breaking Bad pizza roof and tent house",
+   "kind": "easter-egg",
+   "where": "Pizza: green house on the curved street west of the gun store, western edge of Ambrosia. Tent: southeast Capri, east of the stadium, south of Tortoise Lake.",
+   "when": "Any time after the prologue.",
+   "how": "Look from the street.",
+   "whatYouSee": "Pizza on the left side of the roof; green-and-yellow fumigation tent with a Leonida Pest Control sign.",
+   "videos": [],
+   "sources": [
+    "https://www.noobfeed.com/articles/gta-6-breaking-bad-easter-egg",
+    "https://www.theclick.gg/gta-6-breaking-bad-easter-eggs/",
+    "https://www.gamingdeputy.com/france/gta-6-easter-eggs-breaking-bad/"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "",
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "id": "spongebob-bus-stop",
+   "name": "SpongeBob's pineapple bus stop",
+   "kind": "easter-egg",
+   "where": "Cicada Avenue, near Bluegrass.",
+   "when": "Any time.",
+   "how": "Walk in and sit on the bench.",
+   "whatYouSee": "Large yellow pineapple with green leaves and a round window.",
+   "videos": [],
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/spongebobs-house-easter-egg/",
+    "https://beebom.com/gta-6-easter-eggs/",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "",
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "id": "arthur-morgan-hat",
+   "name": "Arthur Morgan's hat",
+   "kind": "easter-egg",
+   "where": "Yard sale at a blue house, southern end of Port Gellhorn.",
+   "when": "From Chapter 2.",
+   "how": "Pick it up by the couch and buy it.",
+   "whatYouSee": "Cowboy hat for $35.",
+   "videos": [],
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/arthur-morgans-hat/",
+    "https://beebom.com/gta-6-easter-eggs/",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "",
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "id": "pennywise-elevator",
+   "name": "Clown in the elevator (Haymarket Building)",
+   "kind": "easter-egg",
+   "where": "Haymarket Building, west Ocean Beach: left elevator with an Out of Order sign.",
+   "when": "10 PM to 2 AM.",
+   "how": "Look for a red balloon and get in.",
+   "whatYouSee": "Balloons fill the elevator, the lights die and a clown attacks. Reward: a Carnival Ticket (claimed).",
+   "videos": [],
+   "sources": [
+    "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Dexerto lists it too; needs its details and a third source, or our own try.",
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23"
   }
  ]
 }

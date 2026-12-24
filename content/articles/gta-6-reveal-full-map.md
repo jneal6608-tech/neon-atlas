@@ -3,6 +3,7 @@ title: "How to Reveal the Full Map in GTA 6 (Clear the Map Fog Fast)"
 seoTitle: "GTA 6 Map Fog: How to Reveal the Full Map Fast"
 description: "GTA 6's map starts covered in fog. How the fog clears, the fastest way to reveal all of Leonida by plane, where to get an early aircraft, and The Goodtime State trophy."
 answer: "Yes, GTA 6 has **map fog**: unexplored parts of Leonida stay dark until you visit them, and each area clears as soon as you **enter it**. The fastest way to reveal the full map is to **fly a plane** in loops over the dark areas; a seaplane at **Southwind** in the Keys is an easy early pick. Clearing it all earns **The Goodtime State** trophy."
+heroAlt: "GTA 6 pause-menu map zoomed out, with Lummox, Leonard and Kelly counties still blank apart from their borders"
 category: guides
 status: published
 publishedAt: '2026-12-12T23:52:00Z'
@@ -39,8 +40,6 @@ faqs:
 - **Fog doesn't lock anything.** You can still travel into a dark area; you just can't see what's there yet.
 - **Nothing reveals it for you.** games.gg reports no cheat, mission or item clears the whole map.
 - **The story won't do it for you either.** Missions move you around Leonida, but they don't take you everywhere, so expect gaps even when you've finished the story.
-
-![GTA 6 pause-menu map zoomed out, with Lummox, Leonard and Kelly counties still blank apart from their borders](/assets/uploads/gta-6-map-lummox-leonard-kelly.jpg)
 
 ## When you can start
 

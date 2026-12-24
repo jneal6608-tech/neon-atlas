@@ -3,6 +3,7 @@ title: "GTA 6 Map: Leonida's 6 Regions, 5 Counties and Main Towns"
 seoTitle: "GTA 6 Map: All 6 Regions, 5 Counties and Towns"
 description: "GTA VI's map is the state of Leonida: six official regions, five counties, their towns, islands and landmarks, its size next to GTA 5's, shop counts and how the map fog works."
 answer: "GTA VI is set in the fictional state of **Leonida**. Rockstar names six regions: **Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga**. The in-game map splits Leonida into **five counties**: **Vice-Dale, Mariana, Kelly, Leonard and Lummox**. Rockstar says it's about **twice the size of GTA 5's map**."
+heroAlt: "GTA 6 in-game map zoomed in on Mariana County, with the map filters on the left and map controls on the right"
 category: locations
 status: published
 confidence: confirmed
@@ -82,8 +83,6 @@ The in-game map (pause menu → Map) divides **Leonida** into **five counties**.
 | **Kelly County** | West | **Port Gellhorn**, **Ambrosia** | Run-down coast, raceway, sugar refinery and biker country |
 | **Leonard County** | Northeast | None | Quieter towns north of Vice City |
 | **Lummox County** | North | **Mount Kalaga** | Forest, hills, rivers, hunting and off-road trails |
-
-![GTA 6 in-game map zoomed in on Mariana County, with the map filters on the left and map controls on the right](/assets/uploads/gta-6-map-mariana-county.jpg)
 
 ## Towns and notable places in each county
 

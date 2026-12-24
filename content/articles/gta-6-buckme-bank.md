@@ -4,6 +4,7 @@ seoTitle: "GTA 6 Bank Guide: BuckMe, ATMs, Limits & Gold"
 description: "How the GTA 6 bank works: when BuckMe unlocks, ATMs, Checking vs Family Savings, limits, interest, BuckMe Gold's 20% garage discount and what you lose if Wasted"
 answer: "GTA 6's bank is the **BuckMe** app, which unlocks early in **Chapter 1** as you progress the story. Put cash in at an **ATM**; money in **Checking** can come back out, but **Family Savings** can't. Checking starts at a **$15,000 limit** and rises with the story: **$100,000** (Chapter 2), **$500,000** (**Gold**, Chapter 3) and **$2,000,000** (Chapter 4). Gold gives **20% off garages**. Pocket cash is lost when you're **Wasted or Busted**; bank money isn't."
 imageAlt: "GTA 6 BuckMe bank app on the phone: a $94,432 Checking Account, a $7,000 Family Savings goal and Perks"
+heroAlt: "GTA 6 BuckMe bank app: a $94,432 checking account, a Family Savings goal of $7,000 with $93,000 to the next goal, and Perks"
 category: guides
 status: published
 publishedAt: '2026-12-10T23:43:00Z'
@@ -53,9 +54,7 @@ faqs:
 
 ## Checking vs Family Savings
 
-![GTA 6 BuckMe bank app: a $94,432 checking account, a Family Savings goal of $7,000 with $93,000 to the next goal, and Perks](/assets/uploads/gta-6-buckme-bank-app.jpg)
-
-BuckMe has **two pots**, and they work very differently. Our own app (above) showed **$94,432 in Checking**, **$7,000 in Family Savings** and **"$93,000 to next goal"**.
+BuckMe has **two pots**, and they work very differently. Our own app (pictured at the top of this page) showed **$94,432 in Checking**, **$7,000 in Family Savings** and **"$93,000 to next goal"**.
 
 | | **Checking** | **Family Savings** |
 | --- | --- | --- |

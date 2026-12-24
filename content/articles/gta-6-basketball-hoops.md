@@ -3,6 +3,7 @@ title: "GTA 6 Basketball Hoops: All 100 Locations and How to Score"
 seoTitle: "GTA 6 Basketball Hoops: All 100 Locations"
 description: "All 100 basketball hoops in GTA 6 by county, with landmarks: how to shoot, why only a made basket counts, the 90 you need for 100%, and the Basketball Pro challenge."
 answer: "GTA 6 has **100 basketball hoops** across Leonida's five counties, and you need to **score at 90** of them for **100%**. Every hoop has a ball next to it: pick it up with **L1**, aim with **L2** and shoot with **R2** (or run in for a layup). Only a **made basket** counts, once per hoop. Scoring at all 100 is the **Basketball Pro** challenge."
+heroAlt: "GTA 6 basketball hoop under a green stilt house in the Keys, with Jason walking up to it"
 category: guides
 status: published
 publishedAt: '2026-12-09T23:54:00Z'
@@ -28,8 +29,6 @@ faqs:
   - { q: "Is there a trophy for basketball in GTA 6?", a: "Sinking one shot is one of the nine activities for the **Master of None** trophy. All 100 hoops is the **Basketball Pro** challenge, which isn't a trophy on its own." }
 ---
 **GTA 6 has 100 basketball hoops, from Jason's stilt house in the Keys to prison yards and rooftop courts.** Here's every hoop by county, how to sink a shot and how many you need, with no story spoilers.
-
-![GTA 6 basketball hoop under a green stilt house in the Keys, with Jason walking up to it](/assets/ours/art/gta-6-basketball-hoops.jpg)
 
 > [!CONFIRMED]
 > There are **100 hoops**, and you must **score a basket** for one to count. You need **90 of 100** for 100%.

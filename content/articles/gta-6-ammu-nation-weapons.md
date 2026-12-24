@@ -10,6 +10,7 @@ answer: >-
   **$550**, the **Duke 556** assault rifle **$1,450**, the **Laird 350** sniper
   rifle **$950**, and launchers **$12,000–$16,000**. Some guns start
   **locked**, and some great guns are **free** if you know where to look.
+heroAlt: "GTA 6 Iron & Oak gun store: Lucia at a gun locker with the prompts Manage Weapons and Loadout"
 category: gameplay
 status: published
 publishedAt: '2026-11-23T23:48:23Z'
@@ -135,8 +136,6 @@ lastVerified: '2026-12-20'
 > There are **24 gun stores**, and the **6 Expanded** ones are **Woodhatch, Big Shots, Phil's Ammu-Nation, Black Eagle, Iron & Oak and Prestige Firearms**. Hovering a store's map icon shows its stock type (**Limited, Standard, Hunting or Expanded**), and Expanded stores carry LMGs and launchers. Prices: **Scorpio Nipper .38 $550, Klose K17 $975, Fortune & Son Moreland 850 $700, Fortune & Son Laird 350 $950, Duke 556 $1,450**, the **Hillinger Boomer** and **Deever Tech GLR40** grenade launchers **$12,000** and **$15,500**, and the **Hauners H-AT** rocket launcher **$16,000**. Prices can change with patches, so check in the store before saving up.
 
 ## Inside a gun store (our PS5)
-
-![GTA 6 Iron & Oak gun store: Lucia at a gun locker with the prompts Manage Weapons and Loadout](/assets/uploads/gta-6-iron-oak-gun-store.jpg)
 
 The gun store we used was **Iron & Oak**, an Expanded store in north Vice City. Its sign lists handguns, rifles, SMGs, shotguns, ammunition, clothing and accessories, and "buy, sell, trade". The **gun locker** lets you **Manage Weapons** (Triangle) or set your **Loadout** (L1).
 

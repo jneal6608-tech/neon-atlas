@@ -11,6 +11,7 @@ answer: >-
   long island in the Permit Keys** (between Southwind and Maroon Key). Open
   the **hatch in its deck**. You can get it from **Chapter 1**, and once it's
   yours it stays unlocked for good.
+heroAlt: "GTA 6 gun store menu: Girardi ES9 military pistol fitted with a suppressor, with damage, accuracy, handling and range stats and the Modify option"
 category: gameplay
 status: published
 featured: true
@@ -173,8 +174,6 @@ So take the free one for quiet jobs, and still hold a normal Nipper once for the
 ## Or put a suppressor on any pistol (our PS5)
 
 You don't have to find the Nipper to go quiet. At a gun store's **weapon locker**, pick a pistol and choose **Modify** to add a **suppressor**. Ours was a **Girardi ES9** military pistol:
-
-![GTA 6 gun store menu: Girardi ES9 military pistol fitted with a suppressor, with damage, accuracy, handling and range stats and the Modify option](/assets/uploads/gta-6-iron-oak-pistol-menu.jpg)
 
 Once it's fitted, the pistol's slot on your **weapon wheel** (hold **L1**) shows a small **suppressor icon** in the corner:
 

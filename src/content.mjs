@@ -57,6 +57,7 @@ export function loadArticles() {
       slug,
       title: data.title,
       seoTitle: data.seoTitle || data.title,
+      heroAlt: data.heroAlt || "", // describes our own cover screenshot (alt text)
       description: data.description,
       category: data.category,
       status: data.status,

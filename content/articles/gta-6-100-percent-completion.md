@@ -3,15 +3,17 @@ title: "GTA 6 100% Completion Checklist: All 35 Requirements"
 seoTitle: "GTA 6 100% Completion Checklist: All 35 Requirements"
 description: "Every row of GTA 6's in-game 100% Completion list, with the exact target for each: robberies, fencing, collectibles, activities, stunts and discoveries."
 answer: "GTA 6's in-game **100% Completion** list has **35 requirements** in three groups: **Story & Tasks** (12), **Exploration & Activities** (20) and **Discovery** (3). Many only need part of a category (for example **50 of 91 stick-ups** or **200 of 277 vehicles**). The list opens under **Progress → Stats → 100% Completion** once you **finish the story**, but everything you do before then counts. Reaching 100% unlocks the **A Long Road** trophy."
+heroAlt: "GTA 6 Progress Stats page with a locked 100% Completion option at the top of the list"
 category: guides
 status: published
 publishedAt: '2026-11-28T23:46:39Z'
 confidence: confirmed
 targetQuery: gta 6 100% completion
 publishDate: '2026-11-28'
-updated: '2026-12-20'
+updated: '2026-12-24'
 lastVerified: '2026-12-20'
 updateLog:
+  - { date: "2026-12-24", note: "Added a progress tracker that adds up your ticks from all our checklists." }
   - { date: "2026-12-20", note: "Settled every open claim: the race challenge row (10 of 13 golds), what each row is worth and how each row counts are now stated plainly; the playtime estimate came off until it is settled." }
   - { date: "2026-12-15", note: "Added our own screenshot of the locked 100% Completion row and its exact in-game message." }
   - { date: '2026-12-09', note: 'Race rows now link the new unique races guide.' }
@@ -41,13 +43,17 @@ faqs:
 
 ## Where to track it
 
-![GTA 6 Progress Stats page with a locked 100% Completion option at the top of the list](/assets/uploads/gta-6-progress-stats-partner.jpg)
-
 Pause menu → **Progress → Stats → 100% Completion**. On our copy it was still **locked**, with the message **"Finish Jason and Lucia's story to unlock 100% completion."**
 
 ![GTA 6 Progress Stats page on the General tab: 100% Completion locked, with the message Finish Jason and Lucia's story to unlock 100% completion](/assets/uploads/gta-6-progress-stats-100-locked.jpg)
 
 So it opens once you **finish the main story**. Everything you do before then already counts, and **nothing is missable**, so you can mop up in free roam afterwards. A few optional extras can be missed: see [missables](article:gta-6-missables). Most rows also have their own counter elsewhere under **Progress** (Collections, Activities, Challenges).
+
+## Your progress so far
+
+Tick things off on any of our checklists and the totals add up here. Your ticks are saved in **this browser only**, so use the same phone or computer each time.
+
+{{tracker}}
 
 ## Story & Tasks (12 rows)
 

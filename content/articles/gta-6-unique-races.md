@@ -3,6 +3,7 @@ title: "GTA 6 Unique Races: All 40 Races, Locations and Unlocks"
 seoTitle: "GTA 6 Unique Races: All 40 Locations & Unlocks"
 description: "Every GTA 6 unique race: all 40 across the 6 racing groups, where each venue is, how each group unlocks, the 13 Race Challenges, trophy and 100% needs."
 answer: "GTA 6 has **40 unique races** in **6 racing groups**: Hit 'N Run VC (9), Animal Crackers (8), Gellhorn International Raceway (11), Boone Speedway (2), Ambrosia Raceway (2) and the Thrillbilly Mud Club (8). **100% needs 30 wins**, the **Earn Cash, Not Kudos** trophy needs **20 different wins**, and the separate **Race Challenges** need **gold in 10 of 13**."
+heroAlt: "GTA 6 Rialto Run results for Hit 'N Run VC: six racers, with Benicio \"BB\" first in 3:20.274 and Lucia fifth in 3:29.411"
 category: gameplay
 status: published
 publishedAt: '2026-12-09T23:56:00Z'
@@ -69,8 +70,6 @@ See the [map of Leonida](article:gta-6-map-leonida-regions) for where these area
 ## Hit 'N Run VC: 9 street races
 
 **Unlock:** partway through **Chapter 3** you're added to the Hit 'N Run VC group chat and get a **Join a Street Race** marker in **Salton**. That first race is **Shoreline**, and it pays **$3,000** for a win (GTABase, Push Square). For the first race you can rent one of **three cars** for about **$600–$900**; the dearest is the fastest. Finish it and the other meets open up. Full walk-through: [street races](article:gta-6-street-races).
-
-![GTA 6 Rialto Run results for Hit 'N Run VC: six racers, with Benicio "BB" first in 3:20.274 and Lucia fifth in 3:29.411](/assets/uploads/gta-6-rialto-run-results.jpg)
 
 Meets, per PowerPyx and GTABase: **Salton** (3 races), **La Perle** (2), **Ocean Beach** (2, at a parking garage) and **Gloriana Key** (2).
 

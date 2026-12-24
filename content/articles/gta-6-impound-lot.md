@@ -3,6 +3,7 @@ title: "GTA 6 Impound Lot: How to Get Your Car Back"
 seoTitle: "GTA 6 Impound Lot: Locations & How to Get Cars Back"
 description: "Why police impound your car in GTA 6, where the impound lots are, the Scooter Bros fee, breaking your car out for free, and what happens to wrecked cars."
 answer: "Police **impound your registered car** if you're **Busted or Wasted** while using it, or leave it in a police search area. Find it on the map under **Personal**. Get it back by paying in the **Scooter Bros** app (from **Chapter 2**, about **$550–700**) or by **breaking into the lot** for free and losing a **1–2 star** wanted level."
+heroAlt: "GTA 6 phone My Vehicles screen: the Growler, a '72 Tulip under Impounded Vehicles and an '84 Bobcat XL in the garage"
 category: vehicles
 status: published
 publishedAt: '2026-12-10T23:40:00Z'
@@ -21,21 +22,20 @@ sources:
   - { type: reported, title: "Is Scooter Bros Premium Worth It in GTA 6?", url: "https://gamerant.com/gta-6-scooter-bros-premium-worth-it/", publisher: "Game Rant" }
   - { type: reported, title: "How to get a car out of impound in GTA 6", url: "https://www.sportskeeda.com/gta/how-get-car-from-impound-gta-6", publisher: "Sportskeeda" }
   - { type: reported, title: "Grand Theft Auto 6 Police Station Locations", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-police-station-locations-where-to-find-them/", publisher: "games.gg" }
-updated: '2026-12-22'
+updated: '2026-12-23'
 lastVerified: '2026-12-22'
 updateLog:
+  - { date: '2026-12-23', note: 'Scooter Bros Premium: explained that the free daily credits are shared, and took out the exact number.' }
   - { date: '2026-12-22', note: 'Lot locations, the $550-700 fee and the Premium price are now confirmed, with a second Vice City lot in Tequesta added. Everything we could not confirm is gone.' }
 faqs:
   - { q: "Why did my car get impounded in GTA 6?", a: "Police impound your **registered** car when you're **Busted or Wasted** while using it. Leaving it inside an active **police search area** can get it towed too." }
   - { q: "How much does it cost to get a car out of impound in GTA 6?", a: "In the **Scooter Bros** app, about **$550–700**. Breaking into the lot yourself is **free** but gives you a **1–2 star** wanted level." }
   - { q: "Where is my impounded car in GTA 6?", a: "Open the map and look in the **Personal** section: the lot holding your car is marked there. Police usually take it to the **nearest** lot." }
   - { q: "Can stolen cars get impounded in GTA 6?", a: "No. Only **registered** (personal) cars go to the impound. A stolen car you haven't registered is simply lost." }
-  - { q: "Is Scooter Bros Premium worth it for the impound?", a: "If you get busted a lot, yes. It costs about **$12,500** and gives **3 free uses a day**. If you rarely lose a car, a single fee is much cheaper." }
+  - { q: "Is Scooter Bros Premium worth it for the impound?", a: "If you get busted a lot, yes. It costs about **$12,500** and gives you **free credits every in-game day**. If you rarely lose a car, a single fee is much cheaper." }
   - { q: "What happens if my car is destroyed in GTA 6?", a: "A **registered** car can be brought back for a fee through **Scooter Bros** (from Chapter 2). An **unregistered** car is gone for good, with whatever was in its trunk." }
 ---
 **Lost your car to the cops? It's not gone: GTA 6 tows your registered car to a police impound lot, and you can pay to get it back or take it back yourself.** Here's how it works, with no story spoilers.
-
-![GTA 6 phone My Vehicles screen: the Growler, a '72 Tulip under Impounded Vehicles and an '84 Bobcat XL in the garage](/assets/uploads/gta-6-my-vehicles-app.jpg)
 
 > [!CONFIRMED]
 > **Impounding is real, and only hits registered cars.** Our own PS5 copy shows an **Impounded Vehicles** list on the phone's **My Vehicles** screen (above). Police impound your **registered** car when you're **Busted or Wasted** while using it. You get it back by paying about **$550–700** in **Scooter Bros** or by **driving it out of the lot** for free.
@@ -86,7 +86,7 @@ The **Scooter Bros** app unlocks in **Chapter 2**, once you meet **Moses**. It's
 ### Scooter Bros Premium
 
 - **Price:** about **$12,500**. Buy it in the app.
-- **What you get:** **3 free uses per in-game day**.
+- **What you get:** a set of **free credits every in-game day**, used up by deliveries, repairs and retrievals. The app shows how many you have left.
 - **Is it worth it?** At $550–700 a time, Premium costs the same as about **18 to 23 paid pickups**. It makes sense late in the game, when money is no longer tight and you call cars often.
 
 ## Way 2: break your car out (free)

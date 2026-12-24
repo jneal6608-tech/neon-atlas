@@ -227,7 +227,7 @@ Just south of town, GTABase also maps a jump at the **Gellhorn International Rac
 ## Secrets and easter eggs
 
 - **Satan at the Hellhouse:** from about **8pm**, the garage of the "Welcome to Hellhouse" building on Gellhorn Ave is open, with two metal fans drinking inside. Drink with them and answer their questions, and a van comes to take you to meet the devil, Push Square reports.
-- **UFO:** at night on the dirt roads of southern Kelly County, around **Pitchpole Rd**, players meet a man called Bud, who starts the alien encounter in the woods. Spawns can be random. See [easter eggs](article:gta-6-easter-eggs).
+- **UFO:** late at night, alone, on the back roads **northwest of the Starlet Motel**, look for an empty car with its **doors open and lights flashing**. That car starts the alien quest. Steps: [UFO and aliens](article:gta-6-ufo-aliens).
 
 ## Tips
 

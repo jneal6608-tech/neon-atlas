@@ -11,6 +11,7 @@ answer: >-
   adds **4 free garages** (up to 3 cars each), and **3 secret garages** come
   with a car inside. **Safehouses** come with the story and can't be bought,
   and there are **no businesses** to buy.
+heroAlt: "GTA 6 map showing Port Gellhorn Station Garage, Parking Full, with an '84 Bobcat XL stored"
 category: gameplay
 status: published
 publishedAt: '2026-11-20T23:22:54Z'
@@ -125,8 +126,6 @@ lastVerified: '2026-12-21'
 - **Price buys location, not space.** A $50,000 garage holds the same one car as a $5,000 one.
 - **BuckMe Gold:** the Gold tier of your bank account takes 20% off every garage, so if you plan to buy all 8, waiting for it saves **$40,000**. See [BuckMe and the bank](article:gta-6-buckme-bank).
 - **Fence from your garage:** once Yasmani is a fence (Chapter 3) you can leave loot at a garage and choose who buys it. See [fences](article:gta-6-fence-stolen-goods).
-
-![GTA 6 map showing Port Gellhorn Station Garage, Parking Full, with an '84 Bobcat XL stored](/assets/uploads/gta-6-map-station-garage.jpg)
 
 On our map, **Port Gellhorn Station Garage** shows **Parking Full** and the car stored in it. Your phone's **My Vehicles** screen also lists what's in your garages.
 

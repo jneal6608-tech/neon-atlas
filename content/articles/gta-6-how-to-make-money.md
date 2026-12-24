@@ -132,7 +132,7 @@ Roughly ranked by what a typical job pays. "Opens" is when it unlocks as you pro
 | 3 | **Small banks** (drawer + safe) | **$5,000–45,000** | **Chapter 3** | [Bank jobs](article:gta-6-bank-vaults-armored-trucks) |
 | 4 | **Jewelry stores and pawn shops** (Smash 'n' Grabs) | **$10,000–25,000** for jewelry stores | Pawn shops **Chapter 2**, jewelry **Chapter 3** | [Smash 'n' Grab](article:gta-6-smash-n-grab) |
 | 5 | **Payday Loans** | Up to about **$25,000** at the best one | **Chapter 3** | [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) |
-| 6 | **Randy's Wish List cars** | **$3,150–20,200** per car, plus a clean-car bonus | **Chapter 3** | [Randy's Wish List](article:gta-6-randys-wish-list) |
+| 6 | **Randy's Wish List cars** | **$3,150 to $31,250** per car, bonus included | **Chapter 3** | [Randy's Wish List](article:gta-6-randys-wish-list) |
 | 7 | **Air-drop delivery jobs** (plane) | Up to **$20,000** per run | **Chapter 4** (Jason only) | [Planes](article:gta-6-planes-helicopters) |
 | 8 | **Robbing other criminals** | Whatever is in their bags: often more than an early robbery | Any time | [Random events](article:gta-6-random-events) |
 | 9 | **Demolition derby** wins (Ambrosia Raceway) | **$3,800** on the Oval, **$6,300** on the Figure 8 | Once you find the track | [Demolition derby](article:gta-6-demolition-derby) |
@@ -187,7 +187,7 @@ Your numbers will differ with how you play. Check your own at **Progress → Sta
 ## Chapter 3: bigger scores
 
 - **Jewelry stores** (and pawn shops from Chapter 2): crack the safe, smash the cases, sell to a fence. Use the back door. See [Smash 'n' Grab](article:gta-6-smash-n-grab).
-- **[Randy's Wish List](article:gta-6-randys-wish-list):** each car pays from **$3,150** (Banshee) to **$20,200** (Furia or Baller ST-D). Damage cuts the price and a clean car earns a bonus. The one-off [Purple Drank Emerus](article:gta-6-waxman-island-emerus) isn't on the list, but sells for about **$30,000**. Want to keep one instead? Register it: see [fastest cars](article:gta-6-fastest-cars).
+- **[Randy's Wish List](article:gta-6-randys-wish-list):** each car pays from **$3,150** (Banshee) to **$20,200** (Furia), and the **Zorrusso** tops them all at **$31,250** with its bonus. Damage cuts the price and a clean car earns a bonus. The one-off [Purple Drank Emerus](article:gta-6-waxman-island-emerus) isn't on the list, but sells for about **$30,000**. Want to keep one instead? Register it: see [fastest cars](article:gta-6-fastest-cars).
 - **Small banks and Payday Loans:** marked bills you sell to a fence once you have the Dye Pack Jammer. See [bank jobs](article:gta-6-bank-vaults-armored-trucks) and [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores).
 
 ## Chapter 4: bank vaults and plane jobs
