@@ -10,7 +10,7 @@ confidence: confirmed
 targetQuery: things to do in gta 6
 publishDate: '2026-12-12'
 lastVerified: '2026-12-23'
-related: [gta-6-100-percent-completion, gta-6-collectibles, gta-6-how-to-make-money]
+related: [gta-6-100-percent-completion, gta-6-collectibles, gta-6-how-to-make-money, gta-6-underground-hidden-places]
 sources:
   - { type: reported, title: "GTA 6 Businesses: Only Garages for Sale", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses", publisher: "GTA Boss" }
   - { type: reported, title: "GTA 6 stock market: is there one?", url: "https://games.gg/world-of-warcraft/guides/gta-6-stock-market-is-there-one-and-how-do-you-make-money/", publisher: "games.gg" }

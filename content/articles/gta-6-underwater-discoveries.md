@@ -9,7 +9,7 @@ publishedAt: '2026-12-08T23:55:00Z'
 confidence: confirmed
 targetQuery: gta 6 underwater discoveries
 publishDate: '2026-12-08'
-related: [gta-6-scuba-gear-diving, gta-6-collectibles]
+related: [gta-6-scuba-gear-diving, gta-6-collectibles, gta-6-underground-hidden-places]
 sources:
   - { type: reported, title: "GTA 6 All Underwater Discovery Locations", url: "https://www.powerpyx.com/?p=380060", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 Underwater Discovery guide and map", url: "https://mapmaster.io/games/grand-theft-auto-6/guides/Underwater%20Discovery", publisher: "Map Master" }

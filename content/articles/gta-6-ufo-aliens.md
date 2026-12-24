@@ -9,7 +9,7 @@ publishedAt: '2026-12-14T23:52:00Z'
 confidence: confirmed
 targetQuery: gta 6 ufo location
 publishDate: '2026-12-14'
-related: [gta-6-easter-eggs, gta-6-waink-scan-locations, gta-6-gyms-strength-cardio-focus]
+related: [gta-6-easter-eggs, gta-6-waink-scan-locations, gta-6-gyms-strength-cardio-focus, gta-6-underground-hidden-places]
 sources:
   - { type: reported, title: "GTA 6 UFO and Alien Questline Guide", url: "https://conquestcapped.com/guides/gta-6/ufo-alien/", publisher: "ConquestCapped" }
   - { type: reported, title: "GTA 6 Alien Dreams Quest Guide", url: "https://playday.one/2026/11/23/gta-6-alien-quest-walkthrough/", publisher: "DayOne" }

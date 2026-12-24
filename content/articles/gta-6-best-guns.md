@@ -10,7 +10,7 @@ confidence: confirmed
 targetQuery: gta 6 best guns
 publishDate: '2026-12-12'
 lastVerified: '2026-12-23'
-related: [gta-6-ammu-nation-weapons, gta-6-weapons-list, gta-6-free-unique-weapons]
+related: [gta-6-ammu-nation-weapons, gta-6-weapons-list, gta-6-free-unique-weapons, gta-6-underground-hidden-places]
 sources:
   - { type: reported, title: "GTA 6 Weapons List: All Guns, Prices and Damage", url: "https://alcasthq.com/gta-6-weapons-list/", publisher: "AlcastHQ" }
   - { type: reported, title: "GTA 6 Deever Tech DSG: Stats, Price & How to Get It", url: "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/deever-tech-dsg/", publisher: "Dexerto" }
