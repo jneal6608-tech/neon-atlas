@@ -244,6 +244,33 @@
         "watch": 16
       },
       "notes": "Writers kept no count of confirmed claims: ask for a running tally. Cross-page conflicts (Randy's payouts, a style listed for the wrong character) only showed in the site review, so search the other pages for a number whenever one is corrected. Re-check update 1.004 nightly: the myths and patch notes pages both say it isn't out."
+    },
+    {
+      "date": "2026-12-23",
+      "pr": 97,
+      "mode": "CLEANUP",
+      "new": 1,
+      "deepened": 1,
+      "confirmed": null,
+      "corrections": 27,
+      "shots": 18,
+      "measured": 0,
+      "cleaned": 20,
+      "reverified": 0,
+      "merged": 0,
+      "thinLeft": 0,
+      "pendingLeft": 32,
+      "mysteries": {
+        "added": 7,
+        "confirmed": 3,
+        "leads": 4,
+        "debunked": 0
+      },
+      "videoCalls": {
+        "searches": 5,
+        "watch": 11
+      },
+      "notes": "The Gemini free tier allows 20 requests a day (failed and retried calls count too): plan about 15 short watches a night, not 50, and stop at the first 429. Writers called some claims confirmed on one or two sources: check rightSources has three before merging. The old watcher worktree is n1220/watcher; reuse it."
     }
   ]
 }
