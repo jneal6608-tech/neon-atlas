@@ -9,8 +9,10 @@ publishedAt: '2026-12-23T00:30:00Z'
 confidence: confirmed
 targetQuery: gta 6 myths
 publishDate: '2026-12-22'
-updated: '2026-12-22'
-lastVerified: '2026-12-22'
+updated: '2026-12-23'
+lastVerified: '2026-12-23'
+updateLog:
+  - { date: '2026-12-23', note: 'Added the ghost woman of Lummox County: real, with where and when to find her.' }
 related: [gta-6-easter-eggs, gta-6-ufo-aliens, gta-6-ghost-ship-lighthouse, gta-6-kraken]
 sources:
   - { type: community, title: "Neon Atlas: Progress menu and Pay 'n' Spray screens, photographed on our own PS5", url: "https://neonatlasguide.com/gameplay/gta-6-pause-menu-stats-progress/", publisher: "Neon Atlas" }
@@ -28,6 +30,10 @@ sources:
   - { type: reported, title: "GTA 6 Kraken Easter egg location", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6: President Russo Conspiracy Walkthrough", url: "https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough", publisher: "Push Square" }
   - { type: reported, title: "GTA 6: Patch Notes - All Updates & Fixes", url: "https://www.pushsquare.com/guides/gta-6-patch-notes", publisher: "Push Square" }
+  - { type: reported, title: "GTA 6 La Llorona Ghost Girl Location and Haunted Car Guide", url: "https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/", publisher: "Hold to Reset" }
+  - { type: reported, title: "GTA 6 Ghost Lady (Ghost Girl) Location and How to Trigger Her", url: "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f", publisher: "GTA BOOM" }
+  - { type: reported, title: "How to Find Ghost Lady Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-ghost-lady-easter-egg", publisher: "NoobFeed" }
+  - { type: reported, title: "GTA 6 Ghost Lady Location: How to Encounter La Llorona", url: "https://gamingpromax.com/gta-6-ghost-lady-la-llorona-location/", publisher: "GamingProMax" }
 faqs:
   - { q: "Is Bigfoot real in GTA 6?", a: "Yes. Leonida's version is the **Skunk Ape**. Drive the road by **Cottonmouth Lake**, south of Hamlet, from Chapter 1 and look for a dead animal by the roadside." }
   - { q: "Can you stop the train in GTA 6?", a: "Yes. Stand on the track well ahead of it, or park something heavy across the rails, and the driver brakes. Stand too close and it still hits you." }
@@ -48,6 +54,7 @@ Tick off the real ones as you see them for yourself.
 | **Bigfoot is in the game** | **Real** | Road by **Cottonmouth Lake**, south of Hamlet | From Chapter 1, look for a dead animal by the road and listen for a growl |
 | **You can be abducted by a UFO** | **Real** | Back roads of **Kelly County** near Port Gellhorn | At night, from Chapter 2, find the car with its doors open and lights flashing |
 | **There's a Ghost Ship** | **Real** | Off **Little Hardin Island**, far northeast | Find the Cursed Knife, then look out from the top of the lighthouse at night |
+| **A ghost woman haunts the back roads** | **Real** | Road north of **Bret's Killtelligence Provisions**, Lummox County | Drive it alone between 1 AM and 4 AM and watch for green fog |
 | **There's a portal to the old Vice City** | **Real** | **Key Lento** radio tower, then the **T.H. Power Station** | Switch on 12 substations in order and reach Reactor 2 between 7 PM and 6 AM |
 | **A secret bunker hides a tank** | **Real** | Woods near **Big Pine**, North Mariana County | Start at the Friends of Freedom memorial, Downtown Vice City, in the daytime |
 | **A road plays the GTA III theme** | **Real** | **Interstate 297**, Exit 1, south of Millport | Put your wheels on the rumble strips by the central divider |
@@ -84,6 +91,10 @@ There is a giant kraken on the sea bed, wrapped around a wreck. It's built from 
 ### The Ghost Ship: real
 
 It's part of a hidden lighthouse mystery, so sailing out on your own won't find it. You need the **Cursed Knife** from a small sunken boat just east of the lighthouse first, then a pair of **binoculars** at the top. Every step: [Ghost Ship and lighthouse](article:gta-6-ghost-ship-lighthouse).
+
+### The ghost woman (La Llorona): real
+
+She's the weeping woman from Latin American folklore, and she isn't a rumor. Drive the mountain road north of **Bret's Killtelligence Provisions** in **Lummox County** between **1 AM and 4 AM**, without your partner. Your engine dies in green fog, she crawls onto the car, and then she shows up in the passenger seat. The car stays haunted for the next few nights, so don't take your favorite. How it ends, and how to get the Focus boost: [easter eggs](article:gta-6-easter-eggs).
 
 ### The Gliding Man: still unsolved
 

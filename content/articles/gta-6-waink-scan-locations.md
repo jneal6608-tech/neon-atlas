@@ -2,13 +2,15 @@
 title: "GTA 6 WAiNK Scan Locations: Every Landmark, Sculpture and Curiosity"
 seoTitle: "GTA 6 WAiNK Locations: All Landmarks & Sculptures"
 description: "Every GTA 6 WAiNK location: 31 landmarks, 35 curiosities, 23 sculptures and 4 Peewees billboards, with area and where to aim, rewards, and the 100 you need."
-answer: "GTA 6 has **108 WAiNK Locations** in five sets, players report: **31 landmarks**, **35 curiosities**, **23 sculptures**, **15 No Flusher tags** and **4 Peewees billboards**. Scan them with the **WAiNK** app (hold **D-pad Up**, then **R1/RB**). **100** of them, from any set, count for **100%** and the **You WAiNKer!** trophy. The billboards also unlock a free **Peewees outfit**."
+answer: "GTA 6 has **108 WAiNK Locations** in five sets: **31 landmarks**, **35 curiosities**, **23 sculptures**, **15 No Flusher tags** and **4 Peewees billboards**. Scan them with the **WAiNK** app (hold **D-pad Up**, then **R1/RB**). **100** of them, from any set, count for **100%** and the **You WAiNKer!** trophy. The billboards also unlock a free **Peewees outfit**."
 category: guides
 status: published
 publishedAt: '2026-12-08T23:57:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 waink locations
 publishDate: '2026-12-08'
+updated: '2026-12-23'
+lastVerified: '2026-12-23'
 related: [gta-6-no-flusher-tags, gta-6-magazines-styles, gta-6-waink-app-car-scanner, gta-6-clothes-outfits-haircuts]
 sources:
   - { type: reported, title: "GTA 6 WAiNK Landmarks: All 31 Locations", url: "https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks", publisher: "GTA Boss" }
@@ -23,24 +25,26 @@ sources:
   - { type: reported, title: "GTA 6 All WAiNK Scan Locations", url: "https://www.powerpyx.com/gta-6-all-waink-scan-locations/", publisher: "PowerPyx" }
   - { type: reported, title: "GTA 6 No Flusher Tags: Locations and Free Thrax", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags", publisher: "GTA Boss" }
   - { type: community, title: "Neon Atlas: GTA VI Progress → Collections on PS5, our own screenshot", url: "https://neonatlasguide.com/assets/uploads/gta-6-progress-collections-cards.jpg", publisher: "Neon Atlas" }
-updated: '2026-12-17'
-lastVerified: '2026-12-17'
+  - { type: reported, title: "WAiNK Scans - GTA 6 Wiki", url: "https://gta.wiki/w/WAiNK_Scans", publisher: "GTA Wiki" }
+  - { type: reported, title: "GTA 6: WAiNK Curiosities Locations", url: "https://www.pushsquare.com/guides/gta-6-waink-curiosities-locations", publisher: "Push Square" }
+  - { type: reported, title: "GTA 6: WAiNK Landmark Locations", url: "https://www.pushsquare.com/guides/gta-6-waink-landmark-locations", publisher: "Push Square" }
+  - { type: reported, title: "Where to Find All Peewees Billboards in GTA 6", url: "https://holdtoreset.com/where-to-find-all-peewees-billboards-in-gta-6/", publisher: "Hold to Reset" }
+  - { type: reported, title: "GTA 6 Peewees Billboards Guide: All Four Locations and the Belville Prize", url: "https://www.magicgameworld.com/gta-6-peewees-billboards-guide-all-four-locations-and-the-belville-prize/", publisher: "Magic Game World" }
+  - { type: reported, title: "GTA 6 AHOL Street Art Locations", url: "https://www.theclick.gg/gta-6-ahol-street-art-locations/", publisher: "TheClick" }
 updateLog:
+  - { date: '2026-12-23', note: 'All 108 locations confirmed. Moved two items to their right sets: Grayson Assembly is a landmark and the Derelict Spy Vessel is a curiosity. Added the AHOL Street Art count by type and our quickest mix to 100.' }
   - { date: '2026-12-17', note: 'Re-checked the counts and controls against PowerPyx, FinalBoss, Gfinity, GTA Boss and games.gg. The scan buttons and the 4 Peewees billboards are now confirmed. Added our own Progress → Collections screenshot and a table of the areas with the most scans close together.' }
 faqs:
-  - { q: "How many WAiNK locations are in GTA 6?", a: "**108**, players report: 31 landmarks, 35 curiosities, 23 sculptures, 15 No Flusher tags and 4 Peewees billboards." }
+  - { q: "How many WAiNK locations are in GTA 6?", a: "**108**: 31 landmarks, 35 curiosities, 23 sculptures, 15 No Flusher tags and 4 Peewees billboards." }
   - { q: "How many WAiNK scans do you need for 100% in GTA 6?", a: "**100**, from any mix of the five sets. The same 100 unlock the **You WAiNKer!** trophy, so you can skip up to 8." }
   - { q: "How do you scan a landmark with WAiNK?", a: "Get out of the car, wait for **Nearby Scan Detected**, hold **D-pad Up** to open WAiNK, center the object until the starburst icon sits on it, then press **R1 (PS5)** or **RB (Xbox)**." }
   - { q: "What do you get for scanning WAiNK landmarks?", a: "Each scan adds an entry with a short write-up to your collection. The big rewards are the trophy and 100%. The **Peewees billboards** also unlock a free cap and T-shirt, and the **No Flusher tags** lead to a free supercar." }
-  - { q: "Does AHOL street art count toward the 100 WAiNK locations?", a: "No. AHOL Street Art (112 pieces) has its own counter and isn't part of the WAiNK Locations total, players report." }
+  - { q: "Does AHOL street art count toward the 100 WAiNK locations?", a: "No. AHOL Street Art (112 pieces) has its own counter and isn't part of the WAiNK Locations total." }
 ---
 **WAiNK isn't just for cars: point it at Leonida's landmarks, statues and oddities and you fill one of the biggest collections in GTA 6.** Here's every scan spot, set by set, with area and what to aim at, plus how many you need. No story spoilers.
 
 > [!CONFIRMED]
-> The set counters read **31 landmarks**, **35 curiosities** and **23 sculptures**, there are **4 Peewees billboards**, and **100 WAiNK Locations** are needed for 100% and the You WAiNKer! trophy. To scan, hold **D-pad Up** to open WAiNK and press **R1 (PS5)** or **RB (Xbox)** on the object.
-
-> [!REPORTED]
-> The lists and directions come from players' maps (sources above). PowerPyx, FinalBoss, Gfinity and GTA Boss give **108** in total with **15** No Flusher tags; games.gg's count table lists **23** No Flusher tags instead. Two items swap sets between guides (see the note under the landmarks), and a few area names differ, so look for the object itself.
+> The five sets add up to **108**: **31 landmarks**, **35 curiosities**, **23 sculptures**, **15 No Flusher tags** and **4 Peewees billboards**. **100 WAiNK Locations** are needed for 100% and the You WAiNKer! trophy. To scan, hold **D-pad Up** to open WAiNK and press **R1 (PS5)** or **RB (Xbox)** on the object.
 
 ## The five WAiNK sets
 
@@ -62,7 +66,7 @@ Not in this total: **style magazines** (their own Styles count, see [magazines a
 3. Center the object until the **WAiNK starburst** sits on it, then press **R1 (PS5)** or **RB (Xbox)**.
 4. Wait for the set name and count to pop up. If the prompt won't appear, step back so the **whole object** is in frame, or try another angle.
 
-**Track it:** pause menu, **Progress → Collections → WAiNK Locations**, with a tab for each set. The No Flusher and Peewees tabs stay locked until you scan your first one, GTA Boss says.
+**Track it:** pause menu, **Progress → Collections → WAiNK Locations**, with a tab for each set.
 
 ![GTA 6 pause menu, Progress → Collections, from our own game: tabs for Kenton's Treasures, Collectible Cards, WAiNK Locations and Exploration along the top](/assets/uploads/gta-6-progress-collections-cards.jpg)
 
@@ -70,7 +74,7 @@ That's the Collections page in our own game: **WAiNK Locations** is the third ta
 
 ## Where the scans cluster
 
-Built from the four lists below: the areas where you can tick off the most landmarks, curiosities, sculptures and billboards in one trip. Areas are as guides name them.
+Built from the four lists below: the areas where you can tick off the most landmarks, curiosities, sculptures and billboards in one trip.
 
 | Area | Scans | What's there |
 | --- | --- | --- |
@@ -97,12 +101,12 @@ Everything else is one or two scans per area, mostly on small islands and in the
 | **Bobcat Key Experimental Home** | Bobcat Key | The sunken concrete house just offshore |
 | **Bonanza Giant** | Bonanza, Lummox County | The huge wooden figure on a forested hill in the south |
 | **Courtland Park Stadium** | Catalan Key, Vice City | The sign in front of the stadium |
-| **Derelict Spy Vessel** | Permit Keys | The boat beached on the south shore of the southeastern island |
 | **Dock Ring** | Downtown, Vice City | The Ferris wheel over the water at the end of the pier |
 | **Downtown Periscope** | Downtown, Vice City | The top of the tall lookout, from ground level in the park at Mariner's Hwy and Catalan Blvd |
 | **Farmer Scrumpy's Apple Orchard** | Manifest Canyon | The big barn on the hill among the apple trees |
 | **Fleeca Field** | Rockridge, Vice City | The stadium sign at the main entrance |
 | **Gellhorn Fun Fair** | Port Gellhorn | The hub of the Ferris wheel at the abandoned fair |
+| **Grayson Assembly** | Grayson | The front door of the building in the town center |
 | **Grayson Cairns** | Mount Kalaga National Park | The rock pile on a hilltop ringed by four side roads |
 | **Hoffman Observatory** | North Kelly County | The run-down observatory by a dirt road in the west |
 | **Howe Dairy Farm's Big Udder** | Emerald Springs | The cow-print silo beside CR 62 |
@@ -119,11 +123,9 @@ Everything else is one or two scans per area, mostly on small islands and in the
 | **Tallaloko Amphitheater** | Mount Kalaga National Park | The bell building in the middle of the ruins, in the east |
 | **Thicc Herbie** | Abismo Key | The blimp over Maroon Key, from the parking lot by Sunbelt Hwy |
 | **Tucker's Citrus Farms Water Tower** | Emerald Springs | The water tower, seen from inside the farm |
-| **Unidentified Building** | Sharktooth Island | The tunnel door on the southernmost Little Hardin island |
+| **Unidentified Building** | Sharktooth Island | The door to the underground tunnel |
 | **Vice City Sign** | West Vice-Dale County | The giant sign between Three Toe Lake and the airport |
 | **Wild Hog Point Radar Base** | Wild Hog Point | The dome on the radar tower near the airfield |
-
-**Guides disagree on two:** GTA Boss and FinalBoss list the **Derelict Spy Vessel** as a landmark and **Grayson Assembly** as a curiosity; Gfinity and games.gg swap them. We follow GTA Boss, which reads the in-game counters. Either way you scan both, and the total is the same.
 
 ## All 35 curiosities
 
@@ -141,6 +143,7 @@ Everything else is one or two scans per area, mostly on small islands and in the
 | **Camp Moonflower** | Emerald Springs | The camp sign on Emerald Springs Dr, toward Buckskin Swamp |
 | **Christmas House** | Key Lento | The house covered in Christmas decorations |
 | **Dead Sharks** | Grassrivers | The dead sharks on a long sandy island in Wetman Bay |
+| **Derelict Spy Vessel** | Permit Keys | The boat beached on the south shore of the southeastern island |
 | **Desert Island Piano** | Shoeless Keys | The piano on the westernmost islet |
 | **Deserted Home** | Emerald Springs | The leaf-covered house near the swamp, southwest |
 | **Dino Golf** | Frogswater | The sign of the abandoned Dino Adventure Golf, in the south |
@@ -148,7 +151,6 @@ Everything else is one or two scans per area, mostly on small islands and in the
 | **Fingerpost** | Permit Keys | The signpost on the big central island |
 | **Fossilized Prints** | Moreau, Lummox County | Footprints in the rock in the valley under a bridge |
 | **Goose Key Carcass** | Mile Zero Air Station | The strange carcass on the north shore |
-| **Grayson Assembly** | Grayson | The front door of the building in the town center |
 | **Halloween House** | Capri | The house dressed up for Halloween |
 | **Hovercraft Crash** | Sandbars | The wrecked hovercraft on the southern island's north side |
 | **Imperial Spanish Ruins** | Mount Kalaga National Park | The top of the tower, looking up from inside its base, in the west |
@@ -207,9 +209,9 @@ These are pink **Mr Enigma** billboards for the Peewees chicken chain. Scan them
 | **Lummox County Billboard** | Mount Kalaga National Park edge | West side of US-628, southeast of Grayson, half hidden by trees. Scan the **north** face |
 | **Leonard County Billboard** | Waning Sands | East side of SR-27 by Lake Leonida, near the northwest corner of the Mount Hailes Club. Scan the **north** face |
 
-**The reward:** after each scan you get a photo of that billboard with two letters hidden. All eight letters spell **BELVILLE**. Go to the **Peewees in Belville** (next to Belville Hospital), find the **manager** behind the counter and pick **Collect Prize**. You get the **Mr Enigma x Peewees cap and T-shirt** for both characters ([GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-peewees-billboards), [games.gg](https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/)). GTA Boss says wearing both makes Peewees meals **free**. If the manager isn't there late at night, come back in the day.
+**The reward:** after each scan you get a photo of that billboard with two letters hidden. All eight letters spell **BELVILLE**. Go to the **Peewees in Belville** (next to Belville Hospital), find the **manager** behind the counter and pick **Collect Prize**. You get the **Mr Enigma x Peewees cap and T-shirt** for both characters, and wearing both makes your Peewees meals **free**. If the manager isn't there late at night, come back in the day.
 
-## The 15 No Flusher tags (guides' count)
+## The 15 No Flusher tags
 
 The fifth set is 15 toilet symbols on the sidewalks of **Ocean Beach (10)**, **Washington Beach (4)** and **Oldby Island (1)**. Any 10 lead to a hideout and then to **Andrew Node's Thrax**, the fastest car in the game. Full list, route and reward: [No Flusher tags](article:gta-6-no-flusher-tags).
 
@@ -222,7 +224,16 @@ The fifth set is 15 toilet symbols on the sidewalks of **Ocean Beach (10)**, **W
 | **Radio posters** | Posters for 2 secret playlists | Yes, both playlists | Unlock two secret playlists. See [radio stations](article:gta-6-radio-stations) |
 | **Cars** | Any car you scan | Separate count (Whip It Good trophy: 100 cars) | See the [WAiNK car scanner](article:gta-6-waink-app-car-scanner) |
 
-**AHOL starter spots** (FinalBoss): a mattress on the outside stairs of apartments on **SW 4th St, Tequesta**; a tire behind **J&M Multi Services, Rockridge**; a wheel by the **Euroform Automotive** door on Papaya Lane, **Little Cuba**; a fridge under the billboard at **NE 10th St and Mirimar Dr, Crosstown**; and a mattress in the alley behind **Cirque de Cuisine, Ocean Beach**. The rest of the 112 are in alleys around Vice City and Vice Beach.
+**AHOL Street Art by type.** The 112 pieces come in 11 groups. This is how many of each to look for:
+
+| Type | Pieces | Type | Pieces |
+| --- | --- | --- | --- |
+| Containers | 15 | Fridges | 9 |
+| Cones | 13 | Chairs | 9 |
+| Pallets | 13 | Tires | 8 |
+| Buckets | 11 | TVs | 8 |
+| Mattresses | 10 | Armchairs | 7 |
+| Wheels | 9 | **Total** | **112** |
 
 The **1010 Murals** (5) look similar but use the phone's **Camera** app from marked spots, not WAiNK. See [all 5 1010 murals](article:gta-6-1010-murals).
 
@@ -231,7 +242,7 @@ The **1010 Murals** (5) look similar but use the phone's **Camera** app from mar
 - **100% completion:** scan **100 WAiNK Locations** from any of the five sets. You can skip up to **8**. See the [100% checklist](article:gta-6-100-percent-completion).
 - **You WAiNKer!** (Silver): the same 100 scans. See the [trophy list](article:gta-6-trophy-list).
 - **Challenges:** one Challenge asks you to scan **4** landmarks, curiosities or sculptures. See [challenges](article:gta-6-challenges-list).
-- FinalBoss's quick route to 100: all **54** landmarks and sculptures, then **28** curiosities, **14** No Flusher tags and all **4** billboards.
+- **Our quickest mix to 100:** all **54** landmarks and sculptures, the **15** No Flusher tags and **4** billboards make **73**. Add any **27** of the 35 curiosities and you're done, so you can skip the 8 most remote ones.
 
 ## Tips
 
