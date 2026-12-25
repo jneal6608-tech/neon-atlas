@@ -1,13 +1,13 @@
 ---
 title: "GTA 6 Basketball Hoops: All 100 Locations and How to Score"
 seoTitle: "GTA 6 Basketball Hoops: All 100 Locations"
-description: "All 100 basketball hoops in GTA 6 by county, with landmarks: how to shoot, why only a made basket counts, the 90 you need for 100%, and the Basketball Pro challenge."
-answer: "GTA 6 has **100 basketball hoops** across Leonida's five counties, and you need to **score at 90** of them for **100%**. Every hoop has a ball next to it: pick it up with **L1**, aim with **L2** and shoot with **R2** (or run in for a layup). Only a **made basket** counts, once per hoop. Scoring at all 100 is the **Basketball Pro** challenge."
+description: "All 100 basketball hoops in GTA 6 by county, neighborhood and street, plus how to shoot, why only a made basket counts, and the 90 you need for 100%."
+answer: "GTA 6 has **100 basketball hoops** across Leonida's five counties, and you need to **score at 90** of them for **100%**. Every hoop has a ball next to it: pick it up with **L1 / LB**, aim with **L2 / LT** and shoot with **R2 / RT** (or run in for a layup). Only a **made basket** counts, once per hoop. Scoring at all 100 is the **Basketball Pro** challenge."
 heroAlt: "GTA 6 basketball hoop under a green stilt house in the Keys, with Jason walking up to it"
 category: guides
 status: published
 publishedAt: '2026-12-09T23:54:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 basketball hoops
 publishDate: '2026-12-09'
 related: [gta-6-activities-pool-basketball-gym, gta-6-100-percent-completion, gta-6-challenges-list]
@@ -20,13 +20,20 @@ sources:
   - { type: reported, title: "GTA 6 100% Completion Checklist: Every Requirement and What Counts", url: "https://finalboss.io/gta-6-100-percent-completion", publisher: "FinalBoss" }
   - { type: reported, title: "GTA 6 Golf, Pool and Arcade Locations for 100% Completion", url: "https://finalboss.io/gta-6-golf-mini-golf-locations", publisher: "FinalBoss" }
   - { type: reported, title: "GTA 6 All Challenges Guide", url: "https://www.powerpyx.com/gta-6-all-challenges-guide/", publisher: "PowerPyx" }
+  - { type: reported, title: "GTA 6 Basketball Hoop Locations: All 100 Hoops", url: "https://www.theclick.gg/gta-6-basketball-hoop-locations/", publisher: "The Click", accessed: 2026-12-24 }
+  - { type: reported, title: "All GTA 6 Basketball Locations (100) | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=basketball", publisher: "GTABase", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Basketball: How to Shoot and Find Your First Hoops", url: "https://www.magicgameworld.com/?p=150457", publisher: "Magic Game World", accessed: 2026-12-24 }
 faqs:
-  - { q: "How many basketball hoops are in GTA 6?", a: "**100**, spread over all five counties." }
+  - { q: "How many basketball hoops are in GTA 6?", a: "**100**: 49 in Vice-Dale, 18 in Mariana, 14 in Leonard, 14 in Kelly and 5 in Lummox." }
   - { q: "How many basketball hoops do you need for 100% in GTA 6?", a: "**90 of 100.** Each hoop counts once, so scoring again at a hoop you've already done adds nothing." }
-  - { q: "Do you have to make the shot for a hoop to count?", a: "**Yes.** A hoop only ticks off when the ball goes in. Guides say distance doesn't matter, so a layup right under the rim counts the same as a long shot." }
-  - { q: "How do you shoot a basketball in GTA 6?", a: "Pick up the ball with **L1**, hold **L2** to aim and press **R2** to shoot, timing it so the shrinking circle lines up with the target ring. Or run at the hoop and press **R2** for a layup." }
+  - { q: "Do you have to make the shot for a hoop to count?", a: "**Yes.** A hoop only ticks off when the ball goes in. Distance doesn't matter, so a layup right under the rim counts the same as a long shot." }
+  - { q: "How do you shoot a basketball in GTA 6?", a: "Pick up the ball with **L1 / LB**, hold **L2 / LT** to aim and use **R2 / RT** to shoot, timing it so the shrinking circle lines up with the ring. Or run at the hoop and press **R2 / RT** for a layup." }
   - { q: "Where can you see which hoops you've done?", a: "On the map under **Exploration** (the magnifying glass) → **Basketball Hoops**, and under **Progress → Activities → Sports → Basketball**, where pressing **R3** splits your count by county." }
   - { q: "Is there a trophy for basketball in GTA 6?", a: "Sinking one shot is one of the nine activities for the **Master of None** trophy. All 100 hoops is the **Basketball Pro** challenge, which isn't a trophy on its own." }
+updateLog:
+  - { date: '2026-12-24', note: "Regrouped all 100 hoops by neighborhood and street, so you can find each one on the map, and added a fast route and the 10 easiest to skip." }
+updated: '2026-12-24'
+lastVerified: '2026-12-24'
 ---
 **GTA 6 has 100 basketball hoops, from Jason's stilt house in the Keys to prison yards and rooftop courts.** Here's every hoop by county, how to sink a shot and how many you need, with no story spoilers.
 
@@ -35,26 +42,31 @@ faqs:
 >
 > Hold **L2 / LT** to aim and press **R2 / RT** to shoot. The hoops show on the map under **Exploration → Basketball Hoops**.
 
-> [!REPORTED]
-> **The hoop list is PowerPyx's map of all 100, in our own words**, with extra street names from Push Square where they clearly match. PowerPyx is the only readable source that lists all 100 (Push Square's page covers 11), so the county split (18, 49, 14, 14, 5) is PowerPyx's count. Hoops don't have names in the game, so use the map filter to match each one. The pick-up button (L1 / LB) comes from Push Square and FinalBoss, the timing ring and layups from GTABase; the basketball icon on screen is from our own play.
+| County | Hoops |
+| --- | --- |
+| **Vice-Dale** (Vice City) | **49** |
+| **Mariana** (the Keys) | **18** |
+| **Leonard** | **14** |
+| **Kelly** | **14** |
+| **Lummox** | **5** |
 
 ## How basketball works
 
 - **Find a hoop.** Every hoop has a **basketball lying next to it**.
 - **Pick up the ball** with **L1** (LB on Xbox).
-- **Shoot:** hold **L2 / LT** to aim, then press **R2 / RT** to throw. A circle appears in the middle of the screen and shrinks while you hold the button; release when it lines up with the **pink ring** and the shot goes in, GTABase reports.
+- **Shoot:** hold **L2 / LT** to aim, then press **R2 / RT** to throw. A shrinking circle appears while you hold the button: release when it lines up with the ring.
 - **Or lay it up:** run right up to the hoop and press **R2 / RT**.
 - A **basketball icon** shows at the top right while you play (we saw it on our PS5).
 - **Distance doesn't matter** for progress: a layup counts the same as a long shot.
 
 **Only a made basket counts.** Missing does nothing, and each hoop counts **once**: scoring again at a hoop you've done adds nothing.
 
-Both Jason and Lucia can play. If you bring your partner along, only the character you control shoots; the other watches and chips in a comment now and then. Scoring also helps your **Focus** stat, Push Square and GTABase report. More on stats: [gyms, Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
+Both Jason and Lucia can play. If you bring your partner along, only the character you control shoots; the other watches and chips in a comment now and then. Each basket also adds about **2%** to your **Focus** stat, for up to five baskets every 30 real minutes. More on stats: [gyms, Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
 
 ## Where your progress shows
 
 - **Map → Exploration** (magnifying glass) → **Basketball Hoops** marks the hoops on the map.
-- **Progress → Activities → Sports → Basketball** shows your total out of 100. Press **R3** there to see it **by county**, PowerPyx reports. Handy when you're a few short and don't know where.
+- **Progress → Activities → Sports → Basketball** shows your total out of 100. Press **R3** there to see it **by county**. Handy when you're a few short and don't know where.
 
 ## What basketball counts toward
 
@@ -69,136 +81,102 @@ Both Jason and Lucia can play. If you bring your partner along, only the charact
 
 You only need 70 of the 80 challenges, so Basketball Pro is optional. See [all challenges](article:gta-6-challenges-list).
 
+The hoops have no names in the game, so we grouped all 100 by neighborhood and street. Tick off each area, then use the county count above to check you're done. Each end of a court counts as its own hoop.
+
 ## Mariana County (18 hoops)
 
-Mariana is the Keys, where Jason lives. **#8 is at Jason's house**, so it's probably your first.
+Mariana is the Keys, where Jason lives, so his own hoop is probably your first.
 
 <!-- checklist -->
-| # | Area | Where the hoop is |
+| Area | Hoops | Where they are |
 | --- | --- | --- |
-| 1 | Mariana County | End of the driveway outside a little **blue beach house** |
-| 2 | Mariana County | End of the driveway outside a little **yellow beach house** |
-| 3 | Mariana County | Corner of a **back courtyard**, beside a gap in the fence |
-| 4 | Mariana County | Behind a **resort**, beside the swimming pool |
-| 5 | Mariana County | At a house |
-| 6 | Mariana County | A **court near the beach** |
-| 7 | Mariana County | Over the garage door of the **last house on the corner** |
-| 8 | Key Lento | **Jason's house**, at the foot of the stairs |
-| 9 | Mariana County | Over the garage door at the end of a driveway |
-| 10 | Mariana County | Beside a garage at the end of a driveway |
-| 11 | Mariana County | Just off the main road, **before the bridge** |
-| 12 | Mariana County | Over a white garage door on a building with a **vehicle and trailer** parked beside it |
-| 13 | Mariana County | Over a garage door |
-| 14 | Mariana County | Down a small **dirt track**, fixed to the first left post of a **shack** |
-| 15 | Mariana County | By **Jackal's track and football field**, next to a white pickup |
-| 16 | Mariana County | On a driveway beside a garage |
-| 17 | Mariana County | Right of the open garage of a **yellow house** |
-| 18 | Mariana County | Left of a white garage door at the end of a drive, by **tall trees** |
+| **Key Lento**, Peach Palm Drive | 2 | **Jason's house**, at the foot of the stairs; and over the garage at the **Scuttlebutt Drive** bend |
+| **Key Lento**, Dolphin Drive | 2 | Two houses, over the **garage doors** |
+| **Key Lento**, north | 2 | The northeasternmost house, where **Ocean Sound Road** heads to Corsair Key; and the last house on **Sunset Drive** |
+| **Key Lento**, Surfside Drive | 2 | The fenced court west of the **Crastenburg Hotel** poolside bar; and the courtyard behind **The Red Lotus** |
+| **Key Lento**, east | 1 | The **court by the beach** |
+| **Capri** | 3 | **Clovis Way**, **Coconut Cove Court** and the villa on the northwest peninsula |
+| **Southwind** | 2 | The little **blue** house on **Cangrejo Street** and the **yellow** house on **Langosta Street**, both at the end of the driveway |
+| **Watson Bay** | 3 | The northern house with a **boat trailer**, a house on **Seabell Avenue**, and a **shack** down a dirt track by the Pelican River |
+| **Jackal's Track and Football Field** | 1 | The parking area in the northwest corner |
 
-Street names Push Square gives for Key Lento hoops (these overlap with the list above): the **northeasternmost house** in Key Lento, near where Ocean Sound Rd heads north to Corsair Key; a garage on **Dolphin Dr**; **Jason's house on Peach Palm Dr**; the bend between **Peach Palm Dr and Scuttlebutt Dr**; the north end of **Sunset Dr**; a fenced court on **Surfside Dr**, west of the **Crastenburg Hotel** poolside bar; and behind **The Red Lotus** on Surfside Dr, next to Barnacle Beauties.
+Early in the game, our [Key Lento route](article:gta-6-key-lento-collectibles) passes all nine hoops there.
 
 ## Vice-Dale County (49 hoops)
 
 Vice City's county has half of all hoops, including several **multi-hoop courts** that tick off 2 to 4 at once.
 
 <!-- checklist -->
-| # | Area | Where the hoop is |
+| Area | Hoops | Where they are |
 | --- | --- | --- |
-| 19 | Hamlet | In a courtyard |
-| 20–21 | Hamlet Prison | **East yard** (2 hoops). A helicopter gets you in |
-| 22–23 | Hamlet Prison | **West yard** (2 hoops). A helicopter gets you in |
-| 24 | Vice-Dale County | Between two brown garage doors beside a **big mansion** |
-| 25 | Vice-Dale County | A court in the grounds of a **mansion** |
-| 26 | Vice-Dale County | Far right of a **mansion's driveway** |
-| 27 | Vice-Dale County | Back courtyard against a wall covered in **graffiti** |
-| 28 | Vice-Dale County | Inside an **enemy hideout**, on a metal post holding up an open garage |
-| 29 | Vice-Dale County | On the wall of the **City of Vice Fire Station** |
-| 30 | Vice-Dale County | A courtyard in front of metal gates and fencing |
-| 31 | Vice-Dale County | Far end of a **yellow building**, next to a kayak |
-| 32 | Vice-Dale County | **Vice-Dale County Fire Rescue** station, between the two garage doors by a fire truck |
-| 33 | Vice-Dale County | A court, northeast side |
-| 34 | Vice-Dale County | A court, northeast side (next to #33) |
-| 35–38 | Vice-Dale County | **Two courts under a highway** (4 hoops) |
-| 39 | Vice-Dale County | Left of a small **blue house**, end of the driveway |
-| 40 | Vice-Dale County | End of the driveway of a **yellow house** |
-| 41 | Vice-Dale County | Corner of the driveway beside a small **blue house** |
-| 42 | Vice-Dale County | **Bare With Me** gentlemen's club: up the car park stairs, through the open doorway, far corner |
-| 43 | Vice-Dale County | A courtyard you walk into from the road |
-| 44–47 | Vice-Dale County | **Two more courts under a highway** (4 hoops) |
-| 48 | Vice-Dale County | On a post on a patch of grass in an **apartment parking lot** |
-| 49 | Vice-Dale County | Backyard of a **green house**, by a lawnmower and a green-and-white gazebo |
-| 50 | Vice-Dale County | Apartment courtyard, near a **picnic table** |
-| 51 | Vice-Dale County | Inside the **Eris store**, on a small court lit by red lights |
-| 52 | Vice-Dale County | Outside a **stone-colored villa** |
-| 53 | Vice-Dale County | By a garage on a **brick driveway** |
-| 54 | Vice-Dale County | Mansion grounds: turn right at the tall hedges to a small court |
-| 55–57 | Vice-Dale County | **Rooftop courts** (3 hoops): take the big stairwell at the side of the building, or land a helicopter |
-| 58 | Ocean Beach | The park, under a **big tree** |
-| 59 | Vice-Dale County | End of a road, at the end of a walkway opposite the **welfare** building |
-| 60–61 | Washington Beach | **Roof of a large building** (2 hoops, one each end). Use a helicopter |
-| 62 | Vice-Dale County | Villa backyard, beside the garage |
-| 63 | Vice-Dale County | Villa backyard, over the big brown garage door |
-| 64 | Vice-Dale County | Villa backyard, corner of the driveway |
-| 65–66 | Vice-Dale County | A court in the **front garden of a mansion** (2 hoops) |
-| 67 | Vice-Dale County | Side of a **mansion's front driveway** |
-
-Push Square also pins a hoop **behind a mansion on Palladia Ln in Peacock Estates** (Peacock Bay), one of the mansion hoops above.
-
-GTABase also mentions an indoor arena, the **Sahara Arena** in Downtown Vice City, with an Eris store selling team jerseys.
+| **Salton**, under the highway | 4 | Two courts side by side |
+| **Rockridge / Little Cuba**, under the highway | 4 | Two more courts |
+| **Little Cuba** | 2 | A riverside house on **Northbrook Drive**; and a post on the grass in an **apartment parking lot** near SR-25 |
+| **Hamlet Prison** | 4 | Two in the **east yard**, two in the **west yard**. A helicopter gets you in |
+| **Hamlet** | 1 | The courtyard of the **Bantam Boxing Gym** |
+| **Vice Beach**, rooftop courts | 3 | Up the big **outside staircase** at the side of the building |
+| **Washington Beach**, rooftop | 2 | One at each end of a large roof. Use a helicopter |
+| **Vice Beach**, street level | 2 | Under a big tree in **Hummingbird Park**; and by the restrooms at **Shorebeach Road** |
+| **Port Vice City** | 3 | Two on the street court; one at **Fire Rescue Station 35**, between the garage doors |
+| **Peacock Estates / Peacock Bay** | 4 | Mansions on **Tubbs Place** and **Palladia Lane** (round the back), a waterfront backyard, and **Fire-Rescue Station 8** |
+| **Delamore Drive** | 3 | A mansion's lawn court with 2 hoops, opposite the **Leaf Links** golf course; and a driveway |
+| **Starfish Island** | 3 | The beige villa in the south and two mansions in the north, one with a court **behind tall hedges** |
+| **Vespucci Island** | 2 | The garage of the northeast villa; and a home on **Neptune Circle** |
+| **Catalan Island / Catalan Key** | 2 | A villa on the west side; and the **Oceanarium** maintenance building |
+| **Gloriana Key** | 1 | **Vice Rowing Club**: the far end of the yellow building, by a kayak |
+| **Downtown** | 1 | Inside the **Eris** store by the Sahara Arena, on a small court lit in red |
+| **Balsero** | 2 | A driveway at **NW 24th Place**; and **Bare With Me**: up the parking garage stairs, through the open door, far corner |
+| **Salton / airport** | 2 | **Westbrook Drive**; and SW 17th Street at SW 7th Avenue |
+| **Southside** | 1 | Behind the **Kamar Devon Community Center** |
+| **Slator Towing** | 1 | On a post by the open garage. It's a gang hideout, so expect guards |
+| **Other city stops** | 2 | An apartment courtyard with a **picnic table**; and **Samba Place** at NW 8th Place |
 
 ## Leonard County (14 hoops)
 
 <!-- checklist -->
-| # | Area | Where the hoop is |
+| Area | Hoops | Where they are |
 | --- | --- | --- |
-| 68 | Leonard County | Outside a **blue-and-white house**, by the big garage |
-| 69 | Leonard County | Over the garage door of a **light blue house** |
-| 70–73 | Leonard County | A **park with a small lake**: two courts (4 hoops) |
-| 74 | Leonard County | A court in front of a **pink gated villa**, by the driveway |
-| 75 | Leonard County | Courtyard of a **yellow villa**, across from the garage |
-| 76 | Leonard County | On the driveway of a **white house** |
-| 77 | Leonard County | Edge of the driveway of a **white villa with arches** |
-| 78 | Leonard County | **Baller World** basketball shop, right of the entrance |
-| 79 | Leonard County | Between two **brick driveways** at the end of the road, by a big potted plant |
-| 80 | Leonard County | End of the driveway of a **white house** |
-| 81 | Leonard County | In front of a **mansion**, next to a golf cart |
+| **Belville**, lake park | 4 | Two courts beside the small lake |
+| **Belville**, houses | 3 | A house on **Harmony Drive**, one on **Grace Avenue**, and a mansion in the north |
+| **Waning Sands**, Fairview Drive | 2 | Two houses |
+| **Waning Sands**, Mamey Circle | 2 | Two houses |
+| **Baller World** | 1 | The basketball shop in the shopping courtyard, right of the entrance |
+| **Coast villas** | 2 | The court in front of the **pink gated villa**; and the courtyard of the **yellow villa** near the Leith River |
 
 ## Kelly County (14 hoops)
 
-Port Gellhorn and the airfield north of it are in Kelly County.
-
 <!-- checklist -->
-| # | Area | Where the hoop is |
+| Area | Hoops | Where they are |
 | --- | --- | --- |
-| 82 | Kelly County | Right of the house at the end of the road, by a big **white garage door** |
-| 83 | Kelly County | Over a white garage door with an **American flag** above it |
-| 84–85 | Kelly County | A court (2 hoops, one each end) |
-| 86 | Kelly County | Driveway of a **two-story house** |
-| 87 | Kelly County | Down the side of a house, on the driveway |
-| 88 | North Kelly County airfield | **Avery Allen & Co. Aviation Services**, by the main building (east of Manifest Canyon) |
-| 89–92 | Kelly County | **Two courts** (4 hoops). Push Square places a four-hoop court on **Gellhorn Ave** in Port Gellhorn, probably this one |
-| 93 | Kelly County | On its own post outside a **motor home** on rough ground |
-| 94 | Port Gellhorn | South Port Gellhorn |
-| 95 | Leonida State Prison | In the **prison yard** |
-
-Push Square adds two Port Gellhorn hoops by street: in the **trailer park** just north of Sarena's bargain store, and on **Orchard Ave**, outside a house with a backyard pool. They overlap with the list above.
+| **Port Gellhorn**, main court | 4 | The caged double court by **Gellhorn Avenue** and **Washburn Avenue** |
+| **Port Gellhorn**, south | 2 | The trailer park near **Tanglewood Lane**, just north of Sarena's Bargain Store; and a house with a backyard pool on **Orchard Avenue** |
+| **Ambrosia** | 5 | Two at the **recreation center** by the tennis court, two houses on **Reservoir Street** and one on **Maple Lane** |
+| **Magnolia Road** | 1 | A two-story duplex, on the driveway |
+| **Avery Allen & Co. Aviation Services** | 1 | In front of the main building, east of Manifest Canyon |
+| **Leonida State Prison** | 1 | In the **prison yard** |
 
 ## Lummox County (5 hoops)
 
 <!-- checklist -->
-| # | Area | Where the hoop is |
+| Area | Hoops | Where they are |
 | --- | --- | --- |
-| 96 | Lummox County | Yard of a **greenhouse**, far corner opposite the garage |
-| 97 | Lummox County | Front of a house with a **yard full of dogs** |
-| 98 | Lummox County | A **boatyard**: on a white building's wall in the far corner, behind a white truck |
-| 99 | Lummox County | Inside a **red shed** by the road, on the left wall as you walk in |
-| 100 | Lummox County | On the wall of a **sawmill** |
+| **Chestnut Drive**, near I-297 | 1 | The yard of a **green house**, in the far corner opposite the garage |
+| **East of Lake Tallaloko** | 1 | In front of a house with a **yard full of dogs** |
+| **Overkeel Boatyard & Marina** | 1 | On the wall of a white building in the far corner |
+| **Northern Kalaga hills** | 1 | Inside a **red shed** by the road, on the left wall |
+| **Stone Hill Sawmill** | 1 | On the sawmill's outside wall, in northern Mount Kalaga |
+
+## The fastest route
+
+Five stops give you **18 hoops**: the two highway courts (4 each), the Belville lake park (4), Port Gellhorn's double court (4) and the Ambrosia recreation center (2). Add Key Lento's nine at the start of the game and you're at 27 without a single long detour.
+
+**The 10 to skip.** You only need 90 for 100%. Our pick for the ones to leave: the **four** in Hamlet Prison, the **one** in Leonida State Prison, the **two** on the Washington Beach roof, and any three far-off houses you don't pass anyway.
 
 ## Tips
 
-- **Start with the multi-hoop courts.** The highway courts (#35–38, #44–47), the Leonard lake park (#70–73) and Port Gellhorn (#89–92) give you 4 each, which also knocks out **Basketball Rookie** (3 hoops in a day) in one stop.
+- **Any 4-hoop court** knocks out **Basketball Rookie** (3 different hoops in a day) in one stop.
 - **Do Basketball Tour on a road trip:** score once in each county as you pass through.
-- **Bring a helicopter** for the rooftops (#55–57, #60–61) and the Hamlet Prison yards (#20–23). See [planes and helicopters](article:gta-6-planes-helicopters).
+- **Bring a helicopter** for the Washington Beach roof and the prison yards. See [planes and helicopters](article:gta-6-planes-helicopters).
 - **Lay it up** if your aim is off: it counts the same.
-- **Skip the worst 10.** You only need 90 for 100%, so leave the prison yards and awkward rooftops until last. You'll need all 100 only for Basketball Pro.
+- **Watch the hoop count** before you drive off, so you know the basket registered.
 - More to do: [pool, basketball and gym activities](article:gta-6-activities-pool-basketball-gym).

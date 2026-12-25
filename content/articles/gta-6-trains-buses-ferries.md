@@ -1,12 +1,12 @@
 ---
 title: "GTA 6 Public Transport: Train Stations, Buses and Ferries"
 seoTitle: "GTA 6 Trains, Buses and Ferries: Stations & Fares"
-description: "How GTA 6 public transport works: riding buses, trains and the ferry, fares and skip costs, the 25 train stations, both ferry terminals and the Rail Tour."
-answer: "Yes, you can ride GTA 6's **buses, trains and ferry** as a passenger. Wait at a stop, board, **sit down** to pay, then ride or **skip the journey** for a small fee. Guides list **25 train stations** on **4 lines** and **2 ferry terminals** (Waxman Island and Dalton Island, **$50** a crossing). You can't call them like a taxi."
+description: "How GTA 6 public transport works: riding buses, trains and the ferry, skipping the journey, all 25 train stations by county, the $50 ferry and the Rail Tour."
+answer: "Yes, you can ride GTA 6's **buses, trains and ferry** as a passenger. Wait at a stop, board and **sit down**, then ride along or choose **Skip Journey** to pay and arrive at once. There are **25 train stations** (17 of them in Vice City's county) and **2 ferry terminals**, on **Waxman Island** and **Dalton Island**, at **$50** a crossing."
 category: gameplay
 status: published
 publishedAt: '2026-12-11T23:42:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 train stations
 publishDate: '2026-12-11'
 related: [gta-6-fast-travel, gta-6-map-leonida-regions, gta-6-challenges-list]
@@ -22,131 +22,121 @@ sources:
   - { type: reported, title: "GTA 6 Fast Travel: RydeMe Rides and Skip Journey", url: "https://www.gtaboss.gg/gta-6/guides/gta-6-fast-travel", publisher: "GTA Boss" }
   - { type: reported, title: "Whiffler Bus: GTA 6 Vehicle Stats & How To Get", url: "https://www.gtabase.com/vehicles/gta-6/bus", publisher: "GTABase" }
   - { type: reported, title: "Screw Grand Theft Auto 6's supercars, I'm here for Leonida's robust public transportation system", url: "https://www.pcgamer.com/games/grand-theft-auto/screw-grand-theft-auto-6s-supercars-im-here-for-leonidas-robust-public-transportation-system/", publisher: "PC Gamer" }
+  - { type: reported, title: "GTA 6 Train Station Locations: All 25 Stops and How to Ride Trains", url: "https://www.theclick.gg/gta-6-train-station-locations/", publisher: "The Click", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Train Stations Guide: How to Ride Trains and Complete Rail Tour", url: "https://www.magicgameworld.com/?p=150592", publisher: "Magic Game World", accessed: 2026-12-24 }
+  - { type: reported, title: "How to Fast Travel in GTA 6: Taxi, RydeMe and Cost", url: "https://pindrop.gg/gta-6/guides/how-to-fast-travel", publisher: "Pindrop", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 bus and subway: how riding works (quoting Rockstar's Phil Hooker in Edge)", url: "https://cut.pro/en/blog/gta-6-bus-subway-public-transit-how-it-works-2026", publisher: "Cut.Pro", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA+ in GTA VI", url: "https://www.rockstargames.com/VI/gta-plus", publisher: "Rockstar Games", accessed: 2026-12-24 }
 faqs:
-  - { q: "Can you ride trains and buses in GTA 6?", a: "Yes. Wait at a bus stop or train station, board when it stops, and sit down. You pay a small fare when you sit, guides report." }
-  - { q: "How many train stations are in GTA 6?", a: "**25**, on PowerPyx's list, across all five counties. Most (17) are in Vice-Dale County." }
-  - { q: "How much does the ferry cost in GTA 6?", a: "**$50** a crossing, guides report. It runs between **Waxman Island** and **Dalton Island**, and the return trip costs another $50." }
-  - { q: "Can you skip a bus or train ride in GTA 6?", a: "Yes, for a fee, guides report. The price depends on how far you go, and guides give different figures, from about $3 to $15 for a bus and around $30 for a long train trip." }
-  - { q: "Can you drive a train in GTA 6?", a: "Not that anyone has shown. Guides say you can only ride trains as a passenger. You can steal and drive a city bus, but you can't register it." }
-  - { q: "Does riding a train count for the Rail Tour challenge if you skip?", a: "No. Guides say skipping the journey doesn't count, so ride at least a mile in each county for real, all in one in-game day." }
+  - { q: "Can you ride trains and buses in GTA 6?", a: "Yes. Wait at a bus stop or train station, board when it stops, and sit down. Then ride along or use **Skip Journey**." }
+  - { q: "How many train stations are in GTA 6?", a: "**25**: 17 in Vice-Dale, 3 in Kelly, 2 in Mariana, 2 in Lummox and 1 in Leonard." }
+  - { q: "How much does the ferry cost in GTA 6?", a: "**$50** a crossing. It runs between **Waxman Island** and **Dalton Island**, and the return trip costs another $50." }
+  - { q: "Can you skip a bus or train ride in GTA 6?", a: "Yes. Sit down, choose **Skip Journey** and pick a stop on the line. The price depends on the trip and shows before you confirm." }
+  - { q: "Can you escape the police on a bus or train in GTA 6?", a: "Yes, if they don't see you board. Rockstar says the police only have a reason to search a bus or train if they saw you get on." }
+  - { q: "Does riding a train count for the Rail Tour challenge if you skip?", a: "No. Ride at least a mile in each county for real, all in one in-game day. The **Amloco Railway** passes through all five." }
+updateLog:
+  - { date: '2026-12-24', note: "Settled all 25 station names, the $50 ferry and how skipping works. Added a comparison table, step-by-step riding guide and Rockstar's word on dodging the police by bus." }
+updated: '2026-12-24'
+lastVerified: '2026-12-24'
 ---
-**GTA 6 has working buses, trains and a ferry that run to a timetable, and you can ride all of them.** Here's how public transport works, what it costs, the train stations and ferry terminals, and the Rail Tour challenge, with no story spoilers. For taxis and the RydeMe app, see [fast travel](article:gta-6-fast-travel).
+**GTA 6 has working buses, trains and a ferry that run to a timetable, and you can ride all of them.** Here's how public transport works, every station and terminal name to look for, and the Rail Tour challenge, with no story spoilers. For taxis and the RydeMe app, see [fast travel](article:gta-6-fast-travel).
 
-> [!REPORTED]
-> The map's **Bus Stops**, **Train Stations** and **Ferry Terminals** filters are from our own PS5 copy. Fares, skip prices, the station list and the routes come from guides by people playing the game (sources below). Guides disagree on some prices, and we say where.
+> [!CONFIRMED]
+> - **25 train stations** across all five counties, and **2 ferry terminals**.
+> - You can **skip the journey** on a bus or train once you're sitting down.
+> - The **ferry** costs **$50** each way.
+> - You **can't call** a bus or train. You go to the stop and wait.
+
+## Bus, train or ferry?
+
+| | Bus | Train | Ferry |
+| --- | --- | --- | --- |
+| **Where it goes** | Stops along its route | Stations on its line | Waxman Island ↔ Dalton Island |
+| **Where to find it** | Map → Vehicles → **Bus Stops** | Map → Vehicles → **Train Stations** | Map → Vehicles → **Ferry Terminals** |
+| **Skip Journey** | Yes, once seated | Yes, once seated | The crossing is always instant |
+| **Cost** | A few dollars; the price shows before you confirm a skip | More for longer trips; the price shows before you confirm a skip | **$50** each way |
+| **Best for** | Cheap hops in the city | Crossing counties without driving | Getting a car between the two islands |
 
 ## How public transport works
 
-- **It runs on routes.** Buses and trains follow fixed lines and stop at set stops and stations.
-- **You can't call it.** Unlike a taxi, you go to a stop, wait, and board when it arrives.
-- **Find a stop:** open the map's **Vehicles** tab (the car icon). It lists **Bus Stops**, **Train Stations** and **Ferry Terminals** (we've seen this on our copy). Guides add that **holding D-pad down** shows nearby stops on the minimap.
+- **It runs on routes and a timetable.** Buses and trains follow fixed lines and turn up at set times. The sign at the stop tells you when the next one is due.
+- **Find a stop:** open the map's **Vehicles** tab (the car icon). It lists **Bus Stops**, **Train Stations** and **Ferry Terminals**, as you can see on our own PS5 below.
+- **Nearby stops:** hold **D-pad down** to show the closest ones around you.
+- **Clear the fog first.** Stations get marked as you uncover the map, and the list's counter (bottom left) shows how many you've found.
 
 ![GTA 6 map Vehicles tab listing Mod Shops, Pay 'n' Sprays, Gas Stations, Car Washes, Electric Chargers, Garages, car drop-offs, and transport: Bus Stops, Train Stations, Ferry Terminals](/assets/uploads/gta-6-map-vehicles-filter.jpg)
 
-- **Discover them first.** Stations get marked as you clear the map fog, and the list's counter (bottom left) shows how many you've found, PowerPyx reports.
-- **Riding is a way to explore.** GameRant reports the map fog clears as a bus drives through areas you haven't been.
+### Riding a bus or train, step by step
 
-## Buses
+1. Pick **Bus Stops** or **Train Stations** on the map's Vehicles tab and set the nearest one as your destination.
+2. Check the **sign** at the stop or platform for the next arrival. The game clock is on your phone (**D-pad up**).
+3. When it stops and the doors open, get on and **sit down**. The button shows on screen.
+4. Ride along, or choose **Skip Journey**, pick a stop on the line and confirm the price.
+5. Get off at the stop. You walk or drive the last bit, because buses and trains never go to your door.
 
-1. On the map's Vehicles tab, pick **Bus Stops**. GTA Boss reports each stop shows its **name and line**, and you can set any one as your destination.
-2. At the stop, press **L2 / LT** at the board to see when the next bus is due (in game time), GameRant reports. One in-game minute is about **5 seconds** of real time. The board also shows a **route map**.
-3. When the bus stops and opens its doors, get on and **sit down**. GameRant says the fare is **$3**, taken when you sit.
-4. Ride to the next stop, or **skip the journey** to any stop you've discovered.
+Skipping a bus or train costs much less than skipping a taxi or RydeMe ride, which adds a flat **$100** to the fare. If you have **GTA+**, it includes metro benefits too.
 
-**Skip prices (guides disagree):**
+### Can you use them to escape the police?
 
-| Guide | Skip button | Price |
-| --- | --- | --- |
-| GameRant | Square / X while seated | **$3** nearby, **$9** far, **$15** across the map |
-| Gfinity | Hold Triangle / Y | **$15** |
+Yes, if nobody sees you board. Rockstar says the police have no reason to search a bus or train **unless they saw you get on**. So break their line of sight first, then board and let it carry you out of the search area. More ways out: [wanted levels](article:gta-6-wanted-level).
 
-Either way, a bus is far cheaper than a taxi or RydeMe skip (about $100 on top of the fare: see [fast travel](article:gta-6-fast-travel)). The catch: buses only stop at bus stops, so you may need to walk or borrow a car for the last bit.
+## All 25 train stations
 
-**Bus troubles:** GameRant warns buses can run late, sometimes for good. If yours doesn't show after the time on the board, wait a minute, then try another stop.
-
-**Bus stop list:** no guide we trust lists every bus stop. The in-game list on the Vehicles tab is the best checklist: it names each stop and its line.
-
-## Trains
-
-- Guides list **25 train stations** on **four lines**: the **Amloco Railway**, **Mule City Line**, **Mule Airport Line** and **Central Line**.
-- Wait on the platform for the train, get on when it stops, and **sit down** to pay, GameRant reports.
-- You can only get off at **stations on that line**.
-- **Skipping:** guides say you can skip by choosing a station on the line and holding **Triangle / Y**. Gfinity puts a long train trip at **$30**; Sportskeeda says the fee depends on where you're going. GTA Boss doesn't mention train skips.
-- **The Amloco Railway** is the long-distance line: GameRant reports it's the **only line that runs through all five counties**, and a full loop takes about **30 to 40 minutes** of real time.
-- The other three lines stay in and around **Vice City**, guides report.
-
-### The 25 train stations (PowerPyx's list)
-
-This is PowerPyx's list of all 25, by county, as the names show in the game's station list. A few stations are listed under their **line name** (like "Mule City Line 2") rather than a place. The line column comes from FinalBoss and GameRant where they place a station.
+These are the names on the map's station list. Some stops are listed under their **line name** instead of a place, and two of them are both called "Central Line", so tick them off by number.
 
 <!-- checklist -->
-| # | Station | County | Line (reported) |
+| # | Station | County | Good to know |
 | --- | --- | --- | --- |
-| 1 | **Amloco Railway** | Mariana | Amloco Railway |
-| 2 | **Capri** | Mariana | Amloco Railway |
-| 3 | **Mule Airport Line** | Vice-Dale | Mule Airport Line |
-| 4 | **Mule City Line** | Vice-Dale | Mule City Line |
-| 5 | **Tequesta** | Vice-Dale | Mule City Line |
-| 6 | **Mule City Line 2** | Vice-Dale | Mule City Line |
-| 7 | **Downtown** | Vice-Dale | Mule City Line |
-| 8 | **Shoreline Park** | Vice-Dale | Mule City Line |
-| 9 | **Downtown North** | Vice-Dale | Not listed |
-| 10 | **Central Line** | Vice-Dale | Central Line |
-| 11 | **Mule City Line 3** | Vice-Dale | Mule City Line |
-| 12 | **Courthouse** | Vice-Dale | Mule City Line |
-| 13 | **Vice City Arts Center** | Vice-Dale | Mule City Line |
-| 14 | **Crosstown** | Vice-Dale | Mule City Line (an elevated station) |
-| 15 | **Central Line** (a second one) | Vice-Dale | Central Line |
-| 16 | **Vice City Airport Village** | Vice-Dale | Mule Airport Line |
-| 17 | **Central Line 2** | Vice-Dale | Central Line |
-| 18 | **Vice City Central** | Vice-Dale | Amloco Railway (in Salton, FinalBoss says) |
-| 19 | **Vice City Airport Central** | Vice-Dale | Mule Airport Line and Central Line |
-| 20 | **Waning Sands** | Leonard | Amloco Railway |
-| 21 | **Ambrosia** | Kelly | Amloco Railway |
-| 22 | **Port Gellhorn** | Kelly | Amloco Railway |
-| 23 | **Draper Island** | Kelly | Amloco Railway |
-| 24 | **Grayson** | Lummox | Amloco Railway |
-| 25 | **Millport** | Lummox | Amloco Railway |
+| 1 | **Amloco Railway** | Mariana | Long-distance line |
+| 2 | **Capri** | Mariana | Long-distance line |
+| 3 | **Mule Airport Line** | Vice-Dale | Airport line |
+| 4 | **Mule City Line** | Vice-Dale | City line |
+| 5 | **Tequesta** | Vice-Dale | Raised station over South Vice Ave |
+| 6 | **Mule City Line 2** | Vice-Dale | City line, a separate stop |
+| 7 | **Downtown** | Vice-Dale | City center |
+| 8 | **Shoreline Park** | Vice-Dale | City center |
+| 9 | **Downtown North** | Vice-Dale | City center |
+| 10 | **Central Line** | Vice-Dale | Central line |
+| 11 | **Mule City Line 3** | Vice-Dale | City line, a separate stop |
+| 12 | **Courthouse** | Vice-Dale | North Downtown |
+| 13 | **Vice City Arts Center** | Vice-Dale | City center |
+| 14 | **Crosstown** | Vice-Dale | One of the [1010 murals](article:gta-6-1010-murals) is here |
+| 15 | **Central Line** (second one) | Vice-Dale | Central line |
+| 16 | **Vice City Airport Village** | Vice-Dale | By the airport, in west Salton |
+| 17 | **Central Line 2** | Vice-Dale | Central line, a separate stop |
+| 18 | **Vice City Central** | Vice-Dale | Salton: the city's long-distance station |
+| 19 | **Vice City Airport Central** | Vice-Dale | The airport |
+| 20 | **Waning Sands** | Leonard | Long-distance line |
+| 21 | **Ambrosia** | Kelly | Long-distance line |
+| 22 | **Port Gellhorn** | Kelly | Long-distance line |
+| 23 | **Draper Island** | Kelly | Long-distance line |
+| 24 | **Grayson** | Lummox | Long-distance line |
+| 25 | **Millport** | Lummox | Long-distance line |
 
-**Other names guides use:** FinalBoss also names **Peacock Bay** and **Vice Civic Center** (Mule City Line) and **Manatees Stadium** in Rockridge (Central Line), and GameRant names an **SND Data Center** stop on the Amloco Railway. These are probably some of the stations PowerPyx lists by line name, but no guide matches them up, so we haven't guessed. Hover a station in your game to see its full name and line.
+**Three stations sit around the airport** (Mule Airport Line, Airport Village and Airport Central), so read the full name before you set a waypoint.
 
-**Stations you may visit anyway:** the **Crosstown** station is where one of the [1010 murals](article:gta-6-1010-murals) is photographed, and **Capri Train Station** is one of the [drone races](article:gta-6-drone-races-top-fun).
+**The Amloco Railway** is the long-distance line and the one that passes through all five counties. The city lines stay around **Vice City**.
 
-## Ferries
+## The ferry
 
-There are only **two ferry terminals**, and the ferry runs between them, PowerPyx reports.
+There are only **two ferry terminals**, and the ferry runs between them.
 
 <!-- checklist -->
 | # | Ferry terminal | Area | Goes to |
 | --- | --- | --- | --- |
-| 1 | **Waxman Island** | Vice City | Dalton Island |
-| 2 | **Dalton Island** | Vice City | Waxman Island |
+| 1 | **Waxman Island** | Between Vice City and Vice Beach | Dalton Island |
+| 2 | **Dalton Island** | Off Vice City | Waxman Island |
 
-- Walk up to the ferry (or the **sign** in front of it) and you're asked to pay **$50**. Paying skips you straight to the other side, PowerPyx reports; Gfinity gives the same price. The way back costs another **$50**.
-- Ferry terminals show on the map as a **white boat icon**, and they're under the same transport filter as bus stops and stations.
-- Exploring the area? Waxman Island also has a hidden [free supercar](article:gta-6-waxman-island-emerus). You can also reach the islands by [boat](article:gta-6-boats-jet-skis).
-
-## Other transit vehicles
-
-GTABase lists these in GTA 6's **Service** vehicle class:
-
-<!-- checklist -->
-| Vehicle | What it is | Can you drive it? |
-| --- | --- | --- |
-| **Whiffler Bus** | The city bus | Yes, steal it like a car: it uses a normal key and has **no tracker**. It **can't be registered**. Counts for 100% vehicles |
-| **Whiffler Airport Bus** | Airport shuttle bus | Same as the city bus. Most often found at **VC International Airport**. Counts for 100% vehicles |
-| **Metromule** | A small automated people-mover car (based on the Miami Metromover) | Not shown by any guide |
-| **VCIA Metromule** | The airport version of the Metromule | Not shown by any guide |
-| **Freight Train** | Freight locomotive and wagons | No, as far as guides know |
-
-GTABase also lists a **Metrotrain**, a **Rental Bus** and a **Sea Cab** in the same class.
+- Go up to the ferry and pay **$50**. You arrive on the other side straight away. The way back costs another **$50**.
+- You can cross **on foot or with a car**.
+- Terminals show on the map as a **white boat icon**.
+- Already on Waxman Island? It also has a hidden [free supercar](article:gta-6-waxman-island-emerus). You can reach both islands by [boat](article:gta-6-boats-jet-skis) too.
 
 ## Can you drive a train or a bus?
 
-- **A bus: yes.** You can take one like any other vehicle, GTABase reports. It has no tracker, so it won't report your position to the police, but you can't keep it. Taking a bus with a driver in it is still a crime: see [how to steal cars](article:gta-6-how-to-steal-cars).
-- **A train: no.** Sportskeeda reports there's no known way to drive one; you ride trains as a passenger. GTABase lists trains as vehicles you can't register.
-- Sportskeeda also reports a train **slows down and stops** if you stand on the tracks far enough ahead of it. Stand too close and it hits you.
-
+- **A bus: yes.** You can steal a city bus like any other vehicle. Taking one with a driver in it is still a crime: see [how to steal cars](article:gta-6-how-to-steal-cars).
+- **A train: you ride as a passenger.**
+- **A train will stop for you.** Stand or park on the tracks far enough ahead and the driver brakes. Too close and it hits you.
 
 ## Challenges that use trains
 
@@ -158,17 +148,16 @@ Three of the 80 [Challenges](article:gta-6-challenges-list) involve trains:
 | **Train Landing** (Vehicle) | Land a plane on a moving train without wrecking it. See [planes](article:gta-6-planes-helicopters) |
 | **Train Jump** (Vehicle) | Jump a motorcycle **75 feet** or more onto a moving train, twice within 20 minutes |
 
-### How to do Rail Tour (reported)
+### How to do Rail Tour
 
 1. Check **Progress → Challenges → Exploration** first, so you know it's tracking.
-2. Board the **Amloco Railway** at any of its stations (GameRant names Vice City Central, Ambrosia, Waning Sands, SND Data Center, Capri, Port Gellhorn, Millport, Draper Island and Grayson). In the station list, look for "Amloco Railway" under the name.
-3. **Sit down and stay on** for a full loop, about **30 to 40 minutes**. It passes through all five counties: Mariana, Vice-Dale, Kelly, Leonard and Lummox.
-4. **Don't skip the journey**: GameRant and FinalBoss both say skipping doesn't count.
-5. Take **Jason and Lucia together**. GameRant left one behind for a full loop and their relationship fell all the way to **Running on Empty**. See [relationship levels](article:gta-6-relationship-levels).
+2. Start **early in the in-game day**. You need all five counties before it ends.
+3. Board an **Amloco Railway** train, for example at **Port Gellhorn** or **Waning Sands**. One loop takes in all five counties: Mariana, Vice-Dale, Kelly, Leonard and Lummox.
+4. **Sit down and stay on.** Don't use Skip Journey: skipped miles don't count.
+5. Check the challenge tracker before you get off.
 
 ## Tips
 
-- **Short hop, take a bus; long haul, take a taxi.** Bus skips cost a few dollars, while the taxi and RydeMe skip is a flat fee of about $100, so it's better value on long trips.
-- **Trains are slower than they look.** You can only get off at stations on the line, so plan the last mile.
-- **Use rides to clear the map.** Sit back on a bus or the Amloco Railway and the fog lifts as you pass.
+- **Short hop, take a bus; long haul, take a taxi.** The taxi and RydeMe skip is a flat $100, so it's better value on long trips.
+- **Plan the last mile.** You can only get off at a stop on the line. Pick one near a [garage](article:gta-6-garages-properties) if you want your own car at the other end.
 - **Can't find a station?** It may still be under map fog. Explore the area, then check the Vehicles tab again.
