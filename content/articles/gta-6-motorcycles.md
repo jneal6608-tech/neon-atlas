@@ -25,6 +25,9 @@ sources:
   - { type: reported, title: "10 Best Standout Vehicles in GTA 6 You Must Get Now", url: "https://beebom.com/best-gta-6-standout-vehicles/", publisher: "Beebom" }
   - { type: community, title: "Neon Atlas: GTA VI Progress → Vehicles and map filters on PS5, our own screenshots", url: "https://neonatlasguide.com/assets/uploads/gta-6-progress-vehicles-cars-classes.jpg", publisher: "Neon Atlas" }
   - { type: reported, title: "GTA 6 Motorcycles: All Bike Locations, Dirt Bikes and Choppers", url: "https://alcasthq.com/gta-6-motorcycles/", publisher: "AlcastHQ", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Best Handling Bikes", url: "https://www.dexerto.com/wikis/gta-6/best-handling-bikes/", publisher: "Dexerto", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Best Off-Road Bikes", url: "https://www.dexerto.com/wikis/gta-6/best-off-road-bikes/", publisher: "Dexerto", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Bikes: Motorcycles and Bicycles List With Pictures", url: "https://rankedboost.com/gta/bikes/", publisher: "RankedBoost", accessed: 2026-12-24 }
 faqs:
   - { q: "How many motorcycles are in GTA 6?", a: "**22 motorbikes** plus **7 bicycles**: **29** on the Progress menu's **Bikes** list." }
   - { q: "What is the fastest motorcycle in GTA 6?", a: "Before upgrades, the **Principe Burnished Alvino** (**7.6** Speed). The fastest regular bike is the **Nagasaki SFB 1000** (**7.1**), and fully upgraded it takes the lead at **8.2**." }
@@ -33,7 +36,7 @@ faqs:
   - { q: "Where do I upgrade a motorcycle in GTA 6?", a: "At the specialist mod shop: **Two Wheel Fury Motorsport** for sports bikes, **Dirt Merchants** for dirt bikes and **Ledford Motorcycle Workshop** for choppers." }
   - { q: "Can you keep a motorcycle in GTA 6?", a: "Yes. Register it with **Moses** or at a **Pay 'n' Spray** like a car, and it becomes a personal vehicle you can call in with **Scooter Bros**." }
 updateLog:
-  - { date: '2026-12-24', note: "Added stock speed and handling for all 22 motorbikes, the best dirt bike and chopper, a $250 Sanchez rental, and three more free standout bikes." }
+  - { date: '2026-12-24', note: "Added stock speeds for the 14 quickest motorbikes, the best dirt bike and chopper, a $250 Sanchez rental, and four more free standout bikes." }
   - { date: '2026-12-22', note: "Fixed the Hung Carbon RS: its stock Speed is 6.7, not 7.0." }
   - { date: '2026-12-17', note: 'Re-checked the 29-bike count and the scan-or-ride rule against PowerPyx. Added our own screenshots of the Progress → Vehicles menu (the Bikes tab) and the map''s Mod Shops filter.' }
   - { date: '2026-12-14', note: 'Re-checked against games.gg, GTA Boss, Beebom and PowerPyx. The 29-bike count, the Burnished Alvino as the fastest stock bike (7.6) and Emilio''s Lectro (7.4, Rockridge) are now confirmed. Fixed the Burnished Alvino spot (southeast side of Starfish Island), added KD''s SFB 1000, upgraded top speeds and register prices.' }
@@ -58,35 +61,41 @@ The **Speed** ratings below are the game's own stat out of 10, the same bar you 
 
 In our own game, **Bikes** is the second tab of **Progress → Vehicles**, right after Cars (press **R1 / RB** once). Each class shows a **Discovered** counter, like the **10 / 18** coupes here, so you can see which bikes you still need to scan or ride.
 
-## All 22 motorbikes, with speeds
+## All 22 motorbikes
 
-Ratings are stock, before any upgrades. **Handling** is road handling for street bikes and off-road handling for dirt bikes and quads.
+The 14 quickest, with their stock speed before any upgrades:
 
 <!-- checklist -->
-| Bike | Maker | Type | Speed | Handling |
-| --- | --- | --- | --- | --- |
-| **SFB 1000** | Nagasaki | Sports bike | **7.1** | 8.1 |
-| **Alvino V1** | Principe | Sports bike | **6.9** | 7.9 |
-| **Carbon RS** | Nagasaki | Sports bike | **6.7** | 7.6 |
-| **Lectro** | Principe | Sports bike | **6.4** | 7.5 |
-| **Double-T** | Dinka | Sports bike | **6.3** | 7.4 |
-| **FCR 1000** | Übermacht | Cafe racer | **5.9** | 6.4 |
-| **Esskey** | Principe | Road bike | **5.7** | 6.5 |
-| **Cliffhanger ('72)** | Western | Dirt bike | **4.9** | 7.7 off-road |
-| **Sovereign 107** | Western | Cruiser | **4.9** | 5.8 |
-| **Nightblade** | Western | Chopper | **4.4** | 5.8 |
-| **Zombie Bobber** | Western | Chopper | **4.4** | 5.5 |
-| **Sanchez** | Maibatsu | Dirt bike | **3.9** | 7.7 off-road |
-| **Manchez** | Maibatsu | Dirt bike | **3.9** | 7.7 off-road |
-| **Enduro ('72)** | Dinka | Dirt bike | **3.9** | 7.6 off-road |
-| **Avarus** | LCC | Chopper | **3.6** | 4.8 |
-| **Street Blazer** | Nagasaki | Quad bike | 2.8 | 7.5 off-road |
-| **Verus** | Dinka | Quad bike | 2.8 | 7.1 off-road |
-| **Nimbe** | Nagasaki | Scooter | 2.6 | 3.6 |
-| **Ragno** | Taci | Scooter | 2.6 | 3.6 |
-| **Aphid** | Bravado | Dirt bike | 2.1 | 6.8 off-road |
-| **Fan-E** | Shift-E | Electric scooter | 0.7 | 1.1 |
-| **Boomazoom** | Maibatsu | Mobility scooter | 0.2 | 0.2 |
+| Bike | Maker | Type | Speed |
+| --- | --- | --- | --- |
+| **SFB 1000** | Nagasaki | Sports bike | **7.1** |
+| **Alvino V1** | Principe | Sports bike | **6.9** |
+| **Carbon RS** | Nagasaki | Sports bike | **6.7** |
+| **Lectro** | Principe | Sports bike | **6.4** |
+| **Double-T** | Dinka | Sports bike | **6.3** |
+| **FCR 1000** | Übermacht | Cafe racer | **5.9** |
+| **Esskey** | Principe | Road bike | **5.7** |
+| **Cliffhanger ('72)** | Western | Dirt bike | **4.9** |
+| **Sovereign 107** | Western | Cruiser | **4.9** |
+| **Nightblade** | Western | Chopper | **4.4** |
+| **Zombie Bobber** | Western | Chopper | **4.4** |
+| **Sanchez** | Maibatsu | Dirt bike | **3.9** |
+| **Manchez** | Maibatsu | Dirt bike | **3.9** |
+| **Enduro ('72)** | Dinka | Dirt bike | **3.9** |
+
+The other 8 are the slow ones: fun, but not for a getaway.
+
+<!-- checklist -->
+| Bike | Maker | Type | Good to know |
+| --- | --- | --- | --- |
+| **Avarus** | LCC | Chopper | The slowest of the four choppers and cruisers |
+| **Street Blazer** | Nagasaki | Quad bike | The better of the two quads off-road |
+| **Verus** | Dinka | Quad bike | Happiest on dirt trails |
+| **Nimbe** | Nagasaki | Scooter | A light city scooter |
+| **Ragno** | Taci | Scooter | A light city scooter |
+| **Aphid** | Bravado | Small dirt bike | Slower than the other dirt bikes |
+| **Fan-E** | Shift-E | Electric scooter | Parked for rent on city streets |
+| **Boomazoom** | Maibatsu | Mobility scooter | The slowest ride on the list, made for laughs |
 
 The police also ride their own version of the **Sovereign 107**, which isn't one of the 29.
 
@@ -132,8 +141,9 @@ Pedalling counts as a **Cardio Workout** (a percentage shows on screen), so bicy
 | Nagasaki **KD's SFB 1000** | 7.1 | Behind the **La Perle Pay 'n' Spray** | A **Chapter 4** reward as you progress the story. **$3,150** to register |
 | Nagasaki **Smokescreen Carbon RS** | 7.0 | A **SCOOP** container at the construction site just outside **Port Gellhorn** | Push the concrete away with a vehicle, then use the **cut-off tool** (Chapter 3) |
 | Nagasaki **Hung Carbon RS** | 6.7 | Just north of **Belville**, by the railway, **hanging from a tree** | Shoot the two ropes. No tracker |
-| Übermacht **Booty FCR 1000** | 5.9 | A lockup garage at the **VCIA** airport | It's gold, but no faster than a regular FCR 1000 |
-| Western **Searing Zombie Bobber** | 5.6 | **Farm Fix Meth Lab**, north of Belville: ground floor | Get past the armed bikers. No tracker |
+| Übermacht **Booty FCR 1000** | | A lockup garage at the **VCIA** airport | One for collectors: the bikes above are all faster |
+| Western **Sandblasted Cliffhanger** | | A **SCOOP** container on top of the stack at **Breakwater Quarry**, Mariana County | The **cut-off tool** (Chapter 3) |
+| Western **Searing Zombie Bobber** | | **Farm Fix Meth Lab**, north of Belville: ground floor | Get past the armed bikers. No tracker |
 | LCC **Monarch Avarus** | | The shed behind **The Thirsty Wolf**, east of Ambrosia | A biker hideout, so expect a fight. No tracker |
 
 If one isn't there, change the time of day or leave the area and come back.
