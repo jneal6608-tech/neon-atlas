@@ -75,8 +75,7 @@ There's **no version** for PS4, Switch or mobile. Xbox One owners can stream it 
 
 ## Could a PC version come later?
 
-> [!PREDICTED]
-> Our guess, not a fact: Rockstar brought GTA V and Red Dead Redemption 2 to PC after their console versions (GTA V about 19 months later, RDR2 about a year later). Rockstar has said nothing about GTA VI on PC, so **any specific date you see is a guess**.
+**Rockstar has said nothing about GTA VI on PC**, so any specific date you see is a guess. Its last two big games did reach PC later: **GTA V** about 19 months after the consoles, and **Red Dead Redemption 2** about a year after.
 
 **Steam database entries, "insider" dates and YouTube videos aren't announcements.** A real PC version would show up on Rockstar's own site, store and Newswire first.
 
