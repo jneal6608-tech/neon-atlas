@@ -58,6 +58,8 @@ lastVerified: '2026-12-22'
 - **Owned weapons are shared** by Jason and Lucia. If you drop one, get it back from an **Ammu-Nation weapon locker** or your **personal vehicle's trunk**.
 - **Guns you pick up** from enemies count as discovered, but you don't own them until you buy them.
 
+![GTA 6 weapon wheel with pistols, a rifle, a knife, binoculars and fists](/assets/uploads/gta-6-weapon-wheel.jpg)
+
 ## What counts for 100%
 
 You need **any 50 of the 66**. The cheapest way:
@@ -109,6 +111,8 @@ The cheapest gun from each of the first seven classes adds up to **$5,775**. Tha
 | **Klose K17 MCD** (full-auto) | $1,700 | Expanded | |
 | **Schlamm DRX** | $2,100 | Expanded | |
 | **Fairview Kalinga .50** | $3,100 | Expanded | |
+
+![GTA 6 gun store menu: Girardi ES9 military pistol with a suppressor and its damage, accuracy, handling and range bars](/assets/uploads/gta-6-iron-oak-pistol-menu.jpg)
 
 ## Revolvers (5)
 
@@ -185,6 +189,8 @@ The cheapest gun from each of the first seven classes adds up to **$5,775**. Tha
 | **Shrewsbury SMS-01** | $2,150 | Expanded | |
 | **Fairview FF-SR** | $2,950 | Expanded | |
 | **Fairview FF-50** | $3,975 | Expanded | |
+
+![GTA 6 Ammu-Nation menu showing the Fairview FF-50 heavy sniper rifle with its price and stat bars](/assets/uploads/gta-6-ammu-nation-ff-50-price.jpg)
 
 The W-22 is sold only at Hunting stores. There's also a free version with a built-in suppressor: see [silenced guns](article:gta-6-silenced-pistol-assassin-nipper). The two **Hunting** stores are Guns Aplenty! (Watson Bay) and Rusty Willis Jr. Hunting Supplies (Lummox County).
 

@@ -71,6 +71,8 @@ faqs:
 | **Jason Duval** | **Dylan Rourke** | Guest roles in *Grey's Anatomy* and *Modern Family*. GTA 6 is his first game |
 | **Lucia Caminos** | **Manni L. Perez** | *Jessica Jones*, and a small role in GTA Online |
 
+![Jason and Lucia side by side in the GTA 6 pause menu](/assets/uploads/gta-6-relationship-hot-together.jpg)
+
 The two announced it together on social media, writing about the years they'd spent watching the game being made. Perez was also nominated at The Game Awards for playing Lucia.
 
 Want to know how the two of them play? See the [Jason guide](article:gta-6-jason-duval) and the [Lucia guide](article:gta-6-lucia-caminos).

@@ -92,6 +92,8 @@ GTABase reports you can also claim it without leaving GTA 6, on either console:
 2. Scroll down to **GTA+** and press **X / A**.
 3. **Accept** the pop-up, then **Confirm Purchase**.
 
+![GTA 6 pause menu on PS5 with the Store option in the list on the left](/assets/uploads/gta-6-pause-menu-photo-studio.jpg)
+
 ## Already a GTA+ member?
 
 You can still claim it. games.gg and Beebom report the free month is **added to your current membership**, moving your next bill back by one month.

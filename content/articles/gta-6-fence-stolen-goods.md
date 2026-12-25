@@ -109,6 +109,8 @@ Four rows of the in-game [100% Completion](article:gta-6-100-percent-completion)
 | **Marked bills fenced** | **$250,000** | Yasmani (Little Cuba) |
 | **Vehicles fenced** | **$200,000** | Randy (Balsero), then Moses |
 
+![GTA 6 Progress, Stats, Lucia, Time & Money screen with totals for vehicles, narcotics, jewelry and marked bills fenced](/assets/uploads/gta-6-progress-stats-lucia-money.jpg)
+
 That's **$650,000** in all. Marked bills is the biggest goal, so bank and vault jobs are the quickest way through it. Randy's wish-list cars are the fastest route to the vehicle total.
 
 ## Selling stolen cars

@@ -156,3 +156,5 @@ Skala and Kowalski are in the same town, which makes this one of the quickest bi
 - **By boat:** follow the coast north from the city. You'll want the boat for the islands anyway.
 
 Carry on north for the mountains in our [Mount Kalaga guide](article:gta-6-mount-kalaga-guide), or go back to [Vice City](article:gta-6-vice-city-guide).
+
+![GTA 6 map showing where Leonard County meets Kelly County and Lummox County](/assets/uploads/gta-6-map-lummox-leonard-kelly.jpg)

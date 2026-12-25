@@ -51,6 +51,8 @@ faqs:
 - **Delivery:** carry small animals in a pickup and take one into Bret's shop: everything in your vehicle is handed in at once. For animals too big to lift (boar, bear, crocodiles, alligators, panthers), **take a photo** at the prompt and Bret collects it.
 - **Weather:** animals tend to vanish in heavy rain. Sleep to the next day if you find nothing.
 
+![GTA 6 map Activities list with the current Target Deck near the top, under Catch a Bigger Fish](/assets/uploads/gta-6-map-activities-target-deck.jpg)
+
 ## Deck-by-deck planner
 
 We built this planner from PowerPyx's walkthrough and FinalBoss's search areas, so you can pack the right rifle and pick the right time before you set off. The names are the exact animals the deck asks for: a normal variant doesn't count.

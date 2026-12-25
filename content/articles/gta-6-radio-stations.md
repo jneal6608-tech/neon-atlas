@@ -98,6 +98,8 @@ GTA 6 is the **first GTA with on-demand podcasts**, Rockstar says. They sit in t
 | **Final Act** | Renee Felice Smith |
 | **Vice City True Stories** | Billy Corben (narrator) |
 
+![GTA 6 vehicle menu on the On Demand tab with podcast artwork and the Play and View Episodes options](/assets/uploads/gta-6-vehicle-menu-on-demand.jpg)
+
 - **Pick an episode:** highlight a show and press **Square** (PS5) to view its episodes, as we saw on our PS5. On Xbox that's **X**, players report.
 - One guide says episodes run about **15 to 30 minutes**.
 
@@ -115,6 +117,8 @@ GTA 6 is the **first GTA with on-demand podcasts**, Rockstar says. They sit in t
 | Switch between Vehicle, Radio and On Demand tabs | **Right stick** | **Right stick** |
 | Turn the radio on or off | **X** | **A** |
 | View a podcast's episodes | **Square** | **X** |
+
+![GTA 6 vehicle menu on the Radio tab: station logos for Gloriana Blues Radio, Honey, Kaleidoscope FM, LJR and La Ola](/assets/uploads/gta-6-vehicle-menu-radio.jpg)
 
 - **Radio on by default:** Beebom says **Settings > Audio > Vehicle Radio** sets whether the radio comes on by itself when you get in a car.
 - The same menu also has your **lights, engine and trunk**. See our [vehicle menu guide](article:gta-6-vehicle-menu-radio-podcasts).

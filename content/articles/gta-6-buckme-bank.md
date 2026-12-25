@@ -113,6 +113,8 @@ Looking for a stock market? There isn't one: see [GTA 6 stock market and investm
 
 **Many payments skip the ATM:** job payouts and fence sales often go straight into BuckMe. Ours came through as a "**Bucked You $1,980**" alert (see [how to make money](article:gta-6-how-to-make-money)).
 
+![GTA 6 alert reading Yasmani Bucked You $1,980, with +$1,980 added to the bank balance](/assets/uploads/gta-6-side-job-buckme-payout.jpg)
+
 ## What you lose when Wasted or Busted
 
 - **All your pocket cash**, so bank it often.

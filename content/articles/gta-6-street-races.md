@@ -69,6 +69,8 @@ Two other racing groups need an unlock too: the **Thrillbilly Mud Club** opens i
 
 Every race by name, with checklists: [unique races](article:gta-6-unique-races).
 
+![GTA 6 map Activities list, Racing section: Hit 'n' Run VC, Animal Crackers, Thrillbilly Mud Club and Raceways](/assets/uploads/gta-6-map-activities-racing.jpg)
+
 ## Other kinds of racing
 
 - **Race Challenges** (13): solo time trials and stunt runs for **bronze, silver or gold** medals, at the raceways, the Mud Club, Hamlet, Mount Kalaga and Waning Sands. Listed in our [unique races guide](article:gta-6-unique-races).
@@ -84,6 +86,8 @@ Every race by name, with checklists: [unique races](article:gta-6-unique-races).
 6. **Results:** a table lists every racer's **best lap** and **race time**. Ours on the **Rialto Run** had **6** racers and took about three and a half minutes.
 
 Winnings go straight into your [BuckMe](article:gta-6-buckme-bank) balance, not your pocket.
+
+![GTA 6 street race results for the Rialto Run: six racers with best lap and race time, Lucia in fifth](/assets/uploads/gta-6-rialto-run-results.jpg)
 
 ## The first race: which car, and what you make
 

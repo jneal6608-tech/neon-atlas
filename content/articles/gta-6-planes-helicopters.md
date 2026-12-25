@@ -91,6 +91,8 @@ faqs:
 | **Passenger jets** | **Vice City International Airport**, western Vice-Dale County | By the gates and airside. **Restricted:** the jets are tracked, and flying off in one brings fighter jets after you |
 | **Fighter jets** (and helicopters) | **Mile Zero Air Station**, by Southwind | **Guarded military base.** See our [fighter jet guide](article:gta-6-steal-fighter-jet) |
 
+![GTA 6 map showing Mile Zero Air Station next to Southwind in the Keys, with the military base's restricted zone outlined](/assets/uploads/gta-6-mile-zero-air-station-map.jpg)
+
 **Our pick for a first flight** is Southwind: a seaplane and a helicopter side by side, no guards, and open water in front of you if the take-off goes wrong.
 
 **Airport trophy:** stealing a passenger jet from a gate and flying it well clear of the airport is the hidden **Catch Me If You Can** trophy. See the [trophy list](article:gta-6-trophy-list).

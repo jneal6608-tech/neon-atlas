@@ -75,6 +75,8 @@ Counted from the full list below. Use it to plan where to go first.
 
 **Our own save:** the **Progress → Stats → Lucia → Time & Money** screen splits fence earnings into **vehicles, narcotics, jewelry and marked bills**. There's no line for watches, because fences don't take them.
 
+![GTA 6 Time & Money screen for Lucia: vehicles, narcotics, jewelry and marked bills fenced, with no line for watches](/assets/uploads/gta-6-progress-stats-lucia-money.jpg)
+
 **Yasmani's Crowex watch, store by store:** which store has it can differ, so check them one after another. The safe codes are **1632** (Blanc & Giroux), **7256** (Roval Jewelry) and **0502** (Covgari). Robberies: [Yasmani's jobs in Strangers & Freaks](article:gta-6-strangers-and-freaks) and [fences](article:gta-6-fence-stolen-goods).
 
 ## Gear for the tricky ones
