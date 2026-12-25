@@ -293,6 +293,8 @@ Players report **11 tattoo studios** across Leonida, open from **Chapter 1**. On
 - **Ultimate Edition:** Rockstar lists **Stock 305 Clothing Store**, **Sara's Unisex Salon**, the **Electric Fang Tattoo Parlor** and **Vice City Style** among its extras, spread through the story. Players place Stock 305 in **Stockyard** and Sara's in **Hamlet**. See [editions](article:gta-6-editions-standard-vs-ultimate).
 - **Vintage Vice City Pack:** a **vintage pastel linen suit** and retro haircut for Jason, and a **red sequin mini dress** and curls for Lucia. See the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack).
 
+![The Vintage Vice City Pack description on our PS5, listing Jason's linen suit and Lucia's red sequin mini dress and curls](/assets/uploads/gta-6-vintage-vice-city-pack-contents.jpg)
+
 ## Styles and 100%
 
 The in-game [100% list](article:gta-6-100-percent-completion) has a **Discovered Styles** row: you need **70 of 79**. Track it under **Progress → Collections → Exploration → Discovered Styles**. GTABase and PowerPyx both give **70 of 79**, and PowerPyx lists what the 79 are:
@@ -314,3 +316,5 @@ Police describe you by your **clothes**, your **car** and whether you're togethe
 ## Body shape
 
 Your **body** changes too: eat more and you gain weight, work out and you build muscle. See [eating, sleeping and fitness](article:gta-6-eat-sleep-fitness).
+
+![GTA 6 Jason & Lucia tab showing Lucia's stats, including calories, body shape, muscle and body fat](/assets/uploads/gta-6-pause-lucia-stats.jpg)

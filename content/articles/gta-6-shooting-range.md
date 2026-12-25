@@ -50,6 +50,8 @@ faqs:
 
 Unlike GTA V, they're **not inside Ammu-Nation**: each range has its own shop for guns, mods and gear. You can fast travel to both with the **RydeMe** app, players report.
 
+![GTA 6 map Activities list showing both shooting ranges: Rodgers Ranch and Griffin Shooting Range](/assets/uploads/gta-6-map-activities-shooting-ranges.jpg)
+
 ## How to start a challenge
 
 1. Talk to the **clerk** in the range's store and buy the **$5 Waiver Pass**. Each range needs its own.

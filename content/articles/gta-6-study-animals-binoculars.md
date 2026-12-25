@@ -82,6 +82,8 @@ Pause menu → **Progress → Animals**. On our copy, **Animals** is the fourth 
 
 Alligators, crocodiles, snakes, iguanas and most turtles sit under **Hunting**, not Reptiles.
 
+![GTA 6 Progress, Animals, Cats & Dogs tab with the German shepherd selected and undiscovered animals shown as locked tiles](/assets/uploads/gta-6-progress-animals-cats-dogs.jpg)
+
 ## Best places to study animals
 
 Our route, built from where each kind of animal lives. Each stop covers a different habitat, so you rarely log the same animal twice.

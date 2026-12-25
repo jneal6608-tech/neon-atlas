@@ -577,12 +577,12 @@
   },
   {
    "id": "capri-pentagram-warehouse",
-   "name": "Demonic mascot at a pentagram warehouse",
-   "kind": "mystery",
-   "where": "A warehouse in Capri.",
-   "when": "-",
-   "how": "-",
-   "whatYouSee": "-",
+   "name": "Capri ritual warehouse and demon",
+   "kind": "easter-egg",
+   "where": "Empty two-story warehouse northwest of Tortoise Lake, Capri; south of the railway, west of Top Fun Drones; loading door behind a yellow handrail.",
+   "when": "Any time, Jason or Lucia.",
+   "how": "Drop a knocked-out NPC in the middle of the circle, follow the partner's voice upstairs, come back down and burn the demon (gas can or Molotovs inside).",
+   "whatYouSee": "Lights out, candles, a demon that bullets don't stop. Cardio +5% at the end.",
    "videos": [
     {
      "id": "jQgJZlrrFSo",
@@ -593,14 +593,18 @@
     }
    ],
    "sources": [
-    "https://www.youtube.com/watch?v=jQgJZlrrFSo"
+    "https://www.gtaboom.com/gta-6-capri-warehouse-satanic-ritual-walkthrough-470d",
+    "https://www.magicgameworld.com/gta-6-capri-demon-ritual-warehouse-guide/",
+    "https://finalboss.io/gta-6-capri-pentagram-ritual",
+    "https://www.noobfeed.com/articles/gta-6-pentagram-easter-egg",
+    "https://gamingpromax.com/how-to-sacrifice-someone-summon-demon-gta-6/"
    ],
-   "confirmedBy": "none",
-   "status": "lead",
-   "forGuide": "",
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
    "openQuestions": "",
    "added": "2026-12-22",
-   "lastChecked": "2026-12-22"
+   "lastChecked": "2026-12-24"
   },
   {
    "id": "stranger-things-cave",
@@ -726,7 +730,7 @@
    "where": "Not known. Not shown by any article found.",
    "when": "-",
    "how": "-",
-   "whatYouSee": "Video could not be checked (video tool out of daily quota on 2026-12-23) and no website describes it.",
+   "whatYouSee": "Video tool timed out on 2026-12-24 and no website describes a billionaire cult robbery. The nearest matches are the Evergreen Cabin (published) and the Capri ritual (published).",
    "videos": [],
    "sources": [
     "https://www.youtube.com/watch?v=PVNh-lXf0zc"
@@ -734,9 +738,9 @@
    "confirmedBy": "none",
    "status": "lead",
    "forGuide": "",
-   "openQuestions": "Watch the video: where is it, is it free roam or a story mission? If it is a story mission, drop it.",
+   "openQuestions": "Nothing to publish. Drop it if the next check also finds no website.",
    "added": "2026-12-23",
-   "lastChecked": "2026-12-23"
+   "lastChecked": "2026-12-24"
   },
   {
    "id": "meteorite-short",
@@ -857,6 +861,239 @@
    "openQuestions": "Dexerto lists it too; needs its details and a third source, or our own try.",
    "added": "2026-12-23",
    "lastChecked": "2026-12-23"
+  },
+  {
+   "id": "evergreen-cabin",
+   "name": "Evergreen Cabin secret room (Lake Tallaloko)",
+   "kind": "hidden-area",
+   "where": "West shore of Lake Tallaloko, gated resort near Tallaloko Amphitheater, East Lummox County.",
+   "when": "After Chapter 2; fewer guards at night.",
+   "how": "Photograph Zanda Burg's email (BURG facility, yellow buoy west of Mile Zero) and Marcus Fielding's (Poppers, Watson Bay), then enter 7304 upstairs.",
+   "whatYouSee": "Candle circle, Tallaloko Knife, jewelry lockbox.",
+   "videos": [
+    {
+     "id": "zuRxxNzPXSU",
+     "channel": "",
+     "start": "2:51",
+     "end": "3:44",
+     "what": "Cabin, keypad and the room"
+    }
+   ],
+   "sources": [
+    "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife",
+    "https://www.magicgameworld.com/gta-6-evergreen-cabin-code-tallaloko-knife-guide/",
+    "https://www.theclick.gg/gta-6-tallaloko-secret-room-code/",
+    "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Evergreen-Cabin-Guide-Money-Tallaloko-Knife-Door-Code-1561496/",
+    "https://stealthygaming.com/gta-6-evergreen-cabin/"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Exact jewelry value. Whether both emails are checked or only Fielding's.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "selkie-hole-sign",
+   "name": "Warning sign and hidden cave (Selkie Hole)",
+   "kind": "hidden-area",
+   "where": "Selkie Hole, west side of Emerald Springs, Kelly County.",
+   "when": "Any time.",
+   "how": "Take the scuba gear by the entrance and follow the yellow guide line.",
+   "whatYouSee": "A STOP sign warning divers to go no further, then the flooded cave.",
+   "videos": [
+    {
+     "id": "qtG-lExsb-I",
+     "channel": "",
+     "start": "0:00",
+     "end": "",
+     "what": "The sign and the cave"
+    }
+   ],
+   "sources": [
+    "https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-underground-cave-system-selkie-hole",
+    "https://www.magicgameworld.com/gta-6-explorers-knife-guide-follow-the-selkie-hole-cave-route/"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "Already covered on that page.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "swamp-witch",
+   "name": "The Swamp Witch",
+   "kind": "mystery",
+   "where": "East bank of Cottonmouth Lake, Longneck Trail, south of Hamlet, Grassrivers.",
+   "when": "Night; come back a few in-game days later.",
+   "how": "Drive slowly with the radio low, listen for howling, walk to the water.",
+   "whatYouSee": "A woman doing a ritual by the water; later she licks cane toads and offers swamp brew. No reward found.",
+   "videos": [
+    {
+     "id": "JxTzQPnFocA",
+     "channel": "",
+     "start": "0:00",
+     "end": "",
+     "what": "Swamp witch video"
+    }
+   ],
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/",
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "One more independent source needed. Two meetings or three?",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "buckskin-swamp-sign-puzzle",
+   "name": "Buckskin Swamp sign puzzle",
+   "kind": "mystery",
+   "where": "Buckskin Swamp, Kelly County.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "-",
+   "videos": [],
+   "sources": [
+    "Bloxodes (guide title seen, not read)"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Read the Bloxodes guide and find two more sources.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "waning-sands-serial-killer",
+   "name": "Waning Sands serial killer",
+   "kind": "easter-egg",
+   "where": "Waning Sands, Leonard County.",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "Four victims and a Maibatsu Memorial Sanchez.",
+   "videos": [],
+   "sources": [
+    "GTA BOOM (guide title seen, not read)"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Read the guide and find two more sources.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "finless-sharks-wetman-bay",
+   "name": "Finless sharks on a sandbar",
+   "kind": "hidden-area",
+   "where": "Sandbar in Wetman Bay, Mariana County.",
+   "when": "Not known.",
+   "how": "-",
+   "whatYouSee": "Beached boats, a campsite and dead sharks with no fins.",
+   "videos": [
+    {
+     "id": "oDc-NFGLtqQ",
+     "channel": "",
+     "start": "3:06",
+     "end": "4:19",
+     "what": "Finless sharks on a sandbar"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=oDc-NFGLtqQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "outlaws-cabin-bonanza",
+   "name": "Outlaw's Cabin and its cellar",
+   "kind": "hidden-area",
+   "where": "Near Bonanza, East Lummox County.",
+   "when": "Not known.",
+   "how": "-",
+   "whatYouSee": "Run-down cabin with a memorial plaque, an outdoor cellar entrance and an indoor fireplace.",
+   "videos": [
+    {
+     "id": "oDc-NFGLtqQ",
+     "channel": "",
+     "start": "4:20",
+     "end": "6:04",
+     "what": "Outlaw's Cabin and its cellar"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=oDc-NFGLtqQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "pelican-valley-research-site",
+   "name": "Abandoned research facility in the swamp",
+   "kind": "hidden-area",
+   "where": "Pelican Valley, Grassrivers, Mariana County.",
+   "when": "Not known.",
+   "how": "-",
+   "whatYouSee": "Lab buildings, a shipping container, a safe and a boathouse.",
+   "videos": [
+    {
+     "id": "oDc-NFGLtqQ",
+     "channel": "",
+     "start": "0:26",
+     "end": "3:05",
+     "what": "Abandoned research facility in the swamp"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=oDc-NFGLtqQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "grayson-burning-houses",
+   "name": "Burning cabin and house near Grayson",
+   "kind": "hidden-area",
+   "where": "By San Malo Bay, Grayson, Lummox County.",
+   "when": "Not known.",
+   "how": "-",
+   "whatYouSee": "A burning hillside cabin, a house on fire and a burning wreck; may be a random event.",
+   "videos": [
+    {
+     "id": "oDc-NFGLtqQ",
+     "channel": "",
+     "start": "6:05",
+     "end": "7:39",
+     "what": "Burning cabin and house near Grayson"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=oDc-NFGLtqQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
   }
  ]
 }

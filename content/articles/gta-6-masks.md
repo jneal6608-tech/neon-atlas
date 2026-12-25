@@ -125,6 +125,8 @@ How to use it in each kind of job:
 - **[Bank vaults and armored trucks](article:gta-6-bank-vaults-armored-trucks):** a mask, a spare outfit and a getaway car parked by the exit are the basic kit.
 - **Story jobs:** some hand you their own disguise. Those aren't sold in shops.
 
+![Lucia wearing a mask in GTA 6 during a Smash 'n' Grab at a pawn shop](/assets/uploads/gta-6-smash-display-case.jpg)
+
 ## The free Luchador Mask
 
 The **Luchador Mask** isn't in any shop. Go to the **backyard wrestling ring in Hamlet** (southwest of Vice City), knock on the **trailer** door until **The Gentrifier** comes out, and beat him in the ring. Then go into his trailer: the mask is inside, along with some cash and other items. Don't fire a gun to get his attention: that brings the police. Our [fighting guide](article:gta-6-fighting-weave-tackle) has the controls for a fistfight.

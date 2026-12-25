@@ -9,9 +9,10 @@ publishedAt: '2026-12-03T23:59:30Z'
 confidence: confirmed
 targetQuery: gta 6 easter eggs
 publishDate: '2026-12-03'
-updated: '2026-12-23'
-lastVerified: '2026-12-23'
+updated: '2026-12-24'
+lastVerified: '2026-12-24'
 updateLog:
+  - { date: '2026-12-24', note: "Added two hidden secrets with full steps: the Evergreen Cabin at Lake Tallaloko with its keypad code and unique knife, and the Capri warehouse ritual with how to beat the demon." }
   - { date: '2026-12-23', note: 'Added five more easter eggs with exact spots: the Stranger Things cave, La Llorona and her haunted car, Arthur Morgan''s hat, two Breaking Bad houses and the SpongeBob bus stop.' }
   - { date: '2026-12-21', note: 'Added the musical road on Interstate 297 with a clip of the tune, and the glowing meteorites with the Mount Kalaga crater. Added both to the checklist.' }
   - { date: '2026-12-20', note: 'Added the Gliding Man fire tower mystery on Mount Kalaga with a night route, the three logbooks, the one-time shed and the Moreau radio. Re-checked the rest: kept only confirmed details, named the substation areas they agree on, and took out the bike name, the Toy Story snake and other single-source details.' }
@@ -19,6 +20,14 @@ updateLog:
   - { date: '2026-12-14', note: 'The UFO is the start of a three-part alien quest: it gives the The Truth Is Out There trophy and, once finished, permanent Health, Stamina and Focus boosts (we had said no reward). Linked our new UFO, Ghost Ship and Tenebrae Lux guides.' }
 related: [gta-6-kraken, gta-6-president-russo-conspiracy, gta-6-pets-dogs]
 sources:
+  - { type: reported, title: "How to Find the Pentagram Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-pentagram-easter-egg", publisher: "NoobFeed", accessed: 2026-12-24 }
+  - { type: reported, title: "Find the Capri pentagram warehouse", url: "https://finalboss.io/gta-6-capri-pentagram-ritual", publisher: "FinalBoss", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Capri Demon Ritual Guide: Warehouse Location and How to Escape", url: "https://www.magicgameworld.com/gta-6-capri-demon-ritual-warehouse-guide/", publisher: "Magic Game World", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Capri Warehouse Satanic Ritual Walkthrough", url: "https://www.gtaboom.com/gta-6-capri-warehouse-satanic-ritual-walkthrough-470d", publisher: "GTA BOOM", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Evergreen Cabin guide", url: "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Evergreen-Cabin-Guide-Money-Tallaloko-Knife-Door-Code-1561496/", publisher: "PC Games", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Tallaloko Secret Room Code", url: "https://www.theclick.gg/gta-6-tallaloko-secret-room-code/", publisher: "TheClick.gg", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Evergreen Cabin: Code 7304 and Tallaloko Knife", url: "https://www.magicgameworld.com/gta-6-evergreen-cabin-code-tallaloko-knife-guide/", publisher: "Magic Game World", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6: How to Open the Evergreen Cabin & Get the Tallaloko Knife", url: "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife", publisher: "Gfinity", accessed: 2026-12-24 }
   - { type: official, title: "Grand Theft Auto VI: Vintage Vice City Pack, PlayStation Store description (photographed on our own PS5)", url: "https://neonatlasguide.com/assets/uploads/gta-6-vintage-vice-city-pack-contents.jpg", publisher: "Rockstar Games" }
   - { type: reported, title: "How to Get Tommy Vercetti Outfit & Bike in GTA 6: Vice City Easter Egg & Location, Explained", url: "https://insider-gaming.com/tommy-vercetti-gta-6-easter-egg/", publisher: "Insider Gaming" }
   - { type: reported, title: "Tommy Vercetti Easter Egg", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/", publisher: "Dexerto" }
@@ -99,6 +108,8 @@ Easter eggs can be finicky: if one doesn't trigger, try a different time of day 
 | **Musical road** | Interstate 297, Exit 1, just south of **Millport** | Any time | None: it plays the GTA III theme |
 | **Mount Kalaga meteorite** | Smoking crater at **Hillside Campsite**, south-west of Dawson Dam | Any time; the glow is easiest to spot at **night** | A meteorite worth about **$50** |
 | **Stranger Things cave** | **Manifest Canyon**, by the railway tunnel, northeast of Port Gellhorn | Any time | A purple Chrissie [collectible card](article:gta-6-collectible-cards) |
+| **Evergreen Cabin** secret room | West shore of **Lake Tallaloko**, Lummox County | After **Chapter 2**, easiest at **night** | The **Tallaloko Knife** and over **$60,000** in jewelry |
+| **Capri ritual** | Empty warehouse northwest of **Tortoise Lake**, Capri | Any time | A small **Cardio** boost |
 | **La Llorona**, the ghost woman | Road north of **Bret's Killtelligence Provisions**, Lummox County | Best **1 AM–4 AM**, alone in your own car | A haunted car, then a small **Focus** boost if you save her |
 | **Arthur Morgan's hat** | Yard sale at a blue house, south end of **Port Gellhorn** | From **Chapter 2** | The hat, to buy and wear |
 | **Breaking Bad pizza** | Roof of a green house, west side of **Ambrosia** | Any time | None: a photo stop |
@@ -214,6 +225,39 @@ This is the scariest drive in Leonida. She haunts the back roads of **Lummox Cou
 Drive slowly. Thick **green fog** and a green-lit **streetlight** mean she's close. Your engine dies, she crawls up to the windshield, and then she's gone. Get out, use **Call Out**, and get back in: she's in the passenger seat.
 
 **It isn't over.** Keep using the same car at night and there are more scares. On the last one, the car is on fire with her trapped inside. **Shoot out the side window** to free her and you get a small **Focus** boost. Do nothing and you get no boost. Selling the car early ends the haunting without the reward.
+
+## The Evergreen Cabin: code 7304 and a secret room
+
+A quiet cabin on the **west shore of Lake Tallaloko**, in East Lummox County, has a locked room upstairs. The keypad code is **7304**, but it **won't work until you've photographed the clues**. You also need to have finished **Chapter 2**.
+
+1. **Photograph the first email.** Take a boat and [scuba gear](article:gta-6-scuba-gear-diving) to the **yellow buoy** west of **Mile Zero Air Station** and dive straight down to the **BURG research facility**. On the computer inside, open the emails, find the one from **Zanda Burg** and take a photo of it. Reading it isn't enough.
+2. **Photograph the second email.** Go to **Poppers Convenience** in **Watson Bay**, through the **Employees Only** door to the back office. Photograph **Marcus Fielding's** email on the computer.
+3. **Go to the cabin at night.** It's in the gated lakeside resort near the **Tallaloko Amphitheater**. There are fewer guards after dark, and they call the police if they spot you. **Swim around the end of the wall** instead of using the gate.
+4. **Take the wooden stairs up** and enter **7304**.
+
+**What's inside:** the unique **Tallaloko Knife** on the floor by a circle of candles, and a **lockbox** with more than **$60,000** of jewelry on the table to the right. Sell that to a [fence](article:gta-6-fence-stolen-goods).
+
+**Where the code comes from:** each digit is a symbol on a monument, and Fielding's email tells you how to read them. You can skip the tour, but here it is:
+
+| Digit | Monument |
+| --- | --- |
+| **7** | **Blanco Memorial**, on Salton Memorial Island |
+| **3** | **The Big Entrance**, Dalton Island |
+| **0** | The bell at **Tallaloko Amphitheater** |
+| **4** | Horse statue at the **Monument of Leonidan Supremacy**, Manifest Canyon |
+
+**Code not working?** Check that Chapter 2 is finished, that you took a **photo** of both emails, and that you're at the **upstairs** keypad.
+
+## The Capri ritual: how to beat the demon
+
+An empty warehouse in **Capri** hides the creepiest fight in Leonida. It's a long two-story building **northwest of Tortoise Lake**, south of the railway and west of **Top Fun Drones**. Look for an open loading door behind a **yellow handrail**.
+
+1. **Save first**, then read the **open notebook** on the table. One page shows the circle on the floor and the other shows **fire**. That's your hint.
+2. **Bring somebody you've knocked out** and use **Drop** in the **middle of the circle**. The lights go out and the candles light up. If nothing happens, move closer to the center.
+3. **Follow your partner's voice** up the metal stairs to the room with purple light. Follow the prompts to break free, then **go straight back down**.
+4. **Use fire. Bullets don't work.** Pick up the red **gas can** on the ground floor, pour a trail between you and the demon (**R1 / RB**) and use **Ignite**. Or throw the **Molotovs** from the crate by the wall at its feet.
+
+When it burns, everything snaps back to normal and you get a small **Cardio** boost. It works as Jason or Lucia.
 
 ## Quick ones: TV shows and Red Dead
 

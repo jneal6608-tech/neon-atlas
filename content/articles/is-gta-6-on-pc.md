@@ -8,9 +8,10 @@ status: published
 confidence: confirmed
 targetQuery: is gta 6 on pc
 publishDate: 2026-11-15
-updated: '2026-12-18'
-lastVerified: '2026-12-18'
+updated: '2026-12-24'
+lastVerified: '2026-12-24'
 updateLog:
+  - { date: '2026-12-24', note: "Checked again: still no PC version, and the cloud version still streams to Xbox consoles only." }
   - { date: '2026-12-18', note: 'Re-checked against Rockstar, Xbox and PlayStation pages: still no PC version. Added Xbox Cloud Gaming (Xbox consoles only, including Xbox One; not PC or browsers), how Remote Play to a PC works on each console, a ways-to-play table and our own PS5 screenshot. Removed the old Steam-entry rumour section.' }
   - { date: '2026-12-09', note: 'Re-checked: still no PC version announced. Added what the blank Steam test entries spotted on December 8 and 9 do and don''t mean.' }
 reviewBy: 2027-01-18
@@ -57,8 +58,8 @@ faqs:
 This is the part that confuses people, because Xbox Cloud Gaming normally works on PCs and in a browser. **GTA VI is an exception.**
 
 - It streams to **Xbox Series X|S** and **Xbox One** consoles only. On an Xbox One that's the **only** way to play: the game doesn't install there.
-- You have to **own the game**. It isn't included in Game Pass; Game Pass members can use their plan's **monthly cloud hours** on it, and anyone else can buy cloud playtime or play with ads, Xbox says.
-- The cloud version uses the **Series S graphics settings**, Rockstar says.
+- You have to **own the game**. It isn't included in Game Pass; Game Pass members can use their plan's **monthly cloud hours** on it, and anyone else can buy cloud playtime or play with ads.
+- The cloud version uses the **Series S graphics settings**.
 
 ## Remote Play: the only way to play on a PC
 
@@ -74,8 +75,7 @@ There's **no version** for PS4, Switch or mobile. Xbox One owners can stream it 
 
 ## Could a PC version come later?
 
-> [!PREDICTED]
-> Our guess, not a fact: Rockstar brought GTA V and Red Dead Redemption 2 to PC after their console versions (GTA V about 19 months later, RDR2 about a year later). Rockstar has said nothing about GTA VI on PC, so **any specific date you see is a guess**.
+**Rockstar has said nothing about GTA VI on PC**, so any specific date you see is a guess. Its last two big games did reach PC later: **GTA V** about 19 months after the consoles, and **Red Dead Redemption 2** about a year after.
 
 **Steam database entries, "insider" dates and YouTube videos aren't announcements.** A real PC version would show up on Rockstar's own site, store and Newswire first.
 

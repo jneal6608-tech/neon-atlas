@@ -448,6 +448,8 @@ Every wreck: [Wyman's cars](article:gta-6-wymans-cars).
 | **That's Where the Money Is…** | Chapter 4 | Opens bank vaults |
 | **Tail the Security Van** | Pay **$10,000** for the tip | About **$100,000** per vault |
 
+![A street in Little Cuba in GTA 6, with an alert that Yasmani Bucked You $1,980](/assets/uploads/gta-6-side-job-buckme-payout.jpg)
+
 More: [Payday Loans](article:gta-6-rob-stores-stick-ups#payday-loan-stores) and [smash and grabs](article:gta-6-smash-n-grab).
 
 ### Randy

@@ -64,6 +64,8 @@ faqs:
 | Drop the parachute just above the ground | **Triangle** | **Y** |
 | Restart a base jump | Hold **Square** | Hold **X** |
 
+![GTA 6 weapon wheel with the Weapons and Items tabs at the top: the parachute goes on the Items side](/assets/uploads/gta-6-weapon-wheel.jpg)
+
 - The buttons other than **open** come from games.gg and Beebom.
 - The control scheme (Default or Classic) doesn't change the parachute buttons, GTABase says.
 - You can hide the pack on your back. It still works when it's hidden, as long as it's switched on.

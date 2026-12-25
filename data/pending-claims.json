@@ -593,9 +593,9 @@
     "Beebom"
    ],
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20",
-   "status": "pending",
-   "why": "Two sources per detail"
+   "lastChecked": "2026-12-24",
+   "status": "published",
+   "why": "Three or more sites agree"
   },
   {
    "page": "gta-6-gas-refuel",
@@ -804,9 +804,9 @@
     "Game8"
    ],
    "added": "2026-12-20",
-   "lastChecked": "2026-12-20",
-   "status": "pending",
-   "why": "two sources"
+   "lastChecked": "2026-12-24",
+   "status": "published",
+   "why": "The in-game prompt is quoted by Bloxodes; GTA Boss, Game8 and Game Rant agree."
   },
   {
    "page": "gta-6-beginner-tips",
@@ -4810,6 +4810,1339 @@
    "lastChecked": "2026-12-24",
    "status": "pending",
    "why": "No guide found shows it; only max health is confirmed. Compare a slam at Strength 1 and 4."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Spawn hot spots: MTL Pumper around VCIA, Vice Beach, Hamlet; Interstate Ambulance around Peacock Bay, Little Cuba, Hamlet; Police Riot around Southside, VCIA, Hamlet",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One heatmap source."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Brute Police Riot needs a Key Cloner and has an advanced tracker",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Stolen sale values: MTL Pumper $2,350-$12,950, Interstate Ambulance $1,500-$8,350",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Full list of police variants (Stanier G2, Police Ghost, Lowline, Buffalo Pursuit '19, Gauntlet Interceptor, Coquette D10 Pursuit, Landstalker XL, Bison 900 '95, Crake, Rhode, Stockade '99, Burrito '98, Maverick, Buzzard, Airboat 09)",
+   "sources": [
+    "GTABase",
+    "GTA Boss"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources with full lists; needs a third."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Gauntlet Interceptor is the fastest police variant (Speed 7.8)",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source; AlcastHQ calls the Valiant Tempesta the fastest police car overall."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "One police vehicle CAN be registered: a Bravado Bison 1800 at a construction pull-off opposite Richard Hunting Supplies, North Mariana County, sometimes spawns as an unmarked police or sheriff truck ($8,250, no tracker, working sirens)",
+   "sources": [
+    "AlcastHQ"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Strong detail but one source. A good test for the user."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Valiant Tempesta appears in the daytime only",
+   "sources": [
+    "Power Up Gaming"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Alpha Bison weapon case holds an assault rifle and stun gun; Cold Case L35P holds a pistol",
+   "sources": [
+    "Power Up Gaming"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Police cruiser trunks can also hold body armor, Trauma Kits and Adrenaline",
+   "sources": [
+    "PC Gamer",
+    "games.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two readable sources (GameRiv also says so but refuses automated readers)."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "Fire station list (17 on GTABase's map)",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One usable source with the full list."
+  },
+  {
+   "page": "gta-6-police-emergency-vehicles",
+   "claim": "GTA 6 has no vigilante, paramedic or firefighter side jobs",
+   "sources": [
+    "none found"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Absence of reports isn't proof; needs the user's own test."
+  },
+  {
+   "page": "gta-6-key-lento-collectibles",
+   "claim": "Trigger Happy magazine on the dining table of the white waterfront house on Sunset Dr",
+   "sources": [
+    "Push Square"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "GTA Boss puts the Key Lento copy at the police station instead; split."
+  },
+  {
+   "page": "gta-6-key-lento-collectibles",
+   "claim": "Safes in Key Lento: Canoes and Kayaks rental (~$1,000), Gun Nut House, Keyline Paint Shop, security room (~$700)",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-key-lento-collectibles",
+   "claim": "Psychic Fortune Teller back-room lockbox holds a message",
+   "sources": [
+    "Push Square"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-key-lento-collectibles",
+   "claim": "Yellow beach house garage set up like a TV serial killer's kill room",
+   "sources": [
+    "Push Square"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-key-lento-collectibles",
+   "claim": "GTABase says two members found the Flower Child Woodland in the morning only",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Time window is one source."
+  },
+  {
+   "page": "gta-6-key-lento-collectibles",
+   "claim": "Key Lento has 9 safes",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-waxman-island-emerus",
+   "claim": "The Purple Drank Emerus has no tracker",
+   "sources": [
+    "games.gg",
+    "Insider Gaming",
+    "Game Rant",
+    "Sportskeeda"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Four scans say None, but GTABase's database says Standard Tracker. One look at the user's own scan settles it."
+  },
+  {
+   "page": "gta-6-waxman-island-emerus",
+   "claim": "Exact sell value: $30,000 (Insider Gaming, Randy top condition per games.gg), $32,945 (games.gg scan), $33,000 (GTABase)",
+   "sources": [
+    "Insider Gaming",
+    "games.gg",
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Figures differ; about $30,000 is on the page."
+  },
+  {
+   "page": "gta-6-waxman-island-emerus",
+   "claim": "Safe cash amount: $7,000 to $12,000",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Sportskeeda says about $10,000; games.gg changed its range from $9,000-$10,000."
+  },
+  {
+   "page": "gta-6-waxman-island-emerus",
+   "claim": "The yard is on Bowsprit Street, on the west side of Waxman Island",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source; Game Rant's map caption says east."
+  },
+  {
+   "page": "gta-6-port-gellhorn-collectibles",
+   "claim": "Circles of Hell tattoo magazine is at the yellow Welcome to Hellhouse building in north Port Gellhorn (by the step, next to a blue cooler)",
+   "sources": [
+    "Push Square",
+    "Dexerto"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-port-gellhorn-collectibles",
+   "claim": "A copy of Trigger Happy is on the floral couch of a house on the west side of Port Gellhorn",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source (their own find)."
+  },
+  {
+   "page": "gta-6-port-gellhorn-collectibles",
+   "claim": "A copy of Off the Hook is at Wasteland Off-Road",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-port-gellhorn-collectibles",
+   "claim": "Pawn & Gun in Port Gellhorn has a safe behind the left counter; ship safe on the top deck; cash box on a ladder; 20 safes in town",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One map only."
+  },
+  {
+   "page": "gta-6-port-gellhorn-collectibles",
+   "claim": "Backroom Weed Front in Port Gellhorn has a safe",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Removed as a safe row; hideout itself is on the Illegal Operations page."
+  },
+  {
+   "page": "gta-6-port-gellhorn-collectibles",
+   "claim": "Metalheads' garage opens from about 8pm (or 10 PM-1 AM)",
+   "sources": [
+    "Push Square",
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Times differ; page says late at night."
+  },
+  {
+   "page": "gta-6-collectible-cards",
+   "claim": "Amber (Delights Dancers) is on the Agricore mining tower in south Leonard County",
+   "sources": [
+    "Push Square",
+    "Gfinity"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "PowerPyx gives Draper Island and Ocean Beach yellow boxes instead."
+  },
+  {
+   "page": "gta-6-collectible-cards",
+   "claim": "Blowing a safe open can damage the card inside",
+   "sources": [
+    "Gfinity"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-collectible-cards",
+   "claim": "Most valuable card: up to about $4,800 or $6,000",
+   "sources": [
+    "KeenGamer",
+    "Meowdb"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Figures differ; page says over $1,000."
+  },
+  {
+   "page": "gta-6-collectible-cards",
+   "claim": "100% also needs 3 cards in each of the 5 counties",
+   "sources": [
+    "Red Bull"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source; check the in-game 100% list."
+  },
+  {
+   "page": "gta-6-collectible-cards",
+   "claim": "Earning $250,000 from selling collectibles unlocks the Pixel Art cheat",
+   "sources": [
+    "Gamesfuze"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Seen in search only; belongs on the cheats page (writer B)."
+  },
+  {
+   "page": "gta-6-collectible-cards",
+   "claim": "Pawn a Collectible Card is an early Exploration task",
+   "sources": [
+    "games.gg",
+    "KeenGamer"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-cocaine-flamingos",
+   "claim": "A baseball bat also breaks a Cocaine Flamingo",
+   "sources": [
+    "Push Square"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-cocaine-flamingos",
+   "claim": "A collectible card is on the upper landing of the Meerwunder wreck",
+   "sources": [
+    "FinalBoss"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-cocaine-flamingos",
+   "claim": "GTA Boss pins a flamingo at a police station in Lummox County",
+   "sources": [
+    "GTA Boss"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Not in the two full lists of 125."
+  },
+  {
+   "page": "gta-6-trains-buses-ferries",
+   "claim": "Bus fare is $3, taken when you sit",
+   "sources": [
+    "Game Rant"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-trains-buses-ferries",
+   "claim": "Bus skip costs $3 nearby, $9 far and $15 across the map; train skip $15 or $30",
+   "sources": [
+    "Game Rant",
+    "Gfinity",
+    "The Click"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Prices differ (Gfinity: $15 bus, $30 train; The Click: $15 for one train trip)."
+  },
+  {
+   "page": "gta-6-trains-buses-ferries",
+   "claim": "Skip Journey button: Square/X, or hold Triangle/Y",
+   "sources": [
+    "Game Rant",
+    "Gfinity",
+    "GTA BOOM"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Sources disagree."
+  },
+  {
+   "page": "gta-6-trains-buses-ferries",
+   "claim": "Riding a bus or train clears the map fog as you pass",
+   "sources": [
+    "Game Rant",
+    "Beebom"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources. Also on gta-6-reveal-full-map as Beebom's suggestion."
+  },
+  {
+   "page": "gta-6-trains-buses-ferries",
+   "claim": "A full Amloco loop takes 30 to 40 real minutes (about 8 in-game hours)",
+   "sources": [
+    "Game Rant",
+    "The Click"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-trains-buses-ferries",
+   "claim": "Leaving Jason or Lucia behind for a full rail loop drops the relationship to Running on Empty",
+   "sources": [
+    "Game Rant"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-trains-buses-ferries",
+   "claim": "Which city line each Vice City station is on (Mule City, Mule Airport, Central)",
+   "sources": [
+    "FinalBoss",
+    "Gfinity"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "FinalBoss lists most; Gfinity's card spots back Manatees Stadium on the Central Line only."
+  },
+  {
+   "page": "gta-6-trains-buses-ferries",
+   "claim": "City and airport buses can't be registered; Metromule and freight train can't be driven",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One database."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Total number of safes: GTABase map has 289 pins (was 317, then 284)",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One map; other lists cover 46 to 53 coded safes."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Belpoint shipwreck safe is 731997",
+   "sources": [
+    "games.gg",
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Dexerto and AlcastHQ say 4242. One look at the wall settles it."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Slum house (La Perle) safe is 9790",
+   "sources": [
+    "GTABase",
+    "AlcastHQ"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "TechWiser says it's random."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Ambrosia motel room 115 safe is 4242",
+   "sources": [
+    "GTABase",
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Cigar Import Front back door is 1426",
+   "sources": [
+    "games.gg",
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Wrecked cargo ship safe is 0521",
+   "sources": [
+    "GTABase",
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources, areas differ (Watson Bay, Leonida Bay)."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Mount Hailes Country Club / Millport $9,000 safe is 1818",
+   "sources": [
+    "GTABase",
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Watson Bay marina warehouse safe is 0135 or 0156",
+   "sources": [
+    "GTABase",
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "They disagree."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Carter Mining Boathouse safe is 9842",
+   "sources": [
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "GTABase says it changes."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Kitty Litter lab garage, Balsero, is 1999",
+   "sources": [
+    "games.gg",
+    "AlcastHQ"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Moreau trailer garage 6156, Crosstown police garage 5270, Frampton Islands bunker 3612",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source each."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Garage west of Ambrosia is 120113 (bulletproof Stallion)",
+   "sources": [
+    "AlcastHQ"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Evergreen Cabin at Lake Tallaloko is 7304",
+   "sources": [
+    "games.gg",
+    "AlcastHQ"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Icegem 3306, Rococo Rich 5853, Covgari 7880, Roval 1887 (watch jobs)",
+   "sources": [
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Random-code safes with a known clue: Fast Cash, Quick Buck Hamlet, Keyline Paint Shop, Kowalski, Blanc & Giroux, Decor Plaza, Pawn & Gun",
+   "sources": [
+    "GTABase",
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources at most for each clue."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Unnamed or uncoded safe pins (Canoes and Kayaks, Gun Nut House, Vespucci Mansion, Hog Stars Garage, Mill Station Radar Base, Ambrosia Liquors, Angler's Retreat and about 40 more)",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One community map; removed from the page."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Blowing a safe open can lose some cash or damage the loot",
+   "sources": [
+    "TechWiser",
+    "Gfinity"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-safe-locations",
+   "claim": "Hidden safes: padlocked boxes open with the Snap Gun",
+   "sources": [
+    "GTABase",
+    "AlcastHQ"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-motorcycles",
+   "claim": "Wheelie: pull the left stick back while accelerating; stoppie: push it forward",
+   "sources": [
+    "GTABase",
+    "Gaming Deputy"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources. Easy for the user to test."
+  },
+  {
+   "page": "gta-6-motorcycles",
+   "claim": "The regular Alvino V1 can spawn outside Chuck's Tackle and Bait in Key Lento at night",
+   "sources": [
+    "earlier page"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "games.gg puts an Esskey there and says the Alvino V1 has no fixed spot. Removed."
+  },
+  {
+   "page": "gta-6-motorcycles",
+   "claim": "Bicycle buttons: R2 pedal, L2 brake, X sprint, Circle bunny hop, L3 bell, Triangle get off",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source, quoting on-screen prompts."
+  },
+  {
+   "page": "gta-6-motorcycles",
+   "claim": "Register prices: Cliffhanger $9,400, Carbon RS $8,750, Double-T $6,250, Sovereign 107 $6,150, Lectro $5,400, FCR 1000 $4,450, Esskey $4,250",
+   "sources": [
+    "GTA Boss",
+    "AlcastHQ (Cliffhanger only)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Fewer than three sources each."
+  },
+  {
+   "page": "gta-6-motorcycles",
+   "claim": "49 standout motorcycles, scooters and quads plus 6 standout bicycles",
+   "sources": [
+    "AlcastHQ"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One full list; good source for a later standout-bike table."
+  },
+  {
+   "page": "gta-6-motorcycles",
+   "claim": "Diagonal runway at VCIA is the best wheelie spot (1.07 miles)",
+   "sources": [
+    "Xboxplay",
+    "Gaming Deputy"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Looks like one article translated."
+  },
+  {
+   "page": "gta-6-motorcycles",
+   "claim": "Slow bikes' Speed: Avarus 3.6, Street Blazer 2.8, Verus 2.8, Nimbe 2.6, Ragno 2.6, Aphid 2.1, Fan-E 0.7, Boomazoom 0.2",
+   "sources": [
+    "games.gg",
+    "AlcastHQ (Avarus)",
+    "NiaDB (Ragno, Nimbe)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Fewer than three each. The user can read them off the Progress menu's Bikes tab."
+  },
+  {
+   "page": "gta-6-all-cars-list",
+   "claim": "Standout total 281 (558 entries with the Ultimate Edition)",
+   "sources": [
+    "PowerPyx",
+    "GTABase",
+    "AlcastHQ"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "games.gg says 280/557 and our own Stats page shows 267, so no total beyond ours is on the page."
+  },
+  {
+   "page": "gta-6-all-cars-list",
+   "claim": "Interstate Ambulance and Airport Bus missing from Dexerto's lists",
+   "sources": [
+    "Dexerto"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "PowerPyx (in menu order) and GTABase have them, and they're needed to reach the in-game 7 and 6. Kept."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Full Kits come in Standard, Advanced and Elite tiers; Elite is about $17,000 to $28,000",
+   "sources": [
+    "NiaDB",
+    "RankedBoost (one Elite price, $25,200)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources. The user can check at Euroform: Pro Builds → Full Kits."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Engine stage prices: Stage 1 $900, Stage 2 $1,800, Stage 3 $3,600, Stage 4 $7,200; Transmission Level 3 $3,700",
+   "sources": [
+    "NiaDB",
+    "RankedBoost (Stage 1)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One full source; prices may be the same on every car."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Turbo $5,400 and supercharger $4,800 are under Performance → Induction",
+   "sources": [
+    "NiaDB",
+    "NoobFeed (parts, no price)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Winch costs $1,795",
+   "sources": [
+    "NiaDB"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source for the price."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Roll cage is under Interior at Euroform and raises Strength",
+   "sources": [
+    "GTA Boss",
+    "search snippets only"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Need sources we can read."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Underglow colours are locked behind Hit 'n' Run VC race results",
+   "sources": [
+    "Gfinity",
+    "NiaDB (Gold: top three in every race)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Mod shops refuse cars with a standard tracker",
+   "sources": [
+    "NiaDB (quotes the message)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source; the user can test by driving in."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "Euroform also takes the Zorrusso, Vitello, Thrax, Tempesta, Furia, Toros, Jubilee",
+   "sources": [
+    "GTA Wiki",
+    "GTABase (Zorrusso, Furia, Toros, Jubilee)",
+    "NiaDB (Vitello)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two each."
+  },
+  {
+   "page": "gta-6-key-lento-collectibles",
+   "claim": "Tiki Touchdown is a nudist bar",
+   "sources": [
+    "Push Square"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source."
+  },
+  {
+   "page": "gta-6-tattoo-studios",
+   "claim": "At the top relationship level, passing a studio together can start a scene where Jason and Lucia tattoo each other's hands",
+   "sources": [
+    "games.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "timesaver.gg says there is no couples tattoo"
+  },
+  {
+   "page": "gta-6-tattoo-studios",
+   "claim": "Per-studio price ranges (e.g. Freedom $170-$3,290, Electric Fang $45-$5,130)",
+   "sources": [
+    "meowdb",
+    "timesaver.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Same dataset, needs a third"
+  },
+  {
+   "page": "gta-6-tattoo-studios",
+   "claim": "Prices: Happy Daze $45, Vice Butterfly $270, Military Knife Pinup $1,400, Death's Head $2,340, Winged Skeletons $4,580, Medusa $8,600, Skeletal Cowboy $13,990",
+   "sources": [
+    "games.gg",
+    "meowdb"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources each"
+  },
+  {
+   "page": "gta-6-tattoo-studios",
+   "claim": "Street addresses: Black Spot on Atlantic Ct vs Escalera Street, Cross My Heart on N Vice Ave, Dominion Ink SW 1st St, Hyper Ink Northbrook Dr, Inkomplete NW 8th Ave, Layin' Ink Cicada Ave, Twa Ponya Del Rio Blvd",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source, Skycoach differs on Black Spot"
+  },
+  {
+   "page": "gta-6-cheats",
+   "claim": "62nd cheat, super jump: Down, Up, Up, Down, Up, Down, Up, Down, Up, Up; unlock: jump a drawbridge (15 m) 50 times",
+   "sources": [
+    "GTA BOOM"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-cheats",
+   "claim": "Attack Force and Unlimited Focus cancel each other",
+   "sources": [
+    "GTABase"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-cheats",
+   "claim": "The money cheat pays $230,000 to BuckMe and $20,000 cash",
+   "sources": [
+    "GTA BOOM"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-arcade-video-games",
+   "claim": "Number of arcade cabinets: 31 (15 Bang For Your Buck + 16 Street Trash III) vs 30 vs 39",
+   "sources": [
+    "GTABase",
+    "Dexerto",
+    "Map Master",
+    "LibertyCity"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Sources disagree"
+  },
+  {
+   "page": "gta-6-arcade-video-games",
+   "claim": "Street Trash III cabinets: The Thirsty Wolf (Belville), Barrage Gun Supply (Southwind), Big Day Motel (Ambrosia), Game Horde (Port Gellhorn)",
+   "sources": [
+    "Map Master",
+    "U7BUY"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources at most"
+  },
+  {
+   "page": "gta-6-arcade-video-games",
+   "claim": "Street Trash III: collect 6 gears and reach the High-Rise in just under 18 minutes; L3 + R3 uses a medkit",
+   "sources": [
+    "OutputLag",
+    "U7BUY",
+    "Map Master"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One or two sources per detail"
+  },
+  {
+   "page": "gta-6-arcade-video-games",
+   "claim": "Bang For Your Buck has three stages: Greenbacks Park, Dough View Trail, Broke Peak Lookout; does cost you cash and running out ends the game",
+   "sources": [
+    "Map Master"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-tenebrae-lux",
+   "claim": "Exact time limit for the secret-ending run: 20 minutes vs 22:18",
+   "sources": [
+    "Push Square",
+    "Bloxodes",
+    "GTA BOOM",
+    "games.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Sources disagree"
+  },
+  {
+   "page": "gta-6-tenebrae-lux",
+   "claim": "Boards come from a pool of 17 layouts",
+   "sources": [
+    "GTA BOOM"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-trophy-list",
+   "claim": "Whether Positive Mental Attitude needs the Chapter 1 balcony meditation",
+   "sources": [
+    "PowerPyx (no)",
+    "FinalBoss",
+    "GTABase",
+    "Beebom (possibly)",
+    "Gfinity (possibly)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Sources disagree"
+  },
+  {
+   "page": "gta-6-stock-market-investments",
+   "claim": "What the stats line 'Investments made' counts",
+   "sources": [
+    "Own play"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "No source explains it"
+  },
+  {
+   "page": "gta-6-stock-market-investments",
+   "claim": "A $10,000 savings goal (BuckeDry) between $5,000 and $100,000",
+   "sources": [
+    "GTA BOOM",
+    "Insider Gaming",
+    "timesaver.gg",
+    "Magic Game World"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Contradicts our own screen ($7,000 saved, next goal $100,000), games.gg and meowdb; owner could recheck"
+  },
+  {
+   "page": "gta-6-free-unique-weapons",
+   "claim": "Deever Tech GLR40 grenade launcher in the Sunrise Motel garage, Tequesta",
+   "sources": [
+    "TechWiser"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One or two sources"
+  },
+  {
+   "page": "gta-6-free-unique-weapons",
+   "claim": "Little Friend W-10 only between noon and 1 pm, and missable after you leave",
+   "sources": [
+    "PowerPyx"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source; PowerPyx also names a different building (Bobby Hurricane's)"
+  },
+  {
+   "page": "gta-6-free-unique-weapons",
+   "claim": "Copperheads W-14: SCOOP container in Millport's shipping yard; Midlife Crisis VF5: airstrip random event 1-5 am, North Kelly County",
+   "sources": [
+    "PowerPyx"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source"
+  },
+  {
+   "page": "gta-6-age-rating-parents-guide",
+   "claim": "Singapore rating: M18 or IARC 18+",
+   "sources": [
+    "Beebom"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source, changed its own value"
+  },
+  {
+   "page": "gta-6-first-person-mode",
+   "claim": "Garage first-person glitch: two registered vehicles, a full one-car garage, phone up while driving out",
+   "sources": [
+    "GTA BOOM"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Existence of a second glitch reported by games.gg, Gamenguide and PC Games; the method is one source and untested after December 8"
+  },
+  {
+   "page": "gta-6-map-leonida-regions",
+   "claim": "Flying from one end of the map to the other takes 5-10 minutes; small plane east of Cottonmouth Lake",
+   "sources": [
+    "GTABase",
+    "Push Square"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One source each"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "Landmarks beside each station (for example Xero Southwind next to Barrage Gun Supply; 247 Key Lento at the north end; Emilio's near Dorado Pawn Shop)",
+   "sources": [
+    "Mobalytics",
+    "MapMaster (some)"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One or two sources per landmark; own play can confirm"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "EV chargers are inside gas stations",
+   "sources": [
+    "Beebom",
+    "Bloxodes"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "Pay for gas from BuckMe Checking",
+   "sources": [
+    "games.gg",
+    "TheClick.gg"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "Buses, monster trucks and tow trucks at pumps",
+   "sources": [
+    "GameBrief",
+    "TimeSaver"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Player posts conflict"
+  },
+  {
+   "page": "gta-6-gas-refuel",
+   "claim": "A full tank lasts 18 min 31 s (Banshee) to 29 min 8 s (pickup)",
+   "sources": [
+    "Kotaku via TimeSaver"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One test"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Evergreen Cabin jewelry is worth $67,200",
+   "sources": [
+    "Gfinity",
+    "TheClick.gg",
+    "Stealthy Gaming"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Other values seen ($62,000; $76,800 in a video); page says more than $60,000"
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "Swamp Witch: night, east bank of Cottonmouth Lake (Longneck Trail); come back after a few days",
+   "sources": [
+    "games.gg",
+    "Dexerto"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources; they disagree on two or three meetings"
+  },
+  {
+   "page": "is-gta-6-on-pc",
+   "claim": "Take-Two's December 2026 takedown notices speak of a PC build 'prior to Take-Two's commercial release'; GamesBeat reports PC in January to March 2027",
+   "sources": [
+    "Playday.one",
+    "NoobFeed",
+    "IBTimes UK"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Not an announcement by Rockstar or Take-Two; window rests on one anonymous-source report"
+  },
+  {
+   "page": "gta-6-port-gellhorn-collectibles",
+   "claim": "A 26th card, Great Uncle Sam & President Blunt (white), on the washing machine in the Washburn Ave trailer",
+   "sources": [
+    "Gfinity",
+    "PowerPyx"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Two sources only; Dexerto and LibertyCity put these cards elsewhere."
+  },
+  {
+   "page": "gta-6-stock-market-investments",
+   "claim": "BuckMe account levels rise with the story (Silver Chapter 2, Gold Chapter 3, Premium at the start of Chapter 4), not with savings",
+   "sources": [
+    "GTA BOOM",
+    "timesaver.gg",
+    "Magic Game World"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Four other guides tie the levels to savings goals ($10,000, $100,000, $500,000). Settle together with gta-6-buckme-bank once PR 99 is merged; the owner can check in-game."
+  },
+  {
+   "page": "gta-6-basketball-hoops",
+   "claim": "Each basket adds about 2% Focus, for up to five baskets every 30 real minutes",
+   "sources": [
+    "Magic Game World"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One guide only."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "The icon that marks the shop specializing in your car: blue wrench or blue star",
+   "sources": [
+    "GTA Boss",
+    "KeenGamer",
+    "Mobalytics",
+    "allthings.how"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Sources split two against two."
   }
  ]
 }

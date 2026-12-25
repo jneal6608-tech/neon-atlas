@@ -2,16 +2,18 @@
 title: "GTA 6 Missables: What You Can Miss (No Spoilers)"
 seoTitle: "GTA 6 Missables: Checklist by Chapter"
 description: "GTA 6 missables chapter by chapter, with no spoilers: unique weapons, cars, garages, cards, magazines and timed jobs, plus what's safe to leave until later."
-answer: "Nothing on GTA 6's **100% list** and **no trophy** is truly missable. What you can lose for good is **extras**: unique weapons like **Donnie's H&L .38** (Chapter 1), the **Del Rio Boulevard** and **Southside Storage** garages (Chapter 3), a few **cards**, and **timed jobs** marked with an **hourglass**. There's **no mission replay**, so **save manually before each chapter ends**."
+answer: "Nothing on GTA 6's **100% list** and **no trophy** is truly missable. What you can lose for good is **extras**: unique weapons like **Donnie's H&L .38** (Chapter 1), the **Del Rio Boulevard** and **Southside Storage** garages (Chapter 3), a few **magazines and books**, and **timed jobs** marked with an **hourglass**. There's **no mission replay**, so **save manually before each chapter ends**."
 category: guides
 status: published
 publishedAt: '2026-12-11T23:40:00Z'
 confidence: mixed
 targetQuery: gta 6 missables
 publishDate: '2026-12-11'
-updated: '2026-12-18'
-lastVerified: '2026-12-18'
+updated: '2026-12-24'
+lastVerified: '2026-12-21'
 updateLog:
+  - { date: '2026-12-24', note: 'The three Starlet Motel cards are no longer listed as lost for good: each has a second spot.' }
+  - { date: '2026-12-21', note: 'Settled every missable: listed the five publications at Jason''s house, added the Rusty Anchor clothing and the LMG 6, and removed items we could not confirm.' }
   - { date: '2026-12-18', note: 'Added our own Progress → Stats screenshot: 100% Completion stays locked until you finish the story, which is why nothing on the 100% list can be missed. Re-checked the missables against FinalBoss and PowerPyx, added a quick where-it-matters summary table, and replaced side characters'' names with plain descriptions.' }
 related: [gta-6-100-percent-completion, gta-6-trophy-list, gta-6-collectibles]
 sources:
@@ -49,8 +51,8 @@ faqs:
 
 | Chapter | Save before | What you can lose | Matters for 100% or a trophy? |
 | --- | --- | --- | --- |
-| **1** | The closing run of Chapter 1 story missions | A meditation credit, a unique revolver, sunglasses, cigars, two errands, a necklace, a jacket, three magazine copies, an early fence | No |
-| **2** | The last Chapter 2 story mission | Up to three Starlet Motel cards and two books | No (cards: 15 of 18 sets for 100%, any 3 for the trophy) |
+| **1** | The closing run of Chapter 1 story missions | A meditation credit, a unique revolver, sunglasses, cigars, two errands, a necklace, a jacket, bar merch, five magazine and book copies, an early fence | No |
+| **2** | The last Chapter 2 story mission | Two Starlet Motel books, and the easy spot for three cards | No |
 | **3** | The Chapter 3 heist | Two free garages with cars, two unique pistols, cash, a watch, a hot rod, a timed race | No |
 | **4** | The last run of Chapter 4 story missions | Two timed jobs (one pays **$20,000** or a car) | No |
 | **5** | The final missions | No collectible cutoff reported | No |
@@ -93,8 +95,8 @@ Tick these off as you go. "Mission only" means you can only grab it while that m
 | **A jacket for Lucia** | Clothing | **Chapter 1** (guides differ on the exact moment) | One jacket | No |
 | **Key Lento magazines**: Passion B.C., Lethal by Design, Ashes of Glory | Magazines | End of **Chapter 1** | Those copies | No: other copies turn up later, and 100% needs 30 of 34 |
 | **The Chapter 1 trailer fence** | Fence | End of **Chapter 1** | Better early rates for narcotics. See [fences](article:gta-6-fence-stolen-goods) | No |
-| **Starlet Motel cards**: Vicki, Victor Maravilla, Bryson Powers | Collectible cards | End of **Chapter 2** | Up to three cards (see below) | No: 100% needs 15 of 18 sets, the trophy any 3 |
-| **Starlet Motel books**: Help Me Help You Help Me, Children of Wizard Wang | Books | End of **Chapter 2** | Those copies | No: Wizard Wang turns up again in Stockyard |
+| **Starlet Motel cards**: Vicki, Victor Maravilla, Bryson Powers | Collectible cards | End of **Chapter 2** | The easy spot. Each card has a second one (see below) | No |
+| **Starlet Motel books**: Help Me Help You Help Me, Children of Wizard Wang | Books | End of **Chapter 2** | Those copies | No |
 | **Del Rio Boulevard Garage** + pink **Pfister Growler** | Garage + car | End of **Chapter 3** | A free garage and its car | No |
 | **Southside Storage** + **1010 Cheetah** | Garage + car | Start the [1010 murals](article:gta-6-1010-murals) during **Chapter 3** | A free garage and its car | No |
 | **Chapter 3 apartment magazines**: Passion B.C., Two Pricks in the Bush | Magazines | End of **Chapter 3** | Those copies | No |
@@ -126,9 +128,9 @@ The **Starlet Motel** in Port Gellhorn is the one to sweep. GTABase, games.gg an
 - **Help Me Help You Help Me** (book): reception desk.
 - **Children of Wizard Wang** (book): cafeteria counter, by the radio.
 
-**Guides disagree on which card you really lose.** games.gg says the reception bathroom stays open later, so only the **kitchen** card (Victor Maravilla) is at risk. FinalBoss says to grab both before the chapter ends and gives a fallback for Victor Maravilla on the **dugout bench at the baseball field west of Ambrosia**. Our [cards guide](article:gta-6-collectible-cards) flags Vicki as the risky one. Simplest answer: **take all three** before Chapter 2 ends.
+**Take all three cards** before you check out. You lose the motel as a base when Chapter 2 ends, and it's a two-minute sweep. The cards aren't gone for good: each has a [second spot elsewhere](article:gta-6-port-gellhorn-collectibles), but they're spread across the map.
 
-**Trophy tip:** Vicki's card is part of **Delights Dancers**, one of the quickest sets for the **Don't Touch My Deck** trophy (any 3 sets). If you miss it, pick a different small set.
+**Trophy tip:** Vicki's card is part of **Delights Dancers**, one of the quickest sets for the **Don't Touch My Deck** trophy (any 3 sets). If you miss it at the motel, it also turns up on a roof in **Southside**, Vice City.
 
 ## Chapter 3
 

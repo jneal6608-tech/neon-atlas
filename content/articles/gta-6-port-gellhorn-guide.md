@@ -77,7 +77,7 @@ faqs:
 - q: Where do you sell stolen cars in Port Gellhorn?
   a: To **Moses** at **Watkins Auto Parts**, from **Chapter 2**. He takes cars and bikes with no tracker, so scan them with WAiNK first.
 - q: What can you miss in Port Gellhorn?
-  a: 'The pickups at the **Starlet Motel**: up to three collectible cards and two books. Take them before **Chapter 2** ends.'
+  a: 'The **Starlet Motel** and its two books. Its three collectible cards each have a second spot elsewhere, but it''s easiest to take them before **Chapter 2** ends.'
 - q: Is there a gym in Port Gellhorn?
   a: No. Use **Rodgers Ranch & Shooting Range** northeast of town for Focus, and run or swim for Cardio.
 - q: Where is the UFO in GTA 6?
@@ -93,7 +93,7 @@ faqs:
 <!-- checklist -->
 | Do this | Where | Why |
 | --- | --- | --- |
-| **Search the Starlet Motel** | The pool, kitchen, reception and rooms | Cards and books that go when **Chapter 2** ends. See [missables](article:gta-6-missables) |
+| **Search the Starlet Motel** | The pool, kitchen, reception and rooms | Three cards and two books, all easiest before **Chapter 2** ends. See [missables](article:gta-6-missables) |
 | **Sell a car to Moses** | **Watkins Auto Parts** | He buys [stolen cars](article:gta-6-how-to-sell-cars) with no tracker, and registers them |
 | **Get the free garage** | **Station Garage**, north of Moses's shop | You get it during Chapter 2: see [garages](article:gta-6-garages-properties) |
 | **Sell loot to Dunk** | His trailer, south side (the drop box is his car trunk) | A [fence](article:gta-6-fence-stolen-goods) for narcotics, jewelry and marked bills |

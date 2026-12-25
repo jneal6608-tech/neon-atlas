@@ -156,6 +156,7 @@ The picture at the top of this page is from our own PS5. Watch the **oxygen bar*
 | **Ghost lighthouse wreck** | A night-only dive east of the St. Lucia Lighthouse for the **Cursed Knife** | [Ghost Ship and lighthouse](article:gta-6-ghost-ship-lighthouse) |
 | **Free guns** | The **Drug Mule KZ-59** rifle lies by a sunken speedboat off **Riquezas Keys** | [Free unique weapons](article:gta-6-free-unique-weapons) |
 | **A sunken yacht safe** | A **luxury watch** in a safe off Capri | [Luxury watches](article:gta-6-luxury-watches) |
+| **BURG research facility** | An email that helps open the **Evergreen Cabin**, with a unique knife and over $60,000 of jewelry | [Evergreen Cabin steps](article:gta-6-easter-eggs#the-evergreen-cabin-code-7304-and-a-secret-room) |
 | **The kraken** | A huge easter egg on the sea floor off Vice City | [Kraken](article:gta-6-kraken) |
 
 ## Good to know

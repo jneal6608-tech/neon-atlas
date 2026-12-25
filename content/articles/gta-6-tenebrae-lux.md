@@ -2,47 +2,47 @@
 title: "GTA 6 Tenebrae Lux: All Puzzle Solutions, 11 Notes and Secret Ending"
 seoTitle: "GTA 6 Tenebrae Lux: Puzzles, Notes & Secret Ending"
 description: "How to beat Tenebrae Lux in GTA 6: the sliding boards, the bunker phone code, the rune bridge, the lighthouse doors, all 11 notes and the timed secret ending."
-answer: "Tenebrae Lux is a puzzle game on the **JoySystem** console at home. Clear **3 sliding boards**, find six **anomalies** to get the bunker **phone code**, cross the **rune bridge** in the poem's order, then take the **door farthest from the figures** in the lighthouse. Most answers are **random each run**. All **11 notes** plus a **timed replay** unlock a **second ending**, players report."
+answer: "Tenebrae Lux is a puzzle game on the **JoySystem** console at home. Clear **3 sliding boards**, find six **anomalies** to get the bunker **phone code**, cross the **rune bridge** in the poem's order, then take the **door farthest from the figures** in the lighthouse. Most answers are **random each run**. All **11 notes** plus a **timed replay** unlock a **second ending**."
 category: guides
+lastVerified: '2026-12-24'
 status: published
 publishedAt: '2026-12-14T23:51:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 tenebrae lux
 publishDate: '2026-12-14'
 related: [gta-6-arcade-video-games, gta-6-trophy-list, gta-6-100-percent-completion]
 sources:
+  - { type: reported, title: "GTA 6 Tenebrae Lux Puzzle Guide: Phone Code, Bridge and Lighthouse", url: "https://www.magicgameworld.com/gta-6-tenebrae-lux-puzzle-guide-phone-code-bridge-and-lighthouse/", publisher: "Magic Game World", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Tenebrae Lux Puzzle Solutions", url: "https://bloxodes.com/articles/gta-6-tenebrae-lux-puzzle-solutions", publisher: "Bloxodes", accessed: 2026-12-24 }
   - { type: reported, title: "GTA 6: Tenebrae Lux Walkthrough & Puzzle Solutions", url: "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions", publisher: "Push Square" }
   - { type: reported, title: "GTA 6 Tenebrae Lux Guide: Every Puzzle Solution, All 11 Notes and the Secret Ending", url: "https://www.gtaboom.com/gta-6-tenebrae-lux-guide-every-puzzle-solution-all-11-notes-and-the-secret-ending-7d73", publisher: "GTA BOOM" }
   - { type: reported, title: "GTA 6 Guide: Tenebrae Lux Minigame Puzzle Solution", url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-tenebrae-lux-minigame/", publisher: "games.gg" }
 faqs:
   - { q: "Where can you play Tenebrae Lux in GTA 6?", a: "On the **JoySystem** console under the TV at home (Jason's house in Key Lento at first). It opens during an early **Chapter 1** story mission, is unavailable for part of **Chapter 2** and is back from **Chapter 3**." }
   - { q: "What is the Tenebrae Lux phone code in GTA 6?", a: "There's **no fixed code**. Each run you find one changed detail (an anomaly) on six calendar days, turn each into a digit, then dial the six digits in date order followed by **#**." }
-  - { q: "How many notes are in Tenebrae Lux?", a: "**11**. Nine spawn in **17 possible spots** each run; notes 10 and 11 come from two extra phone puzzles once you have the first nine, players report." }
-  - { q: "How do you get the Tenebrae Lux secret ending?", a: "Collect all **11 notes**, dial the final code, go through the newly opened door on the **dock**, then beat a fresh run of the whole game on a timer. Guides disagree on the limit: **20 minutes** or **22:18**." }
+  - { q: "How many notes are in Tenebrae Lux?", a: "**11**. Nine spawn in **17 possible spots** each run; notes 10 and 11 come from two extra phone puzzles once you have the first nine." }
+  - { q: "How do you get the Tenebrae Lux secret ending?", a: "Collect all **11 notes**, dial the final code, go through the newly opened door on the **dock**, then beat a fresh run of the whole game on a timer. Finish **inside 20 minutes** and you're safe." }
   - { q: "Does Tenebrae Lux count for 100% or a trophy in GTA 6?", a: "Starting it once counts toward 100%. Finishing every level of any one console or arcade game earns the **Stick Fiddler** trophy." }
 updateLog:
+  - { date: '2026-12-24', note: "Confirmed every puzzle rule, the note spots and the phone puzzles. Rewrote the sliding-board tips around the three piece types, and added how to find the brazier note and what to do when the bridge resets." }
   - { date: "2026-12-15", note: "Added our own picture of the first sliding board as the cover." }
-updated: '2026-12-15'
+updated: '2026-12-24'
 ---
-**Tenebrae Lux is the black-and-white puzzle game on your home console, and it's far deeper than it looks.** Here's how every puzzle works and how to reach its secret ending, with no GTA story spoilers. Most solutions are **random each run**, so we explain the method rather than one fixed answer.
-
-> [!REPORTED]
-> From two full walkthroughs by people who played it ([Push Square](https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions) and [GTA BOOM](https://www.gtaboom.com/gta-6-tenebrae-lux-guide-every-puzzle-solution-all-11-notes-and-the-secret-ending-7d73)), plus [games.gg](https://games.gg/grand-theft-auto-vi/guides/gta-6-tenebrae-lux-minigame/) for the first board. They agree on how each puzzle works, the six calendar dates and the 11 notes. They disagree on the secret ending's time limit.
+**Tenebrae Lux is the black-and-white puzzle game on your home console, and it's far deeper than it looks.** Here's how every puzzle works and how to unlock its secret ending, with no spoilers for what happens in it. Most solutions are **random each run**, so we explain the method rather than one fixed answer.
 
 ## How Tenebrae Lux fits into GTA 6
 
-Tenebrae Lux is one of the **four video games** in GTA 6. Our [video games and arcades guide](article:gta-6-arcade-video-games) covers all four, where to play them, and the short **first-board solution** you need when the game first comes up in the story. This page is the full walkthrough after that.
+Tenebrae Lux is one of the **four video games** in GTA 6. Our [video games and arcades guide](article:gta-6-arcade-video-games) covers all four, where to play them. This page is the full walkthrough.
 
 | What | Details |
 | --- | --- |
-| **Where** | The **JoySystem** under the TV at home: interact with the controller on the table. GTA BOOM says every safehouse has one |
+| **Where** | The **JoySystem** under the TV at home: interact with the controller on the table. Your later safehouses have one too |
 | **When** | Opens during an early **Chapter 1** story mission. **Unavailable for part of Chapter 2**, back from **Chapter 3** |
 | **Cost** | Free |
-| **Length** | One main run is a few puzzles long; the secret ending takes far longer |
 | **100%** | **Starting it once** counts (one of 4 video games) |
 | **Trophy** | **Stick Fiddler**: finish every level of **any one** of the four games, so Tenebrae Lux is one option |
 
-There's **no cash or item** for beating it. The pause menu has a **Notes** page that tracks what you've found (Touch Pad on PS5, Push Square says).
+There's **no cash or item** for beating it. The pause menu has a **Notes** page that tracks what you've found.
 
 ## The route at a glance
 
@@ -58,18 +58,21 @@ You wake on a beach. The first board is in the **shack on your left**, on the cr
 
 Our first board, in black and white like the rest of Tenebrae Lux: a wooden grid on a crate table between candles, with **flat tiles**, **tall towers** and **pyramid pieces** (our cover picture).
 
-**The rules (GTA BOOM):**
+**The rules:**
 
-- Each board is a **4×4 grid**. **Flat plates** never move; **stepped towers** and **spikes** can be pushed.
+- Each board is a **4×4 grid**. **Flat plates** never move; **stepped towers** and **spikes** (the pyramid pieces) can be pushed.
 - A pushed piece **slides until it hits** the edge or another piece.
 - A spike that stops **next to a plate** breaks it. A spike and a tower that end up **side by side** break each other. Diagonals don't count.
 - Clear **every piece** to solve it. You can **reset** a board at any time for free.
 
-**Layouts are random.** Push Square found four possible versions of the first board, and GTA BOOM logged **17** layouts across many runs (some show up rotated). GTA BOOM's page lists pushes for all 17 if yours won't budge.
+**Layouts are random**, so another player's list of moves may not fit your board. Work in this order instead:
 
-**The common first board** (four towers and two flat pieces), per games.gg: push the **bottom-left tower up**, then the **middle tower down**, then the **top-right tower down**.
+1. Find a spike that can slide to a stop **beside a flat plate**. Clear the plates first: towers can't break them.
+2. If nothing would stop the spike there, slide a **tower** into place first to act as a wall.
+3. Keep at least one spike until **every plate is gone**.
+4. Finish by stopping the last spikes **beside the towers**, so each pair breaks.
 
-Tip: think of spikes as your hammers and towers as walls that stop them where you need.
+One spike can break **more than one plate** if it stops between them.
 
 ## 2. The bunker phone code
 
@@ -99,17 +102,17 @@ Past the bunker, follow the steps up to the **ruins**. A stone **plaque** by the
 2. **Match each object to a rune:** stand at an archway and look through it. The object framed in the distance belongs to the rune at the **top of that arch**. One arch near the **pulley** has collapsed, and its rune glows **on the ground**.
 3. **Read the poem in order.** Each useful line names one object with a word like gold or treasure (trophy), fire or furnace (brazier), water or river (fountain), forest or woods (tree), earth or soil (pot), sun or solar (sundial), moon or lunar (moon statue).
 4. **Skip the traps:** lines about **resting or sleeping** are filler, and if an object is named **twice**, only the **first** counts.
-5. **Cross the bridge** stepping on the runes in poem order, one per row. GTA BOOM says you get **two mistakes**; a third resets the bridge.
+5. **Cross the bridge** stepping on the runes in poem order, one per row. You get **two mistakes**; a third resets the bridge and moves the objects, so read the poem and match the arches again. A rune can be turned a different way on the bridge, so match its **shape**.
 
 ## 4. The lighthouse doors
 
 Go in at the base of the lighthouse. You're in a white room with **seven doors**. One to three figures walk in and each takes a door.
 
-**The rule:** go through the free door that's **farthest from any door a figure used**. Skip doors marked out of order. If the figures are spread evenly, take an **end door**. Repeat for about **7–8 rounds** until the first ending plays. You can keep playing afterwards to finish notes.
+**The rule:** go through the free door that's **farthest from any door a figure used**. Skip doors marked out of order. If the figures are spread evenly, take an **end door**. Repeat in each room until the first ending plays. You can keep playing afterwards to finish notes.
 
 ## 5. All 11 notes
 
-**Nine notes** spawn in a run, picked from **17 possible spots**, so check every spot until your count reaches 9. GTA BOOM says four spots always have one: the **first shack** (by the first board), the **third shack's table**, the **shipping container** and the **hut past the bridge**.
+**Nine notes** spawn in a run, picked from **17 possible spots**, so check every spot until your count reaches 9. Four spots always have one: the **first shack** (by the first board), the **third shack's table**, the **shipping container** and the **hut past the bridge**.
 
 <!-- checklist -->
 | Area | Spots to check |
@@ -139,8 +142,8 @@ Picking up note 11 puts **one bold word** on each of the other ten notes. They'r
 1. For each word **in that order**, find the note with it in bold and write down **that note's number** from the ten-note code.
 2. Dial the result on the bunker phone with **#**.
 3. Go back to the beach: the **door on the small dock** (before the shipping container) now opens.
-4. Use the **computer** inside. It starts a **brand-new run** on a timer. Push Square says **20 minutes**; GTA BOOM read the limit off a note as **22 minutes 18 seconds**. Aim for under 20 to be safe.
-5. Skip the notes and just do boards, bunker, bridge and doors. Your answers will all be **new**, so use the methods above. Beat the timer for the **second ending**.
+4. Use the **computer** inside. It starts a **brand-new run** on a timer. Aim to finish **inside 20 minutes**.
+5. Skip the notes and just do boards, bunker, bridge and doors. Your answers will all be **new**, so use the methods above. Finish the last part before the timer runs out to unlock the **second ending**.
 
 ## Tips
 

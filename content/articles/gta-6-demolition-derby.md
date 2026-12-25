@@ -45,6 +45,8 @@ faqs:
 - **No mission unlocks it.** Drive near the track and it's marked on your map. To list racing spots you've found: **Map → Activities → Racing**.
 - **When:** guides don't give a chapter for it. It isn't tied to a story mission, so it's there whenever you can reach Ambrosia.
 
+![GTA 6 map Activities list, Racing section, with Raceways at the bottom of the group](/assets/uploads/gta-6-map-activities-racing.jpg)
+
 ## How the derby works
 
 - There are **two races**: an **Oval** and a **Figure 8**. Playing one opens the next.

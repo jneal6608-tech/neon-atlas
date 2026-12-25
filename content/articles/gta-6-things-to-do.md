@@ -74,6 +74,8 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Time together** | Hang out and go out as the pair | Raise your **relationship level** | [Relationship levels](article:gta-6-relationship-levels) |
 | **New look** | **11 tattoo studios**, clothes stores and salons | Styles, some count for 100% | [Tattoos](article:gta-6-tattoo-studios), [clothes](article:gta-6-clothes-outfits-haircuts) |
 
+![GTA 6 pool: first-person view behind the cue ball with an R2 power meter](/assets/uploads/gta-6-pool.jpg)
+
 ## Outdoors: fishing, hunting, diving and animals
 
 | Activity | Where / how it starts | Reward | Our guide |
@@ -86,6 +88,8 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Shipwreck treasure** | **Kenton**'s dive shop in Key Lento, **Chapter 1** | **7 treasure sets**; **5** for 100% | [Kenton's treasure](article:gta-6-shipwreck-treasure-kenton) |
 | **Underwater Discoveries** | Wrecks, reefs and planes, mostly in the Keys | All **33** for 100% | [Underwater discoveries](article:gta-6-underwater-discoveries) |
 | **The kraken** | Sea floor off Vice City | An easter egg to see | [Kraken](article:gta-6-kraken) |
+
+![GTA 6 scuba diving: Jason underwater watching a shark swim over a reef](/assets/uploads/gta-6-scuba-shark.jpg)
 
 ## Races, stunts and vehicles
 
@@ -100,6 +104,8 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Tune a car** | Mod shops like **Euroform Automotive** | Paint, body kits, engine upgrades | [Car customization](article:gta-6-car-customization) |
 | **Wyman's classic cars** | **Chapter 2**, **Ultimate Edition** only | **5 rebuilt classics** | [Wyman's cars](article:gta-6-wymans-cars) |
 
+![GTA 6 street race results for the Rialto Run in Vice City](/assets/uploads/gta-6-rialto-run-results.jpg)
+
 ## Robberies and side jobs
 
 | Activity | Where / how it starts | Reward | Our guide |
@@ -112,6 +118,8 @@ The fastest way to find activities is the map: pause, open the **Map**, and pick
 | **Car jobs** | **Moses** (Chapter 2) and **Randy** (Chapter 3) | Cash per car; one of Randy's [Wish List](article:gta-6-randys-wish-list) cars pays **$31,250** with its bonus | [Stealing cars](article:gta-6-how-to-steal-cars), [fences](article:gta-6-fence-stolen-goods) |
 | **Random events** | All over the map: just drive around | Cash, guns, free cars | [Random events](article:gta-6-random-events) |
 | **Strangers & Freaks** | Odd characters you meet while exploring | A trophy for **8 strands**; count toward 100% | [Trophy list](article:gta-6-trophy-list) |
+
+![GTA 6 store stick-up: Jason in a mask aiming a pistol at a convenience store cashier](/assets/uploads/gta-6-stick-up-cashier.jpg)
 
 Stolen loot from all of these goes to a **fence**: see [where to sell stolen goods](article:gta-6-fence-stolen-goods). More ways to earn: [how to make money](article:gta-6-how-to-make-money).
 

@@ -179,8 +179,8 @@ Boats use the same buttons as a car:
 
 ## Tips
 
-- **Fuel:** boats use fuel like every vehicle, so stay near the shore when the tank is low and swap to another boat.
-- **If your boat sinks**, swim for the nearest dock and take another. For cars, see [gas and refueling](article:gta-6-gas-refuel).
+- **Fuel:** boats use fuel too, and you **can't refill them** at a pump or a dock. Stay near the shore when the tank is low and swap to another boat. See [which vehicles you can refuel](article:gta-6-gas-refuel#can-you-refuel-boats-planes-and-helicopters).
+- **If your boat sinks**, swim for the nearest dock and take another.
 - **Anchor before you dive** so the boat waits right above you.
 - **Jet Ski Dog:** out in the bay you may meet a dog on a jet ski. See [random events](article:gta-6-random-events).
 - Want to fly instead? See [planes and helicopters](article:gta-6-planes-helicopters) or [stealing a fighter jet](article:gta-6-steal-fighter-jet).

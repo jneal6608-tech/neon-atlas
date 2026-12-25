@@ -42,6 +42,8 @@ faqs:
 - **Track it:** **Progress → Activities → Top Fun Drones** shows your finds and best times. Check it before you leave a site.
 - **Getting there:** you can take a [taxi](article:gta-6-fast-travel) to every site except **Dalton Island**, which you reach by [boat](article:gta-6-boats-jet-skis) or [aircraft](article:gta-6-planes-helicopters).
 
+![GTA 6 map Activities list with Top Fun Drones under the Drones heading](/assets/uploads/gta-6-map-activities-top-fun-drones.jpg)
+
 ## All 42 trials: tick-off checklist
 
 Sites are in alphabetical order. "Beat par" rows count for 100% only under par; "Finish" rows count with any time.
