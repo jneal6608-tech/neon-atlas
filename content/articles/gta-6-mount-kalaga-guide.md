@@ -106,6 +106,7 @@ faqs:
 | **Jump off the summit** | The tallest peak | A [base jump](article:gta-6-parachute-base-jumps) and a free parachute |
 | **Meet Bret** (Jason only) | **Killtelligence Provisions**, north Lummox | $500, a free SM-69 rifle and the [hunting jobs](article:gta-6-bret-target-decks-unique-animals) |
 | **Take the mushroom trip** | Orange shipping container, southeast shore of **Lake Tallaloko** | A [permanent stamina boost](article:gta-6-permanent-stat-boosts) |
+| **Open the Evergreen Cabin** | West shore of **Lake Tallaloko**, in the gated lakeside resort | The unique **Tallaloko Knife** and over $60,000 of jewelry: [code and steps](article:gta-6-easter-eggs#the-evergreen-cabin-code-7304-and-a-secret-room) |
 | **Climb the fire towers** | Around the mountain | The rangers' story: see [the Gliding Man](article:gta-6-easter-eggs) |
 | **Pick up a meteorite** | Smoking crater at **Hillside Campsite**, southwest of Dawson Dam | About $50, and a great photo |
 | **Get your aura read** | Scarlet Sun's stand, **Grayson** | A strange few minutes |

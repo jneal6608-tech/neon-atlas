@@ -202,7 +202,7 @@ Open the map and pick the **Robberies** tab (the money-bag icon). On our PS5 cop
 - **Drop-offs, vehicles:** contacts who pay for **stolen cars**, plus **Pay 'n' Sprays**.
 - **Drop-offs, goods:** a contact who takes stolen goods.
 
-Pick any entry to see the nearest ones on the map. Clearing the map fog early helps you find targets (see [reveal the full map](article:gta-6-reveal-full-map)).
+Pick any entry to see the nearest ones on the map. Clearing the map fog early helps you find targets (see [reveal the full map](article:gta-6-map-leonida-regions#map-fog-how-to-reveal-the-full-map-fast)).
 
 ## A stick-up on our PS5
 
