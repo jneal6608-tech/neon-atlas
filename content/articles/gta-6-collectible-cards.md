@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 Collectible Cards: All 18 Sets and How Many You Need"
 seoTitle: "GTA 6 Collectible Cards: All 18 Sets Explained"
-description: "All 18 collectible card sets in GTA 6 (480 cards), every location for the 12-card Backyard Wrestling set, the Delights Dancers cards, pawn shop prices and how many sets you need."
+description: "All 18 collectible card sets in GTA 6 (480 cards), where to find the Backyard Wrestling and Delights Dancers cards, pawn shop prices, and how many sets you need."
 answer: "GTA 6 has **480 collectible cards** in **18 sets** of 12 to 36 cards. You need **15 full sets** for **100%** and any **3 sets** for the **Don't Touch My Deck** trophy. The quickest set is **Backyard Wrestling** (12 cards, all locations below). You can sell a card at a **pawn shop** for about **$20 to over $1,000** and it still counts toward its set."
 category: guides
 status: published
