@@ -136,7 +136,7 @@ The second-smallest set. We list the 17 whose spots are certain; the missing one
 - **Indoors:** tables, counters, shelves, fridges and walls in houses, apartments, motels and break rooms.
 - **Outdoors:** porches, rooftops, bleachers, **yellow phone boxes** and **toolboxes**.
 - **Safes:** the odd one, like **Lexi Campbell** (gold) at Port Gellhorn's old drive-in. See [safe locations](article:gta-6-safe-locations).
-- **By town:** our street-by-street routes cover [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) (26 cards) and [Key Lento](article:gta-6-key-lento-collectibles).
+- **By town:** our street-by-street routes cover [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) (25 cards) and [Key Lento](article:gta-6-key-lento-collectibles).
 
 When you pick one up, a counter at the top right shows the set, for example "Los Santos Panic 1 / 24".
 

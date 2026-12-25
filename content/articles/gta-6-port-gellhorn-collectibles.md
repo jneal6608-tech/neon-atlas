@@ -1,8 +1,8 @@
 ---
 title: "GTA 6 Port Gellhorn Collectibles: Cards, Flamingos, Hoops and Secrets"
 seoTitle: "GTA 6 Port Gellhorn Collectibles & Secrets Guide"
-description: "GTA 6's Port Gellhorn collectibles by street: 26 cards, 10 flamingos, 6 hoops, style magazines, the bowling alley watch, safe codes, stunt jumps and secrets."
-answer: "Port Gellhorn holds **26 collectible cards** (3 of them at the **Starlet Motel**), **10 Cocaine Flamingos**, **6 basketball hoops**, **2 style magazines** and **1 WAiNK landmark**. The **Crowex Octane 'Orca'** watch (Jason) is in the **Kingpin Bowling** hideout, whose office safe is **0300**. The motel closes after **Chapter 2**, but its three cards each have a second spot elsewhere."
+description: "GTA 6's Port Gellhorn collectibles by street: 25 cards, 10 flamingos, 6 hoops, style magazines, the bowling alley watch, safe codes, stunt jumps and secrets."
+answer: "Port Gellhorn holds **25 collectible cards** (3 of them at the **Starlet Motel**), **10 Cocaine Flamingos**, **6 basketball hoops**, **2 style magazines** and **1 WAiNK landmark**. The **Crowex Octane 'Orca'** watch (Jason) is in the **Kingpin Bowling** hideout, whose office safe is **0300**. The motel closes after **Chapter 2**, but its three cards each have a second spot elsewhere."
 category: locations
 status: published
 publishedAt: '2026-12-13T23:54:00Z'
@@ -34,7 +34,7 @@ sources:
   - { type: reported, title: "Defeat Satan", url: "https://www.gtabase.com/gta-6/strangers/defeat-satan", publisher: "GTABase", accessed: 2026-12-24 }
   - { type: reported, title: "All GTA 6 Cocaine Flamingo Locations", url: "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/", publisher: "games.gg", accessed: 2026-12-24 }
 faqs:
-  - { q: "How many collectible cards are in Port Gellhorn in GTA 6?", a: "**26**: 23 around town plus 3 at the **Starlet Motel**. The **Officer XXX** card at Delights only appears from **Chapter 3**." }
+  - { q: "How many collectible cards are in Port Gellhorn in GTA 6?", a: "**25**: 22 around town plus 3 at the **Starlet Motel**. The **Officer XXX** card at Delights only appears from **Chapter 3**." }
   - { q: "What can you miss in Port Gellhorn?", a: "Only the pickups at the **Starlet Motel**, which you lose after **Chapter 2**. Its three cards (**Vicki**, **Victor Maravilla** and **Bryson Powers**) each have a second spot elsewhere, so nothing is gone for good." }
   - { q: "How many Cocaine Flamingos are in Port Gellhorn?", a: "**10**. Nine are along the main roads; the tenth is on a mud bank in the river at the town's northeast tip." }
   - { q: "Where is the luxury watch in Port Gellhorn?", a: "The **Crowex Octane 'Orca'** (a Jason watch) is inside the **Kingpin Bowling** hideout, on the round table in the room with the security monitors. The hideout's office safe uses code **0300**." }
@@ -43,10 +43,10 @@ faqs:
 updated: '2026-12-24'
 lastVerified: '2026-12-24'
 updateLog:
-  - { date: '2026-12-24', note: "Added a 26th card (Great Uncle Sam & President Blunt) and where to find the three Starlet Motel cards after Chapter 2. Tidied the route and the safe list." }
+  - { date: '2026-12-24', note: "Added where to find the three Starlet Motel cards after Chapter 2. Tidied the route and the safe list." }
   - { date: '2026-12-19', note: 'Re-checked the route. Added our own Collectible Cards screenshot and a by-type checklist of everything in town. Fixed where the Orca watch sits inside Kingpin Bowling (the monitor room, not the back office) and noted it is a Jason watch. Added the fourth stunt jump at the raceway just south of town.' }
 ---
-**Port Gellhorn is GTA 6's rundown industrial town in Kelly County, and it hides 26 collectible cards.** This guide sweeps it street by street, from the old trenches in the north to the trailer parks in the south. No story spoilers.
+**Port Gellhorn is GTA 6's rundown industrial town in Kelly County, and it hides 25 collectible cards.** This guide sweeps it street by street, from the old trenches in the north to the trailer parks in the south. No story spoilers.
 
 > [!CONFIRMED]
 > The **Crowex Octane 'Orca'** luxury watch is one of the three key valuables in the **Kingpin Bowling** hideout, with the **Gutterball Moreland 850** shotgun and the office safe (code **0300**). It is a **Jason** watch.
@@ -57,7 +57,7 @@ Most places in town, like the fences and garages, open as you progress the story
 
 | Type | In Port Gellhorn | Full guide |
 | --- | --- | --- |
-| **Collectible cards** | **26** (23 around town + 3 at the Starlet Motel) | [Collectible cards](article:gta-6-collectible-cards) |
+| **Collectible cards** | **25** (22 around town + 3 at the Starlet Motel) | [Collectible cards](article:gta-6-collectible-cards) |
 | **Books and comics** | **2** at the Starlet Motel | [Magazines and styles](article:gta-6-magazines-styles) |
 | **Style magazines** (scan with WAiNK) | **2** | [Magazines and styles](article:gta-6-magazines-styles) |
 | **Cocaine Flamingos** | **10** | [Cocaine Flamingos](article:gta-6-cocaine-flamingos) |
@@ -75,13 +75,13 @@ We built this from the route below, so you can see at a glance what's left. The 
 <!-- checklist -->
 | Findable | How many | Route # | How you collect it | Missable? |
 | --- | --- | --- | --- | --- |
-| **Collectible cards** (town) | 23 | 1, 2, 5, 10, 11, 14–17, 20, 21, 23–25, 28, 29, 32, 33, 36, 38–41 | Walk up and pick it up | **Officer XXX** (#39) only appears from **Chapter 3** |
-| **Collectible cards** (Starlet Motel) | 3 | 42–44 | Pick up | Only at the motel: each has a second spot (below) |
-| **Cocaine Flamingos** | 10 | 3, 12, 13, 19, 22, 27, 30, 35, 37 + the river mud bank | Shoot it until the counter pops | No |
-| **Basketball hoops** | 6 | 6–9, 26, 34 | Score one shot | No |
-| **Style magazines** | 2 | 4 (Lucia), 18 (Jason) | Scan with WAiNK as the right character | No |
-| **WAiNK landmark** | 1 | 31 | Scan with WAiNK | No |
-| **Books and comics** | 2 at the motel | 45, 46 | Examine it | These copies: before **Chapter 2** ends |
+| **Collectible cards** (town) | 22 | 1, 2, 5, 10, 13–16, 19, 20, 22–24, 27, 28, 31, 32, 35, 37–40 | Walk up and pick it up | **Officer XXX** (#38) only appears from **Chapter 3** |
+| **Collectible cards** (Starlet Motel) | 3 | 41–43 | Pick up | Only at the motel: each has a second spot (below) |
+| **Cocaine Flamingos** | 10 | 3, 11, 12, 18, 21, 26, 29, 34, 36 + the river mud bank | Shoot it until the counter pops | No |
+| **Basketball hoops** | 6 | 6–9, 25, 33 | Score one shot | No |
+| **Style magazines** | 2 | 4 (Lucia), 17 (Jason) | Scan with WAiNK as the right character | No |
+| **WAiNK landmark** | 1 | 30 | Scan with WAiNK | No |
+| **Books and comics** | 2 at the motel | 44, 45 | Examine it | These copies: before **Chapter 2** ends |
 | **Luxury watch** (Jason) | 1 | Kingpin Bowling (below) | Pick up while clearing the hideout | No |
 | **Stunt jumps** | 4 in town | Stunt jumps section | Land the jump | No |
 
@@ -109,55 +109,54 @@ Our own **Progress → Collections → Collectible Cards** screen, early in the 
 | 5 | Card: **Kelly** | Mobile home on the west side of Gellhorn Ave, in the bottom of the drawers |
 | 6–9 | **Basketball hoops** (4) | The **caged court** southwest along Gellhorn Ave |
 | 10 | Card: **Kyle Lewicki** | Same court, on the southernmost bleachers next to a backpack |
-| 11 | Card: **Great Uncle Sam & President Blunt** (white) | Blue-and-white trailer on **Washburn Ave**, on top of the washing machine |
-| 12 | **Cocaine Flamingo** | Blue house across from the court, among a yard of flamingos (one with a gnome). The rest are ordinary lawn ornaments, so keep shooting until the counter pops |
-| 13 | **Cocaine Flamingo** | Trailer park across from **La Cascara** motel, in front of a lone white building |
-| 14 | Card: **Bingo Johnson** (Los Santos Pounders) | Green-and-white trailer just south, on the fridge to your left as you enter |
-| 15 | Card: **Swallow** | Trailer with a giant satellite dish on the roof, on a shelf right of the door |
-| 16 | Card: **Julian Cruz** (Vice City Flamingos) | Red-and-white trailer by the road near La Cascara, on the shelf to the right |
-| 17 | Card: **Jada Watts** | Over the bridge on **Bastion St**: small bungalow behind the hexagon-shaped house, beside the bed |
-| 18 | Style magazine: **Platinum Undercut Mullet** (Jason) | Stilt house on **Ignatius Rd**: go up and round the walkway to the sun loungers |
-| 19 | **Cocaine Flamingo** | Next door, in the **empty swimming pool** |
-| 20 | Card: **Ayokunumi Kasimu** | Easternmost bleachers back along Gellhorn Ave, top row next to a backpack |
+| 11 | **Cocaine Flamingo** | Blue house across from the court, among a yard of flamingos (one with a gnome). The rest are ordinary lawn ornaments, so keep shooting until the counter pops |
+| 12 | **Cocaine Flamingo** | Trailer park across from **La Cascara** motel, in front of a lone white building |
+| 13 | Card: **Bingo Johnson** (Los Santos Pounders) | Green-and-white trailer just south, on the fridge to your left as you enter |
+| 14 | Card: **Swallow** | Trailer with a giant satellite dish on the roof, on a shelf right of the door |
+| 15 | Card: **Julian Cruz** (Vice City Flamingos) | Red-and-white trailer by the road near La Cascara, on the shelf to the right |
+| 16 | Card: **Jada Watts** | Over the bridge on **Bastion St**: small bungalow behind the hexagon-shaped house, beside the bed |
+| 17 | Style magazine: **Platinum Undercut Mullet** (Jason) | Stilt house on **Ignatius Rd**: go up and round the walkway to the sun loungers |
+| 18 | **Cocaine Flamingo** | Next door, in the **empty swimming pool** |
+| 19 | Card: **Ayokunumi Kasimu** | Easternmost bleachers back along Gellhorn Ave, top row next to a backpack |
 
 ### 3. US-9 (the drive-in down to the fun fair)
 
 <!-- checklist -->
 | # | What | Where exactly |
 | --- | --- | --- |
-| 21 | Card: **Lexi Campbell** | Graffiti-covered storage area under the old **drive-in** screen: open the safe in the control area |
-| 22 | **Cocaine Flamingo** | **Flea market** at the edge of the drive-in, behind a blue tarp |
-| 23 | Card: **Christian Freeman** | Climb the ladder at the **drive-in sign** on the I-404, by a chair and magazines |
-| 24 | Card: **Chrissie** (Nine1Nine Dancers) | Trailer off **Baywood Rd**, stuffed in the living-room armchair |
-| 25 | Card: **Side Effect** | The "Queen Lives" trailer further south, on the chest of drawers in the bedroom |
-| 26 | **Basketball hoop** | Trailer park on **Tanglewood Ln** |
-| 27 | **Cocaine Flamingo** | Tanglewood Ln, among the plants of a heavily decorated trailer |
-| 28 | Card: **Sammy Woodsworth** | **Glenwood Ave**, east of Sarena's Bargain Store: detached garage of the house with a "Beware the Dog" sign, on a small cabinet |
-| 29 | Card: **Zaria "RI RI" Luckett** | Abandoned train cars west of US-9: inside the yellow one |
-| 30 | **Cocaine Flamingo** | Small bungalow north of **Burnout Scooters** |
-| 31 | WAiNK landmark: **Gellhorn Fun Fair** | The big wheel at the fair east of Moses's garage, off **Orchard Ave** |
-| 32 | Card: **Right vs. Left** | Same fair, in the yellow bumper car with a gnome in it |
+| 20 | Card: **Lexi Campbell** | Graffiti-covered storage area under the old **drive-in** screen: open the safe in the control area |
+| 21 | **Cocaine Flamingo** | **Flea market** at the edge of the drive-in, behind a blue tarp |
+| 22 | Card: **Christian Freeman** | Climb the ladder at the **drive-in sign** on the I-404, by a chair and magazines |
+| 23 | Card: **Chrissie** (Nine1Nine Dancers) | Trailer off **Baywood Rd**, stuffed in the living-room armchair |
+| 24 | Card: **Side Effect** | The "Queen Lives" trailer further south, on the chest of drawers in the bedroom |
+| 25 | **Basketball hoop** | Trailer park on **Tanglewood Ln** |
+| 26 | **Cocaine Flamingo** | Tanglewood Ln, among the plants of a heavily decorated trailer |
+| 27 | Card: **Sammy Woodsworth** | **Glenwood Ave**, east of Sarena's Bargain Store: detached garage of the house with a "Beware the Dog" sign, on a small cabinet |
+| 28 | Card: **Zaria "RI RI" Luckett** | Abandoned train cars west of US-9: inside the yellow one |
+| 29 | **Cocaine Flamingo** | Small bungalow north of **Burnout Scooters** |
+| 30 | WAiNK landmark: **Gellhorn Fun Fair** | The big wheel at the fair east of Moses's garage, off **Orchard Ave** |
+| 31 | Card: **Right vs. Left** | Same fair, in the yellow bumper car with a gnome in it |
 
 ### 4. Orchard Ave (south tip)
 
 <!-- checklist -->
 | # | What | Where exactly |
 | --- | --- | --- |
-| 33 | Card: **Demario Richardson** | Back garage door of **Buck's Jewelry & Pawn**, on the shelf to the right |
-| 34 | **Basketball hoop** | Blue house with a backyard pool, further south |
-| 35 | **Cocaine Flamingo** | Last house before **Dirt Merchants**, by the front door |
-| 36 | Card: **General Surgeon** | Green mobile home just south of Dirt Merchants, at the very tip of town: on the fridge |
+| 32 | Card: **Demario Richardson** | Back garage door of **Buck's Jewelry & Pawn**, on the shelf to the right |
+| 33 | **Basketball hoop** | Blue house with a backyard pool, further south |
+| 34 | **Cocaine Flamingo** | Last house before **Dirt Merchants**, by the front door |
+| 35 | Card: **General Surgeon** | Green mobile home just south of Dirt Merchants, at the very tip of town: on the fridge |
 
 ### 5. I-404 (east side)
 
 <!-- checklist -->
 | # | What | Where exactly |
 | --- | --- | --- |
-| 37 | **Cocaine Flamingo** | **Avery Inn**, by the payphone in front of the office |
-| 38 | Card: **Harley** | **Delights** club across the road: a booth on the east wall under a "Thirst Trap Thursdays" poster |
-| 39 | Card: **Officer XXX** | Delights' toilet by the bar, near the sink. Only there from **Chapter 3** |
-| 40 | Card: **Beck R. Heffer** | **Powell's Construction & Lumber Supply**: break into the office off the left corridor, on the corkboard |
-| 41 | Card: **President Blunt** (red) | Top of the **"Plok Made Me Do It"** billboard further south, by a backpack |
+| 36 | **Cocaine Flamingo** | **Avery Inn**, by the payphone in front of the office |
+| 37 | Card: **Harley** | **Delights** club across the road: a booth on the east wall under a "Thirst Trap Thursdays" poster |
+| 38 | Card: **Officer XXX** | Delights' toilet by the bar, near the sink. Only there from **Chapter 3** |
+| 39 | Card: **Beck R. Heffer** | **Powell's Construction & Lumber Supply**: break into the office off the left corridor, on the corkboard |
+| 40 | Card: **President Blunt** (red) | Top of the **"Plok Made Me Do It"** billboard further south, by a backpack |
 
 ### 6. Starlet Motel: before Chapter 2 ends
 
@@ -166,11 +165,11 @@ The motel is your base in **Chapter 2** and you lose it when the chapter ends. S
 <!-- checklist -->
 | # | What | Where exactly |
 | --- | --- | --- |
-| 42 | Card: **Vicki** (Delights Dancers) | Reception bathroom floor, by the toilet |
-| 43 | Card: **Victor Maravilla** | On the kitchen fridge |
-| 44 | Card: **Bryson Powers** | On a washing machine in the laundry room |
-| 45 | Book: **Help Me Help You Help Me** | Reception desk |
-| 46 | Comic: **Children of Wizard Wang** | Cafeteria counter, by the radio (another copy turns up in Stockyard from Chapter 3) |
+| 41 | Card: **Vicki** (Delights Dancers) | Reception bathroom floor, by the toilet |
+| 42 | Card: **Victor Maravilla** | On the kitchen fridge |
+| 43 | Card: **Bryson Powers** | On a washing machine in the laundry room |
+| 44 | Book: **Help Me Help You Help Me** | Reception desk |
+| 45 | Comic: **Children of Wizard Wang** | Cafeteria counter, by the radio (another copy turns up in Stockyard from Chapter 3) |
 
 **Missed the motel?** The three cards aren't gone for good. Each one counts from its second spot too:
 
