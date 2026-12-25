@@ -998,6 +998,114 @@
    "openQuestions": "Read the guide and find two more sources.",
    "added": "2026-12-24",
    "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "finless-sharks-wetman-bay",
+   "name": "Finless sharks on a sandbar",
+   "kind": "hidden-area",
+   "where": "Sandbar in Wetman Bay, Mariana County.",
+   "when": "Not known.",
+   "how": "-",
+   "whatYouSee": "Beached boats, a campsite and dead sharks with no fins.",
+   "videos": [
+    {
+     "id": "oDc-NFGLtqQ",
+     "channel": "",
+     "start": "3:06",
+     "end": "4:19",
+     "what": "Finless sharks on a sandbar"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=oDc-NFGLtqQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "outlaws-cabin-bonanza",
+   "name": "Outlaw's Cabin and its cellar",
+   "kind": "hidden-area",
+   "where": "Near Bonanza, East Lummox County.",
+   "when": "Not known.",
+   "how": "-",
+   "whatYouSee": "Run-down cabin with a memorial plaque, an outdoor cellar entrance and an indoor fireplace.",
+   "videos": [
+    {
+     "id": "oDc-NFGLtqQ",
+     "channel": "",
+     "start": "4:20",
+     "end": "6:04",
+     "what": "Outlaw's Cabin and its cellar"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=oDc-NFGLtqQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "pelican-valley-research-site",
+   "name": "Abandoned research facility in the swamp",
+   "kind": "hidden-area",
+   "where": "Pelican Valley, Grassrivers, Mariana County.",
+   "when": "Not known.",
+   "how": "-",
+   "whatYouSee": "Lab buildings, a shipping container, a safe and a boathouse.",
+   "videos": [
+    {
+     "id": "oDc-NFGLtqQ",
+     "channel": "",
+     "start": "0:26",
+     "end": "3:05",
+     "what": "Abandoned research facility in the swamp"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=oDc-NFGLtqQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "grayson-burning-houses",
+   "name": "Burning cabin and house near Grayson",
+   "kind": "hidden-area",
+   "where": "By San Malo Bay, Grayson, Lummox County.",
+   "when": "Not known.",
+   "how": "-",
+   "whatYouSee": "A burning hillside cabin, a house on fire and a burning wreck; may be a random event.",
+   "videos": [
+    {
+     "id": "oDc-NFGLtqQ",
+     "channel": "",
+     "start": "6:05",
+     "end": "7:39",
+     "what": "Burning cabin and house near Grayson"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=oDc-NFGLtqQ"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-underground-hidden-places",
+   "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24"
   }
  ]
 }

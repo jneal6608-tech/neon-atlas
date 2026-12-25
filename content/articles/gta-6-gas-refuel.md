@@ -105,8 +105,7 @@ faqs:
   - q: Why can't I use the gas pump in GTA 6?
     a: >-
       You're usually too far from the pump, or in a vehicle that can't use it.
-      Stay in the driver's seat, park right beside the pump and wait for
-      **Services**. Electric cars need a charger, and boats, planes and
+      Park right beside the pump and wait for **Services**. Electric cars need a charger, and boats, planes and
       helicopters can't refuel at all.
   - q: How do you check your gas in GTA 6?
     a: >-
@@ -190,8 +189,7 @@ Ours, at a **RON** station, said **Refuel ($24)** and **Repair ($1,048)** for a 
 
 | Problem | Fix |
 | --- | --- |
-| **No Services prompt** | Move closer. Stop right beside a pump, not at the edge of the lot, and **stay in the driver's seat** |
-| **You're standing at the pump on foot** | Get back in. The menu opens from inside the vehicle |
+| **No Services prompt** | Move closer. Stop **right beside a pump**, not at the edge of the lot, and wait for the prompt |
 | **You picked Refuel but nothing filled** | Choosing it only starts the scene. **Hold R2** (RT) until it's done |
 | **It stopped halfway** | You let go of the button. Open **Services** again and hold it all the way |
 | **You're in an electric car** | Pumps do nothing for it. Go to an **Electric Charger** |
@@ -226,7 +224,7 @@ Ours, at a **RON** station, said **Refuel ($24)** and **Repair ($1,048)** for a 
 | | Little Cuba | Ron |
 | | Southside | Xero, Ron |
 | | Crosstown | Globe Oil, Xero, Vargo's Gas |
-| | Rockridge | Xero; Emilio's Auto Center is between here and Crosstown |
+| | Rockridge | Xero |
 | | La Perle | Xero, Arrow |
 | | Decor District | Arrow |
 | | Bayside | Ron |
@@ -234,6 +232,7 @@ Ours, at a **RON** station, said **Refuel ($24)** and **Repair ($1,048)** for a 
 | | Ocean Beach | LTD |
 | | Tequesta | Xero |
 | | West Vice-Dale County | 247 Gas |
+| | Elsewhere in Vice City | Emilio's Auto Center |
 | **Kelly** (12) | Port Gellhorn | Arrow, Alpha (across from the **Starlet Motel**), Eager Beaver Gas, Oyster Point Gas Stop |
 | | Ambrosia | Xero, Jackson's Tire Co., Vortex & Percy's General Store |
 | | Emerald Springs | 247 Gas, Emerald Springs Country Store |
@@ -296,7 +295,7 @@ A **jerry can won't help**: it only pours gas for starting fires, and it doesn't
 
 - **Swap** to another boat or aircraft before yours runs out. See [boats and jet skis](article:gta-6-boats-jet-skis) and [planes and helicopters](article:gta-6-planes-helicopters).
 - **Save and reload.** Jason's own boat goes back to its dock with a full tank.
-- **In the air, land early.** An aircraft with no fuel falls, so carry a [parachute](article:gta-6-parachute-base-jumps).
+- **In the air, land early,** while you still have fuel to choose where. Carry a [parachute](article:gta-6-parachute-base-jumps) just in case.
 
 ## Can you turn gas off?
 
