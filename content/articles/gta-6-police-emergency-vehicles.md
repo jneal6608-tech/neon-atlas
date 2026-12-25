@@ -142,7 +142,7 @@ Look for a **shield** icon on the map, or turn on the **Police Stations** filter
 
 There are more police markers on the map than these: coast guard stations, a prison and ranger posts share the filter.
 
-**Fire stations:** the easiest one to describe is **Vice-Dale County Fire Rescue Station 35** in **Port Vice City**, where a fire truck stands beside hoop 32 in our [basketball hoops](article:gta-6-basketball-hoops) guide, so you can do both in one stop.
+**Fire stations:** the easiest one to describe is **Vice-Dale County Fire Rescue Station 35** in **Port Vice City**, where a fire truck stands beside the hoop between the garage doors (see [basketball hoops](article:gta-6-basketball-hoops)), so you can do both in one stop.
 
 ## How to steal a police car or ambulance
 

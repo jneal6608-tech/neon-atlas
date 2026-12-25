@@ -247,6 +247,7 @@ Our own game lists an eighth name under **Progress → Collections → Kenton's 
 | **Free guns** | The **Drug Mule KZ-59** rifle lies by a sunken speedboat off **Riquezas Keys** | [Free unique weapons](article:gta-6-free-unique-weapons) |
 | **Meteorites** | **Five** in the flooded cave at **Selkie Hole**, Emerald Springs, about **$50** each | [Meteorites](article:gta-6-easter-eggs) |
 | **A sunken yacht safe** | A **luxury watch** in a safe off Capri | [Luxury watches](article:gta-6-luxury-watches) |
+| **BURG research facility** | An email that helps open the **Evergreen Cabin**, with a unique knife and over $60,000 of jewelry | [Evergreen Cabin steps](article:gta-6-easter-eggs#the-evergreen-cabin-code-7304-and-a-secret-room) |
 | **The kraken** | A huge easter egg on the sea floor off Vice City | [Kraken](article:gta-6-kraken) |
 
 Prefer staying dry? Try [fishing](article:gta-6-fishing). More ideas: [things to do](article:gta-6-things-to-do).
