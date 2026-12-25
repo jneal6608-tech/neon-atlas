@@ -107,7 +107,7 @@ lastVerified: '2026-12-24'
 
 ## Where to customize cars
 
-Open the map and pick the **Vehicles** tab (the car icon), then **Mod Shops**. Shops show up as you uncover the map. While you're driving, a **blue wrench** marks the shop that specializes in your car. That's the one to pick, because it has the **full catalogue** for it; any other shop sells you the basics.
+Open the map and pick the **Vehicles** tab (the car icon), then **Mod Shops**. Shops show up as you uncover the map. While you're driving, the map's Mod Shops list also marks the shop that **specializes in your current vehicle**. That's the one to pick, because it has the **full catalogue** for it; any other shop sells you the basics.
 
 ![GTA 6 map Vehicles tab listing Mod Shops, Pay 'n' Sprays, Gas Stations, Car Washes, Electric Chargers, Garages, car drop-offs, and transport: Bus Stops, Train Stations, Ferry Terminals](/assets/uploads/gta-6-map-vehicles-filter.jpg)
 
@@ -208,7 +208,7 @@ Part prices depend on the car, so check yours on the menu. These are the fixed p
 | **Remove Livery & Stickers** | **$50** (our Growler) |
 | **Repair at a Pay 'n' Spray** | **$1,100** on our badly dented Growler; it rises with the damage |
 
-**Two ways to pay less:** [GTA+](article:gta-6-free-month-gta-plus-redeem) members get **10% off** at select mod shops, and reaching **$500,000** in BuckMe's **Family Savings** gives **10% off liveries**.
+**Two ways to pay less:** [GTA+](article:gta-6-free-month-gta-plus-redeem) members get **10% off** at select mod shops, and BuckMe's **Premium** account gives **10% off liveries**. The game upgrades you to Premium for free at the start of **Chapter 4**, so don't lock money in Family Savings just for this.
 
 **Paying:** some of the biggest upgrades need a [BuckMe bank account](article:gta-6-buckme-bank), not just cash in your pocket.
 

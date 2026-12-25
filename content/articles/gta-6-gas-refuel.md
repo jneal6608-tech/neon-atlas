@@ -21,7 +21,8 @@ related:
   - gta-6-controls-ps5-xbox
   - gta-6-fast-travel
 sources:
-  - { type: reported, title: "GTA 6 Refuel: Boats, Planes and the Jerry Can", url: "https://www.gamebrief.net/gta-6/gta-6-fuel-refuel-jerry-can", publisher: "GameBrief", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 How to Refuel a Boat: Fuel Workaround and What Fails", url: "https://www.theclick.gg/?p=126364", publisher: "TheClick.gg", accessed: 2026-12-25 }
+  - { type: reported, title: "GTA 6 Fuel: How to Refuel, Charge and Repair", url: "https://timesaver.gg/blog/gta-6-fuel", publisher: "Timesaver", accessed: 2026-12-25 }
   - { type: reported, title: "How to Push a Car in GTA 6: Controls and Tips", url: "https://beebom.com/how-to-push-car-gta-6/", publisher: "Beebom", accessed: 2026-12-24 }
   - { type: reported, title: "Can You Refuel Boats, Planes, and Helicopters in GTA 6?", url: "https://www.gtabase.com/gta-6/articles/can-you-refuel-boats-planes-and-helicopters-in-gta-6", publisher: "GTABase", accessed: 2026-12-24 }
   - { type: reported, title: "How to Refuel Your Car in GTA 6", url: "https://bloxodes.com/articles/gta-6-how-to-refuel-car", publisher: "Bloxodes", accessed: 2026-12-24 }

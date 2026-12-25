@@ -99,6 +99,10 @@ Most of these are in the southern half of the map, close to where you start. Bri
 
 Tick them off as you go. Guns that come from story missions aren't listed here, so nothing is spoiled.
 
+![GTA 6 Progress → Weapons menu, from our own game: tabs for Guns, Melee, Explosives and Variants, with locked weapons shown as padlocks](/assets/uploads/gta-6-progress-weapons-guns.jpg)
+
+*From our own game (PS5): in **Progress → Weapons**, unique weapons have their own **Variants** tab, last in the row after Guns, Melee and Explosives. A padlock marks one you haven't unlocked yet.*
+
 ### South: the Keys, Grassrivers and Hamlet (Mariana and south Vice-Dale)
 
 <!-- checklist -->

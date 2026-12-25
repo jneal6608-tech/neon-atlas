@@ -61,7 +61,7 @@ lastVerified: '2026-12-24'
 
 **Only a made basket counts.** Missing does nothing, and each hoop counts **once**: scoring again at a hoop you've done adds nothing.
 
-Both Jason and Lucia can play. If you bring your partner along, only the character you control shoots; the other watches and chips in a comment now and then. Each basket also adds about **2%** to your **Focus** stat, for up to five baskets every 30 real minutes. More on stats: [gyms, Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
+Both Jason and Lucia can play. If you bring your partner along, only the character you control shoots; the other watches and chips in a comment now and then. Each basket also raises your **Focus** stat a little. More on stats: [gyms, Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
 
 ## Where your progress shows
 
