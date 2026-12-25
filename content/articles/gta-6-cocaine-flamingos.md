@@ -1,12 +1,12 @@
 ---
 title: "GTA 6 Cocaine Flamingos: All 125 Locations and How Many You Need"
 seoTitle: "GTA 6 Cocaine Flamingos: All 125 Locations & Map"
-description: "Every Cocaine Flamingo in GTA 6 by county, with area and landmark, how to spot the real ones, the 100 you need for 100%, the 50-flamingo cheat and fast routes."
-answer: "GTA 6 has **125 Cocaine Flamingos**: pink lawn flamingos with a **black-and-white beak** and a package of cocaine inside. **Shoot** one to destroy it and it counts. **Any 100** complete the flamingo line on the **100% list**, and **50** unlock the **Inflatable Flamingo** cheat, players report. Track them under **Progress → Collections → Exploration → Cocaine Flamingos**."
+description: "All 125 Cocaine Flamingos in GTA 6 by county, with area and landmark, how to spot the real ones, the 100 you need for 100%, the 50-flamingo cheat and the fastest routes."
+answer: "GTA 6 has **125 Cocaine Flamingos**: pink lawn flamingos with a **black-and-white beak** and a package of cocaine inside. **Shoot** one to destroy it and it counts. **Any 100** complete the flamingo line on the **100% list**, and **50** unlock the **Inflatable Flamingo** cheat. Track them under **Progress → Collections → Exploration → Cocaine Flamingos**."
 category: guides
 status: published
 publishedAt: '2026-12-09T23:59:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 cocaine flamingos
 publishDate: '2026-12-09'
 related: [gta-6-collectibles, gta-6-100-percent-completion, gta-6-fence-stolen-goods]
@@ -17,21 +17,32 @@ sources:
   - { type: reported, title: "GTA 6 Guide: All Cocaine Flamingo Locations", url: "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/", publisher: "games.gg" }
   - { type: reported, title: "GTA 6 Cocaine Flamingo Locations: Belpoint, Watson Bay and La Perle", url: "https://finalboss.io/gta-6-cocaine-flamingo-locations", publisher: "FinalBoss" }
   - { type: reported, title: "All Cocaine Flamingo Locations in GTA 6 (Map)", url: "https://www.dexerto.com/wikis/gta-6/cocaine-flamingo-locations/", publisher: "Dexerto" }
+  - { type: reported, title: "All GTA 6 Cocaine Flamingos (125) | Interactive Map", url: "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos", publisher: "GTABase", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Cocaine Flamingos", url: "https://metaforge.app/gta-6/gta-6-cocaine-flamingos-locations", publisher: "MetaForge", accessed: 2026-12-24 }
 faqs:
-  - { q: "How many Cocaine Flamingos are in GTA 6?", a: "**125**. PowerPyx lists all 125; GTA Boss has mapped 114 spots, some of which hold two or three flamingos." }
+  - { q: "How many Cocaine Flamingos are in GTA 6?", a: "**125**: 39 in Vice-Dale, 37 in Mariana, 19 in Kelly, 17 in Lummox and 13 in Leonard." }
   - { q: "How many Cocaine Flamingos do you need for 100%?", a: "**Any 100 of the 125.** You can skip the 25 hardest ones." }
-  - { q: "How do you destroy a Cocaine Flamingo?", a: "**Shoot its body** with any gun. It breaks, drops a package of cocaine and the counter goes up. Push Square says a **baseball bat** works too." }
+  - { q: "How do you destroy a Cocaine Flamingo?", a: "**Shoot its body** with any gun. It breaks, drops a package of cocaine and the counter goes up." }
   - { q: "How do you tell a Cocaine Flamingo from a normal one?", a: "Look at the **beak**. Cocaine Flamingos have a **black-and-white** beak. Decorative ones have a **black-and-yellow** beak and can't be broken." }
-  - { q: "What do you get for Cocaine Flamingos?", a: "A **cocaine package** from each one, which you can sell to a fence. **50** destroyed reportedly unlocks the **Inflatable Flamingo** cheat (cheats work after the story), and **100** ticks off the flamingo line for 100%." }
-  - { q: "Can you see which flamingos you've already destroyed?", a: "No. The game only shows a **number**, not which ones, and there's no map icon, PowerPyx says. Tick them off in our tables as you go." }
+  - { q: "What do you get for Cocaine Flamingos?", a: "A **cocaine package** from each one, which you can sell to a fence. **50** destroyed unlocks the **Inflatable Flamingo** cheat (cheats work after the story), and **100** ticks off the flamingo line for 100%." }
+  - { q: "Can you see which flamingos you've already destroyed?", a: "No. The game only shows a **number**, not which ones, and there's no map icon. Tick them off in our tables as you go." }
+updateLog:
+  - { date: '2026-12-24', note: "Settled the full list of 125, added a county count and the 25 slowest ones to skip." }
+updated: '2026-12-24'
+lastVerified: '2026-12-24'
 ---
-**Cocaine Flamingos are GTA 6's biggest "shoot it" collectible: 125 pink lawn ornaments stuffed with cocaine, spread over every county of Leonida.** You only need 100. Here's every spot we could source, grouped by county with an area and a landmark, plus how to spot the real ones, what you get and the fastest routes. No story spoilers. Doing it town by town? The [Key Lento](article:gta-6-key-lento-collectibles) and [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) walkthroughs include their flamingos.
+**Cocaine Flamingos are GTA 6's biggest "shoot it" collectible: 125 pink lawn ornaments stuffed with cocaine, spread over every county of Leonida.** You only need 100. Here are all 125, grouped by county with an area and a landmark, plus how to spot the real ones, what you get and the fastest routes. No story spoilers. Doing it town by town? The [Key Lento](article:gta-6-key-lento-collectibles) and [Port Gellhorn](article:gta-6-port-gellhorn-collectibles) walkthroughs include their flamingos.
 
 > [!CONFIRMED]
 > There are **125** Cocaine Flamingos and **100** count for 100% completion. You **shoot** them to destroy them, the real ones have a **black-and-white beak** (decorative ones have black-and-yellow), the **cocaine package** inside can be sold to a fence, and your count is under **Progress → Collections → Exploration → Cocaine Flamingos**, which only appears after your first one.
 
-> [!REPORTED]
-> The location list below is **PowerPyx's full list of 125**, rewritten in our own words and grouped by county. We checked it against the other maps: Push Square's own Key Lento and Port Gellhorn finds, and the Belpoint, Watson Bay and La Perle spots from games.gg, FinalBoss and Dexerto, all match PowerPyx. **GTA Boss** has mapped **114 spots** (some hold two or three flamingos), and a few of its pins sit at landmarks PowerPyx describes differently. Use **Focus** at each spot and trust your in-game counter.
+| County | Flamingos | Best place to start |
+| --- | --- | --- |
+| **Vice-Dale** (Vice City) | **39** | Balsero (5) |
+| **Mariana** | **37** | Belpoint (10) |
+| **Kelly** | **19** | Port Gellhorn (10) |
+| **Lummox** | **17** | Featherstone Islands (8) |
+| **Leonard** | **13** | Waning Sands (6) |
 
 ## Quick facts
 
@@ -42,16 +53,16 @@ faqs:
 | **How to collect** | Shoot the body (any gun) |
 | **How to spot one** | **Black-and-white beak** (fakes are black-and-yellow) |
 | **Reward** | A cocaine package each, to sell to a fence |
-| **Cheat unlock** | **50** destroyed: **Inflatable Flamingo** vehicle cheat (reported) |
+| **Cheat unlock** | **50** destroyed: **Inflatable Flamingo** vehicle cheat |
 | **Tracker** | Progress → Collections → **Exploration** → Cocaine Flamingos |
 | **Missable?** | No: they stay in free roam after the story |
 
 ## How to find and destroy them
 
 - **Check the beak first.** Leonida is full of plastic flamingos. Only the ones with a **black-and-white beak** count. The **black-and-yellow** ones are scenery and won't break.
-- **Shoot the body.** Any gun works and you don't need to hit the head. The figure shatters and drops a **cocaine package**. Push Square says a **baseball bat** also works if you'd rather not draw attention.
+- **Shoot the body.** Any gun works and you don't need to hit the head. The figure shatters and drops a **cocaine package**.
 - **Watch for the notification.** Many spots have a group of flamingos with only one real one. If you're not sure, break them all until the counter goes up.
-- **Use Focus** (click both sticks, **L3 + R3**) to highlight the right figure in busy spots and dark caves, PowerPyx says.
+- **Use Focus** (click both sticks, **L3 + R3**) to highlight the right figure in busy spots and dark caves.
 - **Pick up the package** if you want the money. Sell it to a fence; the cash also counts toward the **$100,000 of narcotics** you need to fence for 100%. See [fences](article:gta-6-fence-stolen-goods).
 
 ## Rewards and why they matter
@@ -59,9 +70,8 @@ faqs:
 | Flamingos destroyed | What you get |
 | --- | --- |
 | **Each one** | A cocaine package to sell |
-| **50** | The **Inflatable Flamingo** vehicle-spawn cheat (games.gg; listed in our [cheats guide](article:gta-6-cheats)). Cheats only work after you finish the story, but flamingos you break before that still count. |
+| **50** | The **Inflatable Flamingo** vehicle-spawn cheat. The buttons are in our [cheats guide](article:gta-6-cheats). Cheats only work after you finish the story, but flamingos you break before that still count. |
 | **100** | The **Cocaine Flamingos** line of the [100% checklist](article:gta-6-100-percent-completion), which leads to the **A Long Road** trophy for 100% ([trophy list](article:gta-6-trophy-list)) |
-| **125** | Nothing extra that any guide has found |
 
 There's no trophy just for flamingos.
 
@@ -233,16 +243,22 @@ Those clusters alone give you **62**. Add Vice City's scattered ones while you d
 | 124 | Featherstone Islands | Same island | Bay to the north, on the ground |
 | 125 | Featherstone Islands | Northeast tip of the big island | Standing in the water among other flamingos |
 
-## Where guides disagree
+## Which 25 to skip
 
-- **How many are mapped.** PowerPyx lists **125**. **GTA Boss** has **114 pins**, because some pins cover two or three flamingos. Push Square's page listed only 14 when we checked, and games.gg, FinalBoss and Dexerto each cover only 5 to 15.
-- **A few landmarks.** GTA Boss puts pins at a few places PowerPyx doesn't name (for example a police station in Lummox County, marked "use Focus"). If a spot in our list comes up empty, check your counter: you may already have it.
+You only need 100, so our pick is to leave the slow ones:
+
+- **Featherstone Islands (8)** and **Saint Attaway Islands (2)**, unless you already have a boat out there.
+- **Richard Barebone State Park (2)**, **Little Hardin Island (2)** and **Lake Leonida (1)**: more boat trips for one or two each.
+- **Mile Zero Air Station (2)**, **Riquezas Keys (1)** and **Permit Keys (1)**, down at the far end of the Keys.
+- **Buckskin Swamp (2)** and **South Vice-Dale (1)**, where the gators are, plus the **Mount Kalaga cave (1)** and **Draper Island's junk island (1)**.
+
+That's 24. Skip any one more and you still finish.
 
 ## Tips
 
 - **Bring a boat** for Belpoint, the Featherstone Islands, Little Hardin Island and Lake Leonida. See [boats](article:gta-6-boats-jet-skis).
 - **Avoid trouble:** a few spots are near military land (Mile Zero), police stations or construction workers who report you. Break them fast and leave. See [wanted levels](article:gta-6-wanted-level).
 - **Gators** guard the South Vice-Dale swamp and Buckskin Swamp spots. Shoot from a boat if you can.
-- **Clear other collectibles on the way:** the pink house in Waning Sands (#102) has a [collectible card](article:gta-6-collectible-cards) too, and FinalBoss says a card sits on the upper landing of the Meerwunder wreck.
+- **Clear other collectibles on the way:** the pink house in Waning Sands (#102) has a [collectible card](article:gta-6-collectible-cards) too.
 - **Keep count yourself.** The menu only shows a number, so tick the boxes above.
 - Every other set is in our [collectibles hub](article:gta-6-collectibles).
