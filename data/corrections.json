@@ -3577,6 +3577,807 @@
     "GTA Boss",
     "FinalBoss"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-police-emergency-vehicles",
+   "claim": "Number of police stations",
+   "was": "14 stations, Capri missing",
+   "now": "A list of named stations including Capri, with a note that more markers share the filter",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "GTA Boss",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-police-emergency-vehicles",
+   "claim": "Valiant Tempesta location",
+   "was": "Sources differ: Washington Beach or Vice Beach",
+   "now": "Washington Beach (which is part of Vice Beach), by the Vice Museum of Art",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "PowerPyx",
+    "Power Up Gaming",
+    "AlcastHQ"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-key-lento-collectibles",
+   "claim": "Key Lento basketball hoops",
+   "was": "8",
+   "now": "9 (adds the court in the Key Lento Public Park)",
+   "how": "agreement",
+   "wrongSources": [
+    "Push Square (partial list)"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "The Click",
+    "Gfinity"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-key-lento-collectibles",
+   "claim": "Key Lento luxury watches",
+   "was": "1",
+   "now": "2 (Novak Laurent Alcazar and B&G Ark Royal Quantum, matching our luxury watches page)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Beebom",
+    "GTA Boss",
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-key-lento-collectibles",
+   "claim": "Key Lento reads",
+   "was": "9",
+   "now": "8 (Trigger Happy copy unproven)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Push Square",
+    "PowerPyx",
+    "GTA Boss"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-waxman-island-emerus",
+   "claim": "Nitrous on the Purple Drank Emerus",
+   "was": "Reported by two guides",
+   "now": "Comes with nitrous fitted",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Game Rant",
+    "Sportskeeda",
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-port-gellhorn-collectibles",
+   "claim": "Are the Starlet Motel cards missable",
+   "was": "Take them before Chapter 2 ends or lose them",
+   "now": "Each has a second spot: Southside roof, Ambrosia dugout, Vice Beach lifeguard hut",
+   "how": "agreement",
+   "wrongSources": [
+    "Gfinity (Vicki)"
+   ],
+   "rightSources": [
+    "Push Square",
+    "The Click",
+    "PowerPyx",
+    "FinalBoss"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-port-gellhorn-collectibles",
+   "claim": "Stunt jumps in town",
+   "was": "3",
+   "now": "4 (Gellhorn Roadworks West added, already on our stunt jumps page)",
+   "how": "own confirmed page",
+   "wrongSources": [
+    "Push Square"
+   ],
+   "rightSources": [
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-collectible-cards",
+   "claim": "Vicki card after Chapter 2",
+   "was": "Can't be found after Chapter 2",
+   "now": "Also on a Southside roof (SW 10th Ave and SW 11th St)",
+   "how": "agreement",
+   "wrongSources": [
+    "Gfinity's note, KeenGamer"
+   ],
+   "rightSources": [
+    "Push Square",
+    "The Click",
+    "Gfinity's own location"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-basketball-hoops",
+   "claim": "Fire Rescue station hoop location",
+   "was": "listed only as Vice-Dale County",
+   "now": "Fire Rescue Station 35 is in Port Vice City",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "The Click",
+    "PowerPyx"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-basketball-hoops",
+   "claim": "Three-hoop rooftop courts",
+   "was": "stairwell or helicopter",
+   "now": "outside staircase; helicopter not needed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "The Click",
+    "PowerPyx"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-trains-buses-ferries",
+   "claim": "Public transport price and button table",
+   "was": "Two guides' numbers side by side",
+   "now": "Removed; the game shows the price before you confirm",
+   "how": "removed",
+   "wrongSources": [
+    "Game Rant",
+    "Gfinity"
+   ],
+   "rightSources": []
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-safe-locations",
+   "claim": "Palmer Fishing Warehouse code",
+   "was": "1886 or 1887",
+   "now": "1886",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "games.gg",
+    "AlcastHQ",
+    "TechWiser",
+    "SVG",
+    "Dexerto"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-safe-locations",
+   "claim": "Saber Shipping Facility code",
+   "was": "1122 (AlcastHQ adds 1965 if it fails)",
+   "now": "1122",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "AlcastHQ",
+    "TechWiser",
+    "Dexerto"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-safe-locations",
+   "claim": "Deserted house in Emerald Springs",
+   "was": "23554 (one map)",
+   "now": "23554",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "TechWiser",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-safe-locations",
+   "claim": "Bayside liquor store (Stormy's) safe",
+   "was": "7869, one map only",
+   "now": "7869",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "AlcastHQ",
+    "TechWiser"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-motorcycles",
+   "claim": "Alvino V1 location",
+   "was": "Can spawn outside Chuck's Tackle and Bait at night",
+   "now": "Removed: no fixed spot",
+   "how": "disagreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-motorcycles",
+   "claim": "Fastest regular bike",
+   "was": "Noted that one list ranks the Alvino V1 first",
+   "now": "SFB 1000 (7.1)",
+   "how": "agreement",
+   "wrongSources": [
+    "Dexerto"
+   ],
+   "rightSources": [
+    "games.gg",
+    "AlcastHQ",
+    "GTA Boss",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-all-cars-list",
+   "claim": "Off-road class",
+   "was": "9 names, incl. Bison 900 '95 Monster",
+   "now": "8; the Monster is not a base model",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "Dexerto",
+    "games.gg (count)"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-all-cars-list",
+   "claim": "Trucks",
+   "was": "12 incl. Phantom 1776",
+   "now": "11",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "PowerPyx count",
+    "Dexerto",
+    "games.gg count"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-all-cars-list",
+   "claim": "Utility",
+   "was": "10 incl. Tow Truck",
+   "now": "9",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "games.gg count",
+    "Dexerto"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-all-cars-list",
+   "claim": "Emergency",
+   "was": "23 police and rescue versions listed",
+   "now": "The game's 7",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "Dexerto",
+    "games.gg count"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-all-cars-list",
+   "claim": "Transport",
+   "was": "9 incl. five taxis; Declasse Rental Bus",
+   "now": "6 incl. Seacab and one Taxi; Brute Rental Bus",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "Dexerto",
+    "games.gg count"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-physical-copy-no-disc",
+   "claim": "Vice City Collection price",
+   "was": "$399.99 / £349.99, Push Square reports",
+   "now": "$399.99 / £349.99, stated plainly",
+   "how": "rockstar",
+   "wrongSources": [],
+   "rightSources": [
+    "Rockstar Store",
+    "TechPowerUp",
+    "Push Square"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-tattoo-studios",
+   "claim": "Tattoo removal",
+   "was": "At any studio",
+   "now": "A Signature design can only be removed at a studio that sells it; Jason's starting tattoos can't be removed",
+   "how": "agreement",
+   "wrongSources": [
+    "games.gg (any studio)"
+   ],
+   "rightSources": [
+    "GTABase",
+    "Magic Game World",
+    "timesaver.gg",
+    "Stealthy Gaming"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-tattoo-studios",
+   "claim": "Piercings",
+   "was": "Every studio sells facial jewelry",
+   "now": "Most do; Electric Fang sells tattoos only",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Skycoach",
+    "timesaver.gg",
+    "meowdb"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-tattoo-studios",
+   "claim": "Dominion Ink district",
+   "was": "Downtown (one guide says Little Cuba)",
+   "now": "Downtown Vice City",
+   "how": "agreement",
+   "wrongSources": [
+    "timesaver.gg"
+   ],
+   "rightSources": [
+    "games.gg",
+    "Skycoach",
+    "GTABase",
+    "Stealthy Gaming",
+    "Magic Game World"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-tattoo-studios",
+   "claim": "Tattoo prices",
+   "was": "reported by players",
+   "now": "12 prices stated plainly",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "meowdb",
+    "RankedBoost",
+    "Skycoach"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-cheats",
+   "claim": "Three codes: Unlimited Focus, Raise Wanted Level, Cycle Weather",
+   "was": "reported (one list differs)",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [
+    "Dexerto"
+   ],
+   "rightSources": [
+    "GTABase",
+    "games.gg",
+    "Beebom",
+    "PC Gamer",
+    "GTA BOOM",
+    "Gfinity"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-cheats",
+   "claim": "Max Ammo task",
+   "was": "25 bronze (one guide says 20)",
+   "now": "25 bronze medals",
+   "how": "agreement",
+   "wrongSources": [
+    "PC Gamer"
+   ],
+   "rightSources": [
+    "GTABase",
+    "games.gg",
+    "Beebom",
+    "GTA BOOM",
+    "Dexerto"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-arcade-video-games",
+   "claim": "Number of cabinets",
+   "was": "31",
+   "now": "removed (sources disagree)",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase",
+    "Dexerto"
+   ],
+   "rightSources": [
+    "Map Master",
+    "LibertyCity"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-arcade-video-games",
+   "claim": "Tenebrae Lux first board, first move",
+   "was": "Move the bottom-left tower up",
+   "now": "It is a spike, not a tower; the fixed moves are off the page because layouts are random",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "games.gg",
+    "GTA BOOM",
+    "Push Square",
+    "Bloxodes"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-trophy-list",
+   "claim": "Trophy requirements",
+   "was": "reported",
+   "now": "confirmed for the 43 non-story trophies",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "PowerPyx",
+    "Push Square",
+    "FinalBoss",
+    "Bloxodes"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-stock-market-investments",
+   "claim": "Family Savings goals",
+   "was": "five goals, reported",
+   "now": "$5,000, $100,000, $500,000, $1M, $2M",
+   "how": "agreement",
+   "wrongSources": [
+    "GTA BOOM ($10,000 tier)"
+   ],
+   "rightSources": [
+    "games.gg",
+    "meowdb",
+    "Insider Gaming",
+    "timesaver.gg",
+    "own play"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "Convict Kalinga .50 spot",
+   "was": "Two versions",
+   "now": "Tunnel under a barn near Leonida State Prison",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "GTA Boss",
+    "games.gg",
+    "TechWiser",
+    "GTA BOOM"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "Clunker 556 and Final Chapter Shortstraw",
+   "was": "Listed as free pickups outside hideouts",
+   "now": "Inside the Brooks Boatworks and Hog Stars Garage operations",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "TechWiser",
+    "U7BUY",
+    "games.gg"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "San4San K17",
+   "was": "Janjak's Garage",
+   "now": "Sound4Sound Studio, Stockyard",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "GTABase",
+    "FinalBoss"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "Guardia Brothers VF5",
+   "was": "Casa Guardia",
+   "now": "Saber Shipping Facility, Balsero",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "Gfinity",
+    "GTABase"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "Kolt & Associates Vatra",
+   "was": "Stash House",
+   "now": "June Warehouse",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "GTABase",
+    "FinalBoss"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "Marabunta Grande Type 9",
+   "was": "Nova Auto Junkyard",
+   "now": "Weed Grow, Lake Tallaloko",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "TechWiser",
+    "U7BUY"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "President Russo's pistol",
+   "was": "A beach northeast of Waning Sands",
+   "now": "Safe in the first bunker on Sharktooth Island",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "TechWiser",
+    "U7BUY",
+    "RankedBoost"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "Tallaloko Knife",
+   "was": "East side of Lake Tallaloko",
+   "now": "West shore, Evergreen Cabin",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "TechWiser",
+    "Gfinity",
+    "PC Games",
+    "Stealthy Gaming"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-free-unique-weapons",
+   "claim": "Conspiracist Type 9 county",
+   "was": "Listed under Leonard/Lummox",
+   "now": "Balsero, Vice-Dale County",
+   "how": "agreement",
+   "wrongSources": [
+    "Beebom"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "altchar"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-age-rating-parents-guide",
+   "claim": "Ratings by country",
+   "was": "reported",
+   "now": "confirmed, four regions added",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Gulf News",
+    "Beebom",
+    "games.gg",
+    "Notebookcheck",
+    "Bloxodes",
+    "Twisted Voxel"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-first-person-mode",
+   "claim": "First-person buttons",
+   "was": "reported",
+   "now": "confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTABase",
+    "GTA BOOM",
+    "Bloxodes",
+    "own play"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-map-leonida-regions",
+   "claim": "Gas station total",
+   "was": "57",
+   "now": "removed, sources disagree",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase (57)"
+   ],
+   "rightSources": [
+    "Dexerto (58)",
+    "LibertyCity (59)"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-gas-refuel",
+   "claim": "Fuel check button",
+   "was": "off the page (sources disagreed)",
+   "now": "D-pad Down",
+   "how": "agreement",
+   "wrongSources": [
+    "GTABase (hold D-pad Left, which opens the vehicle menu)"
+   ],
+   "rightSources": [
+    "Beebom",
+    "games.gg",
+    "FinalBoss",
+    "Push Square",
+    "PowerPyx",
+    "TheClick.gg",
+    "Bloxodes"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-gas-refuel",
+   "claim": "Number of gas stations",
+   "was": "Dozens",
+   "now": "57 listed by name",
+   "how": "agreement",
+   "wrongSources": [
+    "Dexerto (58)"
+   ],
+   "rightSources": [
+    "PowerPyx",
+    "GTABase",
+    "Mobalytics",
+    "MapMaster"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-easter-eggs",
+   "claim": "Evergreen Cabin code and steps",
+   "was": "not covered",
+   "now": "added, confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Gfinity",
+    "Magic Game World",
+    "TheClick.gg",
+    "PC Games",
+    "Stealthy Gaming"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-easter-eggs",
+   "claim": "Capri warehouse ritual",
+   "was": "lead",
+   "now": "added, confirmed",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "GTA BOOM",
+    "Magic Game World",
+    "FinalBoss",
+    "NoobFeed",
+    "GamingProMax"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-missables",
+   "claim": "Starlet Motel cards are lost after Chapter 2",
+   "was": "Up to three cards lost for good",
+   "now": "Each of the three cards has a second spot elsewhere",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": [
+    "Push Square",
+    "The Click",
+    "PowerPyx",
+    "FinalBoss"
+   ]
   }
  ]
 }
