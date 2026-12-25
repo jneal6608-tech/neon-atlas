@@ -16,8 +16,24 @@ lastVerified: '2026-12-24'
 related:
 - gta-6-vice-city-guide
 - gta-6-leonida-keys-guide
-- gta-6-reveal-full-map
+- gta-6-planes-helicopters
 sources:
+- type: reported
+  title: How to Quickly Reveal the Full Map in GTA 6
+  url: https://www.gtabase.com/gta-6/articles/how-to-quickly-reveal-the-full-map-in-gta-6
+  publisher: GTABase
+- type: reported
+  title: 'GTA 6: Map Fog Explained & How to Clear It'
+  url: https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it
+  publisher: Push Square
+- type: reported
+  title: 'GTA 6 Map Unlock: How to Reveal the Full Leonida Map'
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-map-unlock-how-to-reveal-full-map/
+  publisher: games.gg
+- type: reported
+  title: Here's How To Unlock The Full Map In GTA 6
+  url: https://bgr.com/2322660/
+  publisher: BGR
 - type: official
   title: 'Grand Theft Auto VI: Only in Leonida (regions)'
   url: https://www.rockstargames.com/VI/only-in-leonida
@@ -67,6 +83,8 @@ sources:
   publisher: IBTimes UK
 updateLog:
 - date: '2026-12-24'
+  note: Added how the map fog works and the fastest way to clear it, with where to get an early plane. This used to be its own page. Removed the total number of gas stations until it can be confirmed.
+- date: '2026-12-24'
   note: Every region now has its own guide. Rewrote the region table around what each area is good for in the game, and fixed the shooting range count (there are 2).
 - date: '2026-12-21'
   note: 'Corrected the map size: Rockstar has said Leonida is about twice GTA 5''s map, and we wrongly said no size was confirmed. Settled the counties and totals, and linked every shop type to its guide.'
@@ -87,6 +105,12 @@ faqs:
   a: Rockstar says about **twice GTA 5's map** and about **three times Red Dead Redemption 2's**, with Vice City around twice the size of Los Santos. It hasn't given a figure in square miles.
 - q: Is the whole GTA 6 map open from the start?
   a: Free roam opens early in Chapter 1, and no region is locked after that. The map starts covered in fog, which clears as you visit each area.
+- q: What is the fastest way to reveal the full GTA 6 map?
+  a: '**Fly a plane** in loops over the dark areas. A chunk of fog clears as soon as you enter it. Good early planes are the **seaplanes at Southwind** in the Keys and the crop duster at **Southpoint Airfield**. It takes a few hours.'
+- q: Is there a cheat that reveals the whole GTA 6 map?
+  a: 'No. None of the cheats reveals the map, and no mission or item does it for you. You have to visit each area.'
+- q: Do you need to reveal the whole map for 100% in GTA 6?
+  a: 'No, but clearing all of it earns **The Goodtime State** trophy, and it makes shops and activities much easier to find.'
 - q: Is Liberty City in GTA 6?
   a: 'Not as a place you can visit: the map covers Leonida only. Liberty City is mentioned in Lucia''s background.'
 ---
@@ -215,7 +239,6 @@ Hover over a map icon to see what it is, or use the **map index** to list everyt
 | Gun stores | **24** | [Gun stores](article:gta-6-ammu-nation-weapons) |
 | Clothing stores | **67** | [Clothes](article:gta-6-clothes-outfits-haircuts) |
 | Hair salons | **18** | [Haircuts](article:gta-6-clothes-outfits-haircuts) |
-| Gas stations | **57** | [Gas](article:gta-6-gas-refuel) |
 | Banks | **22** | [Banks](article:gta-6-bank-vaults-armored-trucks) |
 | Pay 'n' Spray | **19** | [Pay 'n' Spray](article:gta-6-pay-n-spray-mod-shops) |
 | Mod shops | **14** | [Mod shops](article:gta-6-pay-n-spray-mod-shops) |
@@ -238,7 +261,46 @@ Zoom all the way out and the map shows the whole state of **Leonida**, split int
 > [!CONFIRMED]
 > Seen on the in-game map on our own PS5 copy, launch day (November 19, 2026).
 
-Unexplored areas are covered by **map fog** that clears in chunks as you visit them. Free roam opens early in Chapter 1, and no region is locked after that. Flying is the fastest way to reveal everything, and clearing it all earns **The Goodtime State** trophy: see [how to reveal the full map](article:gta-6-reveal-full-map).
+## Map fog: how to reveal the full map fast
+
+GTA 6's map starts mostly dark. Places you haven't been are covered by **map fog**, and the only way to light them up is to go there.
+
+- **It clears in chunks.** Cross into a dark area and the whole block fills in at once with its roads, shops and activities. You don't need to drive every street.
+- **Any way of travelling works:** on foot, by car, by boat or in the air.
+- **Fog doesn't lock anything.** No region is closed once free roam opens early in Chapter 1. You just can't see what's there yet.
+- **Nothing reveals it for you.** No cheat, mission or item clears the whole map, and the story doesn't take you everywhere.
+
+### The fastest way: fly a plane
+
+1. **Get a plane** from one of the spots below.
+2. **Open the map** (**touch pad** on PS5) and pick a dark patch next to somewhere you already know.
+3. **Fly into it.** It clears as you cross its edge. Turn toward the next dark patch.
+4. **Fly in loops, not straight lines.** One straight flight leaves wide strips of fog on both sides.
+5. **Check the map after each sweep** and go back for the gaps.
+
+Expect it to take **a few hours**. Planes burn fuel, so tap **D-pad Down** to check it and land before it runs out.
+
+| Early aircraft | Where to get it | Good to know |
+| --- | --- | --- |
+| **Seaplanes** | Docks on the east side of **Southwind**, Leonida Keys | Unguarded, and a short drive from Key Lento. They can land on water |
+| **Bottcher Duster** (crop duster) | **Southpoint Airfield**, Mariana County, north of Key Lento | An easy first plane |
+| **Helicopter** | The helipad by the Southwind docks | Works, but slower than a plane |
+
+If a spot is empty, try the next one: parked aircraft aren't always there. Save **Mile Zero Air Station**, the military base in the Keys, for last, and fly **past** it, not over it. Going in brings a big wanted level.
+
+### If you don't want to fly
+
+| Area | Best way through |
+| --- | --- |
+| **Leonida Keys** | Drive: the islands are one long chain of bridges |
+| **Grassrivers** | [Airboat](article:gta-6-boats-jet-skis): roads miss most of the swamp |
+| **Long highway legs** | Set a far waypoint and use **Auto-Drive** |
+
+### What you get for clearing it
+
+- **The Goodtime State**, a bronze [trophy](article:gta-6-trophy-list), for clearing all of Leonida.
+- It **isn't needed for [100% completion](article:gta-6-100-percent-completion)**, but shops and activity icons only show in areas you've revealed, so every collectible hunt gets easier.
+- A cleared area isn't a searched area. You still have to find what's hidden there.
 
 **Map controls (PS5):** **L3** recenter, **R3** 2D view, **Square** add marker, **X** set destination. See the [pause menu guide](article:gta-6-pause-menu-stats-progress) and [fast travel](article:gta-6-fast-travel).
 

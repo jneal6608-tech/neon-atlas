@@ -24,8 +24,7 @@
             "gta-6-trophy-list",
             "gta-6-challenges-list",
             "gta-6-strangers-and-freaks",
-            "gta-6-permanent-stat-boosts",
-            "gta-6-reveal-full-map"
+            "gta-6-permanent-stat-boosts"
           ]
         },
         {
@@ -136,7 +135,6 @@
       "description": "Every region of GTA 6's Leonida has its own guide: what to do there, shops, free loot, safe codes and secrets. Plus the full map, travel and location lists.",
       "upcoming": [],
       "extra": [
-        "gta-6-reveal-full-map",
         "gta-6-waink-scan-locations",
         "gta-6-safe-locations",
         "gta-6-garages-properties",
@@ -178,7 +176,6 @@
         {
           "name": "Getting around and places to use",
           "slugs": [
-            "gta-6-reveal-full-map",
             "gta-6-fast-travel",
             "gta-6-trains-buses-ferries",
             "gta-6-garages-properties",
