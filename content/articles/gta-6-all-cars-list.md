@@ -1,16 +1,16 @@
 ---
 title: "GTA 6 Cars List: The 157 Regular Cars by Class"
 seoTitle: "GTA 6 Cars List: 157 Regular Cars by Class"
-description: "GTA 6's regular cars by class, with maker and model: 157 cars in 9 classes plus service vehicles, where each class spawns, and how the 277 count works."
-answer: "GTA 6 has **277 base model vehicles**, and you need to scan or drive **200** of them for **100%**. **157** of those are cars, split into **9 classes** (PowerPyx and games.gg): **29 sedans**, **26 muscle**, **23 SUVs**, **18 coupes**, **17 pickups**, **14 vans**, **13 sports**, **9 super** and **8 off-road**. The rest are bikes, boats, aircraft and **47 service vehicles**. **Standouts** (about 280 one-offs) are counted separately."
+description: "All 157 regular cars in GTA 6 by class, plus the 47 service vehicles, with maker and model. Tick them off against the in-game list, and see where each class turns up."
+answer: "GTA 6 has **277 base model vehicles**, and you need to scan or drive **200** of them for **100%**. **157** of those are cars, split into **9 classes**: **29 sedans**, **26 muscle**, **23 SUVs**, **18 coupes**, **17 pickups**, **14 vans**, **13 sports**, **9 super** and **8 off-road**. The rest are **29 bikes**, **28 watercraft**, **16 aircraft** and **47 service vehicles**. One-off **standouts** are counted separately."
 category: vehicles
 status: published
 publishedAt: '2026-12-11T23:41:00Z'
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 all cars list
 publishDate: '2026-12-11'
-updated: '2026-12-15'
-lastVerified: '2026-12-15'
+updated: '2026-12-24'
+lastVerified: '2026-12-24'
 related: [gta-6-fastest-cars, gta-6-standout-vehicles, gta-6-how-to-steal-cars]
 sources:
   - { type: reported, title: "GTA 6 All Vehicles (Cars)", url: "https://www.powerpyx.com/gta-6-all-vehicles/", publisher: "PowerPyx" }
@@ -21,22 +21,28 @@ sources:
   - { type: reported, title: "GTA 6 100% Completion Guide & Interactive Checklist", url: "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 100% Completion Checklist: Every Requirement and What Counts", url: "https://finalboss.io/gta-6-100-percent-completion", publisher: "FinalBoss" }
   - { type: reported, title: "GTA 6: 100% Completion Checklist", url: "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist", publisher: "Push Square" }
+  - { type: reported, title: "GTA 6 All Off-Road Vehicles", url: "https://www.powerpyx.com/gta-6-all-off-road-vehicles/", publisher: "PowerPyx", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 All Emergency Vehicles", url: "https://www.powerpyx.com/gta-6-all-emergency-vehicles/", publisher: "PowerPyx", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 All Transport Vehicles", url: "https://www.powerpyx.com/gta-6-all-transport-vehicles/", publisher: "PowerPyx", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Vehicles List: All Cars, Bikes, Boats & Aircraft", url: "https://www.dexerto.com/wikis/gta-6/vehicles/", publisher: "Dexerto", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Off-Road Vehicles: Full List & Stats", url: "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/", publisher: "Dexerto", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6 Transport Vehicles: Full List & Stats", url: "https://www.dexerto.com/wikis/gta-6/vehicles/service/transport-vehicles/", publisher: "Dexerto", accessed: 2026-12-24 }
+  - { type: reported, title: "GTA 6: Where to Find Supercars, Military Vehicles, Jets & Helicopters", url: "https://www.gfinityesports.com/article/gta-6-where-to-find-supercars-military-vehicles-jets-helicopters", publisher: "Gfinity", accessed: 2026-12-24 }
 faqs:
-  - { q: "How many cars are in GTA 6?", a: "**157 regular cars** in 9 classes, PowerPyx and games.gg report. Counting bikes, boats, aircraft and service vehicles, there are **277 base models**, plus about **280 standouts**, for **557** entries in the vehicle database." }
+  - { q: "How many cars are in GTA 6?", a: "**157 regular cars** in 9 classes. Add bikes, boats, aircraft and service vehicles and there are **277 base models**, plus the one-off **standouts**." }
   - { q: "How many vehicles do you need for 100% in GTA 6?", a: "**200 of the 277 base models**. Standouts don't count, and you don't need every class." }
-  - { q: "How do you add a car to your vehicle list in GTA 6?", a: "**Scan it** with the WAiNK app or **drive it once**, PowerPyx reports. It then shows under Progress, in the vehicle database." }
-  - { q: "Where do the best cars spawn in GTA 6?", a: "High-end sports and super cars turn up most in **rich areas** like **Ocean Beach** in Vice City, PowerPyx reports, while pickups, trucks and off-roaders are more common in the **countryside**." }
-  - { q: "Are motorcycles on this list?", a: "No. This page covers cars and other road vehicles. There are **29 bikes** among the 277 base models, and we cover them in a separate guide." }
+  - { q: "How do you add a car to your vehicle list in GTA 6?", a: "**Scan it** with the WAiNK app or **drive it once**. It then shows under **Progress → Vehicles**." }
+  - { q: "Where do the best cars spawn in GTA 6?", a: "Super and sports cars turn up most in Vice City's **rich areas**, like **Ocean Beach**, **Vice Beach** and **Starfish Island**. Pickups, trucks and off-roaders are more common in the **countryside**." }
+  - { q: "How many off-road vehicles are in GTA 6?", a: "**8**: the Outlaw, Blast, Injection, Bandito, Marshall, Dominator Buggy, Wastelander and Swamp Blaster." }
+  - { q: "Do police cars count toward the vehicle list in GTA 6?", a: "Ordinary cruisers don't have their own slot. The **7 emergency** entries are two ambulances, the Pumper, Brigade, Garda, Police Riot and Stockade." }
 updateLog:
+  - { date: '2026-12-24', note: "Matched every class to the in-game list: off-road is 8 (removed a monster-truck standout), and the emergency, transport, truck and utility groups now show exactly what the game counts." }
   - { date: "2026-12-15", note: "Added our own Progress → Vehicles screenshot: 9 car classes, and the Coupes tile counts 18." }
 ---
-**GTA 6 has 157 regular cars, and you only need to log a little over two-thirds of all its vehicles for 100%.** Here are the cars by class, with maker and model, so you can tick them off as you scan them. No story spoilers.
+**GTA 6 has 157 regular cars, and you only need to log a little over two-thirds of all its vehicles for 100%.** Here are the cars and service vehicles by class, with maker and model, so you can tick them off as you scan them. No story spoilers.
 
 > [!CONFIRMED]
 > GTA 6 has **277 base model vehicles**, and the 100% list needs **200 of 277**. See our [100% checklist](article:gta-6-100-percent-completion).
-
-> [!REPORTED]
-> The count for each class is from **PowerPyx** and **games.gg**, which give the same numbers. The **names** are from **GTABase's** vehicle database, sorted by class; we left out its standout versions and checked what remained against the class counts. In 8 of the 9 car classes, GTABase's names add up to exactly the in-game count.
 
 ## How the vehicle list works
 
@@ -44,40 +50,37 @@ updateLog:
 
 ![GTA 6 Progress Vehicles page on the Cars tab: nine class tiles, with Coupes selected and 10 of 18 discovered](/assets/uploads/gta-6-progress-vehicles-cars-classes.jpg)
 
-- A vehicle is added when you **scan it** with the [WAiNK app](article:gta-6-waink-app-car-scanner) or **drive it once**, PowerPyx reports.
+- A vehicle is added when you **scan it** with the [WAiNK app](article:gta-6-waink-app-car-scanner) or **drive it once**. Driving one you never scanned counts the same.
 - **Base models** are the regular versions you see in traffic. Only these count for 100%.
 - **Standouts** are one-off versions with their own names and looks (like a gold or custom-painted car). They don't count for 100% or any trophy. See [standout vehicles](article:gta-6-standout-vehicles).
 - For speed ratings and the best car in each class, see [fastest cars](article:gta-6-fastest-cars).
 
 ## All the counts
 
-| Group | Base models | Whose count |
+| Group | Base models | What's in it |
 | --- | --- | --- |
-| **Cars** | **157** | PowerPyx, games.gg |
-| Motorcycles and bicycles | 29 | PowerPyx, games.gg (covered in a separate guide) |
-| Boats and jet skis | 28 | PowerPyx, games.gg. See [boats](article:gta-6-boats-jet-skis) |
-| Planes and helicopters | 16 | PowerPyx, games.gg. See [planes and helicopters](article:gta-6-planes-helicopters) |
-| Service vehicles | 47 | PowerPyx, games.gg |
-| **Total base models** | **277** | The in-game 100% list |
-| Standouts | 280 (25 sets) | PowerPyx, games.gg. GTABase says **281**; our own PS5's Progress → Stats page counts **267** |
-| **All database entries** | **557** | PowerPyx, games.gg. GTABase's database lists **599** |
+| **Cars** | **157** | The 9 classes listed below |
+| **Bikes** | **29** | 22 motorbikes and 7 bicycles: [motorcycles](article:gta-6-motorcycles) |
+| **Watercraft** | **28** | [Boats and jet skis](article:gta-6-boats-jet-skis) |
+| **Aircraft** | **16** | [Planes and helicopters](article:gta-6-planes-helicopters) |
+| **Service vehicles** | **47** | 11 trucks, 9 utility, 8 military, 7 emergency, 6 industrial, 6 transport |
+| **Total base models** | **277** | You need **200** for 100% |
 
-The 157 cars break down as **29 sedans**, **26 muscle cars**, **23 SUVs**, **18 coupes**, **17 pickups**, **14 vans**, **13 sports cars**, **9 supercars** and **8 off-road vehicles**. The 47 service vehicles are **11 trucks**, **9 utility**, **8 military**, **7 emergency**, **6 industrial** and **6 transport**.
+**Standouts** are on top of these. Our own PS5's **Progress → Stats** page counts **267** of them, and the total is higher with the **Ultimate Edition** vehicles.
 
-**Why our standout count is lower:** PowerPyx's 280 includes **Ultimate Edition** vehicles. We don't know yet whether that explains the gap to the 267 on our own copy, so treat the standout total as unsettled.
+### The quickest way to 200
+
+- **Cars alone won't do it.** Even with all 157 cars you're **43 short**, so scan bikes, boats and work trucks from the start too.
+- **Easy extras:** scan the **29 bikes** and the marinas' **28 watercraft** as you pass. Cars, bikes and boats together make **214**, so you can miss a few and never need a plane or a tank.
+- **You can skip 77 vehicles**, so don't worry about the handful tied to the Ultimate Edition.
 
 ## Where to find each class
 
-PowerPyx's tips:
-
-- **Super and sports cars:** most common in **rich areas**, like **Ocean Beach** in Vice City. GTABase says high-end cars are often keyless and fitted with advanced trackers: see [how to steal cars](article:gta-6-how-to-steal-cars).
+- **Super and sports cars:** Vice City's **rich areas**. Try the beachfront around **Ocean Beach** and **Vice Beach**, and **Starfish Island**. Many need the **Key Cloner** to steal, but a scan works from the sidewalk: see [how to steal cars](article:gta-6-how-to-steal-cars).
 - **Pickups, off-roaders and trucks:** the **countryside**.
-- **Sedans, coupes, SUVs and vans:** everywhere, so stand by a **busy road** and scan everything that passes.
-- **Service vehicles:** **construction sites** and **industrial areas**.
-- **Military vehicles:** **Mile Zero Air Station**, south of Key Lento, or they come after you at a high wanted level.
-- **Planes, helicopters and boats:** airstrips and the airport, rooftop helipads (the "H" icons) and the Vice City harbor.
-
-**Tip:** scan from the start of the game. PowerPyx says you'll pass 200 easily that way.
+- **Sedans, coupes, SUVs and vans:** everywhere, so stand by a **busy road** and scan what passes.
+- **Military vehicles:** **Mile Zero Air Station**, south of Key Lento. See [how to steal the fighter jet](article:gta-6-steal-fighter-jet) for getting in.
+- **Planes and helicopters:** airstrips, the airport and rooftop helipads (the "H" icons).
 
 ## Supercars (9)
 
@@ -92,7 +95,7 @@ PowerPyx's tips:
 | Granforma | Zorrusso | |
 | Pegassi | Tempesta | |
 | Pegassi | Infernus '96 | |
-| Grotti | Cheetah '95 | Linked to the **Ultimate Edition**, games.gg reports |
+| Grotti | Cheetah '95 | Comes with the **Ultimate Edition** |
 
 ## Sports cars (13)
 
@@ -125,7 +128,7 @@ PowerPyx's tips:
 | Vapid | Dominator ASP | |
 | Vapid | Dominator '65 | |
 | Vapid | Ganado '70 | Jason's pickup is a '70 Ganado |
-| Vapid | Stanier '55 | Part of the **Vintage Vice City Pack** (the pre-order bonus), games.gg reports |
+| Vapid | Stanier '55 | Part of the **Vintage Vice City Pack** (the pre-order bonus) |
 | Vapid | Slamvan '56 | |
 | Declasse | Vigero ZX Convertible | |
 | Declasse | Picador '72 | |
@@ -140,8 +143,8 @@ PowerPyx's tips:
 | Albany | Manana '77 | |
 | Classique | Stallion '68 | |
 | Invetero | Coquette '64 | |
-| Schyster | Deviant '72 | |
-| Sirius | Transgressor '67 | |
+| Schyster | Deviant '72 | A [Wyman's collection](article:gta-6-wymans-cars) car |
+| Sirius | Transgressor '67 | A [Wyman's collection](article:gta-6-wymans-cars) car |
 | Imponte | Phoenix '77 | |
 | Dundreary | Chino '65 | |
 
@@ -276,35 +279,33 @@ PowerPyx's tips:
 | Willard | Moocher '83 |
 | Osprey | Journey '78 |
 
-## Off-road (8 in the game, 9 names)
+The **Reynolds Kit Car** (sports) and the **Riata '70** (SUV) come from [Wyman's car collection](article:gta-6-wymans-cars), an **Ultimate Edition** side job.
 
-Here GTABase's list has **one more** regular-looking name than the game's count of 8, so one of these is probably filed elsewhere or is a one-off. Scan them all to be safe.
+## Off-road (8)
 
 <!-- checklist -->
 | Maker | Model | Notes |
 | --- | --- | --- |
-| Mer-Can | Outlaw | Dexerto rates it the best off-road car |
+| Mer-Can | Outlaw | The best off-road handling of any car, **8.4** |
 | Mer-Can | Blast | |
 | BF | Injection '73 | |
 | BF | Bandito '77 | |
 | Vapid | Marshall | |
-| Vapid | Dominator Buggy '67 | Linked to the **Ultimate Edition**, games.gg reports |
+| Vapid | Dominator Buggy '67 | Comes with the **Ultimate Edition** |
 | HVY | Wastelander | |
 | Bravado | Swamp Blaster | |
-| Bravado | Bison 900 '95 Monster | A monster-truck version of the pickup |
 
 ## Service vehicles (47)
 
-The game splits these into **trucks (11)**, **utility (9)**, **military (8)**, **emergency (7)**, **industrial (6)** and **transport (6)**, PowerPyx and games.gg report. GTABase groups them a little differently and lists more police versions, so the tables below follow GTABase and don't add up to exactly 47. Some service groups also include aircraft.
+These are on their own **Service** tab, in six groups.
 
-### Trucks and commercial
+### Trucks (11)
 
 <!-- checklist -->
 | Maker | Model |
 | --- | --- |
 | MTL | Packer |
 | JoBuilt | Phantom Custom '81 |
-| JoBuilt | Phantom 1776 |
 | JoBuilt | MB2-10 |
 | JoBuilt | Rubble |
 | Cartright | Hauler |
@@ -315,12 +316,11 @@ The game splits these into **trucks (11)**, **utility (9)**, **military (8)**, *
 | Maibatsu | Iota |
 | Vapid | Guardian TX2 |
 
-### Utility
+### Utility (9)
 
 <!-- checklist -->
 | Maker | Model |
 | --- | --- |
-| Vapid | Tow Truck |
 | Interstate | Yankee '80 |
 | Brute | Ripley |
 | Brute | Taco Van |
@@ -328,8 +328,8 @@ The game splits these into **trucks (11)**, **utility (9)**, **military (8)**, *
 | Maibatsu | Caddy '82 |
 | Vapid | Golfer '32 |
 | HVY | Airtug |
-| HVY | Lifta |
-| HVY | TH42 Telehandler |
+| | Lifta (forklift) |
+| | TH42 Telehandler |
 
 ### Industrial (6)
 
@@ -337,82 +337,58 @@ The game splits these into **trucks (11)**, **utility (9)**, **military (8)**, *
 | Maker | Model |
 | --- | --- |
 | HVY | Bulldozer |
-| Brute | B3000 Excavator |
-| MTL | Dump |
+| | B3000 Excavator |
+| | Dump |
 | MTL | CR5013 |
 | Stanley | Furrow TC 2350 |
-| Jacksheepe | Fieldmaster '99 |
+| Jack Sheepe | Fieldmaster '99 |
 
 ### Military (8)
 
-GTABase's eight military vehicles match the game's count of 8, but four of them fly (the Buzzard, Valkyrie, Cargobob and P-996 Lazer: see [planes and helicopters](article:gta-6-planes-helicopters) and [how to steal the fighter jet](article:gta-6-steal-fighter-jet)). The road ones:
-
-<!-- checklist -->
-| Maker | Model |
-| --- | --- |
-| Hauners | Rhino Tank |
-| Hauners | APC |
-| Hauners | Ridgway |
-| Mammoth | Patriot '92 |
-
-### Emergency
-
-The game's Emergency group has only **7** entries, but GTABase lists far more police and rescue versions, and it isn't clear which seven the game counts. These are the road ones GTABase lists:
+Four of these fly. See [planes and helicopters](article:gta-6-planes-helicopters).
 
 <!-- checklist -->
 | Maker | Model | Type |
 | --- | --- | --- |
-| Declasse | Ambulance ('90s) | Ambulance |
+| Hauners | Rhino Tank | Tank |
+| Hauners | APC | Armored carrier |
+| Hauners | Ridgway | Small tank |
+| Mammoth | Patriot '92 | Off-roader |
+| Bottcher | Buzzard | Attack helicopter |
+| Buckingham | Valkyrie | Helicopter |
+| Hauners | Cargobob | Cargo helicopter |
+| Hauners | P-996 Lazer | Fighter jet |
+
+### Emergency (7)
+
+<!-- checklist -->
+| Maker | Model | Type |
+| --- | --- | --- |
+| Declasse | Ambulance | Ambulance |
 | Interstate | Ambulance | Ambulance |
 | MTL | Pumper | Fire truck |
-| Hauners | Brigade | Emergency |
-| Bravado | Buffalo Police Cruiser | Police |
-| Bravado | Buffalo Pursuit '19 | Police |
-| Bravado | Gauntlet Interceptor | Police |
-| Bravado | Bison 1800 Police | Police |
-| Bravado | Bison 900 Police '95 | Police |
-| Vapid | Stanier G2 Police Cruiser | Police |
-| Vapid | Police Ghost (Stanier LE) | Unmarked police |
-| Vapid | Lowline Police | Police |
-| Vapid | Montagne Police | Police |
-| Vapid | Montagne Pickup (Lifeguard) | Lifeguard |
-| Dundreary | Landstalker XL Police | Police |
-| Declasse | Granger Police | Police |
-| Invetero | Coquette D10 Pursuit | Police |
+| Hauners | Brigade | Emergency truck |
+| Dingus | Garda | Emergency vehicle |
 | Brute | Police Riot | Riot truck |
 | Interstate | Stockade '99 | Armored truck |
-| Interstate | Stockade Police '99 | Armored police truck |
-| Dingus | Garda | Emergency |
-| Rugger | Rhode Police | Police |
-| Dinka | Verus Lifeguard | Lifeguard quad |
 
-### Transport
+**Ordinary police cruisers aren't on this list.** They're police versions of normal cars, so they don't fill a slot here. See [police and emergency vehicles](article:gta-6-police-emergency-vehicles) for all of those.
 
-GTABase lists buses, taxis and trains here. The game counts **6** transport vehicles.
+### Transport (6)
 
 <!-- checklist -->
 | Maker | Model | Type |
 | --- | --- | --- |
 | Whiffler | Bus | City bus |
-| Whiffler | Airport Bus | Bus |
+| Whiffler | Airport Bus | Airport shuttle |
 | Whiffler | Dashound | Coach |
-| Declasse | Rental Bus | Shuttle bus |
-| Vapid | Stanier G2 Taxi | Taxi |
-| Bravado | Sojourn Taxi | Taxi |
-| Declasse | Granger Taxi | Taxi |
-| Karin | Allander Taxi | Taxi |
-| Karin | Vivanite Taxi | Taxi |
-
-## Where the lists differ
-
-- **Class names:** games.gg's class page uses older GTA-style groups (adding "sports classics") and puts the **V-STR**, **Jugular** and **Sugoi** in sports cars. GTABase files them as **sedans**, and GTABase's split is the one that matches the game's class counts.
-- **Model names:** games.gg calls one supercar the "Itali GTO", while GTABase lists the **Grotti Itali RSX**. games.gg also names a few models (Alpha, Locust, Novak, Moonbeam, Minivan) that aren't on GTABase's lists, so we left them out until a second guide lists them.
-- **Totals:** PowerPyx and games.gg give **557** database entries and **280** standouts. GTABase lists **599** entries and **281** standouts. Our own Progress → Stats page shows **267** standouts.
-- **Off-road:** GTABase has 9 names that look like regular off-roaders; the game counts 8.
+| Brute | Rental Bus | Shuttle bus |
+| Hulls | Seacab | Water taxi |
+| | Taxi | One entry covers the taxis |
 
 ## Tips
 
 - **Scan everything** at busy junctions: it's the fastest way to 200.
-- **Ultimate Edition** and **pre-order bonus** vehicles are in the database too. If you don't own them, you'll still reach 200 easily.
+- **Ultimate Edition** and **pre-order bonus** vehicles are in the database too. If you don't own them, you can still reach 200.
 - Want to keep a car? Register it at a **Pay 'n' Spray**. See [garages and properties](article:gta-6-garages-properties) for space, and [customization](article:gta-6-car-customization) for mods.
 - Collecting one-offs instead? See [standout vehicles](article:gta-6-standout-vehicles) and [Wyman's cars](article:gta-6-wymans-cars).
