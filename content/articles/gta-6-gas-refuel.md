@@ -197,7 +197,7 @@ Ours, at a **RON** station, said **Refuel ($24)** and **Repair ($1,048)** for a 
 | **You're in an electric car** | Pumps do nothing for it. Go to an **Electric Charger** |
 | **You're in a boat, plane or helicopter** | They can't refuel at any pump or dock |
 | **You can't pay** | Check the price on the menu against your cash, then visit an [ATM](article:gta-6-buckme-bank) |
-| **Police are after you** | [Lose them first](article:gta-6-wanted-level-police), then fill up |
+| **Police are after you** | [Lose them first](article:gta-6-wanted-level), then fill up |
 
 
 ## How to find gas stations

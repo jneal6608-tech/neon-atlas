@@ -214,7 +214,7 @@ These are free too, but you have to clear an armed hideout first. See [Illegal O
 | Weapon | Area | Landmark and how |
 | --- | --- | --- |
 | **Soldier's Combat Knife** | Bobcat Key, west shore | In the hatch of the wrecked **tank** on the beach |
-| **Tallaloko Knife** | Lake Tallaloko, west shore | Upstairs in the **Evergreen Cabin**, inside the ritual circle |
+| **Tallaloko Knife** | Lake Tallaloko, west shore | Upstairs in the **Evergreen Cabin** (code **7304**, after two clues): [full steps](article:gta-6-easter-eggs#the-evergreen-cabin-code-7304-and-a-secret-room) |
 | **Explorer's Knife** | Emerald Springs, Kelly County | On the ground deep in the **Selkie Hole** cave. Bring [scuba gear](article:gta-6-scuba-gear-diving) |
 | **Shark Knife** | Seabed north of the Saint Attaway Islands | Beside a sunken **shark cage** in a deep trench |
 | **Buntosaurus Bat** | Frogswater, Kelly County | At the abandoned **Dino Golf** |
