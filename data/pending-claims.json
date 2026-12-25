@@ -6105,6 +6105,44 @@
    "lastChecked": "2026-12-24",
    "status": "pending",
    "why": "Two sources only; Dexerto and LibertyCity put these cards elsewhere."
+  },
+  {
+   "page": "gta-6-stock-market-investments",
+   "claim": "BuckMe account levels rise with the story (Silver Chapter 2, Gold Chapter 3, Premium at the start of Chapter 4), not with savings",
+   "sources": [
+    "GTA BOOM",
+    "timesaver.gg",
+    "Magic Game World"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Four other guides tie the levels to savings goals ($10,000, $100,000, $500,000). Settle together with gta-6-buckme-bank once PR 99 is merged; the owner can check in-game."
+  },
+  {
+   "page": "gta-6-basketball-hoops",
+   "claim": "Each basket adds about 2% Focus, for up to five baskets every 30 real minutes",
+   "sources": [
+    "Magic Game World"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "One guide only."
+  },
+  {
+   "page": "gta-6-car-customization",
+   "claim": "The icon that marks the shop specializing in your car: blue wrench or blue star",
+   "sources": [
+    "GTA Boss",
+    "KeenGamer",
+    "Mobalytics",
+    "allthings.how"
+   ],
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "status": "pending",
+   "why": "Sources split two against two."
   }
  ]
 }

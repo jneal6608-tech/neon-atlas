@@ -208,7 +208,7 @@ Part prices depend on the car, so check yours on the menu. These are the fixed p
 | **Remove Livery & Stickers** | **$50** (our Growler) |
 | **Repair at a Pay 'n' Spray** | **$1,100** on our badly dented Growler; it rises with the damage |
 
-**Two ways to pay less:** [GTA+](article:gta-6-free-month-gta-plus-redeem) members get **10% off** at select mod shops, and BuckMe's **Premium** account gives **10% off liveries**. The game upgrades you to Premium for free at the start of **Chapter 4**, so don't lock money in Family Savings just for this.
+**Two ways to pay less:** [GTA+](article:gta-6-free-month-gta-plus-redeem) members get **10% off** at select mod shops, and BuckMe's **Premium** account gives **10% off liveries**.
 
 **Paying:** some of the biggest upgrades need a [BuckMe bank account](article:gta-6-buckme-bank), not just cash in your pocket.
 

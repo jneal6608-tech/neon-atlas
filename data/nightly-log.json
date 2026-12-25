@@ -271,6 +271,37 @@
         "watch": 11
       },
       "notes": "The Gemini free tier allows 20 requests a day (failed and retried calls count too): plan about 15 short watches a night, not 50, and stop at the first 429. Writers called some claims confirmed on one or two sources: check rightSources has three before merging. The old watcher worktree is n1220/watcher; reuse it."
+    },
+    {
+      "date": "2026-12-24",
+      "pr": null,
+      "mode": "CLEANUP",
+      "new": 0,
+      "deepened": 2,
+      "confirmed": null,
+      "corrections": 53,
+      "shots": 2,
+      "shotsOpen": 38,
+      "picturesOurs": 106,
+      "picturesOursPct": 80,
+      "bareGuides": 88,
+      "measured": 0,
+      "cleaned": 23,
+      "reverified": 0,
+      "merged": 1,
+      "thinLeft": 0,
+      "pendingLeft": 11,
+      "mysteries": {
+        "added": 9,
+        "confirmed": 3,
+        "leads": 6,
+        "debunked": 0
+      },
+      "videoCalls": {
+        "searches": 8,
+        "watch": 6
+      },
+      "notes": "The 11 pages left with reported boxes are all in PR 99, so the cleanup can only finish once that is merged. Writers still passed a card on two sources and a BuckMe rule other guides contradict: search for a contradicting guide before publishing. Rebuilding a checklist table loses returning readers' ticks."
     }
   ]
 }

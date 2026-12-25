@@ -36,7 +36,7 @@ faqs:
 **There's no stock market in GTA 6.** If you were hoping to repeat GTA 5's assassination-mission share trick, it isn't possible: Leonida has no exchange, no shares and no businesses to buy. Here's what the game does have for growing your money, plus what our own stats screen shows. No story spoilers.
 
 > [!CONFIRMED]
-> Money you move into **Family Savings** can't be taken back out, and BuckMe's account limits rise **as you progress the main story**.
+> Money you move into **Family Savings** can't be taken back out.
 
 ## Is there a stock market in GTA 6?
 
@@ -74,26 +74,24 @@ What this means: in GTA 6 your money comes from **crime and activities**, not pa
 
 ### The five savings goals
 
-| Goal | When it opens |
-| --- | --- |
-| **$5,000** | Chapter 1, with your first BuckMe account |
-| **$100,000** | Chapter 2, with the **Silver** account |
-| **$500,000** | As you progress the story |
-| **$1,000,000** | After the goal before it |
-| **$2,000,000** | The last goal |
+1. **$5,000** (your first goal, in Chapter 1)
+2. **$100,000**
+3. **$500,000**
+4. **$1,000,000**
+5. **$2,000,000**
 
-Reaching the first **$5,000** goal pays a **$2,000 interest bonus** straight into Family Savings. You can't skip ahead: the next goal only appears as you progress the story, so a huge early deposit doesn't unlock it sooner. **Interest stays in savings** and never refills your spending money.
+Reaching the first **$5,000** goal pays a **$2,000 interest bonus** straight into Family Savings. **Interest stays in savings** and never refills your spending money.
 
 ### Account levels and discounts
 
-Your Checking account levels up **with the story**, not with your savings. Each level raises the limit, and most add a discount:
+There are four account levels. Each one raises your Checking limit, and most add a discount:
 
 | Account | Checking limit | Discount |
 | --- | --- | --- |
-| **Standard** (Chapter 1) | $15,000 | None |
-| **Silver** (Chapter 2) | $100,000 | **20% off** RydeMe trips |
-| **Gold** (Chapter 3) | $500,000 | **20% off** garages |
-| **Premium** (start of Chapter 4) | $2,000,000 | **10% off** liveries |
+| **Standard** | $15,000 | None |
+| **Silver** | $100,000 | **20% off** RydeMe trips |
+| **Gold** | $500,000 | **20% off** garages |
+| **Premium** | $2,000,000 | **10% off** liveries |
 
 More in the [BuckMe bank guide](article:gta-6-buckme-bank).
 
@@ -128,7 +126,7 @@ Open the pause menu, then **Progress → Stats**, pick **Jason** or **Lucia** an
 - **Fill the first goal in Chapter 1.** $5,000 is quick to reach and pays $2,000 back into savings.
 - **After that, save in small steps.** Buy the garage or gun you want first, then move what's left. Savings pay nothing extra until you reach the next goal.
 - **When Checking is full,** a transfer frees room so new payments stop waiting as "pending".
-- **Want garages?** Keep enough spare for them. BuckMe **Gold** (Chapter 3) takes **20% off** garage prices.
+- **Want garages?** Keep enough spare for them. BuckMe **Gold** takes **20% off** garage prices.
 
 ## Real-world "GTA 6 stock"
 

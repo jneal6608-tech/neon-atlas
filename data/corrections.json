@@ -4378,6 +4378,26 @@
     "PowerPyx",
     "FinalBoss"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-stock-market-investments",
+   "claim": "What raises your BuckMe account level",
+   "was": "Rises as you progress the main story",
+   "now": "Removed until settled (sources disagree)",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": []
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "gta-6-basketball-hoops",
+   "claim": "Focus gained per basket",
+   "was": "About 2%, five baskets every 30 minutes",
+   "now": "Raises Focus a little",
+   "how": "agreement",
+   "wrongSources": [],
+   "rightSources": []
   }
  ]
 }
