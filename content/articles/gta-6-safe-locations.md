@@ -166,7 +166,7 @@ Two examples: at **Victoria Lee Jeweler** in Capri the note is on a table in the
 
 1. **Port Gellhorn (0300, 6823, 6969).** Three hideouts in one town, from Chapter 2.
 2. **Del Rio Boulevard Garage (92665).** A free car and garage as soon as Chapter 3 starts.
-3. **Marbelle Hotel (955214).** A watch and cash with nobody guarding it.
+3. **Marbelle Hotel (955214).** A watch and cash in one safe.
 4. **Chatfield Storage (5800).** Thousands in cash and a supercar in one yard.
 
 ## Tips
