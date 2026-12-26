@@ -1218,6 +1218,261 @@
    "checkAfter": "2027-01-07",
    "result": null,
    "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-shooting-range",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-shooting-range/",
+   "kind": "text",
+   "change": "description",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 14,
+    "ctr": "0.00%",
+    "position": 16.21
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-challenges-list",
+   "url": "https://neonatlasguide.com/guides/gta-6-challenges-list/",
+   "kind": "text",
+   "change": "answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": "0.00%",
+    "position": 17.14
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-radio-stations",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-radio-stations/",
+   "kind": "text",
+   "change": "answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": "0.00%",
+    "position": 45.67
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-bret-target-decks-unique-animals",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-bret-target-decks-unique-animals/",
+   "kind": "text",
+   "change": "answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": "0.00%",
+    "position": 37.2
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-demolition-derby",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-demolition-derby/",
+   "kind": "text",
+   "change": "answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": "0%",
+    "position": null
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-waink-app-car-scanner",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-waink-app-car-scanner/",
+   "kind": "text",
+   "change": "answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 13,
+    "impressions": 15126,
+    "ctr": "0.09%",
+    "position": 2.94
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-strangers-and-freaks",
+   "url": "https://neonatlasguide.com/guides/gta-6-strangers-and-freaks/",
+   "kind": "text",
+   "change": "answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": "0.00%",
+    "position": 11
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-buckme-bank",
+   "url": "https://neonatlasguide.com/guides/gta-6-buckme-bank/",
+   "kind": "text",
+   "change": "answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": "0.00%",
+    "position": 1
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-parachute-base-jumps",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-parachute-base-jumps/",
+   "kind": "text",
+   "change": "answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": "0%",
+    "position": null
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-phone-while-driving",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-phone-while-driving/",
+   "kind": "text",
+   "change": "description | answer",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 11,
+    "impressions": 4039,
+    "ctr": "0.27%",
+    "position": 3.87
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-pause-menu-stats-progress",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-pause-menu-stats-progress/",
+   "kind": "text",
+   "change": "description reworded. Before: Jason started at Strength 3 of 4, Lucia at 1. Every stat on GTA VI's character screen (sleep, food, muscle, body fat) and all 12 Progress categories. After: How to check your stats and progress in GTA 6: every stat on the character screen (sleep, food, muscle, body fat, strength) and all 12 Progress categories.; answer reworded. Before: GTA VI's pause menu has four ta",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 26,
+    "impressions": 15596,
+    "ctr": "0.17%",
+    "position": 2.42
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-smash-n-grab",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-smash-n-grab/",
+   "kind": "text",
+   "change": "description reworded. Before: All 35 GTA 6 Smash 'n' Grabs: 15 pawn shops and 20 jewelry stores with areas and take values, when they unlock, and why the back-room safe must be looted. After: All 35 GTA 6 Smash 'n' Grabs: 15 pawn shops and 20 jewelry stores, how to see them on the map, take values, when they unlock, and why to loot the back-room safe.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 1650,
+    "ctr": "0.00%",
+    "position": 7.31
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-eat-sleep-fitness",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-eat-sleep-fitness/",
+   "kind": "text",
+   "change": "answer reworded. Before: You don't have to, but it helps. **Food with a heart icon heals you** and briefly stretches your health bar; **sleeping in a safehouse bed** restores health and skips time. **Eat more than you burn, then sleep, and you gain body fat**; skip workouts and you **lose muscle**. Jason's fridge has **free protein shakes**, and one after a workout **speeds up recovery**. GTA 6 tr",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 2,
+    "impressions": 1499,
+    "ctr": "0.13%",
+    "position": 6.83
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-photo-studio",
+   "url": "https://neonatlasguide.com/gameplay/gta-6-photo-studio/",
+   "kind": "text",
+   "change": "answer reworded. Before: Pause the game and pick **Photo Studio** in the menu, or press **Square** (X on Xbox) on the pause screen. You can move the camera, change the field of view, focus and filters, add lights, then **Save Photo**. For **selfies and poses**, use the in-game **phone camera** instead. After: GTA 6's photo mode is called **Photo Studio**. Pause the game and pick it from the menu, ",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 618,
+    "ctr": "0.00%",
+    "position": 7.64
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "gta-6-grassrivers-guide",
+   "url": "https://neonatlasguide.com/locations/gta-6-grassrivers-guide/",
+   "kind": "text",
+   "change": "description reworded. Before: How to explore GTA 6's Grassrivers swamp: airboats, Watson Bay, gang camps and safe codes, free guns, the health drug, rare animals and the Skunk Ape. After: How to explore GTA 6's Grassrivers swamp: airboats, Watson Bay, gang camps and safe codes, free guns, a permanent health boost, rare animals and the Skunk Ape.",
+   "baseline": {
+    "range": "2026-11-15..2026-12-18",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": "0%",
+    "position": null
+   },
+   "checkAfter": "2027-01-08",
+   "result": null,
+   "note": ""
   }
  ]
 }

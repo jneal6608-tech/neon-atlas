@@ -16,6 +16,14 @@
    "ref": "",
    "why": "Would confirm the 8 stock speeds that are only in our notes.",
    "added": "2026-12-24"
+  },
+  {
+   "page": "gta-6-challenges-list",
+   "title": "Throttled challenge text",
+   "where": "Pause, Progress, Challenges, Vehicle: highlight Throttled so the full text shows.",
+   "ref": "",
+   "why": "Guides split between 2 minutes and 2 miles.",
+   "added": "2026-12-25"
   }
  ]
 }

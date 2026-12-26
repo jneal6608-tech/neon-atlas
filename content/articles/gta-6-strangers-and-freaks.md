@@ -302,6 +302,8 @@ Bring an **automatic weapon** for the second visit: more drones come at you. The
 | **Check in with Kenton** | His shop, after at least 3 sets | More sites marked |
 | **Maritime Dispute** | His shop, Chapter 3 | **This Was No Boat Accident** trophy |
 
+![Scuba diving in GTA 6 with a shark swimming close by](/assets/uploads/gta-6-scuba-shark.jpg)
+
 Every site: [shipwreck treasure](article:gta-6-scuba-gear-diving).
 
 ### Cal
@@ -385,6 +387,8 @@ The payouts are in the same order as the cars. For the **Vamos**, the shed's sid
 | --- | --- | --- |
 | **Veteran Hunted** | Bret's cabin, north Lummox County | Cash + **Killtelligence SM-69** |
 | **Bret's Target Decks** (15) | Search areas he marks | Cash per deck; **Fair Game** trophy |
+
+![GTA 6 map Activities list showing a Target Deck under Catch a Bigger Fish](/assets/uploads/gta-6-map-activities-target-deck.jpg)
 
 Every deck: [Bret's target decks](article:gta-6-bret-target-decks-unique-animals).
 
