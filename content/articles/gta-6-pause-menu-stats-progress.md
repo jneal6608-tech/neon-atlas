@@ -1,12 +1,8 @@
 ---
 title: 'GTA 6 Pause Menu Explained: Stats, Map, Brief and Progress'
 seoTitle: 'GTA 6 Stats: Strength, Sleep, Body Fat & Progress'
-description: "Jason started at Strength 3 of 4, Lucia at 1. Every stat on GTA VI's character screen (sleep, food, muscle, body fat) and all 12 Progress categories."
-answer: >-
-  GTA VI's pause menu has four tabs: **Jason & Lucia** (character stats such as
-  sleep, nutrition, calories, muscle, body fat and strength), **Map**, **Brief**
-  and **Progress** (12 categories, including Stats, Vehicles, Weapons, Animals,
-  Equipment, Collections, Activities, Gangs, Robberies and Story Recap).
+description: "How to check your stats and progress in GTA 6: every stat on the character screen (sleep, food, muscle, body fat, strength) and all 12 Progress categories."
+answer: "Press **Options** (PS5) or **Menu** (Xbox) to pause. The **Jason & Lucia** tab shows each character's stats: sleep, nutrition, calories, muscle, body fat and strength. The **Progress** tab shows how far you've got in **12 categories**, including Stats, Vehicles, Weapons, Collections, Activities and Robberies. **Map** and **Brief** are the other two tabs."
 category: gameplay
 status: published
 publishedAt: '2026-11-19T06:39:58Z'
@@ -200,13 +196,13 @@ The Progress tab has **12 categories**:
 11. Challenges
 12. Story Recap
 
-**Equipment** (shown with binoculars), **Animals** and **Collections** suggest there's plenty to find and log around Leonida. **Story Recap** is the place to catch up if you take a break from the story.
+For what 100% needs from each, see the [100% checklist](article:gta-6-100-percent-completion). **Story Recap** is the place to catch up if you take a break from the story.
 
 ## How to see what chapter you're in
 
 GTA VI's story is split into **five chapters**, and some things (like Pay 'n' Spray registration or the Vice City fences) open up in a certain chapter, so it helps to know where you are.
 
-**Pause during a story mission.** The current **chapter number** shows at the **top right** of the pause menu, just above the mission's name, in the mission panel (the same panel holds Retry Checkpoint and Restart Mission). It only shows while you're **in a mission**: pause in free roam and it isn't there, so start or continue a story mission and pause. To catch up on what you've already done, open **Progress → Story Recap**.
+**Pause during a story mission.** The current **chapter number** shows at the **top right** of the pause menu, just above the mission's name, in the mission panel (the same panel holds Retry Checkpoint and Restart Mission: see [what happens when you fail](article:gta-6-mission-failed)). It only shows while you're **in a mission**: pause in free roam and it isn't there, so start or continue a story mission and pause. To catch up on what you've already done, open **Progress → Story Recap**.
 
 ## Progress → Stats
 

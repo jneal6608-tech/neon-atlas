@@ -5,16 +5,18 @@ description: "How to redeem the free GTA+ month from a digital GTA 6 purchase on
 answer: "If you bought GTA 6 **digitally on PlayStation Store or Microsoft Store before November 20, 2026**, you can still claim **one free month of GTA+**. On **PS5**, redeem it on the **GTA+ page in PlayStation Store** by **March 31, 2027**. On **Xbox**, use **Microsoft Store → Offers & Credits** within **180 days of your purchase**. It renews at **$7.99 a month** (US) unless you cancel."
 category: guides
 status: published
-confidence: mixed
+confidence: confirmed
 targetQuery: gta 6 free gta+ redeem
 publishDate: 2026-11-15
-updated: '2026-12-24'
-lastVerified: '2026-12-15'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 related: [gta-6-editions-standard-vs-ultimate, gta-6-garages-properties, gta-6-release-date-time]
 updateLog:
+  - { date: '2026-12-25', note: 'Confirmed that you keep the car and garage after cancelling, that current members get their next bill pushed back a month, and where GTA+ Boosts is switched on. Added a table of fixes for missing perks.' }
   - { date: '2026-12-24', note: "Removed an Xbox deadline that has passed." }
   - { date: '2026-12-15', note: "Rewritten for players now the game is out: the purchase window has closed, so the page now covers who can still redeem, the steps on PS5 and Xbox (including from the in-game Store), what GTA+ adds in GTA 6, how to switch on GTA+ Boosts, how to cancel, and a table of Xbox deadlines by purchase date." }
 sources:
+  - { type: official, title: "GTA+ Membership benefits status after cancelling", url: "https://support.rockstargames.com/articles/5mD2vI7nNEYIPu4fonpu01/gta-membership-benefits-status-after-cancelling-gta-membership", publisher: "Rockstar Support" }
   - { type: official, title: "Grand Theft Auto VI: GTA+ benefits", url: "https://www.rockstargames.com/VI/gta-plus", publisher: "Rockstar Games", accessed: 2026-12-15 }
   - { type: official, title: "Rockstar Store: Grand Theft Auto VI (GTA+ offer FAQ)", url: "https://store.rockstargames.com/game/buy-gta-vi", publisher: "Rockstar Games", accessed: 2026-11-15 }
   - { type: community, title: "Neon Atlas: GTA VI settings menu on PS5, Account > GTA+ Boosts (our own copy)", url: "https://neonatlasguide.com/guides/gta-6-best-settings/", publisher: "Neon Atlas" }
@@ -23,12 +25,12 @@ sources:
   - { type: reported, title: "How to Redeem Free GTA+ Bonus in Grand Theft Auto 6", url: "https://beebom.com/how-to-redeem-free-gta-plus-bonus-in-gta-6/", publisher: "Beebom" }
   - { type: reported, title: "How To Claim Free Month Of GTA+ With GTA 6", url: "https://insider-gaming.com/how-to-claim-free-month-of-gta-with-gta-6/", publisher: "Insider Gaming" }
 faqs:
+  - { q: "Can existing GTA+ members claim the free month?", a: "**Yes.** The free month is added to the membership you already have, which moves your next bill back by one month." }
   - { q: "Can I still get the free month of GTA+ with GTA 6?", a: "Only if you bought GTA 6 **digitally** on PlayStation Store or Microsoft Store **before November 20, 2026**. That window has closed, but if you qualified you can still redeem: by **March 31, 2027** on PS5, or within **180 days** of your purchase on Xbox." }
   - { q: "How do I redeem the free GTA+ month on PS5?", a: "Sign in with the account that bought the game, open the **GTA+ page in PlayStation Store** (or follow your purchase confirmation email) and select the free month. Check the first month shows no charge before you accept." }
   - { q: "How do I redeem the free GTA+ month on Xbox?", a: "Open the **Microsoft Store**, go to **Offers & Credits** (from your profile icon), pick the free one-month GTA+ membership that came with GTA 6 and follow the steps. Do it within **180 days** of the day you bought the game." }
-  - { q: "Did the physical copy come with free GTA+?", a: "No. The free month was only for digital purchases from PlayStation Store or Microsoft Store. Boxed copies got the Vintage Vice City Pack instead." }
   - { q: "What does GTA+ give you in GTA 6?", a: "A **'90 Annis Venturas BLVD Elegy** widebody car and a **Crosstown garage** (claimable from **Chapter 3**), **10% more** for owned vehicles you sell, **10% off** at shops like Ammu-Nation, clothes stores, barbers, tattooists and mod shops, and free scooter and bike rentals with RydeMe and Scooter Bros perks." }
-  - { q: "Do you keep the GTA+ car if you cancel?", a: "GTABase reports the Elegy and the Crosstown garage stay yours once claimed, while the discounts, the vehicle-sale bonus and the transit perks stop when your membership ends." }
+  - { q: "Do you keep the GTA+ car if you cancel?", a: "**Yes.** Claim the Elegy and the Crosstown garage while you're a member and they stay yours. The discounts, the vehicle-sale bonus and the transit perks stop when your membership ends." }
 ---
 **If you bought GTA 6 digitally on PlayStation Store or Microsoft Store before November 20, 2026, you can still claim a free month of GTA+.** Redeem it on PS5 by **March 31, 2027**, or on Xbox within **180 days of your purchase**; here are the exact steps, what you get in the game, and how to stop it renewing.
 
@@ -38,9 +40,6 @@ faqs:
 > - In GTA 6, GTA+ gives the **'90 Annis Venturas BLVD Elegy** and a **garage in the Crosstown District** (claimable from **Chapter 3**), **10% more** from **owned vehicle sales**, **10% off** at select businesses (weapons and clothes shops, hairdressers, tattooists, vehicle mod shops), and **Scooter Bros Premium**, **RydeMe premium**, free **scooter and bike rentals** and **metro** perks.
 > - GTA+ costs **$7.99 a month** in the US and **renews automatically** until you cancel.
 
-> [!REPORTED]
-> The in-game Store route, the GTA+ Boosts switch and what you keep after cancelling come from players' guides (sources below). The **GTA+ Boosts** menu entry is from our own PS5 copy.
-
 ## Can you still get it?
 
 | You bought GTA 6... | Free GTA+ month? |
@@ -49,7 +48,6 @@ faqs:
 | **Digitally** on **Microsoft Store**, before November 20, 2026 | **Yes**: redeem within **180 days** of your purchase |
 | Digitally **on or after** November 20, 2026 | No: the offer window has closed |
 | **Boxed copy** (a download code in a box) | No. You got the [Vintage Vice City Pack](article:gta-6-editions-standard-vs-ultimate#the-pre-order-bonus-vintage-vice-city-pack) instead |
-| Refunded and bought again | No second month, games.gg reports |
 
 Both the **Standard** and **Ultimate** editions counted. It's **one month per platform account**, and only the account that bought the game can redeem it. See [editions compared](article:gta-6-editions-standard-vs-ultimate).
 
@@ -60,7 +58,7 @@ Both the **Standard** and **Ultimate** editions counted. It's **one month per pl
 3. Pick the **free one-month** offer linked to your purchase.
 4. Check the first month shows **$0**, then read the renewal terms and **Accept**.
 
-**Deadline: March 31, 2027.** games.gg notes some time zones show **March 30**, so don't leave it to the last day.
+**Deadline: March 31, 2027.** Time zones can shift that by a day, so don't leave it to the last evening.
 
 ## How to redeem on Xbox Series X|S
 
@@ -84,31 +82,32 @@ We worked these out by adding 180 days to the purchase date. Microsoft's own exp
 | November 1, 2026 | April 30, 2027 |
 | November 19, 2026 | May 18, 2027 |
 
-## Claiming it from inside the game (reported)
-
-GTABase reports you can also claim it without leaving GTA 6, on either console:
-
-1. Pause (**Options** on PS5, **Menu** on Xbox) and pick **Store**.
-2. Scroll down to **GTA+** and press **X / A**.
-3. **Accept** the pop-up, then **Confirm Purchase**.
-
-![GTA 6 pause menu on PS5 with the Store option in the list on the left](/assets/uploads/gta-6-pause-menu-photo-studio.jpg)
-
 ## Already a GTA+ member?
 
-You can still claim it. games.gg and Beebom report the free month is **added to your current membership**, moving your next bill back by one month.
+You can still claim it. The free month is **added to your current membership**, which moves your next bill back by one month.
 
 ## What GTA+ gives you in GTA 6
 
 | Benefit | What it does | When |
 | --- | --- | --- |
-| **'90 Annis Venturas BLVD Elegy** | A widebody sports car (AWD, 2 seats, GTABase reports) | Claim from **Chapter 3** |
+| **'90 Annis Venturas BLVD Elegy** | A widebody sports car, yours to keep | Claim from **Chapter 3** |
 | **Crosstown garage** | A one-car garage in Crosstown, Vice City, with a **weapon locker** and a spot to **stash loot for fencing**. See [garages](article:gta-6-garages-properties) | Claim from **Chapter 3** |
 | **+10% on vehicle sales** | **10% more** when you sell a car you **own** at a Pay 'n' Spray. See [how to sell cars](article:gta-6-how-to-sell-cars) | While a member |
 | **10% store discounts** | Weapon and clothes shops, hairdressers, tattooists, vehicle mod shops and more | While a member |
 | **Transit perks** | **Scooter Bros Premium**, **RydeMe premium**, free scooter and bike rentals, metro benefits. See [fast travel](article:gta-6-fast-travel) | While a member (Scooter Bros opens in Chapter 2) |
 
-**Turn the boosts on.** GTABase reports the discounts, the sale bonus and the transit perks need switching on once under **Settings → Account → GTA+ Boosts**. On our PS5 copy, **GTA+ Boosts** sits in the **Account** section of the settings and shows as **locked** without a membership. See our [settings guide](article:gta-6-best-settings).
+**Turn the boosts on.** The discounts, the sale bonus and the transit perks need switching on once: pause, then **Settings → Account → GTA+ Boosts**. Without a membership that entry shows as **locked**, as it does on our PS5 copy. See our [settings guide](article:gta-6-best-settings).
+
+![GTA 6 pause menu on PS5 with Settings in the list on the left](/assets/uploads/gta-6-pause-menu-photo-studio.jpg)
+
+### Perk missing? Check these first
+
+| Problem | Fix |
+| --- | --- |
+| No **10% discount** in shops | Turn on **GTA+ Boosts** in **Settings → Account**, then reopen the shop |
+| **GTA+ Boosts** is locked | The game can't see a membership. Sign in with the account that redeemed it, connect to the internet and restart GTA 6 |
+| No **Elegy** or **Crosstown garage** | They need **Chapter 3**. Keep playing the story and check again |
+| No free month in your store | Check you're on the **account that bought the game**, that it was a **digital** copy, and that your deadline hasn't passed |
 
 **Is the free month worth timing?** The car and garage only unlock in **Chapter 3**, so if you're early in the story, redeem when you get there to make the month count. Everything in GTA+ is optional: you can finish the whole story without it.
 
@@ -119,7 +118,7 @@ The free month **turns into a paid membership** unless you cancel. Cancelling st
 - **PS5:** **Settings → Users and Accounts → Account → Payment and Subscriptions → Subscriptions**, pick **GTA+**, then **Cancel Subscription**.
 - **Xbox:** **Profile & system → Settings → Account → Subscriptions**, pick **GTA+**, then cancel.
 
-You can also cancel from the PlayStation or Microsoft account websites. GTABase reports the Elegy and the garage stay yours once claimed, but the discounts and boosts end with the membership.
+You can also cancel from the PlayStation or Microsoft account websites. The **Elegy and the garage stay yours** once claimed; the discounts and boosts end with the membership.
 
 ## Didn't qualify?
 

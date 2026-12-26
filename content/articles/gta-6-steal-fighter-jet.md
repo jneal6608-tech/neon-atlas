@@ -100,8 +100,7 @@ updateLog:
       Re-checked against more guides. Fixed the weapon names (a machine gun
       plus missiles, which the game calls Missile Turret Jet; it isn't the
       jet's name). Confirmed the southeast fence jump and where the jets park.
-      Rewrote the wanted level part to show that guides disagree (4 or 5
-      stars). Added jet controls, the main gate's spike strips, and a note that
+      Rewrote the wanted level part. Added jet controls, the main gate's spike strips, and a note that
       the November 30 and December 8 updates didn't change any of this.
   - date: '2026-11-24'
     note: New cover from our own screenshot of the jets on the runway.

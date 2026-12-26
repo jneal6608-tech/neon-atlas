@@ -9,9 +9,10 @@ publishedAt: '2026-12-03T23:59:00Z'
 confidence: confirmed
 targetQuery: gta 6 free weapons
 publishDate: '2026-12-03'
-updated: '2026-12-24'
+updated: '2026-12-25'
 lastVerified: '2026-12-24'
 updateLog:
+  - { date: '2026-12-25', note: 'Added a landmark for the Cockroach Xtreme 556: across from the Vice Seven Condominiums gym.' }
   - { date: '2026-12-24', note: "Settled the spot of each gun in the checklist. Fixed seven of them (Convict Kalinga, Cockroach Xtreme, Clunker, Final Chapter Shortstraw, San4San K17, Russo's 1922 and the Tallaloko Knife), split guns that come from different hideouts, and added the Black Eagle codes, the caged M306 rifle, the rooftop snipers' trigger and a melee table." }
   - { date: '2026-12-10', note: 'Re-checked every weapon. Fixed the Griffin armory (a trailer park, not a junkyard), the Smuggler Gorse 425 (northernmost Permit Keys island, as on our silenced pistol page) and the Turnt Nipper (a crashed paraglider). Added a full checklist of free unique weapons by area, the Illegal Operations ones, rewards, missables and unique melee weapons.' }
   - { date: '2026-12-08', note: 'Linked the new full weapons list (50 of 66 standard weapons for 100%) and added the total number of unique variants.' }
@@ -131,7 +132,7 @@ Tick them off as you go. Guns that come from story missions aren't listed here, 
 | **Black Eagle Import Kalinga .50** | Same warehouse, locked office | Office keypad **789987**, then safe **031462** |
 | **Cargo H&L .38** | Port Vice City cargo yard, north end | Yellow **Scoop** container on top of a stack: climb the pile and cut it open |
 | **Mercenary LMG 6** | Port Vice City cargo yard, north end | Same yellow Scoop container area. The yard is guarded, so come in from the water |
-| **Cockroach Xtreme 556** | Tequesta, Sunrise Motel | The small **garage** at the back of the motel: push through the stack of toilet paper |
+| **Cockroach Xtreme 556** | Tequesta, Sunrise Motel | The small **garage** at the back of the motel, across from the **Vice Seven Condominiums gym**: push through the stack of toilet paper |
 | **Little Friend W-10** | Ocean Beach, Sunlite Motel (Shore Drive) | A room on the **second floor**. Take the gun before you leave |
 | **IAA SMS-01** | Washington Beach, Northside Ave | Roof of the **Aichi Condominiums** (see note) |
 | **FIB SM-69** | Washington Beach | Roof of the high-rise between the two hospitals (see note) |

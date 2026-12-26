@@ -29,12 +29,25 @@ sources:
     url: 'https://neonatlasguide.com/guides/gta-6-best-settings/'
     publisher: Neon Atlas
     accessed: 2026-11-19T00:00:00.000Z
+  - type: official
+    title: GTAVI Title Update 930.087.001 Notes
+    url: 'https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-s'
+    publisher: Rockstar Support
+  - type: reported
+    title: 'GTA 6 Performance Mode: Is There a 60 FPS Option?'
+    url: 'https://games.gg/grand-theft-auto-vi/guides/gta-6-performance-mode/'
+    publisher: games.gg
+  - type: reported
+    title: How to Turn On the Radio in GTA 6 (Vehicle Radio setting)
+    url: 'https://beebom.com/how-to-turn-on-radio-gta-6/'
+    publisher: Beebom
 faqs:
   - q: Does GTA 6 have a performance mode on PS5?
     a: >-
       Not in the game's own settings. The Display tab on our PS5 has 13 options
       (HDR, HDR calibration, safe zone and visual effects) and none of them is a
-      performance or quality mode.
+      performance or quality mode. The game targets 30 FPS on every console, and
+      no update has added a faster mode.
   - q: Why does my character walk so slowly in GTA 6?
     a: >-
       Check Settings → Gameplay → Movement Speed. On our PS5 it was set to Walk,
@@ -54,9 +67,15 @@ faqs:
       Partial: "Aiming will move towards a nearby target but will not lock on")
       and an Aim Assist Strength slider.
 updatedAt: '2026-11-19T05:31:44.283Z'
-updated: '2026-12-15'
-lastVerified: '2026-11-19'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 updateLog:
+  - date: '2026-12-25'
+    note: >-
+      Re-checked against every update up to December 8: still no performance or
+      quality mode, and the game targets 30 FPS on every console. Added the
+      Vehicle Radio positions and what the November 30 update fixed for Reduced
+      Vehicle Damage.
   - date: '2026-11-19'
     note: Published from our own PS5 settings screenshots on launch night.
 ---
@@ -81,6 +100,8 @@ updateLog:
 ## Graphics: is there a performance mode?
 
 Not in the game's own menu. The **Display** tab has 13 options and none of them is a performance or quality mode:
+
+**The game targets 30 FPS on PS5, PS5 Pro, Xbox Series X and Series S**, and none of the updates up to **December 8, 2026** added a faster mode. If it feels blurry when you turn, lower **Motion Blur Strength** and raise your **look sensitivity**: those two change the feel more than anything else in the menu.
 
 - **Display:** HDR (on/off), HDR Calibration, Safe Zone.
 - **Visual effects:** Player Status Effects Intensity, Hit Effects Intensity, Awareness Effects Intensity (all 5 on ours), Motion Blur Strength (3).
@@ -119,6 +140,7 @@ The menu has eight tabs. Switch tabs with **L1** and **R1**.
 - **Movement:** Movement Speed, Combat Movement Speed (ours: Fast Walk), Stand & Sprint.
 - **Accessibility:** Tap Assist, Hold Delay, Hold Assist, Focus (L3 + R3 on ours), hold or press for Directional Button Actions, Aiming, Interact, Loadout and Nitrous, a Fishing control option, Simplified Mini Games, Auto Drive (ours: Restricted), Auto Equip Helmet, Accessible Combat and Reduced Vehicle Damage.
 - **Accessible Combat** "reduces enemy health and damage taken by your character." Rockstar warns it "will significantly change the balance and experience of gameplay."
+- **Reduced Vehicle Damage** could make cars take **unrealistic damage** at launch. Rockstar fixed that in the **November 30** update, so install it before you use the setting.
 
 ## UI (HUD)
 
@@ -141,7 +163,7 @@ The menu has eight tabs. Switch tabs with **L1** and **R1**.
 
 ![GTA 6 Audio settings on PS5: Mono Audio, Tinnitus Reduction, Controller Speaker, Controller Cop Scanner, GPS Voice, Mute Licensed Music and Vehicle Radio](/assets/uploads/gta-6-ps5-settings-audio-setup.jpg)
 
-- **Setup:** Mono Audio, Tinnitus Reduction, Controller Speaker, Controller Cop Scanner, GPS Voice, **Mute Licensed Music**, Vehicle Radio.
+- **Setup:** Mono Audio, Tinnitus Reduction, Controller Speaker, Controller Cop Scanner, GPS Voice, **Mute Licensed Music**, and **Vehicle Radio** (**Default, On** or **Off**: pick Off if you don't want music starting every time you get in a car).
 - **Volume:** Master, SFX, UI, Dialogue, Music and Media sliders (all 10 on ours).
 - **Narration:** Screen Narration and **Audio Descriptions** for cutscenes (English only).
 

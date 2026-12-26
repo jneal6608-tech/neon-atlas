@@ -162,7 +162,7 @@ An **airstrip south of Port Gellhorn** has a plane and a helicopter, and small t
 
 - **Stranger Things cave:** in **Manifest Canyon**, by the railway tunnel northeast of town. There's a collectible card inside.
 - **Arthur Morgan's hat:** a yard sale at a blue house on the south end of town sells the *Genuine Cowboy Hat* from Chapter 2.
-- **Defeat Satan:** the Circles of Hell house on the north side, when its garage is open at night.
+- **Defeat Satan:** the Circles of Hell house on the north side, when its garage is open, **between midnight and 4 AM**. Go alone.
 - **Gellhorn's Missing Tourists:** read a Missing Persons poster (there's one in the Starlet Motel office) to start a photo hunt.
 - **Red Rocks:** a [meditation spot](article:gta-6-meditation-spots) in Manifest Canyon, where the train tracks cross the highway.
 

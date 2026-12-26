@@ -302,6 +302,37 @@
         "watch": 6
       },
       "notes": "The 11 pages left with reported boxes are all in PR 99, so the cleanup can only finish once that is merged. Writers still passed a card on two sources and a BuckMe rule other guides contradict: search for a contradicting guide before publishing. Rebuilding a checklist table loses returning readers' ticks."
+    },
+    {
+      "date": "2026-12-25",
+      "pr": 101,
+      "mode": "CLEANUP",
+      "new": 0,
+      "deepened": 2,
+      "confirmed": null,
+      "corrections": 27,
+      "shots": 1,
+      "shotsOpen": 39,
+      "picturesOurs": 117,
+      "picturesOursPct": 89,
+      "bareGuides": 80,
+      "measured": 0,
+      "cleaned": 11,
+      "reverified": 1,
+      "merged": 0,
+      "thinLeft": 0,
+      "pendingLeft": 0,
+      "mysteries": {
+        "added": 4,
+        "confirmed": 3,
+        "leads": 1,
+        "debunked": 0
+      },
+      "videoCalls": {
+        "searches": 8,
+        "watch": 10
+      },
+      "notes": "Cleanup finished: no page carries a reported box, so the next run is the first REVERIFY night. A writer published a card its own notes called unconfirmed: compare each writer's pending list with its pages. Google reviews the live site, so the PR must be merged before the AdSense request."
     }
   ]
 }

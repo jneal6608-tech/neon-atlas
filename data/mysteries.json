@@ -684,17 +684,19 @@
    "where": "-",
    "when": "-",
    "how": "-",
-   "whatYouSee": "Fails in two creators' tests (T5G at 2:17, Caylus at 0:35).",
+   "whatYouSee": "Fails in two creators' tests (T5G at 2:17, Caylus at 0:35). Works in two others (tZZOtywyAdc at 0:00, utS3KdjZJZI at 21:44).",
    "videos": [],
    "sources": [
-    "YouTube tests by T5G and Caylus"
+    "YouTube tests by T5G and Caylus",
+    "https://www.youtube.com/watch?v=tZZOtywyAdc",
+    "https://www.youtube.com/watch?v=utS3KdjZJZI"
    ],
    "confirmedBy": "none",
    "status": "lead",
    "forGuide": "",
-   "openQuestions": "One more failed test settles it as fake.",
+   "openQuestions": "Split two against two. Test in our own game.",
    "added": "2026-12-22",
-   "lastChecked": "2026-12-22"
+   "lastChecked": "2026-12-25"
   },
   {
    "id": "rob-train-passengers",
@@ -859,20 +861,23 @@
    "id": "pennywise-elevator",
    "name": "Clown in the elevator (Haymarket Building)",
    "kind": "easter-egg",
-   "where": "Haymarket Building, west Ocean Beach: left elevator with an Out of Order sign.",
-   "when": "10 PM to 2 AM.",
-   "how": "Look for a red balloon and get in.",
-   "whatYouSee": "Balloons fill the elevator, the lights die and a clown attacks. Reward: a Carnival Ticket (claimed).",
+   "where": "Haymarket Building, Portside Lane, west Ocean Beach. Lobby, left past reception.",
+   "when": "Midnight to 2 AM is the window the guides share (Gfinity 10 PM-2 AM; Magic Game World after midnight, worked at 3:30 AM).",
+   "how": "The left elevator is out of order with a red balloon. Call the right one: it arrives full of balloons. Ride it.",
+   "whatYouSee": "Lights cut out and a clown lunges. No damage, no reward.",
    "videos": [],
    "sources": [
-    "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+    "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+    "https://www.gfinityesports.com/article/gta-6-how-to-find-the-killer-clown-easter-egg",
+    "https://www.magicgameworld.com/gta-6-haymarket-elevator-clown-portside-lane-ocean-beach/"
    ],
-   "confirmedBy": "none",
-   "status": "lead",
+   "confirmedBy": "agreement",
+   "status": "confirmed",
    "forGuide": "gta-6-easter-eggs",
-   "openQuestions": "Dexerto lists it too; needs its details and a third source, or our own try.",
+   "openQuestions": "Card or ticket on the floor outside: two sources.",
    "added": "2026-12-23",
-   "lastChecked": "2026-12-23"
+   "lastChecked": "2026-12-25"
   },
   {
    "id": "evergreen-cabin",
@@ -959,7 +964,7 @@
    "forGuide": "gta-6-easter-eggs",
    "openQuestions": "One more independent source needed. Two meetings or three?",
    "added": "2026-12-24",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "id": "buckskin-swamp-sign-puzzle",
@@ -1106,6 +1111,122 @@
    "openQuestions": "One video only, read by the video tool. Needs two more independent sources and exact spots.",
    "added": "2026-12-24",
    "lastChecked": "2026-12-24"
+  },
+  {
+   "id": "easter-egg-nest",
+   "name": "The literal Easter egg nest",
+   "kind": "easter-egg",
+   "where": "Tall red-and-white mast in Bluegrass, just north of Hamlet, southern Vice-Dale County.",
+   "when": "Any time.",
+   "how": "Jump the fence, climb the ladder about 6 minutes, throw an egg from the nest off the edge.",
+   "whatYouSee": "A short scene of where the egg lands; free parachute one level up; no reward.",
+   "videos": [
+    {
+     "id": "JFNU7wLFhYk",
+     "channel": "",
+     "start": "0:00",
+     "end": "",
+     "what": "The literal Easter egg nest"
+    }
+   ],
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/",
+    "https://www.noobfeed.com/articles/gta-6-throwing-egg-easter-egg",
+    "https://www.gfinityesports.com/article/gta-6-how-to-find-the-easter-egg-on-the-tv-tower",
+    "https://holdtoreset.com/where-to-find-the-easter-egg-in-gta-6/"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "Collectible card in the yellow box on the way up: two similar guides, not on the card lists.",
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "id": "christmas-house",
+   "name": "The Christmas House",
+   "kind": "weird-place",
+   "where": "Sunset Drive, north shore of Key Lento, half a mile southwest of Jason's house, past the Badger R&D Tower.",
+   "when": "Any time.",
+   "how": "Scan the house and the Rudolph Tao boat with WAiNK; Study the Festive Poodle.",
+   "whatYouSee": "A house decorated for Christmas all year.",
+   "videos": [
+    {
+     "id": "ptWsh_lmvHw",
+     "channel": "",
+     "start": "0:00",
+     "end": "",
+     "what": "The Christmas House"
+    }
+   ],
+   "sources": [
+    "https://insider-gaming.com/christmas-house-gta-6/",
+    "https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles",
+    "https://www.theclick.gg/gta-6-christmas-house-location/"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-easter-eggs",
+   "openQuestions": "",
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "id": "myth-video-tzz",
+   "name": "53 myths video: claims to test",
+   "kind": "viral-claim",
+   "where": "-",
+   "when": "-",
+   "how": "-",
+   "whatYouSee": "Helicopter blades, top of the Ferris wheel, bicycle glide, bike underwater, high jump into a pool, rideable flamingo float. Second video: fuel burns faster at speed, a cigarette lights spilt petrol, seagulls take cooked food, planes abort landing if you block the runway, sea gets darker with depth.",
+   "videos": [
+    {
+     "id": "tZZOtywyAdc",
+     "channel": "",
+     "start": "0:00",
+     "end": "",
+     "what": "53 myths video: claims to test"
+    }
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=tZZOtywyAdc",
+    "https://www.youtube.com/watch?v=utS3KdjZJZI"
+   ],
+   "confirmedBy": "none",
+   "status": "lead",
+   "forGuide": "gta-6-myths-real-or-fake",
+   "openQuestions": "One video each. Test in our own game.",
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "id": "tequesta-prepper-garage",
+   "name": "Prepper garage stash in Tequesta",
+   "kind": "hidden-area",
+   "where": "Tequesta: storage unit at the apartment complex opposite the Vice Seven Condominiums Gym (our weapons page calls it the Sunrise Motel).",
+   "when": "Any time.",
+   "how": "Lift the shutter and push through the toilet paper.",
+   "whatYouSee": "Cockroach Xtreme 556, grenade launcher, Kalinga .50, grenades, body armor and a safe with cash and a card.",
+   "videos": [
+    {
+     "id": "BV0nNTTp3rM",
+     "channel": "DarkViperAU",
+     "start": "0:00",
+     "end": "0:15",
+     "what": "The stash"
+    }
+   ],
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/best-secret-gear-locations-in-gta-6/",
+    "https://insider-gaming.com/best-secret-loot-location-early-game-gta-6/",
+    "https://xboxplay.games/gta-6/gta-6-cockroach-xtreme-556-assault-rifle-location-77705"
+   ],
+   "confirmedBy": "agreement",
+   "status": "confirmed",
+   "forGuide": "gta-6-free-unique-weapons",
+   "openQuestions": "Check the building name, then add the grenade launcher, armor and safe to the Cockroach Xtreme row.",
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25"
   }
  ]
 }

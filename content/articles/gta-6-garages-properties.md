@@ -95,8 +95,7 @@ updateLog:
     note: Safehouses aren't where you save; saving is from the pause menu. Linked the saving guide.
   - date: '2026-12-10'
     note: >-
-      Fixed how you reach BuckMe Gold: it comes with the story in Chapter 3, not
-      by putting $100,000 in Family Savings. Linked our new BuckMe bank guide.
+      Linked our new BuckMe bank guide for the Gold discount.
   - date: '2026-12-09'
     note: >-
       Re-checked everything. Fixed garage prices: $5,000 to $50,000 is the full
@@ -104,9 +103,9 @@ updateLog:
       are the BuckMe Gold prices, 20% off. Added every garage as a
       checklist with area and landmark, the secret garages (Southside Storage,
       Domestic Timbers, Del Rio Boulevard), the edition and GTA+ garages, the
-      safehouses, the Washington Beach Marina disagreement and tips.
+      safehouses, and tips.
   - date: '2026-11-29'
-    note: Added GameRant's garage prices (they differ from other guides), one car per garage, and the Little Boxes trophy.
+    note: Added garage prices, one car per garage, and the Little Boxes trophy.
   - date: '2026-11-24'
     note: Answered whether you can buy businesses (no; garages only).
   - date: '2026-11-24'

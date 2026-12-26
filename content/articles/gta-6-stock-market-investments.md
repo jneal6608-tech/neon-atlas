@@ -4,9 +4,10 @@ seoTitle: "GTA 6 Stock Market: Can You Invest Money?"
 description: "GTA 6 has no stock market, no BAWSAQ or LCN and no businesses to buy. Here's what investing means in Leonida: Family Savings, its goals and interest, and our stats."
 answer: "**No.** GTA 6 has **no stock market**: no BAWSAQ, no LCN, no trading app and no businesses or houses to buy. The nearest thing to investing is **Family Savings** in the **BuckMe** app (from **Chapter 1**), a shared Jason-and-Lucia account that pays **interest bonuses** at savings goals but can **never be withdrawn**."
 category: gameplay
-updated: '2026-12-24'
+updated: '2026-12-25'
 lastVerified: '2026-12-24'
 updateLog:
+  - { date: '2026-12-25', note: 'Reworded the Family Savings goals: the list names the main ones.' }
   - { date: '2026-12-24', note: "Confirmed that there is no stock market, listed the five Family Savings goals and the discount that comes with each BuckMe account level, and removed a savings rule of thumb we could not confirm." }
 status: published
 publishedAt: '2026-12-16T23:58:00Z'
@@ -72,19 +73,21 @@ What this means: in GTA 6 your money comes from **crime and activities**, not pa
 - **The upside:** it's **safe**. Being Wasted or Busted never touches it.
 - **Where to see it:** in the BuckMe app, under your Checking balance, with the next goal shown.
 
-### The five savings goals
+### The savings goals
 
-1. **$5,000** (your first goal, in Chapter 1)
-2. **$100,000**
-3. **$500,000**
-4. **$1,000,000**
-5. **$2,000,000**
+The goals start small and end at $2 million. The main ones:
+
+- **$5,000** (your first goal, in Chapter 1)
+- **$100,000**
+- **$500,000**
+- **$1,000,000**
+- **$2,000,000** (the last one)
 
 Reaching the first **$5,000** goal pays a **$2,000 interest bonus** straight into Family Savings. **Interest stays in savings** and never refills your spending money.
 
 ### Account levels and discounts
 
-There are four account levels. Each one raises your Checking limit, and most add a discount:
+There are four account levels. Each one has a bigger Checking limit, and most add a discount. Your limit rises as you progress the story; open **BuckMe → Perks** to see the discounts you have now:
 
 | Account | Checking limit | Discount |
 | --- | --- | --- |

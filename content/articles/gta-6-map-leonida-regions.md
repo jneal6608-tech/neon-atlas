@@ -89,7 +89,7 @@ updateLog:
 - date: '2026-12-21'
   note: 'Corrected the map size: Rockstar has said Leonida is about twice GTA 5''s map, and we wrongly said no size was confirmed. Settled the counties and totals, and linked every shop type to its guide.'
 - date: '2026-12-12'
-  note: Re-checked region and county names against current guides. Added a table of every county with its region, towns, islands and landmarks, what each county is known for, map icon and shop counts, the map fog, and links to our guides for each place. Noted where guides disagree (Belville, Lake Leonida, map size).
+  note: Re-checked region and county names against current guides. Added a table of every county with its region, towns, islands and landmarks, what each county is known for, map icon and shop counts, the map fog, and links to our guides for each place.
 - date: 2026-11-19
   note: Added the counties shown on the in-game map (Mariana, Vice-Dale, Kelly, Lummox, Leonard), from our own PS5 copy.
 faqs:

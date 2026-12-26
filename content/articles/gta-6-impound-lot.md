@@ -12,7 +12,7 @@ targetQuery: gta 6 impound lot
 publishDate: '2026-12-10'
 related: [gta-6-how-to-steal-cars, gta-6-garages-properties, gta-6-wanted-level]
 sources:
-  - { type: community, title: "Neon Atlas: GTA VI My Vehicles screen with an impounded car, on our PS5 (our own copy)", url: "https://neonatlasguide.com/vehicles/gta-6-how-to-steal-cars/", publisher: "Neon Atlas", accessed: 2026-11-29 }
+  - { type: community, title: "Neon Atlas: GTA VI My Vehicles screen with an impounded car, on our PS5 (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-how-to-steal-cars/", publisher: "Neon Atlas", accessed: 2026-11-29 }
   - { type: reported, title: "How to Get Impounded Car Back in GTA 6 (Impound Locations and Fee)", url: "https://beebom.com/gta-6-get-car-back-from-impound/", publisher: "Beebom" }
   - { type: reported, title: "Grand Theft Auto 6 Impound Lot: How to Get Your Car Out", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-impound-lot-how-to-get-your-car-out/", publisher: "games.gg" }
   - { type: reported, title: "How to own more vehicles in GTA 6 (Personal Vehicles explained)", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/", publisher: "GamesRadar+" }

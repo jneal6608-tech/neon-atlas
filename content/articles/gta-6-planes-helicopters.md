@@ -151,7 +151,7 @@ A helicopter can stop in mid-air and come straight down, which makes rooftop lan
 
 ## Fuel
 
-Aircraft **burn fuel**, so plan where you'll come down before you're running on empty, and swap to another plane at the next airstrip. Long flights are the fastest way to clear the map fog for **The Goodtime State** trophy; see the [map guide](article:gta-6-map-leonida-regions). For the best route, see [how to reveal the full map](article:gta-6-reveal-full-map).
+Aircraft **burn fuel**, so plan where you'll come down before you're running on empty, and swap to another plane at the next airstrip. Long flights are the fastest way to clear the map fog for **The Goodtime State** trophy; see the [map guide](article:gta-6-map-leonida-regions).
 
 ## Parachutes
 

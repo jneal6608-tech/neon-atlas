@@ -1,7 +1,7 @@
 ---
 title: 'GTA 6 Grassrivers Guide: The Swamp, Airboats, Gators and Secrets'
 seoTitle: 'GTA 6 Grassrivers Guide: Swamp, Airboats & Secrets'
-description: 'How to explore GTA 6''s Grassrivers swamp: airboats, Watson Bay, gang camps and safe codes, free guns, the health drug, rare animals and the Skunk Ape.'
+description: "How to explore GTA 6's Grassrivers swamp: airboats, Watson Bay, gang camps and safe codes, free guns, a permanent health boost, rare animals and the Skunk Ape."
 answer: '**Grassrivers** is GTA 6''s giant swamp in **Mariana County**, between the **Leonida Keys** and **Hamlet**. Explore it by **airboat**, because few roads go in. The best stops are the **Mill Station Radar Base** (a permanent health boost), the **Pelican Valley** outpost (a free SMG and cash) and **Cottonmouth Lake**, where the **Skunk Ape** shows up.'
 category: locations
 status: published

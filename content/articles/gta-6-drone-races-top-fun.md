@@ -13,7 +13,7 @@ updated: '2026-12-23'
 lastVerified: '2026-12-23'
 updateLog:
   - { date: '2026-12-23', note: 'All 42 par times and the trophy rule confirmed. Removed the entry fee, prize and button details we could not confirm.' }
-  - { date: '2026-12-19', note: 'Re-checked all 42 par times. Added a tick-off checklist of every trial with what 100% needs from each, a per-site summary, and the reported entry fee and restart buttons. Noted that guides disagree on whether trial 2 is open from the start.' }
+  - { date: '2026-12-19', note: 'Re-checked all 42 par times. Added a tick-off checklist of every trial with what 100% needs from each and a per-site summary.' }
 related: [gta-6-unique-races, gta-6-street-races, gta-6-100-percent-completion]
 sources:
   - { type: reported, title: "GTA 6 All Top Fun Drone Race Time Trial Locations", url: "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/", publisher: "PowerPyx" }

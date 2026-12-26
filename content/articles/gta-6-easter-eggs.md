@@ -9,9 +9,11 @@ publishedAt: '2026-12-03T23:59:30Z'
 confidence: confirmed
 targetQuery: gta 6 easter eggs
 publishDate: '2026-12-03'
-updated: '2026-12-24'
-lastVerified: '2026-12-24'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 updateLog:
+  - { date: '2026-12-25', note: 'The clown in the Haymarket elevator can show up later than 2 AM, so the guide now says to go after midnight and try again later if it isn''t there.' }
+  - { date: '2026-12-25', note: "Added three more secrets with exact spots: the literal Easter egg nest on Leonida's tallest tower, the clown in the Haymarket elevator and the Christmas House in Key Lento." }
   - { date: '2026-12-24', note: "Added two hidden secrets with full steps: the Evergreen Cabin at Lake Tallaloko with its keypad code and unique knife, and the Capri warehouse ritual with how to beat the demon." }
   - { date: '2026-12-23', note: 'Added five more easter eggs with exact spots: the Stranger Things cave, La Llorona and her haunted car, Arthur Morgan''s hat, two Breaking Bad houses and the SpongeBob bus stop.' }
   - { date: '2026-12-21', note: 'Added the musical road on Interstate 297 with a clip of the tune, and the glowing meteorites with the Mount Kalaga crater. Added both to the checklist.' }
@@ -20,6 +22,16 @@ updateLog:
   - { date: '2026-12-14', note: 'The UFO is the start of a three-part alien quest: it gives the The Truth Is Out There trophy and, once finished, permanent Health, Stamina and Focus boosts (we had said no reward). Linked our new UFO, Ghost Ship and Tenebrae Lux guides.' }
 related: [gta-6-kraken, gta-6-president-russo-conspiracy, gta-6-pets-dogs]
 sources:
+  - { type: reported, title: "Easter egg nest", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/", publisher: "Dexerto", accessed: 2026-12-26 }
+  - { type: reported, title: "How to Find the Throwing Egg Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-throwing-egg-easter-egg", publisher: "NoobFeed", accessed: 2026-12-26 }
+  - { type: reported, title: "How to Find the Easter Egg on the TV Tower", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-easter-egg-on-the-tv-tower", publisher: "Gfinity", accessed: 2026-12-26 }
+  - { type: reported, title: "Where to Find the Easter Egg on the Cell Tower", url: "https://holdtoreset.com/where-to-find-the-easter-egg-in-gta-6/", publisher: "Hold to Reset", accessed: 2026-12-26 }
+  - { type: reported, title: "Pennywise killer clown Easter egg", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/", publisher: "Dexerto", accessed: 2026-12-26 }
+  - { type: reported, title: "How to Find the Killer Clown Easter Egg", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-killer-clown-easter-egg", publisher: "Gfinity", accessed: 2026-12-26 }
+  - { type: reported, title: "Where to Find the Haymarket Elevator Clown", url: "https://www.magicgameworld.com/gta-6-haymarket-elevator-clown-portside-lane-ocean-beach/", publisher: "Magic Game World", accessed: 2026-12-26 }
+  - { type: reported, title: "Christmas House", url: "https://insider-gaming.com/christmas-house-gta-6/", publisher: "Insider Gaming", accessed: 2026-12-26 }
+  - { type: reported, title: "Christmas House Location & All Collectibles", url: "https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles", publisher: "Gfinity", accessed: 2026-12-26 }
+  - { type: reported, title: "Christmas House Location", url: "https://www.theclick.gg/gta-6-christmas-house-location/", publisher: "TheClick.gg", accessed: 2026-12-26 }
   - { type: reported, title: "How to Find the Pentagram Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-pentagram-easter-egg", publisher: "NoobFeed", accessed: 2026-12-24 }
   - { type: reported, title: "Find the Capri pentagram warehouse", url: "https://finalboss.io/gta-6-capri-pentagram-ritual", publisher: "FinalBoss", accessed: 2026-12-24 }
   - { type: reported, title: "GTA 6 Capri Demon Ritual Guide: Warehouse Location and How to Escape", url: "https://www.magicgameworld.com/gta-6-capri-demon-ritual-warehouse-guide/", publisher: "Magic Game World", accessed: 2026-12-24 }
@@ -84,7 +96,7 @@ faqs:
   - { q: "What is the Gliding Man in GTA 6?", a: "An unsolved mystery at **four fire towers** around **Mount Kalaga** in Lummox County. Three towers hold **logbooks** about lights, radio voices and a gliding figure over **Moreau Tower**, which burned down. At night Moreau's **radio** plays static. There is no reward and it isn't on the 100% list." }
   - { q: "Is there a UFO in GTA 6?", a: "Yes. From **Chapter 2**, look at night on the back roads of **Kelly County** near Port Gellhorn for a car with its doors open and lights flashing. It starts a three-part alien quest." }
 ---
-**Rockstar hid some great secrets in Leonida, and a couple of them give you real rewards.** Here are twelve open-world easter eggs worth the trip, plus the biggest unsolved mystery on the map, with where they are and how to trigger them, and no story spoilers.
+**Rockstar hid some great secrets in Leonida, and a couple of them give you real rewards.** Here are the open-world easter eggs worth the trip, plus the biggest unsolved mystery on the map, with where they are and how to trigger them, and no story spoilers.
 
 > [!CONFIRMED]
 > - **Vice City portal:** it starts at the **Badger R&D radio tower** in **Key Lento**. You then activate **12 LPL substations** in a fixed order (their painted letters spell **LIFE IS PASSING ME BY**, a GTA Vice City cheat), get a text reading **"U-235 REACTOR2 19-06"**, and go to **Reactor 2** at the **T.H. Power Station** east of Hamlet between **7 PM and 6 AM**. The portal leads to the **Malibu Club** from the 2002 game, and you come back with **Tommy Vercetti's Hawaiian shirt** and a **motorbike**.
@@ -117,6 +129,9 @@ Easter eggs can be finicky: if one doesn't trigger, try a different time of day 
 | **Arthur Morgan's hat** | Yard sale at a blue house, south end of **Port Gellhorn** | From **Chapter 2** | The hat, to buy and wear |
 | **Breaking Bad pizza** | Roof of a green house, west side of **Ambrosia** | Any time | None: a photo stop |
 | **Breaking Bad tent house** | Southeast **Capri**, south of Tortoise Lake | Any time | None: a photo stop |
+| **Easter egg nest** | Top of the tall red-and-white mast between **Bluegrass** and **Hamlet** | Any time; the climb takes about 6 minutes | A funny cutscene and a free parachute |
+| **Killer clown** | Elevator in the **Haymarket Building**, Portside Lane, western **Ocean Beach** | **Late at night**, after midnight | None: a jump scare |
+| **Christmas House** | **Sunset Drive**, north shore of **Key Lento** | Any time, any chapter | Three things to add to your collections |
 | **SpongeBob bus stop** | **Cicada Avenue**, near Bluegrass | Any time | None: you can sit inside |
 | **Gliding Man** | Four fire towers around **Mount Kalaga**, Lummox County | Logbooks any time; Moreau radio at **night** | None: an unsolved mystery |
 
@@ -261,6 +276,40 @@ An empty warehouse in **Capri** hides the creepiest fight in Leonida. It's a lon
 4. **Use fire. Bullets don't work.** Pick up the red **gas can** on the ground floor, pour a trail between you and the demon (**R1 / RB**) and use **Ignite**. Or throw the **Molotovs** from the crate by the wall at its feet.
 
 When it burns, everything snaps back to normal and you get a small **Cardio** boost. It works as Jason or Lucia.
+
+## The literal Easter egg on Leonida's tallest tower
+
+Rockstar hid a real Easter egg. A **nest of striped eggs** sits near the top of the huge **red-and-white antenna mast** in southern Vice-Dale County, on a farm between **Bluegrass** and **Hamlet**.
+
+1. **Save first.** A fall from the ladder kills you.
+2. Jump the fence at the foot of the mast and climb the **ladder**. It takes about **six minutes**.
+3. Near the top, take an egg from the nest and **throw it off the edge**. A short scene shows where it lands.
+4. Climb one more level for a **free parachute**, and jump. This is also the **Bluegrass Antenna Mast** [base jump](article:gta-6-parachute-base-jumps), so one climb gets you the egg and a stunt toward 100%.
+
+## The clown in the Haymarket elevator
+
+A nod to Stephen King's IT, and a good jump scare. The **Haymarket Building** is on **Portside Lane** in western **Ocean Beach**.
+
+1. Go **late at night, after midnight**. No red balloon in the lobby? The clown isn't there yet: come back later that night.
+2. Walk through the lobby past reception and **turn left** to the two elevators. The left one is out of order, with a **red balloon** beside it.
+3. Call the **right-hand elevator**. It arrives **full of balloons**.
+4. Step in and ride it. The lights cut out, and you're not alone.
+
+The clown can't hurt you, and there's no prize.
+
+## The Christmas House in Key Lento
+
+It's Christmas all year at one stilt house on **Sunset Drive**, on Key Lento's north shore. From **Jason's house**, go about **half a mile southwest**, just past the **Badger R&D Tower**, and look for red and white stripes with Santa and his reindeer on the roof. The lights come on at night.
+
+There's no hidden prize inside, but three things here count toward your collections, and you log each one separately:
+
+| What | How | Where it's logged |
+| --- | --- | --- |
+| **The house** | Scan it with **WAiNK** | One of the 35 [Curiosities](article:gta-6-waink-scan-locations) |
+| **The Rudolph Tao** (green boat with a red nose) | Scan it with **WAiNK** | [Standout vehicles](article:gta-6-standout-vehicles) |
+| **The Festive Poodle** | **Study** it | [Animals](article:gta-6-study-animals-binoculars) |
+
+Still feeling festive? The **Candy Fish** in **Lake Leonida** only bites on the **Candy Cane Lure**, hidden in a garage near Ambrosia: see [fishing](article:gta-6-fishing).
 
 ## Quick ones: TV shows and Red Dead
 

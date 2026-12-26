@@ -26,6 +26,10 @@ related:
   - gta-6-wanted-level
   - gta-6-activities-pool-basketball-gym
 sources:
+  - type: reported
+    title: 'GTA 6: Best Fighting Moves Combos (Throw People)'
+    url: 'https://gamesfuze.com/game-tips/gta-6-best-fighting-moves-combos-throw-people/'
+    publisher: GamesFuze
   - type: community
     title: 'Neon Atlas: GTA VI on PS5, our own play (November 19, 2026)'
     url: 'https://neonatlasguide.com/'
@@ -184,6 +188,9 @@ faqs:
       Yes: **hold X** on PS5 (**A** on Xbox) to block. **Tap** it just as a
       punch comes in to **dodge or parry** instead, then punch to counter.
 updateLog:
+  - date: '2026-12-25'
+    note: >-
+      Added how to throw someone you have grabbed, and that your hits get weaker when your stamina runs out. Both are now confirmed.
   - date: '2026-12-24'
     note: >-
       Corrected the body slam: it comes from a grab, not from holding the punch
@@ -228,8 +235,8 @@ updateLog:
       play.
   - date: '2026-11-22'
     note: 'Added grabbing and headlock chokes, from our own play.'
-updated: '2026-12-24'
-lastVerified: '2026-12-24'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 ---
 **In GTA 6 you fight with one button: Square on PS5 or X on Xbox. Tap it to punch (or to slap someone you're not fighting yet) and hold it for a heavy attack. Grab with R2 / RT for slams and chokes.** Fighting is more than mashing punch, though: you can also **slam** and **choke** people, **dodge, parry and counter**, and **tackle** someone who tries to run. Here's how, from our own PS5 copy, with the Xbox buttons for each move.
 
@@ -386,12 +393,13 @@ GTA 6 has a hidden set of wrestling moves. There are no button prompts for most 
 | **Sleeper choke** | Both | Grab from **behind**, then **mash Square / X** |
 | **Stealth takedown** | Both | Sneak up behind someone who hasn't seen you, **R2 / RT**, then **mash Square / X** |
 
+- **Throw someone:** hold **R2 / RT** to grab, **flick the left stick** the way you want them to go, then press **R2 / RT** again. The direction follows the **camera**, not the way you're facing. Aim them at a wall for a harder hit.
 - **The suplex is all timing.** Treat it as two presses: hold Square / X just long enough to get the rear hold, **let go**, then pull the stick back and press it again.
 - **Grab from behind or from the front** for different moves: the suplex needs you behind them, the triangle choke in front of them.
 
 ## Stamina and Strength
 
-- **Fighting uses stamina.** Punches, heavy attacks, blocks and grabs all drain it, so back off for a moment between exchanges if you're out of breath.
+- **Fighting uses stamina.** Punches, heavy attacks, blocks and grabs all drain it, and once the bar is empty your **hits get weaker**. Back off for a moment and let it refill.
 - **Cardio** raises your max stamina and **Strength** raises your max health. Train both: see [Strength, Cardio and Focus](article:gta-6-gyms-strength-cardio-focus).
 - **Heal mid-fight** by stepping away first: using a healing item takes a second. See [healing](article:gta-6-healing-body-armor).
 

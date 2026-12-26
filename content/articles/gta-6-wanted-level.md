@@ -23,6 +23,18 @@ related:
   - gta-6-fighting-weave-tackle
   - gta-6-rob-stores-stick-ups
 sources:
+  - type: reported
+    title: 'Wanted Level in GTA VI'
+    url: 'https://gta.wiki/w/Wanted_Level_in_GTA_VI'
+    publisher: GTA Wiki
+  - type: reported
+    title: 'GTA 6: Wanted/Heat Level System Explained'
+    url: 'https://www.gfinityesports.com/article/gta-6-wantedheat-level-system-explained'
+    publisher: Gfinity
+  - type: reported
+    title: 'GTA 6 wanted levels explained'
+    url: 'https://www.dexerto.com/wikis/gta-6/wanted-levels-explained/'
+    publisher: Dexerto
   - type: community
     title: 'Neon Atlas: GTA VI on PS5, our own screenshots (November 19, 2026)'
     url: 'https://neonatlasguide.com/'
@@ -118,9 +130,12 @@ faqs:
       and the **December 8** update fixed wanted levels not being applied
       correctly. Update your game.
 updatedAt: '2026-11-19T21:04:33.917Z'
-updated: '2026-12-20'
-lastVerified: '2026-12-20'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 updateLog:
+  - date: '2026-12-25'
+    note: >-
+      Added gray stars, and that you are Busted if either Jason or Lucia is caught, now that both are confirmed.
   - date: '2026-12-20'
     note: >-
       Settled every open claim. Confirmed the hollow-star state, how a crime
@@ -178,6 +193,7 @@ There are **six star slots**; more stars means more police. Ours was at **2 star
 | --- | --- | --- |
 | **Hollow** | Suspect unknown | A crime was reported and police are on the way, but they **don't know who you are**. If you've left, they investigate without targeting you. |
 | **White** | In pursuit | Police **see you** and are chasing you. |
+| **Solid gray** | Searching with a description | Police **know what you look like** and are looking for you, but nobody has eyes on you. Change what the heat icons show before they find you. |
 | **Flashing white** | Visual lost | You broke line of sight; they're searching your **last known position**. |
 | **Red** | Heat | You escaped, but the area is still **hot** and police remember the details shown in the icons. |
 
@@ -220,6 +236,8 @@ In our screenshot the third icon was a **gun**, because we were on foot with a w
 
 > [!CONFIRMED]
 > You lose **all the cash you're carrying** when you're Busted or Wasted. Money in the bank is safe.
+
+**It only takes one of you.** If **either** Jason or Lucia is caught, you're **Busted**, even if the other one got away. So splitting up clears the partner icon, but you can't sacrifice one to save the other.
 
 | What you have | Busted or Wasted |
 | --- | --- |

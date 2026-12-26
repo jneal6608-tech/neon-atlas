@@ -11,6 +11,12 @@ targetQuery: gta 6 fastest car
 publishDate: '2026-12-07'
 related: [gta-6-how-to-steal-cars, gta-6-car-customization, gta-6-waxman-island-emerus]
 sources:
+  - { type: reported, title: "How to get a Truffade Thrax for Randy and yourself", url: "https://finalboss.io/grand-theft-auto-vi-how-to-get-a-truffade-thrax-for-randy-and-yourself", publisher: "FinalBoss", accessed: 2026-12-26 }
+  - { type: reported, title: "Truffade Thrax", url: "https://www.gtabase.com/vehicles/gta-6/thrax", publisher: "GTABase", accessed: 2026-12-26 }
+  - { type: reported, title: "Where to Get the Truffade Thrax", url: "https://xboxplay.games/gta-6/gta-6-where-to-get-the-truffade-thrax-spawn-locations-77574", publisher: "XboxPlay", accessed: 2026-12-26 }
+  - { type: reported, title: "Truffade vehicles", url: "https://www.gtaboss.gg/gta-6/manufacturers/truffade", publisher: "GTA Boss", accessed: 2026-12-26 }
+  - { type: reported, title: "How to Find the Nagasaki SFB 1000", url: "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-nagasaki-sfb-1000-arPQu6O8ER8R", publisher: "AltChar", accessed: 2026-12-26 }
+  - { type: reported, title: "Nagasaki SFB 1000: Location, Stats and How to Get It", url: "https://gamingpromax.com/gta-6-nagasaki-sfb-1000-location/", publisher: "GamingProMax", accessed: 2026-12-26 }
   - { type: reported, title: "How to Remove Trackers From Cars in GTA 6", url: "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6", publisher: "GTABase" }
   - { type: reported, title: "How to Disable Trackers in GTA 6", url: "https://www.gfinityesports.com/article/how-to-disable-trackers-in-gta-6", publisher: "Gfinity" }
   - { type: reported, title: "GTA 6 Advanced Trackers Guide", url: "https://gamerant.com/gta-6-advanced-trackers-guide/", publisher: "Game Rant" }
@@ -37,9 +43,10 @@ sources:
   - { type: reported, title: "How to Get and Use Nitrous in GTA 6", url: "https://beebom.com/gta-6-nitrous-nos-guide/", publisher: "Beebom" }
   - { type: reported, title: "How to Use Nitrous in GTA 6 and Where to Unlock It", url: "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/", publisher: "VICE" }
   - { type: reported, title: "How to Get & Use Nitrous (NOS) in GTA 6: Price, Button", url: "https://stealthygaming.com/gta-6-nitrous/", publisher: "Stealthy Gaming" }
-updated: '2026-12-22'
-lastVerified: '2026-12-22'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 updateLog:
+  - { date: '2026-12-25', note: "Added where to find a standard Truffade Thrax and what it costs to register, and where the SFB 1000 bike spawns." }
   - { date: '2026-12-22', note: "Corrected the fastest regular car: it's the standard Truffade Thrax (8.7), not the Emerus (8.3). Fixed the Burnished Alvino's register price ($9,150). Added a pick-by-situation table and the full nitrous guide, which used to be its own page." }
   - { date: '2026-12-13', note: "Fixed the Standard Tracker line: those cars can be registered at a Pay 'n' Spray from Chapter 3 (not straight away). Advanced-tracker cars come in Chapter 4, after Randy's Mamba GT job. Re-checked the top speed ratings and register prices, and linked the new Randy's Wish List and vehicle tracker guides." }
   - { date: '2026-12-08', note: 'Andrew Node’s Thrax needs any 10 of the 15 No Flusher tags, not "all 10"; linked the new tag guide.' }
@@ -148,6 +155,7 @@ Tick them off as you go. The **Key Cloner** and **Cut-Off Tool** both unlock in 
 | **Black Widow Emerus** | 8.9 | **Port Vice City**: a yellow **SCOOP** container by the cargo ships. The docks are off limits, so you'll be wanted | **Cut-Off Tool**; no tracker |
 | **Honeycomb Emerus** | 8.9 | **Crosstown**, Vice City: **Dolos Exotic Car Rental**, across from the hospital. It isn't always there, so come back or reload | Key Cloner; **Advanced Tracker**. **$59,900** to register |
 | **Seaspray Emerus** | 8.9 | **Capri**, northwest shore: the locked garage of a waterfront villa | Key Cloner; **Advanced Tracker** |
+| **Truffade Thrax** (standard) | 8.7 | **Hamlet**: the car park at **Boone Speedway**, on a trailer beside a **SCOOP** container. The car on the trailer changes, so reload until it's a Thrax | **Advanced Tracker**. **$100,000** to register |
 | **Status RSX** | 8.7 | **Kelly County**: on a **recovery truck** at **Gellhorn International Raceway** | **Advanced Tracker** |
 | **Royal Ruby Emerus** | 8.6 | **Vespucci Island**: the garage of the **Vespucci Mansion**, an [Illegal Operation](article:gta-6-illegal-operations-safe-codes) with armed guards | A way past the guards |
 | **Dolce Vita RSX** | 8.6 | **Vespucci Island**, north side: a villa garage | Key Cloner; **Standard Tracker** |
@@ -159,6 +167,7 @@ Tick them off as you go. The **Key Cloner** and **Cut-Off Tool** both unlock in 
 | **Burnished Alvino** (bike) | 7.6 | **Starfish Island**: a mansion's open courtyard garage, on the left | No Key Cloner, **no tracker**. **$9,150** to register |
 | **Emilio's Lectro** (bike) | 7.4 | **Rockridge**, Vice City: the locked garage at **Emilio's Auto Center** | Break in; you can get wanted for trespassing |
 | **KD's SFB 1000** (bike) | 7.1 | Behind the **La Perle Pay 'n' Spray** | A **Chapter 4** reward as you progress the story. **$3,150** to register |
+| **SFB 1000** (bike) | 7.1 | **Capri**: mansion garages | Turn off the garage **alarm** on the way out |
 | **Smokescreen Carbon RS** (bike) | 7.0 | **Port Gellhorn**, a construction site: inside a **SCOOP** container. Push the concrete out of the way with a vehicle first | **Cut-Off Tool** |
 | **Hung Carbon RS** (bike) | 6.7 | Just north of **Belville**: **hanging from a tree**. Shoot the two rope points to drop it | A gun |
 
@@ -168,7 +177,7 @@ If a car or bike isn't at its spot, **change the time of day, leave the area, or
 
 - **No tracker** (Andrew Node's Thrax, Black Widow Emerus, Burnished Alvino): register it as soon as you get away.
 - **Standard Tracker** (Dolce Vita RSX): you can register it at any **Pay 'n' Spray** from **Chapter 3**. Before that, Pay 'n' Sprays won't take it.
-- **Advanced Tracker** (Honeycomb Emerus, Seaspray Emerus, Status RSX, Dante's Vitello): you can only register these in **Chapter 4**, after Randy's **Mamba GT** job.
+- **Advanced Tracker** (standard Thrax, Honeycomb Emerus, Seaspray Emerus, Status RSX, Dante's Vitello): you can only register these in **Chapter 4**, after Randy's **Mamba GT** job.
 - Full rules and costs: [vehicle trackers](article:gta-6-vehicle-trackers).
 - **Garage space is limited.** Once your slots are full you can't register more cars, so pick your favourites.
 - How to get into locked cars: [how to steal cars](article:gta-6-how-to-steal-cars). Every regular car: [cars list](article:gta-6-all-cars-list).
