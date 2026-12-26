@@ -140,7 +140,7 @@ A **Nearby Scan Detected** message means something scannable is close, even if y
 | --- | --- |
 | **No card comes up** | Move closer, put the whole car in the middle of the screen and keep **R1 / RB** held until it finishes |
 | **WAiNK doesn't open** | **Hold** D-pad Up. A quick tap only brings up the phone |
-| **You're in a car** | Pull over and get out: scan on foot |
+| **Nothing comes up from the driver's seat** | Get out and scan **on foot**, a few steps from the car |
 | **The car drives off mid-scan** | Scan parked cars, or wait at a red light where traffic stops |
 | **Every app says unavailable** | A bug Rockstar fixed on **November 30, 2026**. Install the latest update, then restart the game |
 | **Phone stuck, or stuck in first person after using it** | Fixed in the same update |
@@ -168,7 +168,7 @@ In our own game, each class has a **Discovered** counter in the bottom corner: w
 ## Tips
 
 - **Scan before you grab.** An unlocked car with no alarm and no tracker is the easiest one to take.
-- **Scan everything as you drive around.** Boats, bikes and planes count toward the 200 base models too.
+- **Scan everything you pass.** Boats, bikes and planes count toward the 200 base models too.
 - **Alarms bring attention.** If an alarm goes off, watch your [wanted level](article:gta-6-wanted-level).
 - **Need fuel?** Taken cars still need gas: see [refueling in GTA 6](article:gta-6-gas-refuel).
 - **Street tags pay off:** ten [No Flusher tags](article:gta-6-no-flusher-tags) lead to a free supercar.
