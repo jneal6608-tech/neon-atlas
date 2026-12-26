@@ -37,7 +37,6 @@ faqs:
   - { q: "How much does the shooting range cost in GTA 6?", a: "A **$5 Waiver Pass** from the clerk at each range. Renting a gun for a challenge costs **$10**, and the rentals are good enough for gold." }
   - { q: "Who is better at the shooting range, Jason or Lucia?", a: "**Lucia** for Griffin's moving courses, because she runs faster. Rodgers Ranch courses are shot standing still, so it matters less there." }
   - { q: "What do you get for all shooting range gold medals in GTA 6?", a: "**The Shootist** trophy, progress toward 100%, a little more Focus, gun wraps and three range-only guns to buy." }
-  - { q: "Is the shooting range inside Ammu-Nation in GTA 6?", a: "No. Unlike GTA V, the ranges are **separate places** with their own shops." }
 ---
 **GTA 6's shooting ranges are their own places this time, and all 42 gold medals are a trophy and part of 100%.** Here's every course and tier, with no story spoilers.
 

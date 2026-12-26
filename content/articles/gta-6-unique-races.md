@@ -35,7 +35,6 @@ faqs:
   - { q: "Which races count for the Earn Cash, Not Kudos trophy?", a: "Any **20 different** unique races. Winning the same race twice only counts once." }
   - { q: "When do races unlock in GTA 6?", a: "The Thrillbilly Mud Club opens in **Chapter 2** and the Hit 'N Run VC street races in **Chapter 3**, as you progress the story. Gellhorn opens after its introduction event, and the other venues show up when you drive near them." }
   - { q: "Are drone races part of the 40 unique races?", a: "No. The 42 Top Fun drone time trials are a separate row on the 100% list, with their own trophy." }
-  - { q: "Do races cost money in GTA 6?", a: "Yes. Each race has an **entry fee**, and you pay a **rental fee** if you use one of the organizer's vehicles. A win pays back more than you spend." }
 updateLog:
   - { date: '2026-12-25', note: 'Added what every race pays, the Gellhorn series and ratings, and the gold time or score for the 13 Race Challenges. Settled where every meet is, including Big Pine in Mariana County, and which race can be missed.' }
   - { date: "2026-12-15", note: "Added our own Rialto Run results screen (Hit 'N Run VC): 6 racers, winner 3:20.274." }

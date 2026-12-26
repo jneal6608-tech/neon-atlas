@@ -23,6 +23,18 @@ related:
   - gta-6-fighting-weave-tackle
   - gta-6-stealth-whistle-tag
 sources:
+  - type: reported
+    title: 'Over 40 hidden GTA VI features you might not know about'
+    url: 'https://ixbt.games/en/articles/2026/11/24/bolee-40-neocevidnyx-funkcii-gta-vi-o-kotoryx-vy-mogli-ne-znat-poleznye-sovety-sekrety-i-xitrosti.amp.html'
+    publisher: iXBT Games
+  - type: reported
+    title: '30 Hidden GTA 6 Controls and Secret Mechanics'
+    url: 'https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/'
+    publisher: Rockstar INTEL
+  - type: reported
+    title: 'The Best Hidden Controls in Grand Theft Auto VI'
+    url: 'https://gametyrant.com/news/the-best-hidden-controls-in-grand-theft-auto-6'
+    publisher: GameTyrant
   - { type: reported, title: "GTA 6 Hidden Controls Guide", url: "https://www.gtaboom.com/gta-6-hidden-controls-guide-2f6c", publisher: "GTA Boom", accessed: 2026-12-21 }
   - { type: reported, title: "GTA 6 Car Controls: Headlights, Horn and Indicators", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-car-controls-headlights-horn-indicators/", publisher: "games.gg", accessed: 2026-12-21 }
   - type: community
@@ -102,9 +114,12 @@ faqs:
       previews for on foot, aiming, melee, vehicles, aircraft, bicycle,
       swimming and parachute.
 updatedAt: '2026-12-12T23:55:00Z'
-updated: '2026-12-21'
-lastVerified: '2026-12-21'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 updateLog:
+  - date: '2026-12-25'
+    note: >-
+      Added four hidden controls that are now confirmed: the hood slide, the wheelie, flicking a cigarette, and the point on R2 that holds the speed limit.
   - { date: '2026-12-21', note: "Settled the open claims: the flying, bicycle, swimming and parachute buttons are confirmed, and flipping a car is L3 / LS, then hold Square / X. Added a Default vs Classic table and the five controls to learn first. Tricks we couldn't confirm came off." }
   - date: '2026-12-12'
     note: >-
@@ -235,6 +250,8 @@ Flying tips are in [planes and helicopters](article:gta-6-planes-helicopters), a
 | **Yell** (road rage) | Tap **R3** | Tap **RS** | Shout at slow drivers. Holding it looks behind instead |
 | **Flip off** other drivers | **R1** | **RB** | Unarmed only |
 | **Auto-Drive** | Set a waypoint, hold **D-pad down** + **Options**, then hold **Circle** | Hold **D-pad down** + **Menu**, then hold **B** | Cinematic camera; the car drives itself to the waypoint |
+| **Hold the speed limit** (PS5) | Press **R2** to the point where it **pushes back** | - | Keeps the car at a sensible speed for that road. Needs **Adaptive Speed Limiter** and **Adaptive Triggers Resistance** on in [settings](article:gta-6-best-settings) |
+| **Wheelie** (motorcycle) | Pull the **left stick back** while holding **R2** | Pull the **left stick back** while holding **RT** | Lifts the front wheel. Handy for the 0.25-mile Wheelie [challenge](article:gta-6-challenges-list) |
 | **Let your partner drive** | Hold **D-pad right**, then **X** | Hold **D-pad right**, then **A** | Near a car, when Jason and Lucia are together |
 
 ![GTA 6 vehicle menu on the Vehicle tab: Headlights selected and set to Automatic, with the trunk, hazard lights and engine controls beside it](/assets/uploads/gta-6-vehicle-menu-headlights.jpg)
@@ -244,6 +261,8 @@ Flying tips are in [planes and helicopters](article:gta-6-planes-helicopters), a
 | Hidden control | PS5 | Xbox | What it does |
 | --- | --- | --- | --- |
 | **First-person look** | Stand still, hold **L2**, press **R3** | Hold **LT**, press **RS** | Look around and read signs; you can't move. **R2 / RT** zooms. See [first-person mode](article:gta-6-first-person-mode) |
+| **Slide over a car hood** | Sprint at the hood, press **X** | Sprint at the hood, press **A** | Clears the car without running around it |
+| **Flick a cigarette** | While smoking, hold **L2**, press **R2** | Hold **LT**, press **RT** | Throws it where you aim |
 | **Rest or sit** | Hold **Circle** | Hold **B** | Lean on a wall, sit on a bench or the end of a jetty, or sit on grass |
 | **Flip someone off** | Hold **L2** on them, press **R1** | Hold **LT**, press **RB** | Unarmed only |
 | **Flip an overturned car** | Stand against it, press **L3**, then hold **Square** | Press **LS**, then hold **X** | Puts it back on its wheels. You can push a car that's out of fuel too |
