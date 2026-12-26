@@ -1,7 +1,7 @@
 ---
 title: "Can You Use Your Phone While Driving in GTA 6? Yes"
 seoTitle: "GTA 6 Phone While Driving: Texts, GPS & First-Person"
-description: "Can you text and drive in GTA 6? Yes: every phone button for PS5 and Xbox, what you can do at the wheel, how to set GPS from a text, and fixes if the phone won't open."
+description: "Can you text and drive in GTA 6? Yes: every phone button on PS5 and Xbox, how to set GPS from a text, and fixes if the phone won't open."
 answer: "**Yes, you can text and drive in GTA 6.** Tap **D-pad Up** while driving and the phone comes up in a **first-person view** from the driver's seat. You keep steering with one hand while you **read texts**, **set a destination** from a message or make a call. The game doesn't pause and the car is harder to control. Press **Circle** (PS5) or **B** (Xbox) to put the phone away."
 heroAlt: "GTA 6 first-person driving view with the phone open on a text thread from Brian, the road and a car ahead still visible through the windshield"
 category: gameplay
@@ -103,8 +103,8 @@ So you can follow a route with the phone out, but you **won't see traffic coming
 | **Get your car fixed or brought to you** | **Contacts → Joey** | Better parked |
 | **Check your bank** | **BuckMe** | Quick look only |
 | **Take a photo** | **Camera** | Better as a passenger |
-| **Get a ride** | **Contacts → Paradise Taxi**, or **RydeMe** | Pull over first: you need to be on foot |
-| **Order a car you own** | **Scooter Bros** | Pull over first |
+| **Get a ride** | **Contacts → Paradise Taxi**, or **RydeMe** | Better once you've parked |
+| **Order a car you own** | **Scooter Bros** | Better once you've parked |
 
 You can use the phone **on foot, at the wheel and as a passenger**, including in a taxi or rideshare. What each app does and when it unlocks: [phone apps](article:gta-6-phone-apps).
 

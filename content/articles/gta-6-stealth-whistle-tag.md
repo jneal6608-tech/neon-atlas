@@ -15,11 +15,11 @@ updateLog:
   - { date: '2026-12-25', note: 'Confirmed the whistle and tag buttons for PS5 and Xbox, added a fix list for when the whistle does nothing and a whistle or bottle comparison, and removed details that did not hold up.' }
 related: [gta-6-silenced-pistol-assassin-nipper, gta-6-fighting-weave-tackle, gta-6-criminal-profile]
 sources:
-  - { type: official, title: "Grand Theft Auto VI Title Update notes (November 30, 2026)", url: "https://support.rockstargames.com/", publisher: "Rockstar Games Support" }
+  - { type: official, title: "GTAVI Title Update 930.087.001 Notes", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", publisher: "Rockstar Games Support" }
   - { type: reported, title: "How to Whistle in GTA 6", url: "https://gamertweak.com/how-to-whistle-in-gta-6/", publisher: "Gamer Tweak", accessed: 2026-12-25 }
   - { type: reported, title: "GTA 6: How to Whistle and Lure Enemies", url: "https://xboxplay.games/gta-6/gta-6-how-to-whistle-lure-enemies-ps5-stealth-controls-77939", publisher: "XboxPlay", accessed: 2026-12-25 }
   - { type: reported, title: "GTA 6 How to Whistle", url: "https://www.theclick.gg/gta-6-how-to-whistle", publisher: "TheClick.gg", accessed: 2026-12-25 }
-  - { type: reported, title: "GTA 6 Stealth Guide", url: "https://consolepulse.com/multiplatform/gta-guides/gta-6-stealth-guide/", publisher: "ConsolePulse", accessed: 2026-12-25 }
+  - { type: reported, title: "GTA 6 Stealth Guide", url: "https://consolepulse.com/multiplatform/gta/guides/gta-6-stealth-guide", publisher: "ConsolePulse", accessed: 2026-12-25 }
   - { type: community, title: "Neon Atlas: GTA VI Control Scheme screen and gun store suppressor menu on our PS5", url: "https://neonatlasguide.com/gameplay/gta-6-controls-ps5-xbox/", publisher: "Neon Atlas" }
   - { type: reported, title: "How to Tag NPCs and Whistle in GTA 6 (Stealth Guide)", url: "https://www.gtabase.com/gta-6/articles/how-to-tag-npcs-and-whistle-in-gta-6", publisher: "GTABase" }
   - { type: reported, title: "GTA 6 Combat & Stealth Guide: Melee, Shooting, Takedowns & Hiding", url: "https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide", publisher: "GTABase" }
