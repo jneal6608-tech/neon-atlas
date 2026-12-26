@@ -99,7 +99,7 @@ Tick them off as you go. Open **Map > Exploration > Stunt Spots > Base Jumps** t
 | 6 | **Tequesta Tides Hotel & Spa South** | Tequesta, Vice City | **South tower**: walkway beside the helipad, not the pad itself. Par **0:45** |
 | 7 | **Tequesta Tides Hotel & Spa West** | Tequesta, Vice City | **West tower**: edge of the helipad. Par **0:47** |
 | 8 | **Tequesta Tides Hotel & Spa North** | Tequesta, Vice City | **North tower**: upper walkway. Par **0:44** |
-| 9 | **Rico Huxley Hotels** | Downtown Vice City | Edge of the rooftop helipad. Par **0:37** |
+| 9 | **Rico Huxley Hotels** | Vice City | Edge of the rooftop helipad. Par **0:37** |
 | 10 | **Pike Financial Center** | Downtown Vice City | The very top, by the antenna. Par **0:56** |
 | 11 | **Heath Bank** | Downtown Vice City, south side | Round tower: edge of the rooftop helipad. Par **0:42** |
 | 12 | **Valdemar on the River** | Little Cuba, Vice City | Take the roof, then look for the two cones |
@@ -112,7 +112,7 @@ Tick them off as you go. Open **Map > Exploration > Stunt Spots > Base Jumps** t
 | 19 | **Archipelago Apartments North** | Bayside, Vice City | North building. Par **0:42** |
 | 20 | **High Life Hotel** | Ocean Beach, Vice Beach | Par **0:41** |
 | 21 | **La Villette** | Washington Beach, Vice Beach | Par **0:35** |
-| 22 | **Crimson Palms** | Washington Beach, Vice Beach | Tall beachfront condo tower: edge of the rooftop helipad. Par **0:46** |
+| 22 | **Crimson Palms** | On the beachfront, east of Vice City | Tall beachfront condo tower: edge of the rooftop helipad. Par **0:46** |
 | 23 | **Mount Kalaga** | Mount Kalaga National Park, Lummox County | Cliff edge at the summit, **Leonida's highest point**. Free parachute at the top; the top is flat, so walk to the edge. Par **1:07** |
 | 24 | **Kalaga Outcrop** | Mount Kalaga National Park, Lummox County | Cliff edge lower down the mountain, separate from the summit jump. Par **0:33** |
 | 25 | **Providence Canyon Antenna Mast** | Manifest Canyon, Kelly County | Ledge at the top of the mast, northwest of the **Thrillbilly** club. Par **0:59** |
@@ -122,7 +122,7 @@ Tick them off as you go. Open **Map > Exploration > Stunt Spots > Base Jumps** t
 Jumps with the same district are a short drive apart, so do them in groups:
 
 1. **Tequesta (7 jumps):** all three **Tequesta Tides** towers, then Fenestra Plaza, Sahara Tower, Eternity and The Borough.
-2. **Downtown (7):** Rico Huxley, Pike Financial, Heath Bank, Vice Civic Center, both Arcadia Towers and Maven Residences.
+2. **Downtown (6) and Rico Huxley (1):** Pike Financial, Heath Bank, Vice Civic Center, both Arcadia Towers and Maven Residences. Then do Rico Huxley, also in Vice City.
 3. **Bayside (3) and Little Cuba (1):** The Sumerian, One Stracathro, Archipelago North, then Valdemar on the River.
 4. **The beach (3):** High Life, La Villette and Crimson Palms.
 5. **Out of town (4):** Bluegrass mast, Providence Canyon mast, then the two at Mount Kalaga. A [helicopter](article:gta-6-planes-helicopters) saves the long climbs.
