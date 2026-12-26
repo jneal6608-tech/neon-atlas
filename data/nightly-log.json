@@ -305,7 +305,7 @@
     },
     {
       "date": "2026-12-25",
-      "pr": null,
+      "pr": 101,
       "mode": "CLEANUP",
       "new": 0,
       "deepened": 2,
