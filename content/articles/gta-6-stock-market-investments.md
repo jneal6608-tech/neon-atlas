@@ -4,7 +4,7 @@ seoTitle: "GTA 6 Stock Market: Can You Invest Money?"
 description: "GTA 6 has no stock market, no BAWSAQ or LCN and no businesses to buy. Here's what investing means in Leonida: Family Savings, its goals and interest, and our stats."
 answer: "**No.** GTA 6 has **no stock market**: no BAWSAQ, no LCN, no trading app and no businesses or houses to buy. The nearest thing to investing is **Family Savings** in the **BuckMe** app (from **Chapter 1**), a shared Jason-and-Lucia account that pays **interest bonuses** at savings goals but can **never be withdrawn**."
 category: gameplay
-updated: '2026-12-24'
+updated: '2026-12-25'
 lastVerified: '2026-12-24'
 updateLog:
   - { date: '2026-12-24', note: "Confirmed that there is no stock market, listed the five Family Savings goals and the discount that comes with each BuckMe account level, and removed a savings rule of thumb we could not confirm." }
@@ -84,7 +84,7 @@ Reaching the first **$5,000** goal pays a **$2,000 interest bonus** straight int
 
 ### Account levels and discounts
 
-There are four account levels. Each one raises your Checking limit, and most add a discount:
+There are four account levels. Each one has a bigger Checking limit, and most add a discount. Your limit rises as you progress the story; open **BuckMe → Perks** to see the discounts you have now:
 
 | Account | Checking limit | Discount |
 | --- | --- | --- |

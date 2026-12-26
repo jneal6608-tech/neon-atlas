@@ -24,6 +24,11 @@ related:
   - gta-6-wanted-level
   - gta-6-silenced-pistol-assassin-nipper
 sources:
+  - { type: reported, title: "All Payday Loan Store Locations", url: "https://www.altchar.com/guides/grand-theft-auto-6-all-payday-loan-store-locations-aZlQO5G368xU", publisher: "AltChar", accessed: 2026-12-26 }
+  - { type: reported, title: "How to Rob a Store in GTA 6", url: "https://bloxodes.com/articles/gta-6-how-to-rob-a-store", publisher: "Bloxodes", accessed: 2026-12-26 }
+  - { type: reported, title: "GTA 6 Payday Loans", url: "https://bloxodes.com/wiki/gta-6/payday-loans", publisher: "Bloxodes", accessed: 2026-12-26 }
+  - { type: reported, title: "GTA 6 Robberies Guide", url: "https://alcasthq.com/gta-6-robberies/", publisher: "AlcastHQ", accessed: 2026-12-26 }
+  - { type: reported, title: "GTA 6 Payday Loans checklist", url: "https://pindrop.gg/gta-6/checklists/payday-loans", publisher: "Pindrop", accessed: 2026-12-26 }
   - type: community
     title: 'Neon Atlas: our own GTA VI playthrough on PS5 (stick-ups and store types)'
     url: 'https://neonatlasguide.com/gameplay/gta-6-rob-stores-stick-ups/'
@@ -139,6 +144,8 @@ faqs:
       A robbed store **closes for a while**, then reopens. The **November 30**
       update fixed stores that stayed closed too long, or never closed at all.
 updateLog:
+  - date: '2026-12-25'
+    note: Added the take and security level for all 7 Payday Loans stores and when pawn shops and jewelry stores open.
   - date: '2026-12-20'
     note: >-
       Merged our Payday Loans guide into this page (all 7 stores, how they
@@ -167,8 +174,8 @@ updateLog:
       after you lose the stars, police not showing on the minimap, the $200
       Pay 'n' Spray respray, and links to our new masks, stealth and map fog
       guides.
-updated: '2026-12-20'
-lastVerified: '2026-12-20'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 ---
 **You can rob stores in GTA 6 once stick-ups unlock in Chapter 2,** and it's not just convenience stores. Here's how a stick-up works, which stores count, how to get away, and the bigger Payday Loans jobs that open up in Chapter 3, with no story spoilers.
 
@@ -177,7 +184,7 @@ lastVerified: '2026-12-20'
 
 ## When stick-ups unlock
 
-**Chapter 2**, as you progress the story. Bigger store jobs come later as you progress the story: [Smash 'n' Grabs](article:gta-6-smash-n-grab) at pawn shops and jewelry stores, then [Payday Loans](#payday-loan-stores) and [banks](article:gta-6-bank-vaults-armored-trucks) in **Chapter 3**.
+**Chapter 2**, as you progress the story. Bigger store jobs come later as you progress the story: [Smash 'n' Grabs](article:gta-6-smash-n-grab) start with **pawn shops** in **Chapter 2** and **jewelry stores** in **Chapter 3**. [Payday Loans](#payday-loan-stores) and [banks](article:gta-6-bank-vaults-armored-trucks) also open in **Chapter 3**.
 
 ## What you can rob, and what counts for 100%
 
@@ -249,17 +256,17 @@ They open up **in Chapter 3** as you progress the story. The same point gives yo
 ### All 7 Payday Loans stores
 
 <!-- checklist -->
-| # | Store | Area |
-| --- | --- | --- |
-| 1 | **Payday Loans** | **Little Cuba**, Vice City (the biggest take: **$15,000–25,000**) |
-| 2 | **Payday Loans** | **Southside**, Vice City |
-| 3 | **Payday Loans** | **Rockridge**, Vice City |
-| 4 | **Quick Buck** | **La Perle**, Vice City |
-| 5 | **Quick Buck** | **Hamlet** |
-| 6 | **Payline Loans 247** | **Hamlet** |
-| 7 | **Cash Flow** | **Port Gellhorn**, Kelly County |
+| # | Store | Area | Take | Security |
+| --- | --- | --- | --- | --- |
+| 1 | **Payday Loans** | **Little Cuba**, Vice City | **$15,000–25,000** | High |
+| 2 | **Payday Loans** | **Southside**, Vice City | **$5,000–15,000** | Medium |
+| 3 | **Payday Loans** | **Rockridge**, Vice City | **$5,000–15,000** | Medium |
+| 4 | **Quick Buck** | **La Perle**, Vice City | **$5,000–15,000** | Medium |
+| 5 | **Quick Buck** | **Hamlet** | **$5,000–15,000** | Medium |
+| 6 | **Payline Loans 247** | **Hamlet** | **$5,000–15,000** | Medium |
+| 7 | **Cash Flow** | **Port Gellhorn**, Kelly County | **$2,000–10,000** | Medium |
 
-Hover over a store on the map to see its listed take before you pick one. Tick them off here as you go: the game tracks them as **Payday Loan jobs** in the [100% checklist](article:gta-6-100-percent-completion).
+That's **$42,000 to $110,000** for all seven, in marked bills. Hover over a store on the map to see its listed take before you pick one. Tick them off here as you go: the game tracks them as **Payday Loan jobs** in the [100% checklist](article:gta-6-100-percent-completion).
 
 ### How to rob one
 

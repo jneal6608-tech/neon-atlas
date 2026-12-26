@@ -9,12 +9,22 @@ publishedAt: '2026-12-23T00:30:00Z'
 confidence: confirmed
 targetQuery: gta 6 myths
 publishDate: '2026-12-22'
-updated: '2026-12-23'
-lastVerified: '2026-12-23'
+updated: '2026-12-25'
+lastVerified: '2026-12-25'
 updateLog:
+  - { date: '2026-12-25', note: 'Added three real ones with where to see them: the Easter egg nest on the tallest tower, the clown in the elevator and hurricanes.' }
   - { date: '2026-12-23', note: 'Added the ghost woman of Lummox County: real, with where and when to find her.' }
 related: [gta-6-easter-eggs, gta-6-ufo-aliens, gta-6-ghost-ship-lighthouse, gta-6-kraken]
 sources:
+  - { type: reported, title: "How to Find the Throwing Egg Easter Egg", url: "https://www.noobfeed.com/articles/gta-6-throwing-egg-easter-egg", publisher: "NoobFeed", accessed: 2026-12-26 }
+  - { type: reported, title: "Easter egg nest", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/", publisher: "Dexerto", accessed: 2026-12-26 }
+  - { type: reported, title: "How to Find the Easter Egg on the TV Tower", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-easter-egg-on-the-tv-tower", publisher: "Gfinity", accessed: 2026-12-26 }
+  - { type: reported, title: "Pennywise killer clown Easter egg", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/", publisher: "Dexerto", accessed: 2026-12-26 }
+  - { type: reported, title: "How to Find the Killer Clown Easter Egg", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-killer-clown-easter-egg", publisher: "Gfinity", accessed: 2026-12-26 }
+  - { type: reported, title: "Haymarket Elevator Clown", url: "https://www.magicgameworld.com/gta-6-haymarket-elevator-clown-portside-lane-ocean-beach/", publisher: "Magic Game World", accessed: 2026-12-26 }
+  - { type: reported, title: "How to unlock hurricanes in GTA 6", url: "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/", publisher: "Dexerto", accessed: 2026-12-26 }
+  - { type: reported, title: "How to Unlock Hurricanes", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-unlock-hurricanes-in-gta-6/", publisher: "games.gg", accessed: 2026-12-26 }
+  - { type: reported, title: "Retest Freddie's Defenses", url: "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses", publisher: "GTABase", accessed: 2026-12-26 }
   - { type: community, title: "Neon Atlas: Progress menu and Pay 'n' Spray screens, photographed on our own PS5", url: "https://neonatlasguide.com/gameplay/gta-6-pause-menu-stats-progress/", publisher: "Neon Atlas" }
   - { type: reported, title: "GTA 6 players find out how to stop the train", url: "https://www.dexerto.com/gta/gta-6-players-are-devasted-by-train-nerf-after-spending-years-trying-to-stop-it-in-gta-5-3430898", publisher: "Dexerto" }
   - { type: reported, title: "GTA 6: Can You Destroy Trains?", url: "https://www.gfinityesports.com/article/gta-6-can-you-destroy-trains", publisher: "Gfinity" }
@@ -65,6 +75,9 @@ Tick off the real ones as you see them for yourself.
 | **There are meteorites to pick up** | **Real** | **Hillside Campsite**, Mount Kalaga | Walk up to the purple smoke and pick up the rock |
 | **There's a kraken** | **Real, but a sculpture** | Sea floor south of **Gloriana Key** | Take a boat and scuba gear |
 | **The Gliding Man can be found** | **Unsolved** | Four fire towers around **Mount Kalaga** | Read the logbooks, then wait at Moreau Tower after dark |
+| **There's a real Easter egg on a tower** | **Real** | The tall red-and-white mast between **Bluegrass** and **Hamlet** | Climb to the nest near the top and throw an egg off the edge |
+| **A killer clown hides in an elevator** | **Real** | **Haymarket Building**, Portside Lane, western Ocean Beach | Between midnight and 2 AM, call the right-hand elevator |
+| **Hurricanes can hit Leonida** | **Real** | Anywhere, once unlocked | Finish [Freddie's](article:gta-6-strangers-and-freaks) compound job north of Lake Leonida |
 
 And the ones that aren't true:
 
