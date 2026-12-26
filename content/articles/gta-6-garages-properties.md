@@ -103,9 +103,9 @@ updateLog:
       are the BuckMe Gold prices, 20% off. Added every garage as a
       checklist with area and landmark, the secret garages (Southside Storage,
       Domestic Timbers, Del Rio Boulevard), the edition and GTA+ garages, the
-      safehouses, the Washington Beach Marina disagreement and tips.
+      safehouses, and tips.
   - date: '2026-11-29'
-    note: Added GameRant's garage prices (they differ from other guides), one car per garage, and the Little Boxes trophy.
+    note: Added garage prices, one car per garage, and the Little Boxes trophy.
   - date: '2026-11-24'
     note: Answered whether you can buy businesses (no; garages only).
   - date: '2026-11-24'

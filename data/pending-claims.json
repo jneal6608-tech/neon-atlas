@@ -6143,6 +6143,66 @@
    "lastChecked": "2026-12-24",
    "status": "pending",
    "why": "Sources split two against two."
+  },
+  {
+   "page": "gta-6-easter-eggs",
+   "claim": "The Haymarket clown's exact hours",
+   "sources": [
+    "Gfinity (10 PM-2 AM)",
+    "TheClick (10 PM-2 AM, also seen about 4 AM)",
+    "Gaming Promax (about 3:40 AM)",
+    "Magic Game World (3:30 AM)",
+    "NoobFeed (2-4 AM)"
+   ],
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25",
+   "status": "pending",
+   "why": "Windows differ; the page says late at night, after midnight. Our own look in-game settles it."
+  },
+  {
+   "page": "gta-6-buckme-bank",
+   "claim": "A $10,000 Family Savings goal between $5,000 and $100,000",
+   "sources": [
+    "Magic Game World",
+    "Neon Lights",
+    "orcz",
+    "gta.wiki",
+    "GTA BOOM",
+    "Insider Gaming",
+    "timesaver.gg"
+   ],
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25",
+   "status": "pending",
+   "why": "Our own screen ($7,000 saved, next goal $100,000), games.gg and meowdb show no such goal. Both pages now name the main goals without a count. Owner could recheck the app."
+  },
+  {
+   "page": "gta-6-shooting-range",
+   "claim": "Market Range Beginner gold time is 3 or 4 seconds",
+   "sources": [
+    "IGN (3)",
+    "KeenGamer (3)",
+    "gta.guide (3)",
+    "Game Rant (4)",
+    "stack-archive (4)"
+   ],
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25",
+   "status": "pending",
+   "why": "Sources split; the page says to aim for 3, which is gold either way."
+  },
+  {
+   "page": "gta-6-strangers-and-freaks",
+   "claim": "Who can start Dodo, Rise!: Lucia only, Jason only or either",
+   "sources": [
+    "PowerPyx, games.gg, Magic Game World, Alcast (Lucia)",
+    "GTA BOOM, allthings.how, stack-archive (Jason)",
+    "HoldToReset (either)"
+   ],
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25",
+   "status": "pending",
+   "why": "Sources split; the page tells readers to switch character if the job isn't on their map."
   }
  ]
 }

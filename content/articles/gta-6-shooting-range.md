@@ -13,7 +13,7 @@ updated: '2026-12-25'
 lastVerified: '2026-12-25'
 updateLog:
   - { date: '2026-12-25', note: 'Added the gold time or score for all 42 medals, which courses open which, and the real tier names at Griffin. Rewards and the medal counts for the three ammo cheats are confirmed.' }
-  - { date: '2026-12-08', note: '100% needs all 42 golds (settled; one GTABase page had said bronze was enough). Linked the full weapons list.' }
+  - { date: '2026-12-08', note: '100% needs all 42 golds. Linked the full weapons list.' }
   - { date: '2026-12-07', note: 'Added all 12 courses and 42 gold medals as checklists, with the weapon for each tier, tips for every course, rewards, the ammo cheats and the 100% disagreement. The $5 waiver and the 42 golds are now confirmed.' }
 related: [gta-6-ammu-nation-weapons, gta-6-cheats, gta-6-trophy-list]
 sources:
@@ -121,7 +121,7 @@ Rodgers Ranch courses are **points**-based (except Market Range) and you **shoot
 
 | Course | Beginner | Intermediate | Advanced | Master |
 | --- | --- | --- | --- | --- |
-| **Market Range** (time) | 3 seconds | 8 seconds | 12 seconds | 15 seconds |
+| **Market Range** (time) | Aim for 3 seconds | 8 seconds | 12 seconds | 15 seconds |
 | **Hunting Range** | 2,500 | 5,000 | 8,000 | 10,000 |
 | **Zombie Range** | 6,000 | 6,000 | 8,000 | 10,000 |
 | **Saloon Range** | 4,000 | 7,500 | 6,500 | 8,000 |

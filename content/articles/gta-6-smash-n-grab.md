@@ -1,9 +1,7 @@
 ---
 title: 'GTA 6 Smash ''n'' Grabs: All 35 Pawn Shops and Jewelry Stores'
 seoTitle: 'GTA 6 Smash ''n'' Grab: Pawn Shops & Jewelry Stores'
-description: >-
-  All 35 GTA 6 Smash 'n' Grabs: 15 pawn shops and 20 jewelry stores with areas
-  and take values, when they unlock, and why the back-room safe must be looted.
+description: "All 35 GTA 6 Smash 'n' Grabs: 15 pawn shops and 20 jewelry stores, how to see them on the map, take values, when they unlock, and why to loot the back-room safe."
 answer: >-
   GTA 6 has **35 Smash 'n' Grabs**: **15 pawn shops** and **20 jewelry
   stores**. Pawn shops open partway through **Chapter 2** and jewelry stores

@@ -78,6 +78,8 @@ Pick **Binoculars** from the loadout wheel (hold **L1** / **LB**; they're down a
 
 ## 4. Your phone while driving
 
+Full guide: [using your phone while driving](article:gta-6-phone-while-driving).
+
 Press **D-pad Up** to raise your phone in a vehicle. The view switches to your character's eyes and you can keep driving. To make it look more like first person: **Settings → Camera → Phone Display → First Person**. The phone still covers part of the screen, and the view goes back to third person as soon as you put it away.
 
 ## The first-person glitch is fixed

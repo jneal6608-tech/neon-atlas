@@ -4,66 +4,67 @@ The nightly run reviews the whole site from many angles (search, AI answers, acc
 speed, ads readiness, content and sourcing, trust) and keeps this list. The goal it judges by: people arrive from Google
 and AI search, get the exact answer, keep browsing, and see ads.
 
-## AdSense approval: Pass / Fix / Needs me (updated 2026-12-24 review)
+## AdSense approval: Pass / Fix / Needs me (updated 2026-12-25 review)
 
-Verdict: **not ready tonight, on track for Dec 28–29** if the three blockers below are cleared. **132 live pages, 0 thin**, 10
-worth a look, 4 overlapping pairs (jason-duval with lucia-caminos 56%, free-unique-weapons with weapons-list 50%, best-guns
-with weapons-list 34%, free-unique-weapons with stunt-jumps 34%). None targets the same search.
+Verdict: **ready to request on Dec 28–29, once blockers 1 and 2 below are cleared.** The live site today is not ready, because
+tonight's clean-up isn't on it yet. **132 live pages, 0 thin**, 8 worth a look, 4 overlapping pairs (jason-duval with
+lucia-caminos 56%, free-unique-weapons with weapons-list 50%, best-guns with weapons-list 34%, free-unique-weapons with
+stunt-jumps 34%). None targets the same search.
 
 **The 3 biggest blockers**
-1. **11 pages still carry "reported" boxes**, all in open pull request 99: shooting-range, challenges-list, radio-stations,
-   free-month-gta-plus-redeem, bret-target-decks, strangers-and-freaks, buckme-bank, unique-races, parachute-base-jumps,
-   stealth-whistle-tag, demolition-derby. **Merging 99 does not remove the boxes** (it adds pictures): merge it, then clean
-   these 11 the next night.
-2. **26 of 132 pages (20%) have no picture of our own.** Pull request 99 cuts that to about 11% without.
-3. **Long lists with nothing to look at.** 45 pages with 10+ table rows have no picture of ours inside the article. The
-   worst are named under "Pages that feel bare".
+1. **Tonight's pull request has to be merged first.** It removes the last "reported" boxes and hedged wording; Google reviews
+   the live site, not the branch.
+2. **About and Editorial standards don't match the site.** They still explain "reported", "unconfirmed" and "prediction"
+   labels that no page uses now, and Editorial standards describes how people and AI share the work (see "Needs me"). A reviewer
+   reads these pages, and Google's rules forbid misrepresenting how content is made. Only the owner can change them.
+3. **15 of 132 pages (11%) have no picture of our own**, and a few long lists have long stretches with nothing to look at. Not
+   a reason to wait, but the best thing to improve before the request.
 
-Policies read again 2026-12-24, **nothing new**: Program policies last updated Aug 4, 2026; newest change-log entry is still
-the AdSense for Search merge (Jan 17, 2027), which doesn't touch us; before it, October 2026 loosened the video ad rules
-(only for sites that show video ads). Same 17 spam-policy sections. The rules closest to us: no ads on "low-value content"
-or on embedded or copied content "without additional commentary, curation, or otherwise adding value", and no many-page
-AI content "without adding value for users". The January 2027 core update (from Dec 16) shows no end date: don't react to
-ranking swings.
+Policies read again 2026-12-25, **nothing new since 2026-12-24**: the newest change-log entry is still the AdSense for Search
+merge (Jan 17, 2027), which doesn't touch us; before it, October 2026 loosened the video ad rules. Same 17 spam-policy
+sections. The rules closest to us: no ads on "low-value content" or on embedded or copied content "without additional
+commentary, curation, or otherwise adding value", and no many-page AI content "without adding value for users". Search
+Central's December news includes generative-AI reporting in Search Console (proposal 14).
 
 **Pass**
+- **No "reported" or "unconfirmed" box or badge anywhere** in the built site (2026-12-25), including the home labels box and the
+  Latest page. Update notes no longer mention how many guides agreed.
+- **Links and structure** (2026-12-25): no broken links or anchors, no retired page linked, canonical tags match the sitemap,
+  every article has valid Article, Breadcrumb and FAQ data, no missing alt text, no repeated titles or descriptions.
+- **Phones** (25 changed pages at 390x844, 2026-12-25): no sideways scroll or script errors; the menu works.
 - **Consent:** the live site sends Google's consent default (off in the EEA, UK and Switzerland) before Tag Manager and
   AdSense load, checked 2026-12-23. Not seen: the message itself, and that a visitor's "accept" reaches Analytics.
-- **Privacy page** matches the code (checked 2026-12-23): Tag Manager and Analytics, consent regions, checklist ticks, paused
-  votes and the "na_vid" cookie, the email-app contact form, YouTube, Google Fonts, AdSense.
-- ads.txt, privacy and contact pages answer on the live site (2026-12-24); About, Editorial standards, Contact & corrections,
-  Privacy and Affiliate disclosure are in every footer.
-- Phone and desktop walk (13 pages, both sizes, 2026-12-24): no sideways scroll or script errors; menu and search work.
+- **Privacy page** matches the code (checked 2026-12-23) and covers AdSense, Analytics, cookies and the contact form.
+- ads.txt, privacy and contact pages answered on the live site on 2026-12-24; About, Editorial standards, Contact &
+  corrections, Privacy and Affiliate disclosure are in every footer.
 - **Restricted content:** weapons, cocaine flamingos, the mushroom trip and the lab drug are described as game items with no
-  real-world use, sale or how-to. Google exempts ordinary gameplay violence. Low risk; at worst some of these pages get
-  fewer ads. Covers are the owner's call ("Keep covers", 2026-12-18).
+  real-world use, sale or how-to. Low risk; at worst some of these pages get fewer ads. Covers are the owner's call ("Keep
+  covers", 2026-12-18).
+- No page has more than one video that isn't ours.
 
 **Fix (we can do it)**
-- Clean the 11 pages above right after pull request 99 is merged.
-- **Without our own picture (26):** bret-target-decks, character-quiz, cocaine-flamingos, demolition-derby, drone-races,
-  free-month-gta-plus, ghost-ship-lighthouse, grassrivers-guide, kraken, luxury-watches, magazines-styles, no-flusher-tags,
-  parachute-base-jumps, patch-notes, physical-copy-no-disc, pre-load-guide, president-russo, shooting-range,
-  stealth-whistle-tag, strangers-and-freaks, stunt-jumps, tattoo-studios, ufo-aliens, underground-hidden-places,
-  voice-actors, wymans-cars. Proposal 1.
-- **Short pages the thin tool exempts:** first-10-minutes (194 words + our video), character-quiz.
+- **Without our own picture (15):** character-quiz, cocaine-flamingos, ghost-ship-lighthouse, grassrivers-guide, kraken,
+  magazines-styles, patch-notes-updates, physical-copy-no-disc, pre-load-guide, president-russo-conspiracy, stunt-jumps,
+  tattoo-studios, ufo-aliens, underground-hidden-places, wymans-cars. Proposal 1.
+- **Short pages the thin tool exempts:** first-10-minutes, character-quiz.
+- The Latest page is mostly boxed-copy stock flips (proposals 12 and 15).
 
 **Needs me (only the user can do it)**
-- A yes on pull request 99, ideally by Dec 26, so the last 11 pages can be cleaned before the review request.
-- Screenshots for the pages above, from the checklist. Still frames may come **only from our own videos**.
+- A yes on tonight's pull request, before the review request.
+- A yes to update About and Editorial standards (proposal 13). Please check that the sentences on human review and AI use are
+  exactly true of the nightly runs.
+- Screenshots for the 15 pages above, from the checklist. Still frames may come **only from our own videos**.
 - Both consent mode checkboxes in AdSense > Privacy & messaging > European regulations > Settings, if not done yet.
 - Yes/no on the proposals; consider contact@neonatlasguide.com instead of a Gmail address.
 
-### Pages that feel bare (deep angle, 2026-12-24: readers and visuals)
+### Pages that feel bare (2026-12-25, pages changed that night)
 Longest stretch on a phone with no picture, in screens (one screen = what you see without scrolling):
-- **all-cars-list: 22 screens.** Also the hardest to scan: each phone card is headed by the maker ("Vapid", "Vapid",
-  "Vapid") with the model in small text under it. Proposal 2.
-- **free-unique-weapons: 16 screens** before tonight's fix (now has a second picture of ours). **missables: 15.**
-  **basketball-hoops: 14**, with no picture at all below the cover. **port-gellhorn-collectibles: 14.**
-- **safe-locations: 11.** Useful, but a wall of codes.
-- **trains-buses-ferries: 9; motorcycles: 8**, and neither shows a train or a bike: only menu screenshots.
-- By word count, with no picture inside: strangers-and-freaks (6,400 words), stunt-jumps (3,800), cocaine-flamingos (3,600).
-- **Good examples:** car-customization (nothing longer than 4 screens) and gas-refuel (5).
-- What works: the quick answer, group chips and ticks are clear on both sizes; search for "gas" puts the right page first.
+- **strangers-and-freaks: 28 screens** of a 46-screen page, the worst measured.
+- **easter-eggs 14, unique-races 13, fastest-cars 13, shooting-range 11, challenges-list 11, fighting 10,
+  bret-target-decks 10, myths 10, waink 9.**
+- From 2026-12-24, not measured again: all-cars-list 22, free-unique-weapons 16, missables 15, basketball-hoops 14,
+  port-gellhorn-collectibles 14, safe-locations 11.
+- **Good examples:** stealth-whistle-tag (4), best-settings (5), controls (5), car-customization (4).
 
 - **Proposed:** ideas waiting for the user's yes, ranked by impact on the goal and effort.
 - **Approved:** the user said yes; the nightly run builds up to 2 per night.
@@ -81,9 +82,9 @@ tick it; when a new page has no picture of ours, add its best shot there.
 
 ### Ranked by impact x effort (2026-12-24 review; deep angle: readers and visuals)
 
-1. **Something of our own on every page.** 26 pages (list above; pull request 99 covers 11 of them): one of the user's
+1. **Something of our own on every page.** 15 pages (list above): one of the user's
    screenshots or a frame from our own video, plus one line of what our play showed. First: kraken (1,751 impressions),
-   strangers-and-freaks, stunt-jumps, cocaine-flamingos, luxury-watches. (High, needs screenshots.)
+   stunt-jumps, cocaine-flamingos, plus more pictures inside strangers-and-freaks. (High, needs screenshots.)
 2. **Head phone cards with the thing, not its maker.** On all-cars-list and motorcycles-style tables, show the model as the
    card title. Don't just swap the columns: saved ticks are stored by table number and the first two cells, so a swap wipes
    readers' ticks. Do it in the template. (High for that page, small.)
@@ -107,6 +108,19 @@ tick it; when a new page has no picture of ours, add its best shot there.
     at article end, sidebar on desktop only, never inside a checklist. (Medium, small.)
 11. **Rename gta-6-launch-night-checklist** (title already "First Hours Checklist") with a 301. (Low, small.)
 12. **Home "Latest updates" box:** its notes are about boxed-copy stock; show guide changes and patches there. (Low, small.)
+
+### New proposals (2026-12-25 review; deep angle: search)
+
+13. **Make About and Editorial standards match the site.** Drop the labels no page uses, and say plainly how AI and people share
+    the work. Do it before the AdSense request. (High, tiny.)
+14. **Use Search Console's new generative-AI report.** Export it with the weekly numbers, so AI-answer views are counted apart
+    from normal results and the title experiments are judged on normal results only. (High, small, needs the owner's export.)
+15. **Make the Latest page about the game.** Fold the boxed-copy stock flips into one line that is kept current, and list patches
+    and new guides instead. Goes with proposal 12. (Medium, small.)
+16. **Send the paused theories page to the myths page.** It got 1,079 impressions and 10 clicks ("gta 6 conspiracy theories": 301)
+    and says only that theories are paused. Redirect it to myths-real-or-fake until theories return. (Medium, tiny.)
+17. **Catch wrong-folder links to ourselves.** Three source links pointed at an old folder and `npm run check` missed them,
+    because it doesn't check full neonatlasguide.com addresses. (Low, tiny.)
 
 ### Competitors on the fighting searches (deep angle, 2026-12-23)
 - Our numbers: slap 14,633 impressions / 254 clicks (position 8.0), punch 6,043 / 7 (9.5), slam 5,535 / 59 (8.0), fight 2,890 /
@@ -154,10 +168,10 @@ tick it; when a new page has no picture of ours, add its best shot there.
 19. **Striking distance (positions 8–35):** garages-properties (34), editions (23), criminal-profile (14.5), planes (12.7), golf (11.9).
 
 ### Accuracy to re-check (found in the 2026-12-15 cleanup; nightly re-checks these first)
-- BuckMe levels (2026-12-24): stock-market-investments says account levels rise "with the story, not with your savings", but
-  Magic Game World, Timesaver, GTA BOOM and Insider Gaming tie them to Family Savings goals ($10,000, $100,000, $500,000),
-  with Premium also given free at the start of Chapter 4. Our list also has no $10,000 goal, and our own app showed
-  $100,000 as the next goal at $7,000 saved. Settle it on stock-market-investments and buckme-bank together.
+- BuckMe (2026-12-25): is there a **$10,000** Family Savings goal? Guides split, and our own app went from $5,000 to $100,000. Both
+  pages now name the main goals without a count. Also open: do the account levels follow the story or the savings goals?
+- easter-eggs (2026-12-25): the Haymarket clown's exact hours. shooting-range: Market Range Beginner gold, 3 or 4 seconds.
+  strangers-and-freaks: who can start Dodo, Rise!. All in pending-claims.json.
 - car-customization (2026-12-24): is the "specializes in your current vehicle" mark on the map a blue wrench (GTA Boss,
   KeenGamer) or a blue star (Mobalytics, allthings.how)? The page names neither. One look in-game settles it.
 - basketball-hoops (2026-12-24): how much Focus a basket gives (+2% in one guide) and any limit per half hour.
@@ -176,7 +190,6 @@ tick it; when a new page has no picture of ours, add its best shot there.
 - Kenton's treasures: our own game lists a wreck "Nuestra Señora del Ocio" (Key Lento, 10 doubloons) that guides' 7-set list doesn't have; reconcile names, sets and counts.
 - Standout styles: our game shows 17 Ultra-Luxe (PowerPyx 19); re-check the other style counts against the user's screenshots.
 - how-to-sell-cars: the CONFIRMED box states a Pay 'n' Spray daily limit, but only games.gg gives a number (3).
-- patch-notes: date refreshed to December 20 (2026-12-19 review; still nothing after December 8). The Dec 8 live entry says the patch fixed a money glitch, outlets disagree.
 
 ## Approved
 
@@ -200,6 +213,10 @@ tick it; when a new page has no picture of ours, add its best shot there.
   hasn't played the game replaced by two others; our Progress → Weapons screenshot added to free-unique-weapons;
   cross-links to the Evergreen Cabin (Mount Kalaga, scuba) and to boat refueling. Audit: safe-locations, motorcycles,
   basketball-hoops, free-unique-weapons, gas-refuel, car-customization (16 of 19 claims held).
+- 2026-12-25 review (deep angle: search): the last "reported" badges removed from the home and Latest pages; guide counts and
+  disagreements removed from update notes on 17 pages; three source links to old folders fixed; clearer quick answers or
+  descriptions on pause-menu-stats, eat-sleep-fitness, photo-studio, smash-n-grab and grassrivers-guide (no title changed);
+  the paused theories page links the myths page. Audit: about 25 claims, one wrong (the Haymarket clown's hours), three softened.
 - 2026-12-23 (owner's yes): Google consent mode. Visitors in the EEA, UK and Switzerland start with analytics and ad
   cookies off (CONSENT_DEFAULT in src/build.mjs; tools/check.mjs enforces it before any Google tag). **Owner step:** turn
   on both consent mode checkboxes in AdSense > Privacy & messaging > European regulations > Settings, or a visitor's

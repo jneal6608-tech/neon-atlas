@@ -12,6 +12,7 @@ publishDate: '2026-12-03'
 updated: '2026-12-25'
 lastVerified: '2026-12-25'
 updateLog:
+  - { date: '2026-12-25', note: 'The clown in the Haymarket elevator can show up later than 2 AM, so the guide now says to go after midnight and try again later if it isn''t there.' }
   - { date: '2026-12-25', note: "Added three more secrets with exact spots: the literal Easter egg nest on Leonida's tallest tower, the clown in the Haymarket elevator and the Christmas House in Key Lento." }
   - { date: '2026-12-24', note: "Added two hidden secrets with full steps: the Evergreen Cabin at Lake Tallaloko with its keypad code and unique knife, and the Capri warehouse ritual with how to beat the demon." }
   - { date: '2026-12-23', note: 'Added five more easter eggs with exact spots: the Stranger Things cave, La Llorona and her haunted car, Arthur Morgan''s hat, two Breaking Bad houses and the SpongeBob bus stop.' }
@@ -129,7 +130,7 @@ Easter eggs can be finicky: if one doesn't trigger, try a different time of day 
 | **Breaking Bad pizza** | Roof of a green house, west side of **Ambrosia** | Any time | None: a photo stop |
 | **Breaking Bad tent house** | Southeast **Capri**, south of Tortoise Lake | Any time | None: a photo stop |
 | **Easter egg nest** | Top of the tall red-and-white mast between **Bluegrass** and **Hamlet** | Any time; the climb takes about 6 minutes | A funny cutscene and a free parachute |
-| **Killer clown** | Elevator in the **Haymarket Building**, Portside Lane, western **Ocean Beach** | **Midnight–2 AM** | None: a jump scare |
+| **Killer clown** | Elevator in the **Haymarket Building**, Portside Lane, western **Ocean Beach** | **Late at night**, after midnight | None: a jump scare |
 | **Christmas House** | **Sunset Drive**, north shore of **Key Lento** | Any time, any chapter | Three things to add to your collections |
 | **SpongeBob bus stop** | **Cicada Avenue**, near Bluegrass | Any time | None: you can sit inside |
 | **Gliding Man** | Four fire towers around **Mount Kalaga**, Lummox County | Logbooks any time; Moreau radio at **night** | None: an unsolved mystery |
@@ -289,7 +290,7 @@ Rockstar hid a real Easter egg. A **nest of striped eggs** sits near the top of 
 
 A nod to Stephen King's IT, and a good jump scare. The **Haymarket Building** is on **Portside Lane** in western **Ocean Beach**.
 
-1. Go **between midnight and 2 AM**.
+1. Go **late at night, after midnight**. No red balloon in the lobby? The clown isn't there yet: come back later that night.
 2. Walk through the lobby past reception and **turn left** to the two elevators. The left one is out of order, with a **red balloon** beside it.
 3. Call the **right-hand elevator**. It arrives **full of balloons**.
 4. Step in and ride it. The lights cut out, and you're not alone.

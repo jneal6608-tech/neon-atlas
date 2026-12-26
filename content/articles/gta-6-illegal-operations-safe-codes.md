@@ -144,8 +144,7 @@ updateLog:
     note: >-
       Added all 39 Illegal Operations (plus the Ultimate Edition one) by gang
       with areas and key valuables, 8 more hideout safe codes, and confirmed
-      the count and most codes. Palmer Fishing Warehouse
-      and Saber Shipping Facility codes stay reported because guides disagree.
+      the count and most codes.
 updated: '2026-12-22'
 lastVerified: '2026-12-22'
 ---

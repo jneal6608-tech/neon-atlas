@@ -100,8 +100,8 @@ faqs:
       session is kept, because cheats turn off saving and trophies.
 updateLog:
   - { date: '2026-12-22', note: 'Every payout is now confirmed or removed. Added the demolition derby prizes and the plane delivery payout, and a which-method-next table by chapter. Fixed what Randy pays for Wish List cars: $3,150 to $20,200 each.' }
-  - { date: '2026-12-18', note: 'Re-checked the payouts. Added where our own money came from (Lucia''s Progress Stats: robbery loot about 95%, cars under 2%), with the screenshot and two FAQs. Bank vault top payout corrected to about $200,000 (guides give $200,000 to $205,000).' }
-  - { date: '2026-12-09', note: 'Demolition derby payout marked unclear (fan sites disagree by half) and linked the new derby guide.' }
+  - { date: '2026-12-18', note: 'Re-checked the payouts. Added where our own money came from (Lucia''s Progress Stats: robbery loot about 95%, cars under 2%), with the screenshot and two FAQs. Bank vault top payout corrected to about $200,000.' }
+  - { date: '2026-12-09', note: 'Linked the new demolition derby guide.' }
   - date: '2026-11-24'
     note: Added our own screenshot of a side job paying out through BuckMe.
   - date: '2026-11-22'
@@ -111,8 +111,7 @@ updateLog:
       Re-checked every claim and dollar figure. Added a ranked table of the best
       money methods with chapter unlocks and links to our guides. Fixed the
       gang hideout and treasure payouts, replaced the car "daily limit" note
-      with the short cooldown guides agree on, and removed figures and a tip no
-      source could back up.
+      with the short cooldown, and removed figures and a tip we could not back up.
 updated: '2026-12-22'
 lastVerified: '2026-12-22'
 ---

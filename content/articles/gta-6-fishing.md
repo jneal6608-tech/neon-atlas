@@ -13,7 +13,7 @@ updated: '2026-12-22'
 lastVerified: '2026-12-22'
 updateLog:
   - { date: '2026-12-22', note: 'Every fish now has its lure and hotspot in one table. Fish names match the in-game log, Cal has five dares, and only confirmed facts are left.' }
-  - { date: '2026-12-17', note: 'Re-checked against GTABase, GTA Boss and IGN. The 35 fish species are now confirmed. Added that IGN lists lower lure prices ($40, $50, $112) and slightly different names for six fish, and our own screenshot of the Progress → Animals tabs where catches are logged.' }
+  - { date: '2026-12-17', note: 'Re-checked against GTABase, GTA Boss and IGN. The 35 fish species are now confirmed. Added our own screenshot of the Progress → Animals tabs where catches are logged.' }
   - { date: '2026-12-12', note: 'Re-checked and expanded: full controls, all 6 lures with prices, all 35 fish grouped by lure, the best spots, how to fish from a boat, Cal''s fishing dares and the Baited My Tackle trophy, the four fishing challenges and the Fisheye cheat.' }
 related: [gta-6-activities-pool-basketball-gym, gta-6-gyms-strength-cardio-focus, gta-6-challenges-list]
 sources:

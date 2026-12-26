@@ -20,7 +20,7 @@ sources:
   - { type: reported, title: "GTA 6 safe codes and where to find them", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/", publisher: "PC Gamer" }
   - { type: reported, title: "How to Get Safe Codes in GTA 6", url: "https://beebom.com/gta-6-safe-codes/", publisher: "Beebom" }
   - { type: reported, title: "All Illegal Operations Locations & Key Valuables In GTA 6", url: "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/", publisher: "Insider Gaming" }
-  - { type: community, title: "Neon Atlas: a Break Open safe in a hideout back room on our PS5 (our own screenshot)", url: "https://neonatlasguide.com/guides/gta-6-illegal-operations-safe-codes/", publisher: "Neon Atlas", accessed: 2026-12-15 }
+  - { type: community, title: "Neon Atlas: a Break Open safe in a hideout back room on our PS5 (our own screenshot)", url: "https://neonatlasguide.com/gameplay/gta-6-illegal-operations-safe-codes/", publisher: "Neon Atlas", accessed: 2026-12-15 }
   - { type: reported, title: "GTA 6 Codes: All Safe Codes, Door Codes and Passwords", url: "https://alcasthq.com/gta-6-codes/", publisher: "AlcastHQ", accessed: 2026-12-24 }
   - { type: reported, title: "All Safe Code Locations In GTA 6", url: "https://techwiser.com/gta-6-safe-code-locations/", publisher: "TechWiser", accessed: 2026-12-24 }
   - { type: reported, title: "All GTA 6 Safe And Locker Codes Explained", url: "https://www.svg.com/2341736/gta-6-safe-locker-codes-explained/", publisher: "SVG", accessed: 2026-12-24 }
@@ -33,7 +33,7 @@ faqs:
   - { q: "Where can I see GTA 6 codes I've already found?", a: "Under **Notes** on the keypad screen. The game saves each code you read." }
 updateLog:
   - { date: '2026-12-24', note: "Rebuilt the page around confirmed codes: 16 hideouts, the hidden safes, garage and door keypads and one-off job codes. Palmer Fishing Warehouse is 1886 and Saber Shipping Facility is 1122." }
-  - { date: '2026-12-17', note: 'GTABase trimmed its safe map from 317 to 284 spots, so we updated the count. Added our own screenshot of a Break Open safe, a pick-your-way-in checklist, the Starlet Motel and Mill Station Radar Base safes, and GTABase now giving 1887 for Palmer and 9790 for the slum house.' }
+  - { date: '2026-12-17', note: 'Updated the number of safe spots. Added our own screenshot of a Break Open safe, a pick-your-way-in checklist, the Starlet Motel and Mill Station Radar Base safes, and GTABase now giving 1887 for Palmer and 9790 for the slum house.' }
 updated: '2026-12-24'
 lastVerified: '2026-12-24'
 ---

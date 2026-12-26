@@ -13,7 +13,7 @@ updated: '2026-12-22'
 lastVerified: '2026-12-22'
 updateLog:
   - { date: '2026-12-22', note: 'Confirmed facts only. The marina list now holds the ones we could confirm, the title no longer gives a marina total, and boat storage is settled: there is none.' }
-  - { date: '2026-12-18', note: 'Added our own Progress → Vehicles screenshot (the game files boats under a Watercraft tab) and a checklist of the 28 watercraft models in that tab. GTABase now maps 17 marinas, not 18 (it had Key Lento Marina twice), so the list and title are fixed. Added the Dock prompt at Jason''s jetty.' }
+  - { date: '2026-12-18', note: 'Added our own Progress → Vehicles screenshot (the game files boats under a Watercraft tab) and a checklist of the 28 watercraft models in that tab. There are 17 marinas on the list, not 18 (Key Lento Marina was there twice). Added the Dock prompt at Jason''s jetty.' }
   - { date: '2026-12-13', note: 'Re-checked with more guides. Fixed Kenton''s boat: it''s a Hulls Sea Enchantress, not a Huntress. Added the Ultimate Edition Crest Kayak, what happens if Jason''s boat sinks, PowerPyx''s 28 boat models, and that boats can''t be refuelled.' }
   - { date: '2026-12-08', note: 'Much deeper guide: all 18 marinas by area as a checklist, every way to get a boat or jet ski (including Kenton''s dive boat and the Ultimate Edition Squalo), the boats worth taking, driving controls, anchor and auto-drive, fuel, whether you can keep a boat, tips and more FAQs.' }
 related: [gta-6-fishing, gta-6-scuba-gear-diving, gta-6-vehicle-menu-radio-podcasts]

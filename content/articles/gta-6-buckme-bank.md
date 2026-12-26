@@ -112,7 +112,7 @@ Check **Perks** before you buy: if Gold isn't there yet, hold off on the expensi
 Looking for a stock market? There isn't one: see [GTA 6 stock market and investments](article:gta-6-stock-market-investments) for what the game has instead.
 
 - **Family Savings pays interest** when you hit a savings goal.
-- **The goals:** **$5,000**, **$100,000**, **$500,000**, **$1,000,000** and **$2,000,000**. The first pays a **$2,000 interest bonus** into Family Savings, which is why our app read $7,000 and "$93,000 to next goal" after it.
+- **The goals start at $5,000 and end at $2,000,000**, with big ones at **$100,000**, **$500,000** and **$1,000,000** on the way. The first pays a **$2,000 interest bonus** into Family Savings, which is why our app read $7,000 and "$93,000 to next goal" after it.
 - **Interest stays in savings.** It doesn't refill your spending money.
 - **There's no rate to track.** You get a bonus per goal, not a daily percentage, so a half-filled goal pays nothing.
 - **Bug fixed:** the **November 30 patch** fixed interest payments not being paid on BuckMe balances. See [patch notes](article:gta-6-patch-notes-updates).

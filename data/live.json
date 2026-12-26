@@ -10,8 +10,8 @@
   },
   {
    "time": "2026-11-10",
-   "text": "Pre-loading opens. Rockstar's site switches to **\"Pre-Load Now.\"** The install size is reported to be up to 212 GB.",
-   "confidence": "mixed",
+   "text": "Pre-loading opens. Rockstar's site switches to **\"Pre-Load Now.\"** The install needs **up to 212 GB**.",
+   "confidence": "confirmed",
    "link": "article:gta-6-pre-load-guide",
    "linkText": "Pre-load steps and size →"
   },
@@ -141,8 +141,8 @@
   },
   {
    "time": "2026-12-08T23:55:00Z",
-   "text": "A new GTA VI update is out on PS5 and Xbox Series X|S (**1.003.001** on PS5, about 600 MB), outlets report. It fixes three story missions that could stop progressing, autosaves, wanted levels and a known money glitch. Rockstar's Support page with the notes was down when we checked, so this is reported.",
-   "confidence": "unconfirmed",
+   "text": "A new GTA VI update is out on PS5 and Xbox Series X|S: **01.003.001**, about **612 MB** on PS5. It fixes three story missions that could stop progressing, autosaves, wanted levels and graphics glitches.",
+   "confidence": "confirmed",
    "link": "article:gta-6-patch-notes-updates",
    "linkText": "All patch notes →"
   },

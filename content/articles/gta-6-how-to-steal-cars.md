@@ -33,7 +33,7 @@ sources:
   - { type: reported, title: "How To Register Advanced Tracker Cars in GTA 6", url: "https://insider-gaming.com/register-advanced-tracker-cars-gta-6/", publisher: "Insider Gaming", accessed: 2026-12-21 }
   - { type: reported, title: "How to Remove All Vehicle Trackers in GTA 6", url: "https://gamerant.com/gta-6-advanced-trackers-guide/", publisher: "Game Rant", accessed: 2026-12-21 }
   - { type: reported, title: "How to get a boat in GTA 6", url: "https://dotesports.com/gta/guides/how-to-get-a-boat-in-gta-6", publisher: "Dot Esports", accessed: 2026-12-21 }
-  - { type: community, title: "Neon Atlas: GTA VI Pay 'n' Spray Services menu on our PS5 (our own copy)", url: "https://neonatlasguide.com/gameplay/gta-6-pay-n-spray-mod-shops/", publisher: "Neon Atlas", accessed: 2026-12-21 }
+  - { type: community, title: "Neon Atlas: GTA VI Pay 'n' Spray Services menu on our PS5 (our own copy)", url: "https://neonatlasguide.com/vehicles/gta-6-pay-n-spray-mod-shops/", publisher: "Neon Atlas", accessed: 2026-12-21 }
   - type: community
     title: >-
       Neon Atlas: our own GTA VI playthrough on PS5 (Slim Jim, key cloner, Waink

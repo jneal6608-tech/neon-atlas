@@ -13,7 +13,7 @@ updated: '2026-12-22'
 lastVerified: '2026-12-22'
 updateLog:
   - { date: '2026-12-22', note: 'The five county counts, the 397 split and how the map marks finished jumps are all confirmed, so the old comparison columns are gone.' }
-  - { date: '2026-12-19', note: 'Replaced the starter list with our own checklist of the 130 stunt jumps, each with its area and launch spot, after matching the jump names across two full guides. Confirmed that landing a jump is all it takes (the challenge is optional). Added the map filter that shows stunt spots.' }
+  - { date: '2026-12-19', note: 'Replaced the starter list with our own checklist of the 130 stunt jumps, each with its area and launch spot, after matching the jump names. Confirmed that landing a jump is all it takes (the challenge is optional). Added the map filter that shows stunt spots.' }
   - { date: '2026-12-13', note: "Re-checked the count (130, confirmed) and the 300-of-397 stunts 100% rule. Added the Cunning Stunts trophy, the nitrous cheat, both guides' region counts, a checklist of the best-known jumps with landmarks, how to tell a jump is done, and the November 30 fix for jumps not counting." }
 related: [gta-6-parachute-base-jumps, gta-6-100-percent-completion, gta-6-motorcycles]
 sources:

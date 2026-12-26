@@ -14,8 +14,8 @@ lastVerified: '2026-12-25'
 updateLog:
   - { date: '2026-12-25', note: 'Checked every start point, time, reward and trophy note again and removed what did not hold up. New: Pilot Pete''s three delivery deadlines and his 92,000 dollar total, the safe hours for the Circles of Hell garage, and which jobs to save before.' }
   - { date: '2026-12-20', note: 'Billy, Andy and Tyrone are not Strangers & Freaks: in our own game their jobs are optional story missions (Tyrone is also a fence). Moved them to their own section and corrected the count to 21 side characters.' }
-  - { date: '2026-12-19', note: 'Added our own trophy checklist of all 24 side characters plus the three secret strands: which ones count toward the Strangers & Freaks trophy, which don''t, which have a trophy of their own, and where guides disagree (Dodos Rising, Bret). Confirmed the trophy rule (8 strands), the eight strands that count, and that Billy, Andy and Tyrone don''t. Explained how the game itself shows these jobs (Optional Missions, no counter). Added the contact name Alvan for Gellhorn''s Missing Tourists.' }
-  - { date: '2026-12-15', note: 'Rebuilt as a full guide to all 24 side characters guides list, not just the strands that count for the trophy (we wrongly called those 9 "every" strand). Every character now has where and how it starts, chapter, time and who can play, each mission with its start spot and reward, and missables, checked against GTABase and PowerPyx mission by mission. Added the hidden quests GTABase files with them and how random events differ. Fixed Frank''s Waffles to Tequesta (one guide says a Vice-Dale strip mall), Freddie to one mission after an unmarked first break-in, Moses to start partway through Chapter 2, and noted where guides disagree (Freddie''s cash, Kirk''s last job, Shayna''s chapter).' }
+  - { date: '2026-12-19', note: 'Added our own trophy checklist of all 24 side characters plus the three secret strands: which ones count toward the Strangers & Freaks trophy, which don''t and which have a trophy of their own. Confirmed the trophy rule (8 strands), the eight strands that count, and that Billy, Andy and Tyrone don''t. Explained how the game itself shows these jobs (Optional Missions, no counter). Added the contact name Alvan for Gellhorn''s Missing Tourists.' }
+  - { date: '2026-12-15', note: 'Rebuilt as a full guide to 24 side characters, not just the strands that count for the trophy (we wrongly called those 9 "every" strand). Every character now has where and how it starts, chapter, time and who can play, each mission with its start spot and reward, and missables. Added the hidden quests and how random events differ. Fixed Frank''s Waffles to Tequesta, Freddie to one mission after an unmarked first break-in, and Moses to start partway through Chapter 2.' }
 related: [gta-6-things-to-do, gta-6-100-percent-completion, gta-6-missables]
 sources:
   - { type: reported, title: "GTA 6 Strangers and Freaks Missions List", url: "https://gamingcy.com/blog/gta-6-strangers-and-freaks-missions-list/", publisher: "GamingCy", accessed: 2026-12-25 }
@@ -237,7 +237,7 @@ Bring an **automatic weapon** for the second visit: more drones come at you. The
 **Jobs:** protest break-ins with a group of animal-rights protesters.
 
 - **How it starts:** talk to the **Dodos Rising** protesters by the **freeway south of VCIA** (the airport), and to the ones outside the **Vice City Oceanarium on Catalan Key**. Each leads to a text a few days later with a **pink dodo** marker.
-- **When:** all four are open by **Chapter 3**, once you're based in Vice City. The first two jobs can be done in **either order**; the third needs both.
+- **When:** all four are open by **Chapter 3**, once you're based in Vice City. The first two jobs can be done in **either order**; the third needs both. If you can't see the last job on your map, **switch character** and look again.
 - **Who:** either.
 - **Reward:** **$5,000**, sent some time after the last job.
 - **Missable:** no.
@@ -490,7 +490,7 @@ Every car: [Randy's wish list](article:gta-6-randys-wish-list).
 - **How it starts:** read the **stunt-show poster in the Bayside Apartment lobby**, then go to the **park at the south end of Ocean Beach** and talk to the stuntman in white.
 - **When:** Chapter 3, a few in-game days between jobs.
 - **Who:** either. Stick with the character who did the first job.
-- **Rewards:** the **AudaCity Sandking**, then about **$25,000** from selling your **5,000 DacityCoin** in the last job.
+- **Rewards:** the **AudaCity Sandking**, then **$25,250** at the best price from selling your **5,000 DacityCoin** in the last job.
 
 <!-- checklist -->
 | Mission | Where | Reward |

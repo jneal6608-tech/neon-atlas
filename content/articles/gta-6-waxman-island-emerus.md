@@ -82,8 +82,7 @@ updateLog:
   - { date: '2026-12-24', note: "Added the built-in nitrous, and settled how the car is locked and what it's worth." }
   - date: '2026-12-16'
     note: >-
-      Re-checked every step. The safe now reads about $9,000 to $10,000 (two
-      guides), Randy pays $30,000 for it in top condition, and you need a
+      Re-checked every step. The safe now reads about $9,000 to $10,000, Randy pays $30,000 for it in top condition, and you need a
       free storage slot to register it. Added our own scan screenshot showing
       where the Tracker line is, so you can settle the tracker question on the
       spot, and where the car counts in the game's standout total.

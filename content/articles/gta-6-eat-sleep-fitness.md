@@ -4,13 +4,7 @@ seoTitle: 'GTA 6 Eating & Sleeping: Do You Need To?'
 description: >-
   How eating, sleeping and fitness work in GTA 6: free food at home, heart-icon
   healing, sleeping in safehouse beds, getting fat and losing muscle. No spoilers.
-answer: >-
-  You don't have to, but it helps. **Food with a heart icon heals you** and
-  briefly stretches your health bar; **sleeping in a safehouse bed** restores
-  health and skips time. **Eat more than you burn, then sleep, and you gain body
-  fat**; skip workouts and you **lose muscle**. Jason's fridge has **free protein
-  shakes**, and one after a workout **speeds up recovery**. GTA 6 tracks it all
-  for Jason and Lucia separately.
+answer: "**No, you don't have to eat or sleep in GTA 6**, but both help. **Food with a heart icon heals you** and briefly stretches your health bar; **sleeping in a safehouse bed** restores health and skips time. Eat more than you burn, then sleep, and you **gain body fat**; skip workouts and you **lose muscle**. Jason and Lucia are tracked separately."
 category: gameplay
 status: published
 publishedAt: '2026-11-23T23:48:23Z'

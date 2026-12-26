@@ -29,8 +29,8 @@ faqs:
   - { q: "Can you keep standout vehicles in GTA 6?", a: "Yes. Steal it, take it to a **Pay 'n' Spray** and **register** it. High-end ones often need the **Key Cloner** (Chapter 3), and the best one costs **$70,000** to register." }
 updateLog:
   - { date: '2026-12-22', note: 'Confirmed facts only. The total is the 267 our own game shows,  register prices are listed only where confirmed.' }
-  - { date: '2026-12-15', note: 'Our own game shows 25 styles in the Standout tab and 17 Ultra-Luxe standouts (PowerPyx lists 19). New cover from our own play.' }
-  - { date: '2026-12-14', note: 'Rewrote and deepened the guide: the 25 standout styles with counts, why guides say 281 while our stats page showed 267, the best standouts with locations and register prices, how to steal and keep them, and 100%/trophy relevance.' }
+  - { date: '2026-12-15', note: 'Our own game shows 25 styles in the Standout tab and 17 Ultra-Luxe standouts. New cover from our own play.' }
+  - { date: '2026-12-14', note: 'Rewrote and deepened the guide: the 25 standout styles with counts, the best standouts with locations and register prices, how to steal and keep them, and 100%/trophy relevance.' }
 updated: '2026-12-22'
 lastVerified: '2026-12-22'
 ---

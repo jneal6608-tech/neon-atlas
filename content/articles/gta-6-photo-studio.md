@@ -2,11 +2,7 @@
 title: 'GTA 6 Photo Mode: How to Use Photo Studio'
 seoTitle: 'GTA 6 Photo Mode (Photo Studio): How to Open and Use It'
 description: "How to open GTA 6's Photo Studio (photo mode), its controls and four tabs, where your photos save on PS5 and Xbox, its limits, and the phone camera for selfies."
-answer: >-
-  Pause the game and pick **Photo Studio** in the menu, or press **Square** (X
-  on Xbox) on the pause screen. You can move the camera, change the field of
-  view, focus and filters, add lights, then **Save Photo**. For **selfies and
-  poses**, use the in-game **phone camera** instead.
+answer: "GTA 6's photo mode is called **Photo Studio**. Pause the game and pick it from the menu, or press **Square** (**X** on Xbox) on the pause screen. You can move the camera, change the field of view, focus and filters, add lights, then **Save Photo**. For **selfies and poses**, use the in-game **phone camera** instead."
 heroAlt: "GTA 6 pause menu on PS5 listing Map, Game, Store, Help, Photo Studio and Settings, with a Photo Studio shortcut on Square"
 category: gameplay
 status: published

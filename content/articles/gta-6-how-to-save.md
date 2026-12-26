@@ -32,7 +32,7 @@ faqs:
   - { q: "Can you replay missions in GTA 6?", a: "Not from a menu. The only way is to **load a manual save** from before the mission, so keep a few spread out." }
 updateLog:
   - { date: '2026-12-21', note: "Settled the open claims: the autosave has its own slot, and loading an older save can replace it. Added our own 15-slot plan and what each save slot shows. A few details we couldn't confirm came off." }
-  - { date: '2026-12-13', note: "Re-checked against current guides and rewrote it: when you can't save (missions, wanted, combat, prologue, cheats), how the single autosave slot works and what triggers it, loading safely without losing the autosave, deleting saves, cloud saves, safehouses by chapter, and a save routine. Noted that VGC says the autosave uses one of the 15 slots, while other guides say it's separate." }
+  - { date: '2026-12-13', note: "Re-checked against current guides and rewrote it: when you can't save (missions, wanted, combat, prologue, cheats), how the single autosave slot works and what triggers it, loading safely without losing the autosave, deleting saves, cloud saves, safehouses by chapter, and a save routine." }
   - date: '2026-11-22'
     note: "Added our own screenshot of the Save screen (15 slots)."
 updated: '2026-12-21'

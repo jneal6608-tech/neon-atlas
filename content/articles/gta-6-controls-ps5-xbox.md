@@ -168,7 +168,7 @@ On our PS5 screen, Circle is labelled **Rest**: a tap crouches and a hold rests.
 
 | D-pad | Tap | Hold |
 | --- | --- | --- |
-| **Up** | Phone | **WAiNK** app ([car scanner](article:gta-6-waink-app-car-scanner)) |
+| **Up** | [Phone](article:gta-6-phone-apps) | **WAiNK** app ([car scanner](article:gta-6-waink-app-car-scanner)) |
 | **Left** | Radio (double-tap to turn it on or off) | Radio menu |
 | **Down** | Objective and minimap | Quick navigation |
 | **Right** | Detonate explosives | Partner menu |
