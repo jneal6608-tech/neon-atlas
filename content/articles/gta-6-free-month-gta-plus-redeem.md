@@ -98,6 +98,8 @@ You can still claim it. The free month is **added to your current membership**, 
 
 **Turn the boosts on.** The discounts, the sale bonus and the transit perks need switching on once: pause, then **Settings → Account → GTA+ Boosts**. Without a membership that entry shows as **locked**, as it does on our PS5 copy. See our [settings guide](article:gta-6-best-settings).
 
+![GTA 6 pause menu on PS5 with Settings in the list on the left](/assets/uploads/gta-6-pause-menu-photo-studio.jpg)
+
 ### Perk missing? Check these first
 
 | Problem | Fix |

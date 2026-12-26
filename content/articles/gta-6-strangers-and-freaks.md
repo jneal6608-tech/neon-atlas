@@ -338,7 +338,7 @@ If you leave it, the marker locks for a while when Chapter 2 starts, then comes 
 | **Collect Chemicals for Kyle** | A gang yard in Leonard County | **$1,000** + max Stamina (eat the strawberry) |
 | **Buddy?** | McKittrick Farm | **$5,000** or nothing (choice) |
 
-In the second job the sellers ask **$5,000**. You can **haggle to $3,000**, or refuse and fight for the van. In the last job, helping the police pays the **$5,000** and siding with Kyle pays nothing; both finish the strand.
+In the second job the sellers ask **$5,000**. You can **haggle to $3,000**, or refuse and fight for the van. The last job ends with a choice: one option pays **$5,000**, the other pays nothing, and both finish the strand.
 
 ### Gellhorn's Missing Tourists (Alvan)
 
@@ -513,7 +513,7 @@ Use the **AudaCity dirt bike** waiting at each of the first five stunts, not the
 - **How it starts:** you meet Eddie at the **Y Hotel** bar in Ocean Beach early in **Chapter 4** as you progress the story; a text invite follows a few days later.
 - **Where:** the party is in **Heathcliff Heights**.
 - **Who:** either, **solo**.
-- **Reward:** none. Don't pay when he asks for **$50,000**: you get nothing useful for it.
+- **Reward:** none. Keep your money in your pocket there: spending it gets you nothing useful.
 
 <!-- checklist -->
 | Mission | Where | Reward |

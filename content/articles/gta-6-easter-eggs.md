@@ -128,7 +128,7 @@ Easter eggs can be finicky: if one doesn't trigger, try a different time of day 
 | **Arthur Morgan's hat** | Yard sale at a blue house, south end of **Port Gellhorn** | From **Chapter 2** | The hat, to buy and wear |
 | **Breaking Bad pizza** | Roof of a green house, west side of **Ambrosia** | Any time | None: a photo stop |
 | **Breaking Bad tent house** | Southeast **Capri**, south of Tortoise Lake | Any time | None: a photo stop |
-| **Easter egg nest** | Top of the tall red-and-white mast between **Bluegrass** and **Hamlet** | Any time; the climb takes about 6 minutes | A funny cutscene, a card and a free parachute |
+| **Easter egg nest** | Top of the tall red-and-white mast between **Bluegrass** and **Hamlet** | Any time; the climb takes about 6 minutes | A funny cutscene and a free parachute |
 | **Killer clown** | Elevator in the **Haymarket Building**, Portside Lane, western **Ocean Beach** | **Midnight–2 AM** | None: a jump scare |
 | **Christmas House** | **Sunset Drive**, north shore of **Key Lento** | Any time, any chapter | Three things to add to your collections |
 | **SpongeBob bus stop** | **Cicada Avenue**, near Bluegrass | Any time | None: you can sit inside |
@@ -282,9 +282,8 @@ Rockstar hid a real Easter egg. A **nest of striped eggs** sits near the top of 
 
 1. **Save first.** A fall from the ladder kills you.
 2. Jump the fence at the foot of the mast and climb the **ladder**. It takes about **six minutes**.
-3. **Stop at the yellow box** on one of the small platforms: it holds a **Delights Dancer** [collectible card](article:gta-6-collectible-cards).
-4. Near the top, take an egg from the nest and **throw it off the edge**. A short scene shows where it lands.
-5. Climb one more level for a **free parachute**, and jump. This is also the **Bluegrass Antenna Mast** [base jump](article:gta-6-parachute-base-jumps), so one climb gets you the egg, the card and a stunt toward 100%.
+3. Near the top, take an egg from the nest and **throw it off the edge**. A short scene shows where it lands.
+4. Climb one more level for a **free parachute**, and jump. This is also the **Bluegrass Antenna Mast** [base jump](article:gta-6-parachute-base-jumps), so one climb gets you the egg and a stunt toward 100%.
 
 ## The clown in the Haymarket elevator
 

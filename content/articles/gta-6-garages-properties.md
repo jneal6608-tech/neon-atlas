@@ -95,8 +95,7 @@ updateLog:
     note: Safehouses aren't where you save; saving is from the pause menu. Linked the saving guide.
   - date: '2026-12-10'
     note: >-
-      Fixed how you reach BuckMe Gold: it comes with the story in Chapter 3, not
-      by putting $100,000 in Family Savings. Linked our new BuckMe bank guide.
+      Linked our new BuckMe bank guide for the Gold discount.
   - date: '2026-12-09'
     note: >-
       Re-checked everything. Fixed garage prices: $5,000 to $50,000 is the full
